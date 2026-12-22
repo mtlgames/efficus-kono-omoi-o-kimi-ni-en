@@ -1,0 +1,494 @@
+[
+ {
+  "id": "s41.001C",
+  "at": [
+   28
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "今日はクリスマスか………{nl}暇だなぁ……………{nl}ふう…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0034",
+  "at": [
+   52
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あれ、電話だ。{nl}誰だろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0048",
+  "at": [
+   72
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "はい、{last}ですが。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0054",
+  "at": [
+   84
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "…………{last}か？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0060",
+  "at": [
+   96
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "はい、そうですが………{nl}もしかして、中村さん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0070",
+  "at": [
+   112
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "ああ……そうだよ{sweat}{nl}お前、今日は暇か？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0080",
+  "at": [
+   128
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "え、ええ、一応…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.008C",
+  "at": [
+   140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "そうか……お前もか{sweat}{nl}お互い、寂しいなぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.009C",
+  "at": [
+   156
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.00A8",
+  "at": [
+   168
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "こんな日に………ちくしょう{sweat}{nl}世間の奴等め、浮かれやがって{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.00B8",
+  "at": [
+   184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "いいか、今日は俺に付き合え！{nl}寂しい者同士、酒でも飲もう{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.00C8",
+  "at": [
+   200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "えっ、俺は未成年ですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.00D4",
+  "at": [
+   212
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "いいから！{nl}じゃ、そういう事でな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.00E8",
+  "at": [
+   232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "時間も場所も告げずに、{nl}切ってしまった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.00F8",
+  "at": [
+   248
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "もしかして、酔ってるのかな？{nl}やれやれ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0124",
+  "at": [
+   292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ああ、やっぱりここにいた{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0130",
+  "at": [
+   304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "{last}{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.013C",
+  "at": [
+   316
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ほら、中村さん。{nl}いつまでもこんな所にいると、{nl}よけい惨めですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0150",
+  "at": [
+   336
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "うっ、うっ{sweat}{nl}ちくしょう…………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0160",
+  "at": [
+   352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "さ、帰りましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.016C",
+  "at": [
+   364
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "うう{sweat}{nl}お前は悲しくないのか？{nl}悔しくないのかぁ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0180",
+  "at": [
+   384
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "えっ{sigh}{nl}そりゃあ、少しは………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0190",
+  "at": [
+   400
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "じゃあ、俺と一緒に叫ぼう。{nl}叫んで、全てを忘れよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.01A0",
+  "at": [
+   416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "そ、それじゃぁ、少し………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.01B4",
+  "at": [
+   436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 0,
+  "jp": "バッカヤロー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0214",
+  "at": [
+   532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "柊子のバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0224",
+  "at": [
+   548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "智恵のバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0234",
+  "at": [
+   564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "朱美のバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0244",
+  "at": [
+   580
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "夏樹のバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0254",
+  "at": [
+   596
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "恵さんのバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0264",
+  "at": [
+   612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "泉さんのバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0274",
+  "at": [
+   628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "遥ちゃんのバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0284",
+  "at": [
+   644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "絵美ちゃんのバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0294",
+  "at": [
+   660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "まりあ先生のバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.02A4",
+  "at": [
+   676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "悦子さんのバカー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.02B8",
+  "at": [
+   696
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 1,
+  "jp": "えっ！？　お前も泉さんを{nl}ねらってたの？{nl}ちょっと、詳しく聞こうか{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.02D8",
+  "at": [
+   728
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 1,
+  "jp": "えっ！？　お前、遥ちゃんを{nl}ねらってたの？{nl}………………ロリコン{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.02F4",
+  "at": [
+   756
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 1,
+  "jp": "えっ！？　お前、絵美ちゃんを{nl}ねらってたの？{nl}………………ロリコン{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0310",
+  "at": [
+   784
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "グサッ！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0324",
+  "at": [
+   804
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 2,
+  "jp": "えっ！？　お前悦子さんを{nl}ねらってたの？{nl}豪気だねぇ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s41.0338",
+  "at": [
+   824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "ほっといてください{sweat}{nl}",
+  "en": ""
+ }
+]

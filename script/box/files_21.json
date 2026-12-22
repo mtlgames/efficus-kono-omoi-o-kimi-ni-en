@@ -1,0 +1,319 @@
+[
+ {
+  "id": "f21.0074",
+  "at": [
+   116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 5,
+  "jp": "おっ、来たな。{nl}早速はじめてくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0084",
+  "at": [
+   132,
+   264,
+   304,
+   348,
+   812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "はーい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.00A0",
+  "at": [
+   160
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "ふぅ、終わった、終わった。{nl}そろそろ帰ろっと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.00C0",
+  "at": [
+   192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 5,
+  "jp": "よお、今日もしっかり頼むぞ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.00CC",
+  "at": [
+   204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "はい、任しといてください。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.00E8",
+  "at": [
+   232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "うーん、やっと終わった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.00F8",
+  "at": [
+   248,
+   796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 5,
+  "jp": "お疲れさん。{nl}また頼むよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0124",
+  "at": [
+   292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 5,
+  "jp": "おっ、今日もがんばってくれよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.014C",
+  "at": [
+   332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 5,
+  "jp": "ご苦労さん。{nl}また来いよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.019C",
+  "at": [
+   412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "や、今日もがんばろうね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.01A8",
+  "at": [
+   424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "ああ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.01C4",
+  "at": [
+   452
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "お疲れさま。{nl}さ、帰ろうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.01D4",
+  "at": [
+   468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "ああ、そうしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.01F0",
+  "at": [
+   496
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "はーい。{nl}今日もしっかりね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0200",
+  "at": [
+   512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "朱美もな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.021C",
+  "at": [
+   540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "おっつかれさまー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.022C",
+  "at": [
+   556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "さて、あたしはそろそろ帰るね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0238",
+  "at": [
+   568
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "ああ、俺も帰ろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0254",
+  "at": [
+   596
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "あ、来た来た。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0260",
+  "at": [
+   608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "やあ、今日もがんばろうな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.027C",
+  "at": [
+   636
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "いやー、疲れた。{nl}もうクタクタよぉ{sigh}{nl}お金稼ぐって、大変だわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0290",
+  "at": [
+   656
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "まあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.02A0",
+  "at": [
+   672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 6,
+  "jp": "さ、帰ろうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.02AC",
+  "at": [
+   684
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "ああ、そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.02F0",
+  "at": [
+   752
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 7,
+  "jp": "何やってんだ。{nl}遅いぞ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f21.0300",
+  "at": [
+   768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 7,
+  "jp": "す、すみません{sigh}",
+  "en": ""
+ }
+]

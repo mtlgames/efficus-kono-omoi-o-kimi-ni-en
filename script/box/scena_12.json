@@ -1,0 +1,5073 @@
+[
+ {
+  "id": "s12.08D0",
+  "at": [
+   2256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s12.08DC",
+  "at": [
+   2268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s12.08EC",
+  "at": [
+   2284
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s12.08FC",
+  "at": [
+   2300
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s12.0908",
+  "at": [
+   2312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s12.0918",
+  "at": [
+   2328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s12.0924",
+  "at": [
+   2340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s12.0934",
+  "at": [
+   2356,
+   2408
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s12.0940",
+  "at": [
+   2368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s12.0950",
+  "at": [
+   2384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s12.095C",
+  "at": [
+   2396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s12.0978",
+  "at": [
+   2424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 43,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s12.0984",
+  "at": [
+   2436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 43,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s12.0994",
+  "at": [
+   2452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 44,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s12.09A0",
+  "at": [
+   2464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 44,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s12.09AC",
+  "at": [
+   2476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 44,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s12.09B8",
+  "at": [
+   2488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 45,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s12.09C0",
+  "at": [
+   2496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 45,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s12.09D8",
+  "at": [
+   2520
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "よお、<name>かい。{nl}どうだい。元気でやってるかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.09F0",
+  "at": [
+   2544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ{sigh}　どうも悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A00",
+  "at": [
+   2560
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんた、{nl}以前は男子校だったんだって。{nl}どうだい、この学園は？{nl}女の子がいっぱいで楽しいだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A18",
+  "at": [
+   2584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "え、いや、その{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A28",
+  "at": [
+   2600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あっはっは。{nl}冗談だよ。面白い子だねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A3C",
+  "at": [
+   2620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ま、しっかりと頑張りな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A4C",
+  "at": [
+   2636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それじゃあ、失礼するよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A6C",
+  "at": [
+   2668
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "お、<name>かい。{nl}その様子じゃあ、もうここには{nl}慣れたみたいだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A88",
+  "at": [
+   2696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、そこそこには。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0A94",
+  "at": [
+   2708
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "うん、いいことだよ。{nl}それじゃ、あたしゃ用事が{nl}あるから行かせてもらうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0ABC",
+  "at": [
+   2748
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "お、<name>。{nl}もうすぐ体育祭だね。{nl}あんたはどの種目に出るんだい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0AD8",
+  "at": [
+   2776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "一応１５００ｍに出るつもりですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0AE4",
+  "at": [
+   2788
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ほう、あんなしんどい{nl}種目に出るのかい。{nl}あんたも物好きだねえ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0AF8",
+  "at": [
+   2808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうでもないと思いますが{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B04",
+  "at": [
+   2820
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まあ、いいさね。{nl}じゃあ、頑張んな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B28",
+  "at": [
+   2856
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "<name>、元気かい。{nl}最近は友達とかも{nl}できたみたいじゃないかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B40",
+  "at": [
+   2880,
+   3620,
+   8236,
+   8752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B50",
+  "at": [
+   2896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いいことだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B60",
+  "at": [
+   2912
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なにか知りたいことがあれば{nl}聞きにきな。教えてやるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B70",
+  "at": [
+   2928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やっぱり、お金を取られるんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B80",
+  "at": [
+   2944
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "当たり前さね。{nl}世の中そんなに甘くないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0B90",
+  "at": [
+   2960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やっぱり{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0BA0",
+  "at": [
+   2976
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それじゃ、{nl}あたしゃ行かせてもらうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0BC4",
+  "at": [
+   3012
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "どうだい、もうすぐテストだろ。{nl}頑張って勉強してるかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0BD4",
+  "at": [
+   3028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、それなりに。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0BE4",
+  "at": [
+   3044
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい。{nl}ま、学生はそうでなきゃね。{nl}頑張んな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0C0C",
+  "at": [
+   3084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、あんたも{nl}まりあから逃亡中かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0C1C",
+  "at": [
+   3100
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "え？{nl}いえ、別に逃げちゃいませんが。{nl}どうしたんです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0C34",
+  "at": [
+   3124
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なんだそうなのかい。{nl}この時期になると別の意味で{nl}慌ただしくなって面白いんだけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0C48",
+  "at": [
+   3144
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん、わかったような、{nl}わからないような。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0C5C",
+  "at": [
+   3164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まあ、その内わかるさね。{nl}そんじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0C80",
+  "at": [
+   3200
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ん、どうしたんだい？{nl}深見ちゃんと朱美ちゃんなら{nl}ここにはいないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0C94",
+  "at": [
+   3220
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へ？どうしたんです。{nl}いったい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0CA8",
+  "at": [
+   3240
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あー、知らないんなら{nl}それでいいんだよ。{nl}さあ、あっち行った。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0CD0",
+  "at": [
+   3280
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あっ、悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0CE0",
+  "at": [
+   3296,
+   4112,
+   4512
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あー、すまないね。{nl}あたしゃ、今忙しいんだ。{nl}また、後にしておくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0CF4",
+  "at": [
+   3316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そ、そうですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0D08",
+  "at": [
+   3336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "行ってしまった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0D28",
+  "at": [
+   3368
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "どうだい、調子は？{nl}もうすぐ文化祭で大変だろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0D38",
+  "at": [
+   3384
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いえ、男子の方はこれといって{nl}やらないもんで。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0D48",
+  "at": [
+   3400
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あれま、そうなのかい。{nl}まあ、しょうがないか。{nl}男は数えるくらいしかいないからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0D5C",
+  "at": [
+   3420
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そういうことです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0D7C",
+  "at": [
+   3452
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おお、<name>。{nl}元気にしているかい♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0D94",
+  "at": [
+   3476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん、今日はご機嫌ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0DA4",
+  "at": [
+   3492
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい。{nl}まあ、もうすぐ文化祭だからね。{nl}あたしゃ、{nl}毎年楽しみにしてるんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0DBC",
+  "at": [
+   3516,
+   10588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0DC8",
+  "at": [
+   3528
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうさね。{nl}いろんな差し入れとかもあるしね。{nl}本当、楽しみだよ。{nl}そんじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0DF4",
+  "at": [
+   3572
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんたもうすぐ修学旅行だろ。{nl}今年はどこに行くんだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0E04",
+  "at": [
+   3588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "えーと、たしか京都ですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0E14",
+  "at": [
+   3604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい。{nl}そりゃ楽しみだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0E34",
+  "at": [
+   3636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、楽しんできな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0E54",
+  "at": [
+   3668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いいねえ、修学旅行かい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0E60",
+  "at": [
+   3680
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さんは行かないんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0E70",
+  "at": [
+   3696
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なにバカなこと言ってんだい。{nl}あたしゃ用務員だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0E80",
+  "at": [
+   3712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、そうですね。{nl}用務員のオバサンじゃ{nl}行けないですよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0EA0",
+  "at": [
+   3744
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あたしゃまだそんなに{nl}歳取っちゃいないよ！{nl}まだ２８だっていってるだろう！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0EB4",
+  "at": [
+   3764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "す、すみません。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0ED4",
+  "at": [
+   3796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いよいよだねえ。{nl}来週は寂しくなるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0EE4",
+  "at": [
+   3812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ははは、お土産を買ってきますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0EF4",
+  "at": [
+   3828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい。{nl}じゃあ、楽しみに待っていようかね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0F18",
+  "at": [
+   3864
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0F2C",
+  "at": [
+   3884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん、なんか嬉しそうですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0F3C",
+  "at": [
+   3900
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、修学旅行のお土産ですって{nl}いろんな娘から土産を{nl}もらったからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0F50",
+  "at": [
+   3920
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へえ、そうだったんですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0F60",
+  "at": [
+   3936
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、あたしゃ嬉しくてね。{nl}そいじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0F84",
+  "at": [
+   3972
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "<name>じゃないか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0F94",
+  "at": [
+   3988,
+   4096,
+   4496,
+   6776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0FA0",
+  "at": [
+   4000
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "もうすぐ球技大会が{nl}あるみたいだねえ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0FB0",
+  "at": [
+   4016
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、柊子が張り切ってましたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0FC0",
+  "at": [
+   4032
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "はっはっは。{nl}深見ちゃんはこういった時は{nl}元気が良いからねえ。{nl}はたから見ていてもわかり{nl}やすくていいさね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.0FE0",
+  "at": [
+   4064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まあ、あんたも頑張んな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1024",
+  "at": [
+   4132,
+   4540
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そ、そうですか。{nl}（いってしまった{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1048",
+  "at": [
+   4168
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "また、あわただしくなってきたねえ。{nl}てえことはテストが{nl}近いってことだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.105C",
+  "at": [
+   4188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "良く分かりますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1068",
+  "at": [
+   4200
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、深見ちゃんや朱美ちゃんが{nl}ドタバタし始めたからね。{nl}一発でわかるさね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.107C",
+  "at": [
+   4220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "な、なるほど{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.109C",
+  "at": [
+   4252
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おっ、<name>。{nl}期末テスト頑張んなよ。{nl}もうそろそろだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.10B8",
+  "at": [
+   4280
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね。{nl}あんまり悪い成績には{nl}なりたくないですからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.10D0",
+  "at": [
+   4304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "はっはっは、そりゃそうだ。{nl}誰だってそうだろうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.10E4",
+  "at": [
+   4324
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃ、あんまりじゃましても{nl}いけないからね。{nl}あたしゃ行こうかね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.110C",
+  "at": [
+   4364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "さあ、もうすぐ冬休みだねえ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.111C",
+  "at": [
+   4380
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "休みになるとあんた達が来なく{nl}なるから寂しいねえ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.112C",
+  "at": [
+   4396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "休みの間も来るんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.113C",
+  "at": [
+   4412
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、これで結構やることが{nl}多いからね。{nl}いつもと同じさね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1150",
+  "at": [
+   4432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へえ、頑張ってくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1160",
+  "at": [
+   4448
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そうだね。{nl}あんたも暇があったら遊びにおいで。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1170",
+  "at": [
+   4464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あはは、そうですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.11E0",
+  "at": [
+   4576
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}元気でやってるかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.11F8",
+  "at": [
+   4600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はあ、一応………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1208",
+  "at": [
+   4616
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "若いんだから、もっとシャキっと{nl}しなくちゃだめだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.121C",
+  "at": [
+   4636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃ、もう行くからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.123C",
+  "at": [
+   4668
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}どうだい、気になる女の子は{nl}いたかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1258",
+  "at": [
+   4696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、その………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1268",
+  "at": [
+   4712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なんだい、あたしとか言うんじゃ{nl}ないだろうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1278",
+  "at": [
+   4728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ご冗談を………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1290",
+  "at": [
+   4752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ぶん殴られたいのかい！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.129C",
+  "at": [
+   4764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "………もう、殴られてます{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.12BC",
+  "at": [
+   4796,
+   5348,
+   5588,
+   5912,
+   6324,
+   7800,
+   8016,
+   8908,
+   9252,
+   9688
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.12D4",
+  "at": [
+   4820
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "どうだい、この学園は、{nl}女の子がたくさんいるだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.12E4",
+  "at": [
+   4836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.12F4",
+  "at": [
+   4852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "気にいった女の子がいたら、{nl}とにかく、会って話すことだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1308",
+  "at": [
+   4872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "もっとも、ストーカーみたいに、{nl}ついて回るんじゃないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.131C",
+  "at": [
+   4892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それじゃ、しっかりやんな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.133C",
+  "at": [
+   4924,
+   7888,
+   8516
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あっ、悦子さん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1350",
+  "at": [
+   4944
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}どうだい、いい娘はいたかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1368",
+  "at": [
+   4968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん………{nl}ポン引きみたいですよ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1384",
+  "at": [
+   4996,
+   10452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "一言多いよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1390",
+  "at": [
+   5008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はい………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.13B0",
+  "at": [
+   5040
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "どうだい、仲良くなれそうな子は{nl}いたかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.13C0",
+  "at": [
+   5056,
+   7836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、なんとか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.13CC",
+  "at": [
+   5068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.13DC",
+  "at": [
+   5084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "でも、その子だけを狙っても、{nl}上手くはいかないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.13F0",
+  "at": [
+   5104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ちゃんと、グループ単位で{nl}仲良くならないとね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1400",
+  "at": [
+   5120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はあ、なるほど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1420",
+  "at": [
+   5152
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}どうだい、ちゃんとデートを{nl}してるかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.143C",
+  "at": [
+   5180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ちゃんとって、言われても{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.144C",
+  "at": [
+   5196
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "仲良くなるには、{nl}やっぱりデートが一番だからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.145C",
+  "at": [
+   5212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ははは……がんばります{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.147C",
+  "at": [
+   5244
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そろそろ体育祭だけど、{nl}あんたは心配なさそうだねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.148C",
+  "at": [
+   5260
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "えっ、どうしてですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.149C",
+  "at": [
+   5276
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いつも、元気に走り回ってる{nl}じゃないか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.14AC",
+  "at": [
+   5292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "たしかに、そうですけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.14CC",
+  "at": [
+   5324
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "………また、何かあったら{nl}電話しとくれ。{nl}それじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.14F8",
+  "at": [
+   5368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん、携帯電話ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1504",
+  "at": [
+   5380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1514",
+  "at": [
+   5396
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "何処でも電話できるってのは、{nl}便利なもんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1528",
+  "at": [
+   5416
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんたも、持ってた方が{nl}便利じゃないのかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1538",
+  "at": [
+   5432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね………考えておきます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1544",
+  "at": [
+   5444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、それじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1564",
+  "at": [
+   5476
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}デートの場所は、{nl}ちゃんと考えてるかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1580",
+  "at": [
+   5504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "考えてるって？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1590",
+  "at": [
+   5520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ちゃんと、相手が好きな場所を{nl}選ばなくちゃだめだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.15A0",
+  "at": [
+   5536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、一応は考えてます{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.15B0",
+  "at": [
+   5552
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい？{nl}まぁ、しっかりやんなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.15E8",
+  "at": [
+   5608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん、その格好は{nl}どうしたんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.15FC",
+  "at": [
+   5628
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いや何ね、ちょっと古い知り合いに{nl}会ってきたんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1610",
+  "at": [
+   5648
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "さて、さっさと着替えようかね。{nl}そんじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1634",
+  "at": [
+   5684
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}なんか用かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.164C",
+  "at": [
+   5708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "………すごい格好ですね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1658",
+  "at": [
+   5720
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、これかい？{nl}これは、あたしの仕事服だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1668",
+  "at": [
+   5736
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、いつもの服は？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1674",
+  "at": [
+   5748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あれは、制服さね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1688",
+  "at": [
+   5768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "………そうだったのか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.16A8",
+  "at": [
+   5800
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}そういえば、デートの場所は、{nl}ちゃんと、毎回変えてるかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.16C4",
+  "at": [
+   5828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、まあ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.16D4",
+  "at": [
+   5844
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それならいいけどさ。{nl}同じ場所ばっかりだと、{nl}相手もつまらないからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.16E8",
+  "at": [
+   5864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、気をつけます{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.16F8",
+  "at": [
+   5880
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まあ、しっかりやんなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1730",
+  "at": [
+   5936
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんたも学生なんだから、{nl}この時期くらいは、{nl}ちゃんと勉強しなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1744",
+  "at": [
+   5956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はは、わかってますよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1754",
+  "at": [
+   5972
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃ、しっかりね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1774",
+  "at": [
+   6004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、悦子さんがいない………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1780",
+  "at": [
+   6016
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "こちらラビット、こちらラビット。{nl}オオカミは狩り場へ向かった………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1790",
+  "at": [
+   6032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "………何を連絡しているんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.17A0",
+  "at": [
+   6048
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おやまぁ、<name>じゃないか。{nl}何してたんだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.17B8",
+  "at": [
+   6072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さんこそ、何をしてたんです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.17C8",
+  "at": [
+   6088
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いや、何ね。{nl}遥ちゃんに、柊子ちゃんのいる場所を{nl}教えてたのさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.17DC",
+  "at": [
+   6108
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ああ、テスト期間ですからね{sigh}{nl}それにしても………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.17F0",
+  "at": [
+   6128,
+   9544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なんだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.17FC",
+  "at": [
+   6140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん、{nl}ラビットは似合いませんよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1820",
+  "at": [
+   6176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "一言、多かった………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1840",
+  "at": [
+   6208
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あれ、悦子さん。{nl}何かあったんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1850",
+  "at": [
+   6224
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いや、気にすることはないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1860",
+  "at": [
+   6240
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ちょっと、情報収集を{nl}していたんでね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1870",
+  "at": [
+   6256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はあ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1880",
+  "at": [
+   6272
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃ、もう行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1894",
+  "at": [
+   6292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "謎の多い人だ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.18CC",
+  "at": [
+   6348,
+   9712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "悪いね{sigh}{nl}今、ちょっと急いでるんだよ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.18E4",
+  "at": [
+   6372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれれ………行っちゃった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1904",
+  "at": [
+   6404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、悦子さんは………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1910",
+  "at": [
+   6416,
+   7408
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "<name>の情報だね、{nl}ちょっと待ってな。{nl}…………………{nl}はいよ、送っておいたよ。{nl}そんじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1934",
+  "at": [
+   6452,
+   7444,
+   9452
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>じゃないか。{nl}どうしたんだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.194C",
+  "at": [
+   6476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あの……今、何を？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.195C",
+  "at": [
+   6492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "細かい事を気にするんじゃないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.196C",
+  "at": [
+   6508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それより、あんた結構モテるんだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1978",
+  "at": [
+   6520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1988",
+  "at": [
+   6536
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まぁ、女子部に出入りする{nl}唯一の男だからね。{nl}みんな興味があるのさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.19A4",
+  "at": [
+   6564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなのか………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.19C4",
+  "at": [
+   6596
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}あたしに、何か用かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.19DC",
+  "at": [
+   6620
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いやぁ………女の子の情報の事{nl}なんですけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.19F0",
+  "at": [
+   6640
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんな事、ここじゃぁダメだよ。{nl}後で、電話しとくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1A04",
+  "at": [
+   6660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃぁね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1A24",
+  "at": [
+   6692
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>じゃないか。{nl}どうだい。{nl}よろしくやってるかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1A40",
+  "at": [
+   6720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、なんとか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1A50",
+  "at": [
+   6736
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "はっはっは。{nl}そうかい、そうかい。{nl}その調子で頑張んな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1A88",
+  "at": [
+   6792
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おお、<name>。{nl}どうしたんだい。{nl}なにか相談ごとかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1AA4",
+  "at": [
+   6820
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いえ、そういうわけじゃ{nl}ないんですけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1AB4",
+  "at": [
+   6836
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい。{nl}ま、悩みがないのは{nl}良いことさね。{nl}なにかあったらいつでも来な。{nl}話ぐらいは聞いてやるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1AE4",
+  "at": [
+   6884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あ～忙しい、忙しい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1AF0",
+  "at": [
+   6896
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、悦子さんじゃないですか。{nl}なんか忙しそうですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1B04",
+  "at": [
+   6916
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、<name>かい。{nl}ちょっといま忙しくてね。{nl}また後にしてくんないかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1B20",
+  "at": [
+   6944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "手伝いましょうか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1B30",
+  "at": [
+   6960
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "はは、あんたじゃ無理だよ。{nl}かえって足手まといになるだけさ。{nl}気持ちだけもらっとくよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1B4C",
+  "at": [
+   6988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "行ってしまった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1B6C",
+  "at": [
+   7020
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}そういえば、あんたはまだ、{nl}部活には入ってないんだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1B88",
+  "at": [
+   7048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、そうですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1B94",
+  "at": [
+   7060
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そろそろ文化祭だし、{nl}色々と見てみるといいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1BA4",
+  "at": [
+   7076
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね。{nl}考えておきます{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1BC8",
+  "at": [
+   7112
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}もう、１１月に入っちまったねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1BE0",
+  "at": [
+   7136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "早いものですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1BF0",
+  "at": [
+   7152
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あたしゃ、寒いのはどうも苦手でね。{nl}早く、春が来ないかねぇ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1C00",
+  "at": [
+   7168
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そんなにお肉があるのに、{nl}寒さが苦手なんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1C34",
+  "at": [
+   7220
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "イタタタタタタタ………{sweat}{nl}どうしてこう、余計なことを{nl}言っちゃうのかな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1C5C",
+  "at": [
+   7260
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}この一ヶ月、どうだったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1C74",
+  "at": [
+   7284
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね、楽しいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1C80",
+  "at": [
+   7296
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい？{nl}でも、異性がいると、{nl}色々と気を使わないかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1C94",
+  "at": [
+   7316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "それも楽しいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1CA4",
+  "at": [
+   7332
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "へえ、あんた、意外と大物だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1CB0",
+  "at": [
+   7344,
+   9292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1CC0",
+  "at": [
+   7360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、あたしが言うんだから、{nl}間違いないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1CE4",
+  "at": [
+   7396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、悦子さん………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1D2C",
+  "at": [
+   7468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あの………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1D3C",
+  "at": [
+   7484
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんた、若いんだからね、{nl}細かいことを気にしちゃだめだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1D50",
+  "at": [
+   7504
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まぁ、今度ラーメンでも、{nl}おごってあげるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1D64",
+  "at": [
+   7524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1D78",
+  "at": [
+   7544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "うーむ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1D98",
+  "at": [
+   7576
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}どうかしたかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1DB0",
+  "at": [
+   7600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "その服、似合いますね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1DC0",
+  "at": [
+   7616
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1DD0",
+  "at": [
+   7632
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "これは、あたしの{nl}お気に入りなんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1DE0",
+  "at": [
+   7648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "でも、でかい腹が目立ちますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1DF8",
+  "at": [
+   7672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんたは、どうしていつもそう………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1E04",
+  "at": [
+   7684
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "一言、多いですね………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1E24",
+  "at": [
+   7716
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}旅行の支度は、出来てるのかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1E3C",
+  "at": [
+   7740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、もう大体は出来てますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1E4C",
+  "at": [
+   7756
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃ、はりきって行ってきなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1E58",
+  "at": [
+   7768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はは、行ってきます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1E90",
+  "at": [
+   7824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "こんな所で、遊んでていいのかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1EAC",
+  "at": [
+   7852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ちゃんと、楽しい思い出を作りなよ。{nl}それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1EE4",
+  "at": [
+   7908
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}もうじき、京都に出発だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1EFC",
+  "at": [
+   7932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ。{nl}お土産は、何がいいですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1F10",
+  "at": [
+   7952
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうさね、八つ橋あたりでいいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1F1C",
+  "at": [
+   7964
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はは{sigh}{nl}じゃあ、それを買ってきます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1F30",
+  "at": [
+   7984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃ、よろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1F64",
+  "at": [
+   8036
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん………{nl}その格好は、なんだか怪しいですね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1F74",
+  "at": [
+   8052
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい？{nl}あたしの知り合いの中では、{nl}おとなしい方だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1F88",
+  "at": [
+   8072
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "普段、どういう人たちと{nl}付き合ってるんです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1F9C",
+  "at": [
+   8092
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それは、秘密さね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1FBC",
+  "at": [
+   8124
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}球技大会に向けて、練習中かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1FD4",
+  "at": [
+   8148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、そんな事はないですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1FE4",
+  "at": [
+   8164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい？{nl}走ってたから、練習中かと思ったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.1FF4",
+  "at": [
+   8180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "それは、いつもの事ですよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2014",
+  "at": [
+   8212
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}そろそろ球技大会だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.203C",
+  "at": [
+   8252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "さっき、遥ちゃんが、{nl}苦手なりに、一生懸命練習してたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2050",
+  "at": [
+   8272
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "がんばるねえ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2064",
+  "at": [
+   8292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "遥ちゃんも、がんばってるなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2084",
+  "at": [
+   8324
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}そういえば、さっき絵美ちゃんが、{nl}遥ちゃんと一緒に練習してたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.20A0",
+  "at": [
+   8352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "もうすぐ球技大会ですからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.20AC",
+  "at": [
+   8364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんたも、少しは練習したら{nl}どうだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.20BC",
+  "at": [
+   8380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はは……考えておきます{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.20DC",
+  "at": [
+   8412
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、{nl}<name>じゃないか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.20F0",
+  "at": [
+   8432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "こんにちは、悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2100",
+  "at": [
+   8448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "さっき、朱美ちゃんに会ったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2110",
+  "at": [
+   8464
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "球技大会が近いってのに、{nl}あの子は相変わらず{nl}マイペースだねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2124",
+  "at": [
+   8484
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "朱美らしい………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2158",
+  "at": [
+   8536
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}もうすぐ球技大会だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2174",
+  "at": [
+   8564
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "さっき、智恵ちゃんとも{nl}話したんだけどねぇ、{nl}柊子ちゃんは相変わらず燃えてるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2188",
+  "at": [
+   8584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "スポーツですからね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2198",
+  "at": [
+   8600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんたも、彼女らに{nl}負けないようにしなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.21A8",
+  "at": [
+   8616
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はは、がんばりますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.21C8",
+  "at": [
+   8648
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おんや、<name>。{nl}元気でやってるかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.21E0",
+  "at": [
+   8672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、元気ですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.21EC",
+  "at": [
+   8684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうだ、向こうで夏樹ちゃんに{nl}会ったんだけどね、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2200",
+  "at": [
+   8704
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "彼女、まだ何に出るか、{nl}決まってないみたいだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2210",
+  "at": [
+   8720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "うーん、どうするんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2220",
+  "at": [
+   8736
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まぁ、当日までには、{nl}はっきりするさね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2250",
+  "at": [
+   8784,
+   9076
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>かい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2264",
+  "at": [
+   8804
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さん。{nl}もうすっかり秋ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2278",
+  "at": [
+   8824
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、まったく嫌な季節だよ。{nl}落ち葉のせいでいくら{nl}掃除してもキリがないからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.228C",
+  "at": [
+   8844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はあ、そういうもんですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.229C",
+  "at": [
+   8860
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そういうもんだよ。{nl}なんなら一度やってみるかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.22AC",
+  "at": [
+   8876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、いや、遠慮しておきます{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.22E0",
+  "at": [
+   8928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さんじゃないですか。{nl}なんかヒマそうですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.22F0",
+  "at": [
+   8944
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まあ、散歩中ってところだよ。{nl}タマにはこういうのも{nl}良いかと思ってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2304",
+  "at": [
+   8964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いつもそうだと思ってましたけど{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.231C",
+  "at": [
+   8988
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なんてことを言うんだい。{nl}これでもあたしゃ、{nl}いつも忙しいんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2330",
+  "at": [
+   9008,
+   10464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "す、すみません{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2340",
+  "at": [
+   9024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "わかれば、いいんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2350",
+  "at": [
+   9040
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "さて、あたしゃ散歩の{nl}続きでもしようかね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2388",
+  "at": [
+   9096
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さん。{nl}１つ聞いていいですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.239C",
+  "at": [
+   9116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あん？{nl}なんだい、言ってみな{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.23AC",
+  "at": [
+   9132
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さんがいつも持っている{nl}手帳ってなにが書いてあるんですか？{nl}なんか興味があるんですけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.23C4",
+  "at": [
+   9156
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、これかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.23D4",
+  "at": [
+   9172
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "悪いね。{nl}企業機密だから{nl}教えてやれないねえ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.23E8",
+  "at": [
+   9192
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんですか。{nl}なんか気になるなあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.23FC",
+  "at": [
+   9212
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あきらめな。{nl}世の中、知らない方が{nl}良いってこともあるからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.243C",
+  "at": [
+   9276
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "もう、１２月だよ。{nl}やんなっちゃうねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2458",
+  "at": [
+   9304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ。{nl}こう寒いと、関節が痛んでねぇ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2468",
+  "at": [
+   9320
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ははは、もう若くないですからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2490",
+  "at": [
+   9360
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "もう一発、いくかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.249C",
+  "at": [
+   9372
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "い、いえ………{nl}結構です………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.24C0",
+  "at": [
+   9408
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれれ、悦子さーん………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.24CC",
+  "at": [
+   9420
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "こちらタートル、こちらタートル。{nl}オオカミは穴へもぐった………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.24DC",
+  "at": [
+   9436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "………何の連絡なんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2504",
+  "at": [
+   9476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "何の連絡ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2514",
+  "at": [
+   9492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、いつもの事さね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2524",
+  "at": [
+   9508
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "遥ちゃんに、柊子ちゃんのいる場所を{nl}教えてたのさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2534",
+  "at": [
+   9524
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ああ、そんな時期ですからね。{nl}それにしても………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2554",
+  "at": [
+   9556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "タートルとは、似合ってますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2570",
+  "at": [
+   9584
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "余計なことを、{nl}言わなきゃよかったなぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2594",
+  "at": [
+   9620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、たしかにいたと思ったのに？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.25A0",
+  "at": [
+   9632
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "クリムゾンツーからチェイサーへ、{nl}クリムゾンツーからチェイサーへ……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.25B0",
+  "at": [
+   9648
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "通信中か{sigh}{nl}邪魔しちゃ悪いし、{nl}また今度にしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2600",
+  "at": [
+   9728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "情報収集ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2610",
+  "at": [
+   9744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうだよ。{nl}この時期は、色々とあってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2628",
+  "at": [
+   9768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さん………何をしているやら{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2648",
+  "at": [
+   9800
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "………それじゃ、よろしく頼んだよ。{nl}じゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.265C",
+  "at": [
+   9820
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>じゃないかい。{nl}いつからいたんだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2674",
+  "at": [
+   9844
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、ついさっきからですけど{sigh}{nl}誰と電話していたんです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2684",
+  "at": [
+   9860
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、朱美ちゃんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2694",
+  "at": [
+   9876
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なにね、あたしのゴーグルが{nl}壊れちゃったんでね、{nl}修理を頼んでたんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.26A8",
+  "at": [
+   9896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へえ………朱美にですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.26B8",
+  "at": [
+   9912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あの子も器用なもんだよねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.26C8",
+  "at": [
+   9928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あんたのモバイルも、{nl}壊れたら直してもらうといいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.26E0",
+  "at": [
+   9952
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "大事に使ってるから、大丈夫さ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2700",
+  "at": [
+   9984
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、悦子さんじゃないですか。{nl}なんか元気がないですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2714",
+  "at": [
+   10004
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "こう寒くっちゃね。{nl}元気もなくなるってもんさ。{nl}早く暖かくならないもんかね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2728",
+  "at": [
+   10024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "まだまだ先じゃないですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2738",
+  "at": [
+   10040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まったく嫌になっちゃうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2758",
+  "at": [
+   10072
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "お、<name>じゃないか。{nl}ちょうどいいところに来たね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2770",
+  "at": [
+   10096
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さん。{nl}俺になにか用ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2780",
+  "at": [
+   10112
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なにも言わずにちょっと{nl}この器具を身に付けておくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2790",
+  "at": [
+   10128
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんです、これ？{nl}腹巻きみたいですけど？{nl}このコードはなんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.27A4",
+  "at": [
+   10148
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いいかい？{nl}それじゃあいくよ。{nl}（カチリ）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.27C0",
+  "at": [
+   10176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ぎょえぇぇぇぇぇぇぇぇぇぇ！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.27D4",
+  "at": [
+   10196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どひーーーーーーー！！！！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.27E0",
+  "at": [
+   10208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "むう、失敗みたいだねえ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.27EC",
+  "at": [
+   10220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "な、なんですかこれ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.27F8",
+  "at": [
+   10232
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、遥ちゃんに電気腹巻きの{nl}モニターを頼まれてね。{nl}ダメだったって報告しとかなきゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.280C",
+  "at": [
+   10252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ひ、ひでえ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.282C",
+  "at": [
+   10284
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さんどうしたんです？{nl}むずかしい顔して？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.283C",
+  "at": [
+   10300
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ん～、ダイエット{nl}しようかと思ってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.284C",
+  "at": [
+   10316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ぷぷっ、悦子さんがですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.285C",
+  "at": [
+   10332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なんだい？{nl}そんなにおかしいかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.286C",
+  "at": [
+   10348
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、すみません{sigh}{nl}でも、ムリしてやせなくても{nl}いいと思いますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2884",
+  "at": [
+   10372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2890",
+  "at": [
+   10384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、今のままがいいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.28A0",
+  "at": [
+   10400
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そういってくれると嬉しいねえ。{nl}まあこんな事で悩んでも{nl}しょうがないしね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.28B4",
+  "at": [
+   10420
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですよ。{nl}それにスマートな悦子さんなんて{nl}想像できないですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2900",
+  "at": [
+   10496,
+   10640,
+   11436,
+   12220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そんじゃ頑張んな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2910",
+  "at": [
+   10512
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 45,
+  "jp": "ありがとうございます。{nl}悦子さん。それでは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.292C",
+  "at": [
+   10540,
+   10680,
+   11476,
+   12264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2938",
+  "at": [
+   10552,
+   10692,
+   11488,
+   12276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたんです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2948",
+  "at": [
+   10568
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、朱美ちゃんが{nl}どこにいるかってね。{nl}いつものことさね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.296C",
+  "at": [
+   10604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そういうこと。{nl}そんじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.29A0",
+  "at": [
+   10656,
+   11452,
+   12236
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 45,
+  "jp": "ありがとうございます。{nl}悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.29D4",
+  "at": [
+   10708
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なに、ちょっとした相談さね。{nl}気にしなさんな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.29E8",
+  "at": [
+   10728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それよりなにか用かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.29F4",
+  "at": [
+   10740,
+   11524,
+   12308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いえ、これといってないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A00",
+  "at": [
+   10752,
+   11540,
+   12320
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そうなのかい。{nl}それじゃ、わたしも{nl}行かせてもらうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A28",
+  "at": [
+   10792,
+   11580,
+   12360
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ほう、そうなのかい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A38",
+  "at": [
+   10808,
+   11596,
+   12376
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "へへ～、そうなんだよ。{nl}でね、でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A4C",
+  "at": [
+   10828,
+   11108,
+   11616,
+   11892,
+   12396,
+   12668
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>かい。{nl}どうしたんだい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A68",
+  "at": [
+   10856
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}やほ～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A80",
+  "at": [
+   10880,
+   11668,
+   12448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なに話してんの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A90",
+  "at": [
+   10896,
+   11684,
+   12464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "へへ～、な・い・しょ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2A9C",
+  "at": [
+   10908,
+   11696,
+   12476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんだよ、気になるな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2AAC",
+  "at": [
+   10924
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まあ、気にしなさんな。{nl}じゃ、朱美ちゃん行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2AC0",
+  "at": [
+   10944,
+   11736,
+   12516
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "うん。{nl}じゃあね～、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2AE0",
+  "at": [
+   10976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん、気になる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2B00",
+  "at": [
+   11008,
+   11792,
+   12572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "じゃあ、しっかりやんな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2B10",
+  "at": [
+   11024,
+   11808,
+   12588
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "うん、ありがとう。{nl}じゃあね、悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2B24",
+  "at": [
+   11044,
+   11828,
+   12608
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "あれ、<name>も{nl}悦子さんに相談？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2B3C",
+  "at": [
+   11068,
+   11852,
+   12632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、そうじゃないけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2B4C",
+  "at": [
+   11084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "あっ、もう行かなきゃ。{nl}じゃあね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2B7C",
+  "at": [
+   11132,
+   11916,
+   12692
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "悦子さんから新しい情報でも{nl}ないかなと思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2B90",
+  "at": [
+   11152
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ないこともないけど、{nl}ここじゃいつもの様にいかないね。{nl}また、家からでも連絡をおくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2BA4",
+  "at": [
+   11172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あっ、そうですね{sigh}{nl}それじゃ、悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2BB8",
+  "at": [
+   11192,
+   11976,
+   12752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そんじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2BD8",
+  "at": [
+   11224,
+   12008,
+   12784
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いいかい、しっかりすんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2BE8",
+  "at": [
+   11240,
+   12024,
+   12800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 45,
+  "jp": "うん、ありがとう悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2BF4",
+  "at": [
+   11252,
+   12036,
+   12812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうも、悦子さん。{nl}あれ、夏樹も来てたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2C08",
+  "at": [
+   11272,
+   12056,
+   12832
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}あ、あの、なんでもないんだよ{sigh}{nl}じゃあ、私は行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2C2C",
+  "at": [
+   11308,
+   12092,
+   12868
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "お、<name>かい。{nl}噂をすればなんとやらだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2C44",
+  "at": [
+   11332,
+   12116,
+   12892
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "え、どういうことですか？{nl}俺の変な噂でもしていたんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2C54",
+  "at": [
+   11348,
+   12136,
+   12908
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんなことないさ。{nl}あんたも、まんざらじゃ{nl}ないねってことさね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2C68",
+  "at": [
+   11368,
+   12156,
+   12928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "さっぱりわからん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2C78",
+  "at": [
+   11384,
+   12168,
+   12944
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あははは。{nl}まあ、その内わかるかもしんないね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2C8C",
+  "at": [
+   11404,
+   12188,
+   12964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃあね。頑張んな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2CF0",
+  "at": [
+   11504,
+   12288
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なに、ちょっとした相談さね。{nl}気にしなさんな。{nl}それよりなにか用かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2D7C",
+  "at": [
+   11644,
+   12424
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}やほ～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2DC0",
+  "at": [
+   11712,
+   12492
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "まあ、そういうこと。{nl}気にしなさんな。{nl}じゃ、朱美ちゃん行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2DF0",
+  "at": [
+   11760,
+   12540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん気になる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2E5C",
+  "at": [
+   11868,
+   12644
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "あ、もう行かなきゃ。{nl}じゃあね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2EA0",
+  "at": [
+   11936,
+   12712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ないことはないけど、{nl}ここじゃいつもの様にいかないね。{nl}また、家からでも連絡をおくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.2EB4",
+  "at": [
+   11956,
+   12732
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、そうですね。{nl}それじゃ、悦子さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.32C4",
+  "at": [
+   12996
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "………やっぱり、遥ちゃんにも{nl}協力してもらおうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.32D4",
+  "at": [
+   13012
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それがいいね、{nl}そろそろ煮詰まってきたしねぇ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.32E4",
+  "at": [
+   13028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "何がです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.32F4",
+  "at": [
+   13044
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "あれ……<name>。{nl}いつからいたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.330C",
+  "at": [
+   13068
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "つい、さっきから{sigh}{nl}それで、二人とも何をしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.3320",
+  "at": [
+   13088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "手製のモバイルを作ろうと思ってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.3330",
+  "at": [
+   13104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "いろんな、ジャンクパーツを{nl}集めてさ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.3340",
+  "at": [
+   13120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へえ………面白そうだね。{nl}完成したら、見せてよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.3354",
+  "at": [
+   13140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、いいよ。{nl}完成は、来年になるだろうけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s12.3364",
+  "at": [
+   13156
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "はは、楽しみに待ってますよ。{nl}",
+  "en": ""
+ }
+]

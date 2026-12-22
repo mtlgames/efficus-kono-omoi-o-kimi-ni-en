@@ -9,6 +9,7 @@ from __future__ import annotations
 import subprocess
 import sys
 
+import dialogue
 import font
 import insert
 from skill import SCRIPTS
@@ -20,8 +21,11 @@ def too_wide(text: dict[str, str]) -> list[str]:
     """Lines of `text` ({id: English}) wider than their box, joined lines included."""
     limit = insert.box_limits()
     entries = {e["id"]: e for es in insert.load_script().values() for e in es}
-    out = []
+    boxes = {e["id"]: e for es in dialogue.load().values() for e in es}
+    out = [f"{i}: {p}" for i in text.keys() & boxes.keys() for p in dialogue.problems(boxes[i], text[i])]
     for i, s in text.items():
+        if i in boxes:
+            continue
         e = entries[i]
         px = insert.NAME_PX if insert.CALL_NAME.fullmatch(e["jp"]) else limit[e["group"]]
         for line in s.split("{nl}"):

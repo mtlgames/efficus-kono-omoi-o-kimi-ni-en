@@ -171,6 +171,28 @@ draw_char:
     addiu   v0, v0, 1
     sh      v0, lo(LINE_NO)(a0)
     sh      zero, lo(PEN_COL)(a1)
+    ; more text after the line break: end this string here, the script's 0x43 then draws the rest as a new line
+    lui     a1, hi(SCRIPT)
+    lw      a1, lo(SCRIPT)(a1)
+    li      v1, 0x43
+    lw      a1, 4(a1)
+    lhu     v0, 0x6A(s0)
+    lbu     a1, 3(a1)
+    lw      a0, 0x3C(s0)
+    bne     a1, v1, @@done
+    addu    a0, a0, v0
+    lbu     v1, 0(a0)
+    lui     a1, hi(REST)
+    beqz    v1, @@done
+    nop
+    sw      a0, lo(REST)(a1)
+@@skip:
+    addiu   a0, a0, 1
+    lbu     v1, 0(a0)
+    addiu   v0, v0, 1
+    bnez    v1, @@skip
+    nop
+    sh      v0, 0x6A(s0)
 @@done:
     lw      ra, 0x24(sp)
     lw      s2, 0x20(sp)
@@ -182,6 +204,30 @@ draw_char:
 
 name_tab:
     .word NAME_LAST, 8, NAME_FIRST, 8, NAME_FULL, 12
+
+REST:                               ; what a 0x43 string has left after a line break, else 0
+    .word 0
+op43_string:                        ; a1 = script word, v0 = script base; returns the string to draw in a0
+    lui     v1, hi(REST)
+    lw      a0, lo(REST)(v1)
+    nop
+    bnez    a0, @@got
+    sll     a1, a1, 8
+    sra     a1, a1, 8               ; signed: overflow strings live below the script
+    addu    a0, a1, v0
+@@got:
+    jr      ra
+    sw      zero, lo(REST)(v1)
+op43_done:                          ; v1 = script state, s0 = next word: go on only when nothing is left
+    lui     v0, hi(REST)
+    lw      v0, lo(REST)(v0)
+    nop
+    bnez    v0, @@more
+    nop
+    sw      s0, 4(v1)
+@@more:
+    jr      ra
+    nop
 .endarea
 
 ; ---- text task update: test one byte, not a halfword, for the terminator ----
@@ -305,10 +351,15 @@ plate_names:
 .org 0x800457AC
     nop
 .org 0x80045860                     ; 0x43 line
-    sll     a0, a1, 8
-    sra     a0, a0, 8
-.org 0x8004586C
+    jal     op43_string
+    lw      v0, 0(v1)
     nop
+    nop
+    jal     0x80039098
+    nop
+.org 0x800458F8                     ; string done
+    jal     op43_done
+    sb      zero, 0xB(v1)
 .org 0x80045A00                     ; 0x47 choice: same code, mask replaced
 .area 0x80045A40 - ., 0
     lui     v1, hi(CHOICE_N)

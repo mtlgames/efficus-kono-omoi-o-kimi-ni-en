@@ -1,0 +1,7858 @@
+[
+ {
+  "id": "s05.0A04",
+  "at": [
+   2564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s05.0A10",
+  "at": [
+   2576
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s05.0A20",
+  "at": [
+   2592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s05.0A30",
+  "at": [
+   2608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s05.0A3C",
+  "at": [
+   2620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s05.0A4C",
+  "at": [
+   2636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s05.0A58",
+  "at": [
+   2648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s05.0A68",
+  "at": [
+   2664,
+   2716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s05.0A74",
+  "at": [
+   2676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s05.0A84",
+  "at": [
+   2692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s05.0A90",
+  "at": [
+   2704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s05.0AAC",
+  "at": [
+   2732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s05.0AB8",
+  "at": [
+   2744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s05.0AC8",
+  "at": [
+   2760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s05.0AD4",
+  "at": [
+   2772
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s05.0AE0",
+  "at": [
+   2784
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s05.0AEC",
+  "at": [
+   2796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s05.0AF4",
+  "at": [
+   2804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s05.0B0C",
+  "at": [
+   2828,
+   5384,
+   13840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やぁ、朱美。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B18",
+  "at": [
+   2840,
+   11296
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B24",
+  "at": [
+   2852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B30",
+  "at": [
+   2864
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ううん。{nl}ただ、なじむのが早いなーって{nl}思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B44",
+  "at": [
+   2884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B50",
+  "at": [
+   2896
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "うん。{nl}普通は、もうちょっと、{nl}よそよそしいんじゃない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B64",
+  "at": [
+   2916
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "じゃあ…………{nl}あ、朱美さん、こ、こんにちは{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B78",
+  "at": [
+   2936
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あははははははははは{sigh}{nl}似合わないわねー{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B88",
+  "at": [
+   2952
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "こらこら………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0B94",
+  "at": [
+   2964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっぱり、今までのほうがいいわ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0BA0",
+  "at": [
+   2976,
+   6244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0BC0",
+  "at": [
+   3008
+  ],
+  "n": 7,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}そういえば、<name>は{nl}転校するとき、テスト受けたよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0BE4",
+  "at": [
+   3044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そういえば、受けたな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0BF0",
+  "at": [
+   3056
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "じゃあ、成績優秀なんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0BFC",
+  "at": [
+   3068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0C08",
+  "at": [
+   3080
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "うん、ウチって、編入テストが{nl}むちゃくちゃ難しいんだってさ。{nl}まりあ先生が言ってた。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0C1C",
+  "at": [
+   3100
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ………そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0C3C",
+  "at": [
+   3132,
+   7832,
+   8108,
+   8588,
+   9568,
+   11112,
+   12344,
+   13564,
+   14656
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0C50",
+  "at": [
+   3152
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、朱美。{nl}もうすぐ、体育祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0C64",
+  "at": [
+   3172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あたしは、体育祭って{nl}疲れるから嫌なのよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0C74",
+  "at": [
+   3188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まぁ、たしかに{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0C84",
+  "at": [
+   3204
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "でも、<name>にとっては、{nl}エフィカス学園で、{nl}最初の学校行事よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0CA4",
+  "at": [
+   3236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "がんばりなよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0CB0",
+  "at": [
+   3248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、がんばるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0CD0",
+  "at": [
+   3280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ねえねえ。{nl}体育祭では、何に出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0CE0",
+  "at": [
+   3296
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺は１５００ｍだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0CEC",
+  "at": [
+   3308
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ありゃー、{nl}また疲れる種目に出るわね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0CFC",
+  "at": [
+   3324
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "確かに疲れるけど、{nl}短距離も同じだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D0C",
+  "at": [
+   3340
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ふうーん。{nl}あたしは、同じ疲れるなら、{nl}すぐに終わる方がいいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D20",
+  "at": [
+   3360
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そんなもんかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D30",
+  "at": [
+   3376
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そんなもんよ。{nl}じゃね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D54",
+  "at": [
+   3412
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あ、<name>じゃない。{nl}どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D6C",
+  "at": [
+   3436
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あのさ、朱美って、{nl}どうして柊子と知り合ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D7C",
+  "at": [
+   3452
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうねぇ………{nl}たしか、購買で知り合ったのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D8C",
+  "at": [
+   3468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "購買で？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0D98",
+  "at": [
+   3480
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうよ。{nl}１つだけ残ったカレーパンを、{nl}二人で取り合ったのがきっかけ。{nl}たしか、中１の時かな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0DB0",
+  "at": [
+   3504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "すごいきっかけだな………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0DD0",
+  "at": [
+   3536
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}ねえ、智恵を知らない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0DE8",
+  "at": [
+   3560
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵？{nl}さっき見かけたような………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0DF8",
+  "at": [
+   3576
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まあいいわ。{nl}大した用事じゃないし。{nl}それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0E20",
+  "at": [
+   3616
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あれ、<name>？{nl}暇そうじゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0E38",
+  "at": [
+   3640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、まあね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0E48",
+  "at": [
+   3656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あたしも暇なんだ。{nl}今度、どこかに遊びに行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0E58",
+  "at": [
+   3672,
+   10444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0E78",
+  "at": [
+   3704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、もうじきテストだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0E84",
+  "at": [
+   3716
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "げっ！{nl}いきなり嫌な事言わないでよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0E94",
+  "at": [
+   3732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、悪い{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0EA4",
+  "at": [
+   3748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ま、いいけどねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0EB4",
+  "at": [
+   3764
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "どうせ、逃げられるもんじゃ{nl}ないしさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0EC4",
+  "at": [
+   3780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0ED4",
+  "at": [
+   3796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ま、お互い、がんばりましょ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0EE0",
+  "at": [
+   3808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、そうしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F00",
+  "at": [
+   3840
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "や、<name>。{nl}テスト勉強はしてる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F18",
+  "at": [
+   3864,
+   5072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、全然{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F28",
+  "at": [
+   3880
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "だよねー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F38",
+  "at": [
+   3896
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まっ、なるようになるわよ。{nl}それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F5C",
+  "at": [
+   3932
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}そろそろ、この学園に来て{nl}１ヶ月くらい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F78",
+  "at": [
+   3960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね、早いもんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F88",
+  "at": [
+   3976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "どお、気に入った？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0F94",
+  "at": [
+   3988
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、気に入ったよ。{nl}敷地も広いし、{nl}設備も整ってるし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0FA8",
+  "at": [
+   4008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "女の子も多いし？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0FB4",
+  "at": [
+   4020
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうそう♪{nl}って、おいおい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0FC4",
+  "at": [
+   4036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "正直でけっこう♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0FD4",
+  "at": [
+   4052,
+   5776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.0FF4",
+  "at": [
+   4084
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "や、<name>。{nl}ねえ、智恵は一緒じゃないわよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.100C",
+  "at": [
+   4108
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、違うけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.101C",
+  "at": [
+   4124
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "よかった♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1028",
+  "at": [
+   4136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なにか、やらかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1038",
+  "at": [
+   4152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "違うって{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1048",
+  "at": [
+   4168
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "テストの点が、{nl}あまりにも悪かったんで、{nl}柊子と勉強会をしようって{nl}言い出したのよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1060",
+  "at": [
+   4192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やればいいじゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1070",
+  "at": [
+   4208
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "貴重な青春の時間を、{nl}そんな事には使えないわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1084",
+  "at": [
+   4228
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それじゃ、智恵に見つかる前に、{nl}あたしは逃げるわね。{nl}バイバーイ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.10AC",
+  "at": [
+   4268
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}そういえば、{nl}智恵が不思議がってたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.10C8",
+  "at": [
+   4296
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "何を？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.10D4",
+  "at": [
+   4308
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ほら、<name>って、{nl}普通にあたし達と話すでしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.10F0",
+  "at": [
+   4336
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ここって、女子は女子、{nl}男子は男子としか、{nl}つきあい無いからさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1104",
+  "at": [
+   4356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん、性格かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1114",
+  "at": [
+   4372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "きっとそうだね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1134",
+  "at": [
+   4404
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}あたしに用？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.114C",
+  "at": [
+   4428
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、あのさ、{nl}智恵とは、いつ頃に知り合ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.115C",
+  "at": [
+   4444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "中一くらいのときよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1168",
+  "at": [
+   4456
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ、けっこう長いんだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1178",
+  "at": [
+   4472,
+   6188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まあね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1198",
+  "at": [
+   4504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっほー、元気してる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.11A4",
+  "at": [
+   4516,
+   9472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、元気だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.11B4",
+  "at": [
+   4532
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そういえばさ、柊子って、{nl}お嬢様なんだよ。{nl}知ってた？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.11C8",
+  "at": [
+   4552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "お嬢様？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.11D4",
+  "at": [
+   4564
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "うん。{nl}深見グループって言えば、{nl}けっこう有名だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.11E8",
+  "at": [
+   4584
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "深見グループ…………ああ、{nl}お菓子とか作ってる会社だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.11F8",
+  "at": [
+   4600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうなの、意外でしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1204",
+  "at": [
+   4612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "たしかに、意外だ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1224",
+  "at": [
+   4644
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}いやー、まいったわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.123C",
+  "at": [
+   4668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.124C",
+  "at": [
+   4684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "さっきまりあ先生に会っちゃってさ、{nl}大量にプリントもらっちゃったのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.125C",
+  "at": [
+   4700
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "プリント？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.126C",
+  "at": [
+   4716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そっ、大量の英語の課題{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1278",
+  "at": [
+   4728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれま………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1288",
+  "at": [
+   4744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まったく、なんでいつも、{nl}こんなもの持ち歩いてるのかしらね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1298",
+  "at": [
+   4760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、ご愁傷さま。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.12B8",
+  "at": [
+   4792
+  ],
+  "n": 7,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}そういえばさ、<name>は、{nl}外国に行ったことある？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.12DC",
+  "at": [
+   4828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、ないけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.12E8",
+  "at": [
+   4840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "行きたいとか、思う？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.12F4",
+  "at": [
+   4852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだな………一応は思うけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1300",
+  "at": [
+   4864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あたしも行ったこと、無くてさ、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1310",
+  "at": [
+   4880
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "一度は行ってみたいんだよね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.131C",
+  "at": [
+   4892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "その時は、お土産をよろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1328",
+  "at": [
+   4904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "はいはい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1348",
+  "at": [
+   4936,
+   9448
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}元気してる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1360",
+  "at": [
+   4960
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、元気だよ♪{nl}ところでさ、朱美は、{nl}どんな所が好き？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1374",
+  "at": [
+   4980
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あたし？　そうねぇ………{nl}気楽に寄れるところが好きかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1388",
+  "at": [
+   5000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ゲーセンとか、カラオケとかね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1394",
+  "at": [
+   5012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なるほど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.13B4",
+  "at": [
+   5044
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "や、<name>。{nl}もうすぐ文化祭だね。{nl}男子部は、何か出展するの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.13DC",
+  "at": [
+   5084
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そっかぁ。{nl}こっちも特に無いし、{nl}けっこう、かったるいイベントだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.13F0",
+  "at": [
+   5104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、どうだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1400",
+  "at": [
+   5120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まっ、授業が無いから、{nl}それはそれで良いんだけどね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1424",
+  "at": [
+   5156
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "や、<name>。{nl}この時期は、忙しいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.143C",
+  "at": [
+   5180
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ、朱美は何か、{nl}準備があるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1450",
+  "at": [
+   5200
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ううん。{nl}逃げるので忙しいのよ♪{nl}じゃあねー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.146C",
+  "at": [
+   5228
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "おーい………{sweat}",
+  "en": ""
+ },
+ {
+  "id": "s05.148C",
+  "at": [
+   5260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ねえねえ、もうすぐ修学旅行だよね。{nl}もちろん、行くんでしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.149C",
+  "at": [
+   5276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そりゃそうだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.14A8",
+  "at": [
+   5288
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "だよね{sigh}{nl}転校生は積み立てしてないから、{nl}行けないなんて噂が流れてたからさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.14BC",
+  "at": [
+   5308
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "大丈夫だって。{nl}そんな事を言ったら、{nl}全国の転校生が泣くぞ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.14D4",
+  "at": [
+   5332
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.14F4",
+  "at": [
+   5364
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1514",
+  "at": [
+   5396
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "修学旅行も終わっちゃうとさ、{nl}なんかもう、学校行事も{nl}終わりって感じだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1528",
+  "at": [
+   5416
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まだ球技大会と期末試験が残ってる{nl}と思ったけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.153C",
+  "at": [
+   5436
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "その２つはいいわ{sigh}{nl}特に、期末試験はいらない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.154C",
+  "at": [
+   5452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "おいおい………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.156C",
+  "at": [
+   5484
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "や、<name>。{nl}もう、鍋の季節ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1584",
+  "at": [
+   5508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1594",
+  "at": [
+   5524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ふふふ………今年は負けないぞっと♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.15A8",
+  "at": [
+   5544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "………………？{nl}どうしたんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.15CC",
+  "at": [
+   5580
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やぁ、朱美。{nl}もうすぐ、球技大会だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.15DC",
+  "at": [
+   5596
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうだねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.15EC",
+  "at": [
+   5612
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "面倒くさいし、{nl}サボっちゃおうかなー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.15FC",
+  "at": [
+   5628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "おいおい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.160C",
+  "at": [
+   5644
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "冗談よ。{nl}まっ、テキトーにすませよっと。{nl}じゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1634",
+  "at": [
+   5684
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "や、<name>。{nl}もうすぐ球技大会だけど、{nl}男子部は午前中で終わりだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1650",
+  "at": [
+   5712
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "人数が少ないからね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1660",
+  "at": [
+   5728
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "だったらさ、{nl}午後はウチのクラスに{nl}遊びにきなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1674",
+  "at": [
+   5748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね………考えとくよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1680",
+  "at": [
+   5760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "よろしくね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.16B0",
+  "at": [
+   5808
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あれ、<name>。{nl}暇そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.16C8",
+  "at": [
+   5832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、暇ってわけではないぞ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.16D4",
+  "at": [
+   5844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "じゃあ、何やってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.16E0",
+  "at": [
+   5856
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "朱美に会いに来た♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.16F0",
+  "at": [
+   5872
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "もう、なに言ってるのよ………バカ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1710",
+  "at": [
+   5904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "はあ……………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.171C",
+  "at": [
+   5916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうしたんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1728",
+  "at": [
+   5928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "秋って、少し悲しい気持ちに{nl}なるわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1738",
+  "at": [
+   5944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "悪いものでも食べたのか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1748",
+  "at": [
+   5960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "しつれーねぇ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1758",
+  "at": [
+   5976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あたしは、繊細な女の子なのよん♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1764",
+  "at": [
+   5988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へいへい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1784",
+  "at": [
+   6020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "はあ～ぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1790",
+  "at": [
+   6032,
+   11308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ、どうかした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.179C",
+  "at": [
+   6044
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ねえ、どこかにさ、１００万円くらい{nl}落ちてないかなぁ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.17AC",
+  "at": [
+   6060
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "おーい…………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.17BC",
+  "at": [
+   6076
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "お礼に一割もらったとしても、{nl}１０万円よぉ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.17D0",
+  "at": [
+   6096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "どっかに落ちてないかなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.17E4",
+  "at": [
+   6116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "とりつかれたかのように、{nl}歩いていってしまった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1808",
+  "at": [
+   6152
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ねえ、もうすっかり、{nl}クリスマスシーズンだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1818",
+  "at": [
+   6168
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "もうそんな時期か………{nl}あんまり、考えたこと無いなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.183C",
+  "at": [
+   6204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "クリスマスは、何かするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1848",
+  "at": [
+   6216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん、特に決まってないなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1858",
+  "at": [
+   6232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "どうせなら、パーっと騒ぎたいよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1884",
+  "at": [
+   6276
+  ],
+  "n": 7,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}そういえば、<name>は{nl}鍋は好き？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.18A8",
+  "at": [
+   6312
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "けっこう好きかな。{nl}鍋がどうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.18BC",
+  "at": [
+   6332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "柊子の家で、闇鍋をしたのよ。{nl}楽しいわよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.18CC",
+  "at": [
+   6348
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "闇鍋ねぇ………{sweat}{nl}ところで、朱美は何を入れたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.18E0",
+  "at": [
+   6368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ザリガニよ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.18EC",
+  "at": [
+   6380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺は遠慮しておこう………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.190C",
+  "at": [
+   6412
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}今度、どっか遊びに行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1924",
+  "at": [
+   6436
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "それはいいけど、{nl}もうじき、期末試験だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1938",
+  "at": [
+   6456
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "もぅ～、それを忘れたいから、{nl}言ってるんじゃない{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1948",
+  "at": [
+   6472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは……考えとくね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1958",
+  "at": [
+   6488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "よろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1978",
+  "at": [
+   6520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "はあ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1984",
+  "at": [
+   6532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうした、元気ないけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1994",
+  "at": [
+   6548
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ほら、もうすぐテストでしょ？{nl}やっぱ、気が重いわ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.19A4",
+  "at": [
+   6564
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やっぱり、成績が悪いと、{nl}怒られたりするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.19B8",
+  "at": [
+   6584
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そういう事はないんだけどね。{nl}やっぱり気にはなるのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.19C8",
+  "at": [
+   6600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "じゃあ、きちんと勉強しなくちゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.19D4",
+  "at": [
+   6612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "うーん、それもパス。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.19E4",
+  "at": [
+   6628
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "頭がよくなる薬とかが、{nl}あればいいのにねー{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.19F4",
+  "at": [
+   6644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "こらこら{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A14",
+  "at": [
+   6676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ねえ、もう今年も終わりだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A20",
+  "at": [
+   6688
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、長かったような、{nl}短かったような………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A34",
+  "at": [
+   6708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "来年も、よろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A40",
+  "at": [
+   6720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、よろしく。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A60",
+  "at": [
+   6752
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}もう３ヶ月くらいになるんだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A78",
+  "at": [
+   6776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なにが？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A84",
+  "at": [
+   6788
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "<name>が転校してきて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1A94",
+  "at": [
+   6804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そういえば、そうだな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1AA4",
+  "at": [
+   6820
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "もうすっかり、この町の住人だね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1AB0",
+  "at": [
+   6832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、たしかにそうだな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1AC0",
+  "at": [
+   6848
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "もう転校はしないよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1AD4",
+  "at": [
+   6868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そればっかりは、親次第だしなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1AF4",
+  "at": [
+   6900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "いや～、寒くなってきたねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B00",
+  "at": [
+   6912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ほんとに、もう冬だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B0C",
+  "at": [
+   6924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "こう寒いと、夜がつらいわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B18",
+  "at": [
+   6936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ、暖房はないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B28",
+  "at": [
+   6952
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "はは、いいじゃない、{nl}そんな事{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B3C",
+  "at": [
+   6972
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それじゃ、ちょっと用事があるから。{nl}またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B60",
+  "at": [
+   7008
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}ねえ、もう氷が張る季節だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B78",
+  "at": [
+   7032
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そういえば、{nl}さっき水溜まりが凍ってたな。{nl}どおりで寒いと思った。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1B8C",
+  "at": [
+   7052
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "<name>はいつも薄着だからね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1BA0",
+  "at": [
+   7072
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "風邪、引かないように、{nl}注意しなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1BB0",
+  "at": [
+   7088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、気をつけるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1BD0",
+  "at": [
+   7120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "うー……寒い……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1BDC",
+  "at": [
+   7132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やぁ、どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1BEC",
+  "at": [
+   7148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "いやー、寒くってさぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1BFC",
+  "at": [
+   7164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あたし、寒いのはけっこう{nl}苦手なのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C0C",
+  "at": [
+   7180
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなの？{nl}そうは見えなかったけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C20",
+  "at": [
+   7200
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そりゃ、柊子とかと一緒にいるとね、{nl}そう見えるかもしれないけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C34",
+  "at": [
+   7220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "基本的に、あたしは熱帯の女なのよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C40",
+  "at": [
+   7232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C60",
+  "at": [
+   7264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あれ、<name>じゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C74",
+  "at": [
+   7284,
+   7396,
+   7584,
+   13552,
+   14676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、朱美。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C84",
+  "at": [
+   7300
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それにしても、<name>って{nl}元気よね～{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1C9C",
+  "at": [
+   7324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そ、そうかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1CAC",
+  "at": [
+   7340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "いつも走ってて………なんだか、{nl}柊子が二人に増えたみたいだわ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1CC4",
+  "at": [
+   7364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなのか……？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1CF0",
+  "at": [
+   7408
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}悪いけど、これからちょっち、{nl}用事があるのよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1D0C",
+  "at": [
+   7436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "それじゃ、また後で{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1D18",
+  "at": [
+   7448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "うん、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1D38",
+  "at": [
+   7480
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "おや、朱美。{nl}めずらしいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1D4C",
+  "at": [
+   7500
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "柊子に、無理矢理つき合わされ{nl}ちゃってさぁ{sigh}{nl}もぅ、大変よぉ～{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1D60",
+  "at": [
+   7520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、ご愁傷様{sigh}{nl}それで、柊子は？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1D74",
+  "at": [
+   7540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まだ何処かで、走ってると思うわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1D80",
+  "at": [
+   7552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "タフだねぇ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1DAC",
+  "at": [
+   7596
+  ],
+  "n": 7,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}そういえばさ、<name>は、{nl}運動、得意なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1DD0",
+  "at": [
+   7632
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは……どうだろう。{nl}それなりかな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1DE4",
+  "at": [
+   7652
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ふぅ～ん。{nl}まっ、体育祭で、見てるからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1DF4",
+  "at": [
+   7668
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ。{nl}がんばるから、応援してよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1E18",
+  "at": [
+   7704
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あれ、<name>。{nl}相変わらず、いろんな所にいるわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1E34",
+  "at": [
+   7732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "何処にでも、現れるからねぇ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1E40",
+  "at": [
+   7744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺はゴキブリですか………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1E50",
+  "at": [
+   7760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それじゃ、今ちょっと忙しいから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1E60",
+  "at": [
+   7776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "用件なら、また後でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1E74",
+  "at": [
+   7796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "何をしてたんだろう？{nl}まぁ、いいか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1EAC",
+  "at": [
+   7852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、朱美。{nl}もうじき、中間試験だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1EC0",
+  "at": [
+   7872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まーたまた………{nl}ずいぶん、楽しそうじゃない{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1ED0",
+  "at": [
+   7888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "えっ{sigh}　そう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1EE0",
+  "at": [
+   7904
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "なーんてね、冗談よ。{nl}お互い、テストはイヤよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1EF0",
+  "at": [
+   7920
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、まったくだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F10",
+  "at": [
+   7952
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あれ、<name>。{nl}どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F28",
+  "at": [
+   7976
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なあ、朱美。{nl}朱美って、いつも{nl}どのくらいの成績なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F40",
+  "at": [
+   8000
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "うっっ！！{nl}あたしに、それを聞くか！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F50",
+  "at": [
+   8016
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "えっ{sigh}　まずかった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F60",
+  "at": [
+   8032
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "もぉー……見ればわかるでしょ？{nl}下よ下、もー、ドンケツっ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F70",
+  "at": [
+   8048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ありゃりゃ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F80",
+  "at": [
+   8064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "でも、柊子よりは上よ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1F8C",
+  "at": [
+   8076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（それは、自慢になるのか………{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1FC4",
+  "at": [
+   8132
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ねえ、ゲーセンにでも、{nl}遊びに行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1FD4",
+  "at": [
+   8148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "それはいいけど、テスト前だよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1FE4",
+  "at": [
+   8164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それを忘れたかったのにぃ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.1FF0",
+  "at": [
+   8176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは……諦めて、勉強しようか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2000",
+  "at": [
+   8192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それもやだなぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2020",
+  "at": [
+   8224
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "お……<name>じゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2038",
+  "at": [
+   8248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "何か用かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2044",
+  "at": [
+   8260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ……二人そろって、{nl}何をしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2058",
+  "at": [
+   8280
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "たいしたことじゃないわよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2068",
+  "at": [
+   8296
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それじゃ、あたし達は行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2078",
+  "at": [
+   8312
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "そんじゃね。{nl}あんたも、もう行きな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2088",
+  "at": [
+   8328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.20A8",
+  "at": [
+   8360,
+   8848
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>、何か用？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.20BC",
+  "at": [
+   8380
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "い、いや、用って程じゃ{nl}ないんだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.20D0",
+  "at": [
+   8400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あたしの時間は高いわよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.20DC",
+  "at": [
+   8412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "し、失礼しま～す{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.20FC",
+  "at": [
+   8444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ん、どしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2108",
+  "at": [
+   8456
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、朱美とお話ししようと思って♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2118",
+  "at": [
+   8472
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あれ～♪{nl}それってつまりナンパ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2128",
+  "at": [
+   8488
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "い、いや、{nl}そうゆう訳じゃ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2138",
+  "at": [
+   8504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ふふふ～、悪い気はしないけど♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2148",
+  "at": [
+   8520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "でも今ちょっと用事があるんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2158",
+  "at": [
+   8536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "また今度ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.216C",
+  "at": [
+   8556,
+   8696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～む、あしらわれてしまった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.21A0",
+  "at": [
+   8608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、朱美。{nl}柊子達とは、一緒じゃないの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.21B4",
+  "at": [
+   8628
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "なんかその言い方、イヤだなぁ。{nl}あたし達をひとまとめで{nl}考えられてるみたい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.21C8",
+  "at": [
+   8648
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "い、いや、悪意があった訳じゃ{nl}ないんだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.21DC",
+  "at": [
+   8668
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "な～んて、さっきまで一緒にいたんだ{nl}けどね♪{nl}あははは、じゃね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2218",
+  "at": [
+   8728
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>、どしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.222C",
+  "at": [
+   8748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、朱美の姿が見えたから………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.223C",
+  "at": [
+   8764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あはは、いつでも声をかけてよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.224C",
+  "at": [
+   8780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "でも今は用事があるからダメなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.225C",
+  "at": [
+   8796,
+   12524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "じゃね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2270",
+  "at": [
+   8816,
+   8948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "行ってしまった………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.22A4",
+  "at": [
+   8868
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あのさ、{nl}朱美っていつも忙しそうだよね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.22B8",
+  "at": [
+   8888
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうかな～？{nl}普通だと思うけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.22CC",
+  "at": [
+   8908
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "こう見えても、女子高生は{nl}忙しいんだから♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.22E0",
+  "at": [
+   8928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "じゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2314",
+  "at": [
+   8980,
+   10652,
+   12956
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.232C",
+  "at": [
+   9004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ちょうど良かった、今いいかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2338",
+  "at": [
+   9016
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん？何か用。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2344",
+  "at": [
+   9028
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "<name>ってさぁ、前は男子校に{nl}いたんだってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2358",
+  "at": [
+   9048
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ぎ、ぎくっ！！な、なぜそれを………{nl}い、いや隠してた訳じゃないんだ{nl}けど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2370",
+  "at": [
+   9072
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "隠す事ないんじゃなぁ～い？{nl}まさか………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2384",
+  "at": [
+   9092
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まさか、男子校に隠さなければ{nl}ならないような思い出が………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2394",
+  "at": [
+   9108
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、朱美っ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.23A4",
+  "at": [
+   9124
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "なぁ～んて、冗談よん。{nl}じゃね～♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.23BC",
+  "at": [
+   9148
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ある意味、朱美は悦子さんよりも{nl}恐ろしいかも…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.23E0",
+  "at": [
+   9184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、あれ？朱美がいないぞ？{nl}………おかしいな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.23F4",
+  "at": [
+   9204
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あの……<name>。{nl}朱美はもう、行っちゃいましたよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.240C",
+  "at": [
+   9228
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、ほんと{sigh}{nl}ありがと、じゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2420",
+  "at": [
+   9248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、さよなら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2440",
+  "at": [
+   9280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "………朱美がいない{sweat}{nl}どこに行ったんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2454",
+  "at": [
+   9300
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "なんだ、<name>じゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2468",
+  "at": [
+   9320
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うわぁ！！{nl}ど、どこに隠れてたんだ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.247C",
+  "at": [
+   9340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そこの角よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.248C",
+  "at": [
+   9356
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それより、<name>一人よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.24A0",
+  "at": [
+   9376
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.24B0",
+  "at": [
+   9392
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "よかった{sigh}{nl}それじゃ、あたしは行くわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.24C8",
+  "at": [
+   9416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれま………行っちゃった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.250C",
+  "at": [
+   9484
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "文化祭は、５日からだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.251C",
+  "at": [
+   9500
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうよ。{nl}忘れてて、カバンとか持って{nl}登校しちゃだめだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2534",
+  "at": [
+   9524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それじゃーね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2540",
+  "at": [
+   9536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それじゃ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2578",
+  "at": [
+   9592
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうだ、この学園の生徒で{nl}よかったでしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2588",
+  "at": [
+   9608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へ？　何が？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2598",
+  "at": [
+   9624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ここは、これでも名門の女子学園{nl}だったでしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.25AC",
+  "at": [
+   9644
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "だから、招待券がないと、{nl}一般の人は入れないのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.25BC",
+  "at": [
+   9660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "えっ、そうなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.25CC",
+  "at": [
+   9676
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ナンパ目当ての連中が、{nl}大量に押しかけてくるからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.25DC",
+  "at": [
+   9692
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、なるほどね{sigh}{nl}たしかに、かわいい子が{nl}多いからなぁ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2604",
+  "at": [
+   9732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "………朱美がいないぞ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2610",
+  "at": [
+   9744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あっ、もうあんな所を走ってる{sigh}{nl}何を急いでいるんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2634",
+  "at": [
+   9780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれれ………朱美が消えた？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2640",
+  "at": [
+   9792
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "………<name>よね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2654",
+  "at": [
+   9812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "朱美か？{nl}とりあえず、一人だけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2668",
+  "at": [
+   9832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "なーんだ、安心♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2678",
+  "at": [
+   9848
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "もぅ、まりあ先生かと思って、{nl}ついつい隠れちゃったわよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2688",
+  "at": [
+   9864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "隠れるくらいなら………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2698",
+  "at": [
+   9880
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "まぁ、いいじゃない{sigh}{nl}細かいことは、気にしないようにね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.26B0",
+  "at": [
+   9904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "気にしないって言われてもなぁ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.26D0",
+  "at": [
+   9936
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "……だから、ここはこうした方が{nl}いいって{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.26E0",
+  "at": [
+   9952
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "そうかい？{nl}じゃあ、そうしようかね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.26F0",
+  "at": [
+   9968
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "……ねえ、何やってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2700",
+  "at": [
+   9984
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あ、あれっ！　<name>。{nl}何で、ここにいるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2718",
+  "at": [
+   10008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや……何でって言われても{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2728",
+  "at": [
+   10024
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "あたしらは、ちょっとした相談を{nl}してたんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.273C",
+  "at": [
+   10044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そういうこと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.274C",
+  "at": [
+   10060
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "それじゃね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2760",
+  "at": [
+   10080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "………何の相談をしていたんだろう{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2780",
+  "at": [
+   10112
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}今、暇なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2798",
+  "at": [
+   10136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうでもないんだけどね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.27A8",
+  "at": [
+   10152
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "なーんだ、つまらないの{sweat}{nl}せっかく、遊びに行こうと{nl}思ったのになー{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.27BC",
+  "at": [
+   10172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "また、今度ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.27CC",
+  "at": [
+   10188
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "そうね。{nl}こんど、誘ってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.27DC",
+  "at": [
+   10204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.27EC",
+  "at": [
+   10220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "バイバーイ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.280C",
+  "at": [
+   10252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ねえ、修学旅行のさ、{nl}自由行動って、何するか決めてる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.281C",
+  "at": [
+   10268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "全然決めてないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2838",
+  "at": [
+   10296
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 43,
+  "jp": "そうなんだ。{nl}もしかしたら誘うかもしれないから、{nl}その時は、よろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.284C",
+  "at": [
+   10316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "あぁ、考えておくよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.286C",
+  "at": [
+   10348
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 43,
+  "jp": "ねえ、京都には、{nl}行った事ある？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.287C",
+  "at": [
+   10364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "いや、無いよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2888",
+  "at": [
+   10376
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 43,
+  "jp": "じゃあ、十分楽しめるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2894",
+  "at": [
+   10388
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "朱美は？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.28B0",
+  "at": [
+   10416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 44,
+  "jp": "あたしも無いんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.28C0",
+  "at": [
+   10432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 44,
+  "jp": "十分、楽しもうよね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.28EC",
+  "at": [
+   10476
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 44,
+  "jp": "あっ、<name>。{nl}ねえ、旅行の日程表ってもらった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2904",
+  "at": [
+   10500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "ああ、もらったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2910",
+  "at": [
+   10512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 44,
+  "jp": "今持ってる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.291C",
+  "at": [
+   10524
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "いや、まさかね{sigh}{nl}どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2930",
+  "at": [
+   10544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 44,
+  "jp": "何でも、女子部と男子部で、{nl}とまる旅館が違うって噂があってさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2940",
+  "at": [
+   10560
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "何？{nl}それはサイテーだ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.296C",
+  "at": [
+   10604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "でしょ？{nl}だから、確認したかったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.297C",
+  "at": [
+   10620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "うーん……今度、確認してみよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.29CC",
+  "at": [
+   10700
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 46,
+  "jp": "ねえ、修学旅行でさ、{nl}私たちの部屋に、遊びに来ない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.29DC",
+  "at": [
+   10716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 46,
+  "jp": "えっ！　女の子の部屋に？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.29EC",
+  "at": [
+   10732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 46,
+  "jp": "あれ、気にするんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.29F8",
+  "at": [
+   10744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 46,
+  "jp": "そりゃまあ………ね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2A04",
+  "at": [
+   10756
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 46,
+  "jp": "ふぅ～ん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2A2C",
+  "at": [
+   10796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "まぁ、気が向いたらさ、{nl}遊びにきなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2A3C",
+  "at": [
+   10812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "ああ、そうする。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2A5C",
+  "at": [
+   10844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "………てな状態ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2A68",
+  "at": [
+   10856
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 47,
+  "jp": "そうかい………{nl}それじゃあ、もうちょっと{nl}追加した方がいいかねぇ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2A7C",
+  "at": [
+   10876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "主人公",
+  "scene": 47,
+  "jp": "もしもし……お二人さん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2A8C",
+  "at": [
+   10892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "えっ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2AA0",
+  "at": [
+   10912
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "えっ{sigh}　ちょ、ちょっと待ってよ{sigh}{nl}………行っちゃった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2AB0",
+  "at": [
+   10928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "悦子さんもいなくなってるし、{nl}他の所へ行こう{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2AD4",
+  "at": [
+   10964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "ねえ……メモリー、余ってない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2AE0",
+  "at": [
+   10976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "メモリー？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2AEC",
+  "at": [
+   10988
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "ほら、コンピューターに{nl}ついてるでしょ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2AFC",
+  "at": [
+   11004
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "ああ……その事か{sigh}{nl}さすがに、余ってないなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2B10",
+  "at": [
+   11024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "やっぱりそうよね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2B1C",
+  "at": [
+   11036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "必要なら、買ったら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2B2C",
+  "at": [
+   11052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "そんなお金、あるわけないでしょ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2B40",
+  "at": [
+   11072
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "朱美は、パソコンを持ってないと{nl}思ったけど………{nl}何に使うんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2B80",
+  "at": [
+   11136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 47,
+  "jp": "おんや、あんたも暇人だねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2B8C",
+  "at": [
+   11148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "あれれ、二人でお出かけ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2B98",
+  "at": [
+   11160
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 47,
+  "jp": "いや。{nl}もう終わった所だよ。。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2BA8",
+  "at": [
+   11176
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "その怪しい格好で、{nl}何をしていたんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2BBC",
+  "at": [
+   11196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 47,
+  "jp": "まぁ、いいじゃないかね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2BCC",
+  "at": [
+   11212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 47,
+  "jp": "ほんじゃ、もう行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2BDC",
+  "at": [
+   11228
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "それじゃねー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2BF0",
+  "at": [
+   11248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "何処に行ってたんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2C10",
+  "at": [
+   11280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "やあ、朱美。{nl}球技大会、楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2C38",
+  "at": [
+   11320
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "やっぱり、<name>って、{nl}柊子を男にした感じよねー………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2C50",
+  "at": [
+   11344
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "おーい………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2C5C",
+  "at": [
+   11356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 47,
+  "jp": "いつも走り回ってる所といい、{nl}お祭り好きな所といい………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2C88",
+  "at": [
+   11400
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 48,
+  "jp": "それで、最初っから他人って気が{nl}しなかったのかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2C98",
+  "at": [
+   11416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 48,
+  "jp": "こらこら………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2CB8",
+  "at": [
+   11448
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 48,
+  "jp": "やっ、<name>。{nl}もう今月も終りね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2CD0",
+  "at": [
+   11472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 48,
+  "jp": "そうだなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2CF8",
+  "at": [
+   11512
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "今月は、文化祭とか、修学旅行とか、{nl}色々あって楽しかったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D08",
+  "at": [
+   11528
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ああ、来月も楽しいさ。{nl}期末試験とか………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D1C",
+  "at": [
+   11548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "それの何処が楽しいのよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D28",
+  "at": [
+   11560
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "いや、他に行事を{nl}思い付かなかったもんで{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D4C",
+  "at": [
+   11596
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "やっ、スポーツ少年。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D5C",
+  "at": [
+   11612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "球技大会、楽しみでしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D68",
+  "at": [
+   11624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "まあ、楽しみではあるけど、{nl}そのスポーツ少年ってのは、何？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D7C",
+  "at": [
+   11644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "なんとなく、そう思っただけよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2D8C",
+  "at": [
+   11660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "気にしないでね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2DAC",
+  "at": [
+   11692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "………それじゃぁ、例の物は確かに。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2DB8",
+  "at": [
+   11704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 49,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2DC4",
+  "at": [
+   11716
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "大丈夫よ{sigh}{nl}もう、仕入れは済んでるから。{nl}じゃぁね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2DDC",
+  "at": [
+   11740
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "あれ、<name>。{nl}いつからいたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2DF4",
+  "at": [
+   11764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ねえ、誰と電話してたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E04",
+  "at": [
+   11780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "いいじゃない、そんな事♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E14",
+  "at": [
+   11796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "細かいことを気にしてると、{nl}そのうちハゲになるわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E2C",
+  "at": [
+   11820
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "大丈夫さ………きっと{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E4C",
+  "at": [
+   11852
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "やっ、<name>、元気？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E60",
+  "at": [
+   11872
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ははは、柊子程じゃないけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E70",
+  "at": [
+   11888
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "本当だよね～、{nl}あの無尽蔵のエネルギーはどこから{nl}来るんだろ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E84",
+  "at": [
+   11908
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ずばり、食べ物じゃない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2E94",
+  "at": [
+   11924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "あはは、あたってる♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2EA4",
+  "at": [
+   11940
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "……って<name>が言ってたって{nl}柊子にチクっちゃお～っと。{nl}じゃね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2EC8",
+  "at": [
+   11976
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ま、待て！{nl}朱美～！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2EEC",
+  "at": [
+   12012
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "やっ、<name>、{nl}あいかわらず、{nl}ウロチョロしてるわねぇ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F08",
+  "at": [
+   12040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ああ、朱美もね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F18",
+  "at": [
+   12056
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "あははは、お互い遊び人だよね♪{nl}じゃね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F30",
+  "at": [
+   12080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "さて、俺も行こうかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F50",
+  "at": [
+   12112
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "ねえ、ねえ、{nl}<name>は知ってる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F64",
+  "at": [
+   12132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ん、何が？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F70",
+  "at": [
+   12144
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "悦子さんがさ、女の子のデーターを、{nl}ネットで闇取引してるって噂♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F80",
+  "at": [
+   12160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "（ぎくぅっ！！）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2F90",
+  "at": [
+   12176
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "１情報でいくらとか取るらしいのよ。{nl}そんなのさ、女の子に直接聞けば{nl}いいのにね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2FA8",
+  "at": [
+   12200
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "なんか、むっつりスケベって{nl}感じだよね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2FB8",
+  "at": [
+   12216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "（ぎくっ！ぎくっ！！）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2FC8",
+  "at": [
+   12232
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "<name>も、{nl}あたしのデーターって、知りたい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2FDC",
+  "at": [
+   12252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "聞いたら教えてくれるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.2FEC",
+  "at": [
+   12268
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "あははは、{nl}あたしの情報は高いわよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3000",
+  "at": [
+   12288
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "な～んてね{sigh}　じゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3014",
+  "at": [
+   12308
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "はあ、はあ、はあ{sigh}{nl}く、苦しい戦いだった………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.304C",
+  "at": [
+   12364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "やあ、朱美。{nl}柊子は、一緒じゃないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3060",
+  "at": [
+   12384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "な～んだ、柊子に用事なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.306C",
+  "at": [
+   12396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "いや、そうじゃないんだけどね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.307C",
+  "at": [
+   12412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "ふう～ん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.308C",
+  "at": [
+   12428
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "まっ、いいわ。{nl}それじゃ、そろそろ行くわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.309C",
+  "at": [
+   12444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "ああ{sigh}　またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.30BC",
+  "at": [
+   12476
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "やあ、朱美。{nl}今度さ、おいしいお店に{nl}食事に行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.30D4",
+  "at": [
+   12500
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "あははは、柊子じゃあるまいし、{nl}食べ物なんかに釣られたりしない{nl}よ～だ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3100",
+  "at": [
+   12544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "い、いや、{nl}食べ物は主体じゃないんだけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3124",
+  "at": [
+   12580
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "ねえ、ねえ、<name>はさぁ、{nl}海外旅行するなら、{nl}どこがいいと思う？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3140",
+  "at": [
+   12608
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "そうだなぁ……アメリカとかを、{nl}独りで旅してみたい………{nl}なんて思うけど{sigh}{nl}朱美は？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.315C",
+  "at": [
+   12636
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "よくぞ聞いてくれました♪{nl}あたしはオーストラリアとか{nl}南国のあっつい国がいいな♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3174",
+  "at": [
+   12660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "いつか、連れてってね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3184",
+  "at": [
+   12676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "な～んて、冗談よ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3198",
+  "at": [
+   12696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "なんだ、冗談か{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.31B8",
+  "at": [
+   12728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "あれ？{nl}たしかに、ここで見かけたのに？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.31C8",
+  "at": [
+   12744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "………ええ、それはもちろん。{nl}はい、ちょっと予定が{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.31D8",
+  "at": [
+   12760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？{nl}",
+  "scene": 49,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.31E4",
+  "at": [
+   12772
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "何とか近日中には………{nl}それじゃぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.31F8",
+  "at": [
+   12792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "ふぅ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3204",
+  "at": [
+   12804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 49,
+  "jp": "朱美！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3210",
+  "at": [
+   12816
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 49,
+  "jp": "えっ！{nl}な、なんだ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3244",
+  "at": [
+   12868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 50,
+  "jp": "脅かさないでよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3250",
+  "at": [
+   12880
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 50,
+  "jp": "あのさ………何か、危ないことに{nl}関わってないか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3264",
+  "at": [
+   12900
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 50,
+  "jp": "だ、大丈夫よ{sigh}{nl}心配しなくても………ね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.327C",
+  "at": [
+   12924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 50,
+  "jp": "信じてるぞ………朱美{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.32B4",
+  "at": [
+   12980
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 50,
+  "jp": "ねえ、冬休みに、{nl}柊子や智恵や遥ちゃんたちと{nl}スキーに行くんだけど、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.32E4",
+  "at": [
+   13028
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 51,
+  "jp": "<name>も来る？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.32F4",
+  "at": [
+   13044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 51,
+  "jp": "もちろん行く♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3304",
+  "at": [
+   13060
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 51,
+  "jp": "やっぱり♪{nl}絶対にそう言うと思ってたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3330",
+  "at": [
+   13104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 52,
+  "jp": "それじゃ、楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.333C",
+  "at": [
+   13116
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 52,
+  "jp": "ああ、楽しみだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.335C",
+  "at": [
+   13148
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 52,
+  "jp": "あれ、朱美。{nl}何を持ってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3388",
+  "at": [
+   13192
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 53,
+  "jp": "これ？{nl}いろんな電家製品の部品よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3398",
+  "at": [
+   13208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 53,
+  "jp": "何に使うんだ、そんなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.33A8",
+  "at": [
+   13224
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 53,
+  "jp": "悦子さんや、遥ちゃんが色々とね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.33B4",
+  "at": [
+   13236
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 53,
+  "jp": "へえ………ところで、{nl}そんな物、何処から持ってくるんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.33C8",
+  "at": [
+   13256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 53,
+  "jp": "それは、ひ…み…つ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.33E8",
+  "at": [
+   13288
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 53,
+  "jp": "あっ、<name>。{nl}ねえ、知ってる？{nl}カラオケに、新しい曲が入ったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3420",
+  "at": [
+   13344
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 54,
+  "jp": "今度、歌いに行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.342C",
+  "at": [
+   13356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 54,
+  "jp": "ああ、そうだな。{nl}いつ行こうか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.343C",
+  "at": [
+   13372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 54,
+  "jp": "そうね、任せるわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3448",
+  "at": [
+   13384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 54,
+  "jp": "決まったら、電話してね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3468",
+  "at": [
+   13416
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 54,
+  "jp": "やっ、<name>。{nl}ねえ、遥ちゃんを知らない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3480",
+  "at": [
+   13440
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 54,
+  "jp": "何処だろう………？{nl}探してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3490",
+  "at": [
+   13456
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 54,
+  "jp": "うん、ちょっとね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.34A0",
+  "at": [
+   13472
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 54,
+  "jp": "遥ちゃんに頼まれてた{nl}スタンガンの修理が終わったんでさ、{nl}渡そうと思ったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.34B8",
+  "at": [
+   13496
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 54,
+  "jp": "それじゃ、あたしは、{nl}もう少し探してみるわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.34D0",
+  "at": [
+   13520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 54,
+  "jp": "器用だなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.352C",
+  "at": [
+   13612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 55,
+  "jp": "テスト勉強はしてる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3538",
+  "at": [
+   13624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 55,
+  "jp": "全然{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3548",
+  "at": [
+   13640
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 55,
+  "jp": "そうよね。{nl}貴重な青春時代なんだし、{nl}もっと遊ばなくっちゃ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.356C",
+  "at": [
+   13676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.358C",
+  "at": [
+   13708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "はて………朱美は何処だ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3598",
+  "at": [
+   13720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "………智恵？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.35A4",
+  "at": [
+   13732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "いや、違うよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.35B4",
+  "at": [
+   13748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "なんだ、良かった♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.35C4",
+  "at": [
+   13764
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "この時期になると、智恵は{nl}まりあ先生よりも怖いわ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.35D4",
+  "at": [
+   13780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "もし今、智恵だったらどうした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.35E4",
+  "at": [
+   13796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "走って逃げたわ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.35F0",
+  "at": [
+   13808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "やっぱり………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3624",
+  "at": [
+   13860
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "あっ、走って逃げた{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3634",
+  "at": [
+   13876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "あれ………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3644",
+  "at": [
+   13892
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "もぅ、脅かさないでよ{sigh}{nl}この時期は、神経過敏なんだから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3658",
+  "at": [
+   13912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "じゃね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.366C",
+  "at": [
+   13932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "あれれ………{nl}またいなくなってしまった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3690",
+  "at": [
+   13968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "誰もいない………{sweat}{nl}そこの角かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.36A4",
+  "at": [
+   13988
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "やぁ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.36B8",
+  "at": [
+   14008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "やぁ、じゃないだろぉ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.36C8",
+  "at": [
+   14024
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "もぉー、まりあ先生が{nl}しつこくってさぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.36DC",
+  "at": [
+   14044
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "それじゃ、あたしは逃げるから。{nl}じゃあねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.36F4",
+  "at": [
+   14068
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "あいつ………{nl}もしかして楽しんでないか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3718",
+  "at": [
+   14104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "………やっぱり、遥ちゃんにも{nl}協力してもらおうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3728",
+  "at": [
+   14120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "それがいいね、{nl}そろそろ煮詰まってきたしねぇ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3738",
+  "at": [
+   14136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "何がです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3748",
+  "at": [
+   14152
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あれ……<name>。{nl}いつからいたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3760",
+  "at": [
+   14176
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "つい、さっきから{sigh}{nl}それで、二人とも何をしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3774",
+  "at": [
+   14196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "手製のモバイルを作ろうと思ってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3784",
+  "at": [
+   14212
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "いろんな、ジャンクパーツを{nl}集めてさ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3794",
+  "at": [
+   14228
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "へえ………面白そうだね。{nl}完成したら、見せてよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.37A8",
+  "at": [
+   14248
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "ああ、いいよ。{nl}完成は、来年になるだろうけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.37B8",
+  "at": [
+   14264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "はは、楽しみに待ってますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.37D8",
+  "at": [
+   14296
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "やっ、<name>。{nl}終業式が終わったら、{nl}今年も、もう終りね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.37F4",
+  "at": [
+   14324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "来年は、どんな年にしたい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3800",
+  "at": [
+   14336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "そうね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3810",
+  "at": [
+   14352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "お金持ちになりたい♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.381C",
+  "at": [
+   14364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "それは、意味が違うだろ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.383C",
+  "at": [
+   14396
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "ねえ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3854",
+  "at": [
+   14420
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "最近さぁ、智恵のテンションが{nl}落ちてるのよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3868",
+  "at": [
+   14440
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "何か、知ってる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3874",
+  "at": [
+   14452
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "期末が終わって、{nl}気が抜けたんじゃないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3884",
+  "at": [
+   14468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "そうかもね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3894",
+  "at": [
+   14484
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "期末は、大変だったもんね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.38A0",
+  "at": [
+   14496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "ああ……ホントに{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.38C0",
+  "at": [
+   14528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あっ、いたいた。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.38D0",
+  "at": [
+   14544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "ねえ、お正月は、家にいるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.38DC",
+  "at": [
+   14556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "ああ、たぶんね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.38EC",
+  "at": [
+   14572
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "じゃあ、年始の挨拶に行くから、{nl}ゴチソーしてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.38FC",
+  "at": [
+   14588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "はは、いくらでも食べてくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.390C",
+  "at": [
+   14604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "ホント？{nl}それじゃあ、柊子も誘おうかな♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.391C",
+  "at": [
+   14620
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "それは………{nl}カンベンしてもらおうかな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3964",
+  "at": [
+   14692
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "そういえばさぁ、<name>は{nl}智恵に「イコマズン」って映画に{nl}連れて行かれなかった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3980",
+  "at": [
+   14720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "え、なんで？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3990",
+  "at": [
+   14736
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "なんかさぁ、{nl}もうグチャグチャ、ヌルヌルの{nl}きしょく悪い映画なのよ、これが。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.39A8",
+  "at": [
+   14760
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "智恵もあれさえなかったら、{nl}いい奴なんだけどなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.39B8",
+  "at": [
+   14776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "あははは、朱美はどんな映画が{nl}好きなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.39CC",
+  "at": [
+   14796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あたしは、アクション映画かな♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.39D8",
+  "at": [
+   14808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "やっぱり………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.39F8",
+  "at": [
+   14840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あっ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A04",
+  "at": [
+   14852
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "（ど、どきっ！！）{nl}な、なんだ？{nl}突然大声だして………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A1C",
+  "at": [
+   14876
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "柊子と約束があったんだ♪{nl}あはは、それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A34",
+  "at": [
+   14900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "………行っちゃった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A54",
+  "at": [
+   14932
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "………………なによ！？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A60",
+  "at": [
+   14944
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "（あ、あれ、なんか機嫌が悪い{nl}　みたいだな？）{nl}朱美、何かあったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A74",
+  "at": [
+   14964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "………………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A84",
+  "at": [
+   14980
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "ごめん…八つ当たりだったね。{nl}別に何かあったって訳じゃ{nl}ないんだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3A9C",
+  "at": [
+   15004
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あはは、やっぱりヤメ{sigh}{nl}グチを言ったりするのって{nl}あたしらしくないもんね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3AB4",
+  "at": [
+   15028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "ありがと、じゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3AC8",
+  "at": [
+   15048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "ふーむ……解決したのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3AE8",
+  "at": [
+   15080
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "やほ～、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3AFC",
+  "at": [
+   15100
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "あれ？ずいぶんご機嫌だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B08",
+  "at": [
+   15112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あはは、柊子を真似してみたの♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B18",
+  "at": [
+   15128
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "<name>も元気のいい{nl}女の子の方が好きみたいだし………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B30",
+  "at": [
+   15152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "な～んてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B44",
+  "at": [
+   15172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "もしかして、からかわれたのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B64",
+  "at": [
+   15204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "ねえ、朱美、聞いていいかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B70",
+  "at": [
+   15216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "ん、な～に？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B7C",
+  "at": [
+   15228
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "朱美ってさ、いつもマニキュアとか{nl}してるけど、まりあ先生に怒られ{nl}ないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3B94",
+  "at": [
+   15252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "怒られるよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3BA0",
+  "at": [
+   15264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "へ？それじゃあ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3BAC",
+  "at": [
+   15276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "落とさせられたら、またつけるもん♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3BBC",
+  "at": [
+   15292
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "そのくらいの度胸がなきゃ、{nl}女子コーセーはやってらんないわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3BD0",
+  "at": [
+   15312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "じゃね～♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3BE4",
+  "at": [
+   15332
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "う～ん、まりあ先生も大変だ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C04",
+  "at": [
+   15364
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "ねえ、ねえ、<name>、{nl}聞いてもいい？{nl}この間さ、柊子と二人で何を{nl}話してたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C24",
+  "at": [
+   15396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "へ？別にくだらない雑談などを………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C34",
+  "at": [
+   15412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "なんだ、つまんないなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C40",
+  "at": [
+   15424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "何かあったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C50",
+  "at": [
+   15440
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "え～、別にぃ、{nl}ただ気になっただけだよ…{nl}じゃね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C6C",
+  "at": [
+   15468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "朱美って悦子さんに似てるかも………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C8C",
+  "at": [
+   15500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "今回は、この公式が怪しそうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3C98",
+  "at": [
+   15512
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "げげっ、やっぱり！{nl}意地悪な問題作るわねぇ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3CA8",
+  "at": [
+   15528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "ねえ、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3CB8",
+  "at": [
+   15544
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "えっ！　あっ{sigh}{nl}な、なんだ、<name>か。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3CD4",
+  "at": [
+   15572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "もぉ～、脅かさないでよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3CE4",
+  "at": [
+   15588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "それじゃ、あたしゃもう行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3CF4",
+  "at": [
+   15604
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あっ、それじゃね、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3D10",
+  "at": [
+   15632
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "何をしていたんだ？{nl}怪しい…………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3D34",
+  "at": [
+   15668,
+   16264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あれ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3D4C",
+  "at": [
+   15692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 56,
+  "jp": "やほー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3D58",
+  "at": [
+   15704
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "あ、朱美と柊子。{nl}仲がいいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3D6C",
+  "at": [
+   15724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "そりゃね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3D7C",
+  "at": [
+   15740
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "たいがい一緒にいるし、{nl}よく遊びに行くしね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3D90",
+  "at": [
+   15760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 56,
+  "jp": "そー、そう♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3DA0",
+  "at": [
+   15776
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 56,
+  "jp": "今度、<name>も一緒に{nl}遊びに行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3DB8",
+  "at": [
+   15800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "そうしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3DD8",
+  "at": [
+   15832,
+   16084
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "や、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3DF0",
+  "at": [
+   15856
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 56,
+  "jp": "あら、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E08",
+  "at": [
+   15880
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あたしに何か用？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E14",
+  "at": [
+   15892
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "ああ、ちょっと聞こうと{nl}思ってたんだけどさ。{nl}朱美と智恵って、{nl}どうして知り合ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E2C",
+  "at": [
+   15916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "どうしてって言われてもねぇ……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E3C",
+  "at": [
+   15932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 56,
+  "jp": "柊子に勉強を教えてたときに、{nl}彼女が連れてきたのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E4C",
+  "at": [
+   15948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E5C",
+  "at": [
+   15964
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 56,
+  "jp": "結局、そのままプロレスの話に{nl}なっちゃって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E74",
+  "at": [
+   15988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 56,
+  "jp": "そうだあの時！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E84",
+  "at": [
+   16004
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 56,
+  "jp": "朱美！私の書いてた小説に、{nl}コーラこぼしたでしょ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3E98",
+  "at": [
+   16024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 56,
+  "jp": "………いない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3EA4",
+  "at": [
+   16036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "うん、さっき逃げた。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3EB4",
+  "at": [
+   16052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 56,
+  "jp": "もう…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3EEC",
+  "at": [
+   16108
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "あら、<name>じゃないか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3F00",
+  "at": [
+   16128
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "怪しい二人がそろってるなぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3F10",
+  "at": [
+   16144
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "あら、あたしは怪しくないわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3F20",
+  "at": [
+   16160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "あたしだって、怪しくはないわよぉ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3F2C",
+  "at": [
+   16172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3F3C",
+  "at": [
+   16188
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "じゃあね、あやしい<name>♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3F54",
+  "at": [
+   16212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 56,
+  "jp": "ほいじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3F68",
+  "at": [
+   16232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "…………おーい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3FA0",
+  "at": [
+   16288
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 56,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3FB4",
+  "at": [
+   16308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "やぁ、二人して何やってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3FC0",
+  "at": [
+   16320
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 56,
+  "jp": "遥は、朱美さんから、{nl}ジャンクパーツを買ってたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3FD0",
+  "at": [
+   16336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "ジャンクパーツ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3FE0",
+  "at": [
+   16352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "パソコンとかの部品よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.3FEC",
+  "at": [
+   16364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "そんなもの、{nl}どっから持ってくるんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.4000",
+  "at": [
+   16384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 56,
+  "jp": "それは、企業秘密よ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s05.400C",
+  "at": [
+   16396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 56,
+  "jp": "うーむ………謎だ？{nl}",
+  "en": ""
+ }
+]

@@ -7,9 +7,9 @@
   "slot_len": 32,
   "group": "exe_talk",
   "jp": "さて、これからどうしよう。",
-  "en": "",
+  "en": "Well, what should I do now?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
   "slot_len": 28,
   "group": "exe_talk",
   "jp": "やばいっ！　戻らないと！",
-  "en": "",
+  "en": "Uh-oh! I have to get back!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
   "slot_len": 20,
   "group": "exe_talk",
   "jp": "どうしようかな。",
-  "en": "",
+  "en": "What should I do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
   "slot_len": 44,
   "group": "exe_talk",
   "jp": "しまった！{nl}　　校門を閉められちゃう！",
-  "en": "",
+  "en": "Oh no!{nl}They're closing the school gate!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
   "slot_len": 36,
   "group": "exe_talk",
   "jp": "危なかった・・・{nl}　　間一髪！",
-  "en": "",
+  "en": "That was close...{nl}Just made it!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "もう家に帰る時間だな",
-  "en": "",
+  "en": "Time to head home.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
   "slot_len": 43,
   "group": "exe_talk",
   "jp": "昼休みだし・・・{nl}　　外に出るのはやめよう",
-  "en": "",
+  "en": "It's lunch break...{nl}Better not go out.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,9 +98,9 @@
   "slot_len": 12,
   "group": "title_menu",
   "jp": "始めから",
-  "en": "",
+  "en": "Start",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,9 +111,9 @@
   "slot_len": 9,
   "group": "title_menu",
   "jp": "続きから",
-  "en": "",
+  "en": "Continue",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
   "slot_len": 16,
   "group": "map_area",
   "jp": "エフィカス銀座",
-  "en": "",
+  "en": "Efficus Ginza",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,9 +137,9 @@
   "slot_len": 27,
   "group": "save_title",
   "jp": "エフィカス　シナリオデータ",
-  "en": "",
+  "en": "Ｅｆｆｉｃｕｓ　Ｓａｖｅ",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
   "slot_len": 8,
   "group": "yes_no",
   "jp": "は＿い",
-  "en": "",
+  "en": "Yes",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,9 +163,9 @@
   "slot_len": 7,
   "group": "yes_no",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,9 +176,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "柊＿子",
-  "en": "",
+  "en": "Shuko",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,9 +189,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "＿恵＿",
-  "en": "",
+  "en": "Megumi",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "＿遥＿",
-  "en": "",
+  "en": "Haruka",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,9 +215,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "朱＿美",
-  "en": "",
+  "en": "Akemi",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,9 +228,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "智＿恵",
-  "en": "",
+  "en": "Tomoe",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,9 +241,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "夏＿樹",
-  "en": "",
+  "en": "Natsuki",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,9 +254,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "＿泉＿",
-  "en": "",
+  "en": "Izumi",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,9 +267,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "絵＿美",
-  "en": "",
+  "en": "Emi",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,9 +280,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "まりあ",
-  "en": "",
+  "en": "Maria",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,9 +293,9 @@
   "slot_len": 8,
   "group": "exe_name_short",
   "jp": "悦＿子",
-  "en": "",
+  "en": "Etsuko",
   "max": 7,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,9 +449,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "柊子",
-  "en": "",
+  "en": "Shuko",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,9 +462,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "恵さん",
-  "en": "",
+  "en": "Megumi-san",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,9 +475,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "遥ちゃん",
-  "en": "",
+  "en": "Haruka-chan",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,9 +488,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "朱美",
-  "en": "",
+  "en": "Akemi",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,9 +501,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "智恵",
-  "en": "",
+  "en": "Tomoe",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,9 +514,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "夏樹ちゃん",
-  "en": "",
+  "en": "Natsuki-chan",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,9 +527,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "泉さん",
-  "en": "",
+  "en": "Izumi-san",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -540,9 +540,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "絵美ちゃん",
-  "en": "",
+  "en": "Emi-chan",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -553,9 +553,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "まりあ先生",
-  "en": "",
+  "en": "Maria-sensei",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,9 +566,9 @@
   "slot_len": 12,
   "group": "exe_name_call",
   "jp": "悦子さん",
-  "en": "",
+  "en": "Etsuko-san",
   "max": 11,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -618,9 +618,9 @@
   "slot_len": 10,
   "group": "profile_label",
   "jp": "電話番号",
-  "en": "",
+  "en": "Phone",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,9 +631,9 @@
   "slot_len": 10,
   "group": "profile_label",
   "jp": "誕生日",
-  "en": "",
+  "en": "Birthday",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,9 +644,9 @@
   "slot_len": 10,
   "group": "profile_label",
   "jp": "血液型",
-  "en": "",
+  "en": "Blood",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -657,9 +657,9 @@
   "slot_len": 20,
   "group": "profile_label",
   "jp": "サイズ",
-  "en": "",
+  "en": "Sizes",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -670,9 +670,9 @@
   "slot_len": 20,
   "group": "profile_label",
   "jp": "好きな所",
-  "en": "",
+  "en": "Likes",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -683,9 +683,9 @@
   "slot_len": 20,
   "group": "profile_label",
   "jp": "性格",
-  "en": "",
+  "en": "Nature",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -696,9 +696,9 @@
   "slot_len": 8,
   "group": "profile_label",
   "jp": "好感度",
-  "en": "",
+  "en": "Affection",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -709,9 +709,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "深見＿柊子",
-  "en": "",
+  "en": "Shuko Fukami",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -722,9 +722,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "深見＿恵",
-  "en": "",
+  "en": "Megumi Fukami",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -735,9 +735,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "深見＿遥",
-  "en": "",
+  "en": "Haruka Fukami",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -748,9 +748,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "青木＿朱美",
-  "en": "",
+  "en": "Akemi Aoki",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,9 +761,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "岡田＿智恵",
-  "en": "",
+  "en": "Tomoe Okada",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -774,9 +774,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "五百蔵＿夏樹",
-  "en": "",
+  "en": "Natsuki Ioroi",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -787,9 +787,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "酒井＿泉",
-  "en": "",
+  "en": "Izumi Sakai",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -800,9 +800,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "水木＿絵美",
-  "en": "",
+  "en": "Emi Mizuki",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -813,9 +813,9 @@
   "slot_len": 14,
   "group": "exe_name_full",
   "jp": "倉田＿まりあ",
-  "en": "",
+  "en": "Maria Kurata",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "slot_len": 12,
   "group": "exe_name_full",
   "jp": "市井＿悦子",
-  "en": "",
+  "en": "Etsuko Ichii",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -865,9 +865,9 @@
   "slot_len": 36,
   "group": "exe_talk",
   "jp": "さて、寝るまで何してようかな？",
-  "en": "",
+  "en": "Now, what to do until bedtime?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,9 +878,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "さて、何しようかな？",
-  "en": "",
+  "en": "Now, what should I do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -891,9 +891,9 @@
   "slot_len": 28,
   "group": "exe_talk",
   "jp": "さて、どこに行こうかな？",
-  "en": "",
+  "en": "Now, where should I go?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -904,9 +904,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "もうねるとしよう。",
-  "en": "",
+  "en": "Time to go to bed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,9 +917,9 @@
   "slot_len": 32,
   "group": "exe_talk",
   "jp": "モバイルをチェックしよう。",
-  "en": "",
+  "en": "I'll check my PDA.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,9 +930,9 @@
   "slot_len": 12,
   "group": "room_menu",
   "jp": "外に出る",
-  "en": "",
+  "en": "Go out",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,9 +943,9 @@
   "slot_len": 12,
   "group": "room_menu",
   "jp": "モバイル",
-  "en": "",
+  "en": "PDA",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,9 +956,9 @@
   "slot_len": 21,
   "group": "exe_talk",
   "jp": "どの日を見ようかな？",
-  "en": "",
+  "en": "Which day to check?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -969,9 +969,9 @@
   "slot_len": 16,
   "group": "save_slot",
   "jp": "データなし",
-  "en": "",
+  "en": "No data",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -982,9 +982,9 @@
   "slot_len": 24,
   "group": "save_slot",
   "jp": "セーブに失敗しました。",
-  "en": "",
+  "en": "Save failed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -995,9 +995,9 @@
   "slot_len": 24,
   "group": "save_slot",
   "jp": "ロードに失敗しました。",
-  "en": "",
+  "en": "Load failed.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1008,9 +1008,9 @@
   "slot_len": 28,
   "group": "save_title",
   "jp": "エフィカス　クリアデータ",
-  "en": "",
+  "en": "Ｅｆｆｉｃｕｓ　Ｃｌｅａｒ",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1021,9 +1021,9 @@
   "slot_len": 36,
   "group": "exe_talk",
   "jp": "またその気になったら連絡してきな。",
-  "en": "",
+  "en": "Call me if you change your mind.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "slot_len": 28,
   "group": "exe_talk",
   "jp": "おや？気が変わったのかい？",
-  "en": "",
+  "en": "Oh? Changed your mind, eh?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1047,9 +1047,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "誰に電話しようかな？",
-  "en": "",
+  "en": "Who should I call?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1060,9 +1060,9 @@
   "slot_len": 40,
   "group": "exe_talk",
   "jp": "今週はスケジュールが埋まってたな…。",
-  "en": "",
+  "en": "My schedule's full this week...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,9 +1073,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "%sに電話しようかな？",
-  "en": "",
+  "en": "Should I call %s?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1086,9 +1086,9 @@
   "slot_len": 28,
   "group": "exe_talk",
   "jp": "よし、%sに電話しよう！",
-  "en": "",
+  "en": "OK, I'll call %s!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,9 +1099,9 @@
   "slot_len": 32,
   "group": "exe_talk",
   "jp": "・・・誰も出てくれないなぁ{sweat}",
-  "en": "",
+  "en": "...Nobody's picking up.{sweat}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,9 +1112,9 @@
   "slot_len": 40,
   "group": "exe_talk",
   "jp": "（この日はデートの約束をしてたな。）",
-  "en": "",
+  "en": "(I already have a date that day.)",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1125,9 +1125,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "この日は%sだったな。",
-  "en": "",
+  "en": "That day: %s.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1138,9 +1138,9 @@
   "slot_len": 32,
   "group": "exe_talk",
   "jp": "それじゃあ、%s日の%s時に、",
-  "en": "",
+  "en": "So, on day %s at %s o'clock,",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1151,9 +1151,9 @@
   "slot_len": 28,
   "group": "exe_talk",
   "jp": "よし、%s日は%sとデートだ",
-  "en": "",
+  "en": "Day %s: a date with %s!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1164,9 +1164,9 @@
   "slot_len": 23,
   "group": "exe_talk",
   "jp": "%s時に港南駅っと・・・",
-  "en": "",
+  "en": "%s:00, Konan Station...",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1177,9 +1177,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "さて、何を調べよう？",
-  "en": "",
+  "en": "Now, what to look up?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1190,9 +1190,9 @@
   "slot_len": 32,
   "group": "exe_talk",
   "jp": "もうそれどころじゃないな。",
-  "en": "",
+  "en": "No time for that anymore.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1203,9 +1203,9 @@
   "slot_len": 16,
   "group": "calendar_plan",
   "jp": "%sとデート",
-  "en": "",
+  "en": "Date with %s",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1216,9 +1216,9 @@
   "slot_len": 28,
   "group": "calendar_plan",
   "jp": "%s時に港南駅で待合わせ",
-  "en": "",
+  "en": "%s:00 at Konan Station",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1229,9 +1229,9 @@
   "slot_len": 23,
   "group": "name_prompt",
   "jp": "この名前でいいですか？",
-  "en": "",
+  "en": "Is this name all right?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1242,9 +1242,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "深　見　柊　子",
-  "en": "",
+  "en": "Shuko Fukami",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,9 +1255,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "深　見　　恵",
-  "en": "",
+  "en": "Megumi Fukami",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1268,9 +1268,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "深　見　　遥",
-  "en": "",
+  "en": "Haruka Fukami",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1281,9 +1281,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "青　木　朱　美",
-  "en": "",
+  "en": "Akemi Aoki",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1294,9 +1294,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "岡　田　智　恵",
-  "en": "",
+  "en": "Tomoe Okada",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1307,9 +1307,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "五百蔵　夏　樹",
-  "en": "",
+  "en": "Natsuki Ioroi",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1320,9 +1320,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "酒　井　　泉",
-  "en": "",
+  "en": "Izumi Sakai",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1333,9 +1333,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "水　木　絵　美",
-  "en": "",
+  "en": "Emi Mizuki",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1346,9 +1346,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "倉　田　まりあ",
-  "en": "",
+  "en": "Maria Kurata",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1359,9 +1359,9 @@
   "slot_len": 16,
   "group": "exe_name_wide",
   "jp": "市　井　悦　子",
-  "en": "",
+  "en": "Etsuko Ichii",
   "max": 15,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1372,9 +1372,9 @@
   "slot_len": 12,
   "group": "pause_menu",
   "jp": "ポーズ",
-  "en": "",
+  "en": "Pause",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1385,9 +1385,9 @@
   "slot_len": 9,
   "group": "pause_menu",
   "jp": "イベント",
-  "en": "",
+  "en": "Event",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1398,9 +1398,9 @@
   "slot_len": 52,
   "group": "exe_talk",
   "jp": "そろそろバイトの時間だ・・・{nl}　　どうしようかな",
-  "en": "",
+  "en": "Almost time for my job...{nl}What should I do?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1411,9 +1411,9 @@
   "slot_len": 16,
   "group": "choice",
   "jp": "何もしない",
-  "en": "",
+  "en": "Do nothing",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1424,9 +1424,9 @@
   "slot_len": 16,
   "group": "choice",
   "jp": "バイトに行く",
-  "en": "",
+  "en": "Go to work",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1437,9 +1437,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "よし、バイトに行こう",
-  "en": "",
+  "en": "All right, off to work.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "slot_len": 24,
   "group": "exe_talk",
   "jp": "今日はやめておこう",
-  "en": "",
+  "en": "I'll skip it today.",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1463,9 +1463,9 @@
   "slot_len": 24,
   "group": "choice",
   "jp": "まりあ先生の家庭教師",
-  "en": "",
+  "en": "Maria-sensei's tutoring",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1476,9 +1476,9 @@
   "slot_len": 29,
   "group": "exe_talk",
   "jp": "よし、まりあ先生の家に行こう",
-  "en": "",
+  "en": "OK, off to Maria-sensei's!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1489,9 +1489,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　柊子だ。",
-  "en": "",
+  "en": "Oh? It's Shuko.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1502,9 +1502,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　智恵だ。",
-  "en": "",
+  "en": "Oh? It's Tomoe.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1515,9 +1515,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　朱美だ。",
-  "en": "",
+  "en": "Oh? It's Akemi.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1528,9 +1528,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　夏樹ちゃんだ。",
-  "en": "",
+  "en": "Oh? It's Natsuki-chan.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1541,9 +1541,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　恵さんだ。",
-  "en": "",
+  "en": "Oh? It's Megumi-san.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1554,9 +1554,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　泉さんだ。",
-  "en": "",
+  "en": "Oh? It's Izumi-san.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,9 +1567,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　遥ちゃんだ。",
-  "en": "",
+  "en": "Oh? It's Haruka-chan.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1580,9 +1580,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　絵美ちゃんだ。",
-  "en": "",
+  "en": "Oh? It's Emi-chan.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1593,9 +1593,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　まりあ先生だ。",
-  "en": "",
+  "en": "Oh? It's Maria-sensei.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1606,9 +1606,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　悦子さんだ。",
-  "en": "",
+  "en": "Oh? It's Etsuko-san.",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1619,9 +1619,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "（おや？{nl}　　　あれは誰だろう………）{nl}",
-  "en": "",
+  "en": "(Hm?{nl}I wonder who that is...){nl}",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1632,9 +1632,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ、あそこにいるのは？{nl}",
-  "en": "",
+  "en": "Hey, who's that over there?{nl}",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1645,9 +1645,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "曇ってきたな………{nl}",
-  "en": "",
+  "en": "It's clouding over...{nl}",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "ん？　だれだろう………",
-  "en": "",
+  "en": "Hm? Who could that be...",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1671,9 +1671,9 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "あれ？　誰か来たぞ……",
-  "en": "",
+  "en": "Oh? Somebody's coming...",
   "max": 49,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1684,9 +1684,9 @@
   "slot_len": 73,
   "group": "exe_talk",
   "jp": "そうだ。{nl}　　今日は、ピザ屋のバイトに{nl}　　登録しようと思ってたんだ。{nl}",
-  "en": "",
+  "en": "Oh, right. I meant to{nl}sign up for that job at{nl}the pizza shop today.{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1697,9 +1697,9 @@
   "slot_len": 9,
   "group": "exe_talk",
   "jp": "うわっ！",
-  "en": "",
+  "en": "Whoa!",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1710,9 +1710,9 @@
   "slot_len": 36,
   "group": "exe_talk",
   "jp": "そろそろ暗くなってきたな………{nl}",
-  "en": "",
+  "en": "It's starting to get dark...{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1723,9 +1723,9 @@
   "slot_len": 73,
   "group": "exe_talk",
   "jp": "フッフッフ、{nl}　　これからは大人の時間だ。{nl}　　何をして過ごそうかな。{nl}",
-  "en": "",
+  "en": "Heh heh heh... From now on,{nl}it's grown-up time.{nl}How shall I spend it?{nl}",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1892,9 +1892,9 @@
   "slot_len": 8,
   "group": "title_menu",
   "jp": "おまけ",
-  "en": "",
+  "en": "Extras",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1905,9 +1905,9 @@
   "slot_len": 8,
   "group": "map_area",
   "jp": "郊外",
-  "en": "",
+  "en": "Outskirts",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1918,9 +1918,9 @@
   "slot_len": 7,
   "group": "map_area",
   "jp": "住宅地",
-  "en": "",
+  "en": "Residential",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2061,9 +2061,9 @@
   "slot_len": 5,
   "group": "room_menu",
   "jp": "寝る",
-  "en": "",
+  "en": "Sleep",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

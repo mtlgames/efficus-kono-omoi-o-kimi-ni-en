@@ -1,0 +1,9409 @@
+[
+ {
+  "id": "s24.00E0",
+  "at": [
+   224
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "あっ、<name>！{nl}ちょうど良かったわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.00FC",
+  "at": [
+   252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "これをＬＬ教室に{nl}戻しておいてちょうだい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.010C",
+  "at": [
+   268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "え、え～っ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0120",
+  "at": [
+   288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "<name>、なにかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0130",
+  "at": [
+   304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "や、やらせていただきますっ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.015C",
+  "at": [
+   348
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "まったく、まりあ先生も{nl}人使いが荒いんだよなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0170",
+  "at": [
+   368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あれっ、誰かいるのかな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0190",
+  "at": [
+   400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "（誰だろう………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.01A0",
+  "at": [
+   416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "（あの子は……遥ちゃん………？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.01C8",
+  "at": [
+   456
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "きゃーっ、遥ちゃんってば天才です！{nl}もう、すごい！すごい！！{nl}すっっっごぉーい！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.01E0",
+  "at": [
+   480
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "自分で自分を褒めちゃうです！{nl}こんな凄いプログラムをたったの{nl}１時間で作るなんて♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.01F4",
+  "at": [
+   500
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "（プログラムを組んでたのか。{nl}　邪魔しちゃ悪いし、{nl}　とりあえず戻ろう。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0220",
+  "at": [
+   544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "あーーーーーーー！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0234",
+  "at": [
+   564
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "は、は、遥のプログラムが、{nl}消えちゃったです！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0244",
+  "at": [
+   580
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "やばいっ{sigh}{nl}コンセントが……抜けた{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0260",
+  "at": [
+   608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "先輩！{nl}そこで、なにしてるのですか！？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0270",
+  "at": [
+   624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "いや、その………{nl}コンセントが…………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0284",
+  "at": [
+   644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "コンセントを、抜いたですか！？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0290",
+  "at": [
+   656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "い、いや、足に引っかかって………{nl}その……抜けちゃった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.02A4",
+  "at": [
+   676,
+   928,
+   1212,
+   1444,
+   7624,
+   8420,
+   8868,
+   11788
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.02B0",
+  "at": [
+   688
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ごめん……………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.02C4",
+  "at": [
+   708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "ばかーーーーーーーー{sweat}{sweat}{sweat}{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.02DC",
+  "at": [
+   732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ああっ、怒らせちゃった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.032C",
+  "at": [
+   812,
+   1724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "あ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0338",
+  "at": [
+   824,
+   1296
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あ、遥ちゃん………。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.034C",
+  "at": [
+   844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "フンッだっ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0360",
+  "at": [
+   864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "お、怒ってるぞ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.03AC",
+  "at": [
+   940
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "は、遥ちゃん………{nl}あのね…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.03C0",
+  "at": [
+   960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "フンッ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.03D4",
+  "at": [
+   980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "こいつは困ったな{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0414",
+  "at": [
+   1044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あ、遥ちゃん！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0428",
+  "at": [
+   1064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "遥は、怒ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0434",
+  "at": [
+   1076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あの、その………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0448",
+  "at": [
+   1096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "先輩なんて、嫌いです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.045C",
+  "at": [
+   1116
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "なんとか、あやまらないと{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.04A0",
+  "at": [
+   1184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "あ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.04AC",
+  "at": [
+   1196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "え、えーとね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.04D0",
+  "at": [
+   1232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "うむー…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0524",
+  "at": [
+   1316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "は、遥、許さないですからっ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0538",
+  "at": [
+   1336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "まいったなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.05B8",
+  "at": [
+   1464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "俺の話を聞いてくれ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.05F8",
+  "at": [
+   1528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あの、遥ちゃん…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0608",
+  "at": [
+   1544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "ダメです………{nl}許さないです……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0620",
+  "at": [
+   1568
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "おおーい………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0664",
+  "at": [
+   1636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "先輩、遥、許さないです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0678",
+  "at": [
+   1656
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "うう………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.06C8",
+  "at": [
+   1736
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "遥ちゃん………{nl}あのね…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.06DC",
+  "at": [
+   1756
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "遥は、とっても悲しいです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.06E8",
+  "at": [
+   1768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ごめん…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.06FC",
+  "at": [
+   1788,
+   20512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "遥ちゃん…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.073C",
+  "at": [
+   1852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "遥ちゃん……あの………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.074C",
+  "at": [
+   1868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "遥は………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0760",
+  "at": [
+   1888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ごめんよ、遥ちゃん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.07A8",
+  "at": [
+   1960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "先輩……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.07B4",
+  "at": [
+   1972
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あのね、遥ちゃん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.07E0",
+  "at": [
+   2016
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "もういいです。{nl}先輩が、謝ることないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.07F4",
+  "at": [
+   2036
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "あれが事故だったことは、{nl}遥もわかってたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0804",
+  "at": [
+   2052
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "いや、俺の不注意だよ。{nl}その……せっかくのプログラムを……{nl}ごめんね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.081C",
+  "at": [
+   2076
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "もう、遥は気にしてないですよ。{nl}だから先輩も、{nl}気にしないでください。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0830",
+  "at": [
+   2096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "う、うん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0844",
+  "at": [
+   2116
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "それでは、遥は行くですね。{nl}何処かで遥を見かけたら、{nl}声をかけてくださいです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0894",
+  "at": [
+   2196
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "先輩っ！聞いてください！！{nl}柊子お姉ちゃんったらひどいです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.08A8",
+  "at": [
+   2216
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "遥の事、すぐにお子様扱い{nl}するですよぉ！{nl}頭きちゃうですっ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.08C4",
+  "at": [
+   2244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "先輩はぁ………どう思うです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.08EC",
+  "at": [
+   2284
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 0,
+  "jp": "十分に大人だね",
+  "en": ""
+ },
+ {
+  "id": "s24.08F0",
+  "at": [
+   2288
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 0,
+  "jp": "まだまだ、がきんちょだな",
+  "en": ""
+ },
+ {
+  "id": "s24.0918",
+  "at": [
+   2328
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 1,
+  "jp": "そ、そうですよね！{nl}やっぱりぃ、{nl}先輩は、わかってくれるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0940",
+  "at": [
+   2368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 1,
+  "jp": "………………！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.094C",
+  "at": [
+   2380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "（あれ、怒らせちゃったかな？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.095C",
+  "at": [
+   2396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 1,
+  "jp": "先輩のバカーーーーーーー！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0970",
+  "at": [
+   2416
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "やっばー。{nl}また怒らせちゃったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.099C",
+  "at": [
+   2460
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 1,
+  "jp": "あ………、先輩{sigh}{nl}先輩に、１つ聞きたいんですけどぉ、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.09B4",
+  "at": [
+   2484
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 1,
+  "jp": "………遥、どう見えるです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.09F8",
+  "at": [
+   2552
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 1,
+  "jp": "かわいい女の子",
+  "en": ""
+ },
+ {
+  "id": "s24.09FC",
+  "at": [
+   2556
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 1,
+  "jp": "ただの小学生",
+  "en": ""
+ },
+ {
+  "id": "s24.0A28",
+  "at": [
+   2600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "やっぱり先輩は、{nl}遥の事、理解してくれてるです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0A50",
+  "at": [
+   2640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "遥、中学生だもん……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0A64",
+  "at": [
+   2660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "怒って帰ってしまった………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0A8C",
+  "at": [
+   2700
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "あ、先輩です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0A98",
+  "at": [
+   2712
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "やあ遥ちゃん、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0AA8",
+  "at": [
+   2728
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "こんにちはです。{nl}そういえば先輩は、{nl}どうして転校してきたのですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0ABC",
+  "at": [
+   2748
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "どうしてといってもなぁ………{nl}まあ、家の事情かな。{nl}…………どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0AD4",
+  "at": [
+   2772
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "先輩が夏の間に転校して来てたら、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0AE8",
+  "at": [
+   2792
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "プールで、遥ちゃんの水着姿を{nl}お見せしたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0B00",
+  "at": [
+   2816
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "そうだ！{nl}温水プールに行けばいいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0B14",
+  "at": [
+   2836
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "先輩、今度、遥と一緒に、{nl}温水プールに行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0B24",
+  "at": [
+   2852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "そうだね、今度、一緒に行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0B34",
+  "at": [
+   2868
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "約束ですよ。{nl}それじぁ、そろそろ行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0B60",
+  "at": [
+   2912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "あ、先輩です！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0B74",
+  "at": [
+   2932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "先輩、昨日、私の大事なお友達に{nl}先輩の事話したんですよ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0B8C",
+  "at": [
+   2956
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 2,
+  "jp": "彼女も先輩みたいな人が{nl}タイプらしいですよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0BB8",
+  "at": [
+   3000
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 2,
+  "jp": "光栄だな",
+  "en": ""
+ },
+ {
+  "id": "s24.0BBC",
+  "at": [
+   3004
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 2,
+  "jp": "彼女も？",
+  "en": ""
+ },
+ {
+  "id": "s24.0BE0",
+  "at": [
+   3040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "……………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0BEC",
+  "at": [
+   3052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "どうしたの、遥ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0BFC",
+  "at": [
+   3068
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "なんか、複雑な気持ちに{nl}なっちゃったです。{nl}遥、もう帰るですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0C28",
+  "at": [
+   3112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "えへへ…………です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0C40",
+  "at": [
+   3136
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "あっ、恵お姉ちゃんが呼んでるです。{nl}それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0C6C",
+  "at": [
+   3180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "あ、先輩！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0C78",
+  "at": [
+   3192
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "や、遥ちゃん。{nl}遥ちゃんは、いつも元気だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0C8C",
+  "at": [
+   3212
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "えへへ、元気な先輩を見ると{nl}遥も元気になっちゃうです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0C9C",
+  "at": [
+   3228
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "そ、そうなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0CAC",
+  "at": [
+   3244,
+   9256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "はいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0CC0",
+  "at": [
+   3264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "それじゃ、遥は行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0CFC",
+  "at": [
+   3324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "遥ちゃん、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0D0C",
+  "at": [
+   3340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "あ、先輩です。{nl}こんにちはー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0D20",
+  "at": [
+   3360
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "そうだ、{nl}<name>は知ってますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0D3C",
+  "at": [
+   3388
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "遥の誕生日は１２月５日なんですよ{heart}{nl}おぼえてくださいです。{nl}それじゃあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0D68",
+  "at": [
+   3432
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "あ、あれ？遥ちゃん、{nl}ずいぶん眠そうな眼だけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0D7C",
+  "at": [
+   3452
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "むぅ～、眠いですぅ………、{nl}昨日、遅くまで、{nl}プログラムしてたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0D98",
+  "at": [
+   3480
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "えへへ、{nl}………何を作ってるかは秘密です{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0DD8",
+  "at": [
+   3544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "先輩！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0DE4",
+  "at": [
+   3556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "はは、今日も元気だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0DF4",
+  "at": [
+   3572
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "せ、先輩の下の名前って{nl}{first}って言うんですよね。{nl}遥、これからはそう呼びますねっ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0E40",
+  "at": [
+   3648
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "ハアッ！ハアッ！ハアッ！{nl}いくら体育祭前だからって、{nl}先生も無茶させるよな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0E54",
+  "at": [
+   3668
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "あ、あれ、{nl}あれは………遥ちゃんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0E80",
+  "at": [
+   3712
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "（そうか、中等部も{nl}　体育祭は一緒なんだっけ。{nl}　でもどうしたんだろう？{nl}　元気が無いみたいだけど………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0E9C",
+  "at": [
+   3740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "もうヤダ………、グスン。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0EC8",
+  "at": [
+   3784
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "あ……、<name>…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0EDC",
+  "at": [
+   3804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0EEC",
+  "at": [
+   3820
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "遥……遥は、体育祭は嫌いです………{nl}いつも、体育の先生に言われるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0F00",
+  "at": [
+   3840
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "柊子お姉ちゃんは{nl}スポーツ万能なのに、{nl}どうして遥は、{nl}運動が全然だめなんだって………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0F1C",
+  "at": [
+   3868
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 3,
+  "jp": "体育祭なんて、{nl}なくなっちゃえばいいです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0F30",
+  "at": [
+   3888
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 3,
+  "jp": "たしかに、無いほうがいいね",
+  "en": ""
+ },
+ {
+  "id": "s24.0F34",
+  "at": [
+   3892
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 3,
+  "jp": "柊子は柊子だよ",
+  "en": ""
+ },
+ {
+  "id": "s24.0F38",
+  "at": [
+   3896
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 3,
+  "jp": "じゃあ、一緒に頑張ろうよ",
+  "en": ""
+ },
+ {
+  "id": "s24.0F68",
+  "at": [
+   3944
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "そうですよね{sweat}{nl}遥も、そう思うです………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0F80",
+  "at": [
+   3968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "トボトボと去って行ってしまった{sigh}{nl}明日は大丈夫だろうか{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0FA4",
+  "at": [
+   4004
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "そうですよね。{nl}遥は遥であって、{nl}柊子お姉ちゃんではないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0FC0",
+  "at": [
+   4032
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "運動では、柊子お姉ちゃんには{nl}勝てないですが、{nl}勉強では、遥のほうが断然上です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0FD4",
+  "at": [
+   4052
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "そうだよ。{nl}人それぞれ、{nl}得意分野があるんだからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0FF0",
+  "at": [
+   4080,
+   10964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "はいです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.0FFC",
+  "at": [
+   4092
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "だから遥ちゃんは、{nl}遥ちゃんの出来る範囲で{nl}がんばればいいんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1010",
+  "at": [
+   4112
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "精いっぱいやれば、{nl}どんな結果だって、{nl}次につながるんだから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1028",
+  "at": [
+   4136
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "はいです！{nl}遥、一生懸命がんばるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1038",
+  "at": [
+   4152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "うん、応援してるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1048",
+  "at": [
+   4168
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "では、遥は練習に戻るですね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.105C",
+  "at": [
+   4188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "がんばれよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.107C",
+  "at": [
+   4220
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "<name>も、がんばるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.108C",
+  "at": [
+   4236
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "うん。{nl}だから、遥ちゃんもがんばろうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.10A4",
+  "at": [
+   4260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "でも、遥は………{nl}遥は、ドジでノロマなちびです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.10B8",
+  "at": [
+   4280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "いくらがんばっても、{nl}一番にはなれないです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.10D0",
+  "at": [
+   4304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "あっ、遥ちゃん！{nl}………行ってしまった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.10F4",
+  "at": [
+   4340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "（あっ、あれは………{nl}　遥ちゃんと絵美ちゃんだ。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1108",
+  "at": [
+   4360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 4,
+  "jp": "この球根はね、春になると白い花が{nl}咲くの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.111C",
+  "at": [
+   4380
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 4,
+  "jp": "こっちはピンクで………{nl}全部が咲くとこの花壇がチェックの{nl}模様になるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1134",
+  "at": [
+   4404,
+   5524
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "へえぇ～、春が楽しみだな。{nl}二人で一生懸命世話しようねっ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1148",
+  "at": [
+   4424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 4,
+  "jp": "うふふ、こっちの花壇はね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1154",
+  "at": [
+   4436,
+   5556
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "（二人で花壇の手入れか。{nl}　何だか微笑ましいな………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1184",
+  "at": [
+   4484,
+   5600
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "あっ、<name>、{nl}こんにちはです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.11A4",
+  "at": [
+   4516
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 4,
+  "jp": "えっ{sigh}{nl}遥ちゃん、<name>と{nl}知り合いなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.11C8",
+  "at": [
+   4552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "え、絵美ちゃんも知ってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.11DC",
+  "at": [
+   4572
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 4,
+  "jp": "う、うん、前に、{nl}この花壇で会って……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.11F4",
+  "at": [
+   4596
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "遥、知らなかったです。{nl}びっくりしちゃいました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1204",
+  "at": [
+   4612
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "俺も驚いたよ。{nl}仲がよさそうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.121C",
+  "at": [
+   4636
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "はい！{nl}遥と絵美ちゃんは親友です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1234",
+  "at": [
+   4660
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 4,
+  "jp": "今、花壇の手入れをしていたんです。{nl}<name>は、{nl}なにをしてらしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.124C",
+  "at": [
+   4684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "俺？{nl}俺は…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1260",
+  "at": [
+   4704,
+   5856
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 4,
+  "jp": "暇だからうろついてた",
+  "en": ""
+ },
+ {
+  "id": "s24.1264",
+  "at": [
+   4708
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 4,
+  "jp": "用事の途中",
+  "en": ""
+ },
+ {
+  "id": "s24.1288",
+  "at": [
+   4744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 5,
+  "jp": "お暇………なんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.129C",
+  "at": [
+   4764
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 5,
+  "jp": "じゃあ、遥たちと一緒に、{nl}花壇の手入れをするです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.12AC",
+  "at": [
+   4780,
+   5924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "ああ、いいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.12CC",
+  "at": [
+   4812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 5,
+  "jp": "そうなんですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.12D8",
+  "at": [
+   4824
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "うん、だからちょっと忙しいんだ。{nl}またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.12EC",
+  "at": [
+   4844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 5,
+  "jp": "ええ、それでは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.131C",
+  "at": [
+   4892,
+   6004
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "ふう、土いじりは久々だったな。{nl}結構楽しかったよ。{nl}花が咲くのが楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1334",
+  "at": [
+   4916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 5,
+  "jp": "はい、とっても楽しみです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1348",
+  "at": [
+   4936,
+   6164
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 5,
+  "jp": "ねえ、<name>。{nl}遥と絵美ちゃんは、今度の日曜日に{nl}二人で遊園地に行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1368",
+  "at": [
+   4968,
+   6196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 5,
+  "jp": "一緒に行きませんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1374",
+  "at": [
+   4980,
+   6208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "今度の日曜というと１１月１日か。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1384",
+  "at": [
+   4996
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 5,
+  "jp": "一緒に行こう",
+  "en": ""
+ },
+ {
+  "id": "s24.1388",
+  "at": [
+   5000,
+   6228
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 5,
+  "jp": "子供のお守りはごめんだ",
+  "en": ""
+ },
+ {
+  "id": "s24.138C",
+  "at": [
+   5004,
+   6232
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 5,
+  "jp": "遥と二人でならいいよ",
+  "en": ""
+ },
+ {
+  "id": "s24.13C4",
+  "at": [
+   5060
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "はいっ。{nl}じゃぁ、日曜日は一緒に行くです。{nl}遥、楽しみです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.13D8",
+  "at": [
+   5080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "時間は何時？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.13EC",
+  "at": [
+   5100
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "１０時です。{nl}遅れちゃだめですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.13FC",
+  "at": [
+   5116
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "わかった、遅れずに行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1410",
+  "at": [
+   5136,
+   5404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 6,
+  "jp": "そろそろ、私たち行きますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1424",
+  "at": [
+   5156,
+   5424
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "<name>、またねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.14C0",
+  "at": [
+   5312
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "遥たちは子供じゃないもん。{nl}行こ、絵美ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.14D8",
+  "at": [
+   5336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "大人じゃないだろう………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.14F8",
+  "at": [
+   5368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "日曜日は絵美ちゃんと行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1508",
+  "at": [
+   5384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "遥とは、また別の日にするです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1554",
+  "at": [
+   5460
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "（あっ、あれは………{nl}　遥ちゃんと………誰だろう？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1568",
+  "at": [
+   5480
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 6,
+  "jp": "この球根はね、春になると白い花が{nl}咲くの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.157C",
+  "at": [
+   5500
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 6,
+  "jp": "こっちはピンクで………{nl}全部が咲くとこの花壇がチェックの{nl}模様になるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.15A8",
+  "at": [
+   5544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 6,
+  "jp": "うふふ、こっちの花壇はね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.15F8",
+  "at": [
+   5624
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "や、遥ちゃん。{nl}こんにちは。{nl}花壇の世話をしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1614",
+  "at": [
+   5652
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "はいです！{nl}遥は絵美ちゃんと、{nl}花壇の世話をしてるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1628",
+  "at": [
+   5672,
+   19412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "絵美ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.163C",
+  "at": [
+   5692
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 6,
+  "jp": "あ、あの………{nl}は、はじめまして…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1650",
+  "at": [
+   5712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 6,
+  "jp": "私、あの…………{nl}水木……絵美といいます………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1660",
+  "at": [
+   5728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "俺は{first}だよ。{nl}よろしく。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1674",
+  "at": [
+   5748
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 6,
+  "jp": "は、はい…………{nl}よろしく……お願いします………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1684",
+  "at": [
+   5764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "仲がよさそうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1698",
+  "at": [
+   5784
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "はい！{nl}遥と恵美ちゃんは親友です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.16B0",
+  "at": [
+   5808
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 6,
+  "jp": "ところで<name>は、{nl}何をしていたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.16C8",
+  "at": [
+   5832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "俺はね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.16E4",
+  "at": [
+   5860
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 6,
+  "jp": "用事の途中",
+  "en": ""
+ },
+ {
+  "id": "s24.170C",
+  "at": [
+   5900
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 7,
+  "jp": "<name>は暇なのですね！{nl}じゃあ、遥たちと一緒に、{nl}花壇の手入れをするです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.173C",
+  "at": [
+   5948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 7,
+  "jp": "そうですか。{nl}遥は、ちょっと残念です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.174C",
+  "at": [
+   5964
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 7,
+  "jp": "ごめん{sigh}{nl}また今度ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1790",
+  "at": [
+   6032
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 7,
+  "jp": "あ、あの…………{nl}お花、お好きなんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.17A0",
+  "at": [
+   6048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 7,
+  "jp": "うん、けっこう好きだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.17B4",
+  "at": [
+   6068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 7,
+  "jp": "良かった…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.17C0",
+  "at": [
+   6080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 7,
+  "jp": "へ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.17D4",
+  "at": [
+   6100
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 7,
+  "jp": "あ、あの{sigh}{nl}恐い人だったら、{nl}どうしようかと思って{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.17E8",
+  "at": [
+   6120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 7,
+  "jp": "はは、大丈夫。{nl}噛み付いたりはしないから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1800",
+  "at": [
+   6144
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 7,
+  "jp": "はい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1850",
+  "at": [
+   6224
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 7,
+  "jp": "一緒に行こう",
+  "en": ""
+ },
+ {
+  "id": "s24.1890",
+  "at": [
+   6288
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "あ、<name>！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.18AC",
+  "at": [
+   6316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "遥、日曜日がすっごく楽しみです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.18C0",
+  "at": [
+   6336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "遅れちゃだめですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.18CC",
+  "at": [
+   6348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "ああ、わかってるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.18DC",
+  "at": [
+   6364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "それじゃ、約束したです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1900",
+  "at": [
+   6400
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "やあ、絵美ちゃん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1914",
+  "at": [
+   6420
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "あ、<name>。{nl}こ、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.192C",
+  "at": [
+   6444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "今度の日曜日、楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.193C",
+  "at": [
+   6460
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "は、はい。{nl}遥ちゃんも楽しみにしていました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.194C",
+  "at": [
+   6476
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "うん。{nl}それじゃ、俺は行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1960",
+  "at": [
+   6496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "ええ、では失礼します。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1984",
+  "at": [
+   6532
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 8,
+  "jp": "<name>！{nl}いよいよ明日です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.19A0",
+  "at": [
+   6560
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "絶対に遅れちゃだめですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.19AC",
+  "at": [
+   6572
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "大丈夫。{nl}遅れないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.19C4",
+  "at": [
+   6596
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "絶対ですよ。{nl}それじゃあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.19F0",
+  "at": [
+   6640,
+   15352
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1A04",
+  "at": [
+   6660
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "やあ、絵美ちゃん。{nl}明日は遊園地だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1A18",
+  "at": [
+   6680
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1A24",
+  "at": [
+   6692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "時間は１０時だったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1A34",
+  "at": [
+   6708
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "はい、その時間です。{nl}では明日、待ってますから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1A44",
+  "at": [
+   6724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "うん、わかった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1A64",
+  "at": [
+   6756
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "今日は遥ちゃんと絵美ちゃんの、{nl}二人からの約束があったな。{nl}そろそろ出かけよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1AAC",
+  "at": [
+   6828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "<name>、おはよ～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1AC4",
+  "at": [
+   6852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "おはようございます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1AD0",
+  "at": [
+   6864
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "おはよう。{nl}時間どおりだろ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1AE4",
+  "at": [
+   6884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "はい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1AF8",
+  "at": [
+   6904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "あたりまえです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B0C",
+  "at": [
+   6924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "では、さっそく行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B34",
+  "at": [
+   6964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "絵美ちゃん、こっちです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B44",
+  "at": [
+   6980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "ま、まって、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B54",
+  "at": [
+   6996
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "あっち行こ、あっち。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B64",
+  "at": [
+   7012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 8,
+  "jp": "う、うん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B70",
+  "at": [
+   7024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "楽しそうに、はしゃいでるなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B80",
+  "at": [
+   7040
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "<name>、{nl}早くしないと置いてくです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1B94",
+  "at": [
+   7060
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "お、おい。{nl}待ってくれよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1BC0",
+  "at": [
+   7104
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 8,
+  "jp": "<name>は、{nl}どこに行きたいですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1BD4",
+  "at": [
+   7124,
+   7280
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 8,
+  "jp": "そうだな………{nl}",
+  "en": "Let's see..."
+ },
+ {
+  "id": "s24.1BE4",
+  "at": [
+   7140
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 8,
+  "jp": "ジェットコースターでゴー！！",
+  "en": ""
+ },
+ {
+  "id": "s24.1BE8",
+  "at": [
+   7144
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 8,
+  "jp": "お化け屋敷に行こうか",
+  "en": ""
+ },
+ {
+  "id": "s24.1C10",
+  "at": [
+   7184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 9,
+  "jp": "ひうっ………{nl}ジェ、ジェットコースターですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1C24",
+  "at": [
+   7204
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 9,
+  "jp": "えっ？{nl}遥ちゃん、恐いの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1C38",
+  "at": [
+   7224
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 9,
+  "jp": "……こ、恐くなんか無いです。{nl}安全だから、遊園地にあるのです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1C50",
+  "at": [
+   7248
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 9,
+  "jp": "でも、このジェットコースターで、{nl}怪我人が出たって聞いたことが………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1C64",
+  "at": [
+   7268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 9,
+  "jp": "お、脅かさないです！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1C80",
+  "at": [
+   7296
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 9,
+  "jp": "やっぱ、別のにしよう",
+  "en": ""
+ },
+ {
+  "id": "s24.1C84",
+  "at": [
+   7300
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 9,
+  "jp": "大丈夫だよ",
+  "en": ""
+ },
+ {
+  "id": "s24.1CB4",
+  "at": [
+   7348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "え？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1CC0",
+  "at": [
+   7360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "ジェットコースターはやめて、{nl}他のにしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1CD4",
+  "at": [
+   7380
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "は、遥のため……ですか？{nl}………{nl}は、は、遥は、大丈夫です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1CE8",
+  "at": [
+   7400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "い、いや、俺が恐くなっちゃってさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1CFC",
+  "at": [
+   7420
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "ふふ………{nl}では、向こうへ行きましょう。{nl}………やさしいんですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1D20",
+  "at": [
+   7456
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "では、乗りましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1D34",
+  "at": [
+   7476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "の、乗るです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1D50",
+  "at": [
+   7504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "い、いよいよですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1D5C",
+  "at": [
+   7516
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "どきどき………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1D6C",
+  "at": [
+   7532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "もうじき………落ちますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1D7C",
+  "at": [
+   7548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "お、お、落ちるっていわないでよ～{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1D8C",
+  "at": [
+   7564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "みぃうぅぅぅぅぅぅぅーーーー！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1DA8",
+  "at": [
+   7592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "こ、恐かった{sigh}",
+  "en": ""
+ },
+ {
+  "id": "s24.1DB8",
+  "at": [
+   7608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "遥ちゃん………大丈夫？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1DD8",
+  "at": [
+   7640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "遥ちゃん！？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1DE8",
+  "at": [
+   7656
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "は、遥は……だ、大丈夫………です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1DF4",
+  "at": [
+   7668
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "ショックだったみたいだな{sigh}{nl}少し休もう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1E18",
+  "at": [
+   7704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "それでは、お化け屋敷に行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1E2C",
+  "at": [
+   7724
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "え……本当に入るんですか？{nl}私、苦手で………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1E44",
+  "at": [
+   7748
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "大丈夫！！{nl}遥がついてます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1E58",
+  "at": [
+   7768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "は、遥ちゃん{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1E70",
+  "at": [
+   7792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "きゃぁぁぁーーーーー！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1E84",
+  "at": [
+   7812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "え、絵美ちゃーん！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1E94",
+  "at": [
+   7828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "あ、絵美ちゃん、遥ちゃん………{nl}誰もいなくなってしまった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1EA4",
+  "at": [
+   7844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "おばけ",
+  "scene": 10,
+  "jp": "うらめしや～…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1EB0",
+  "at": [
+   7856
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "……いや、もういいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1ECC",
+  "at": [
+   7884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "おーい、大丈夫か？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1EDC",
+  "at": [
+   7900
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "あ、<name>。{nl}遥は大丈夫です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1EF8",
+  "at": [
+   7928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "絵美ちゃんは、{nl}向こうで青い顔してるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F0C",
+  "at": [
+   7948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "あ、絵美ちゃん。{nl}もう大丈夫？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F20",
+  "at": [
+   7968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "え、ええ。{nl}もう平気です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F40",
+  "at": [
+   8000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "それでは、射的に行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F5C",
+  "at": [
+   8028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "惜しい、はずれた。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F6C",
+  "at": [
+   8044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "あーん、だめだわ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F7C",
+  "at": [
+   8060
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "当たりです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F88",
+  "at": [
+   8072,
+   8120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "主人",
+  "scene": 10,
+  "jp": "おめでとー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1F98",
+  "at": [
+   8088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "わあ、遥ちゃんすごい！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1FA8",
+  "at": [
+   8104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "弾道を計算すれば簡単です。{nl}見ててください。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1FC8",
+  "at": [
+   8136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "わぁー、すごい！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1FD4",
+  "at": [
+   8148
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "確かにすごいな。{nl}百発百中だ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.1FF4",
+  "at": [
+   8180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "へへー、いっぱい取れたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2008",
+  "at": [
+   8200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "店の人、悲しそうな顔してたね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2014",
+  "at": [
+   8212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "たしかに{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2028",
+  "at": [
+   8232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "それが人生の厳しさというものです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2034",
+  "at": [
+   8244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "（そうなのか？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2064",
+  "at": [
+   8292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 10,
+  "jp": "次は、どこへ行きましょうか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2070",
+  "at": [
+   8304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "そうだね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2080",
+  "at": [
+   8320
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 10,
+  "jp": "遥ちゃんはどこに行きたい？",
+  "en": ""
+ },
+ {
+  "id": "s24.2084",
+  "at": [
+   8324
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 10,
+  "jp": "絵美ちゃんはどこに行きたい？",
+  "en": ""
+ },
+ {
+  "id": "s24.20B4",
+  "at": [
+   8372,
+   8624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "遥は、ミラーハウスに行きたいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.20C8",
+  "at": [
+   8392,
+   8644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "じゃあ、そうしましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.20D4",
+  "at": [
+   8404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "じゃあ、行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.20F0",
+  "at": [
+   8432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "………あれ、遥ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2100",
+  "at": [
+   8448,
+   8884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "遥ちゃん、どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2114",
+  "at": [
+   8468,
+   8900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "ちょっと……足が痛いです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2120",
+  "at": [
+   8480,
+   8912
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "どれ、ちょっと見せてごらん。{nl}うーん……足をくじいてるな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2138",
+  "at": [
+   8504,
+   8932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "し、心配ありません{sigh}{nl}大丈夫ですから………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2148",
+  "at": [
+   8520
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "仕方ないな。{nl}おぶって帰ろう。{nl}いい、絵美ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2164",
+  "at": [
+   8548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2178",
+  "at": [
+   8568,
+   8996
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "は、遥は歩けます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2184",
+  "at": [
+   8580,
+   9008
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "その足じゃ、歩くのは無理だよ。{nl}さ、帰ろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.21DC",
+  "at": [
+   8668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "わぁー、遥がいっぱい映ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.21EC",
+  "at": [
+   8684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "くすくす………{nl}おもしろーい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.21FC",
+  "at": [
+   8700
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "あれ、二人ともどこにいるんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.220C",
+  "at": [
+   8716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "遥はこっちですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.221C",
+  "at": [
+   8732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "わ、私は隣にいます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2228",
+  "at": [
+   8744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "ああ、そこか。{nl}………と思ったら、また鏡だ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.223C",
+  "at": [
+   8764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "反射を計算してみつけるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2248",
+  "at": [
+   8776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "とはいってもなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2258",
+  "at": [
+   8792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "早く来ないと置いてくです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2268",
+  "at": [
+   8808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "遥ちゃん、待ってよー{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2284",
+  "at": [
+   8836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "面白かったですね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2290",
+  "at": [
+   8848
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "うん、面白かった。{nl}………あれ、遥ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.22F4",
+  "at": [
+   8948
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "仕方ないな。{nl}おぶってかえろう。{nl}いい、絵美ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2310",
+  "at": [
+   8976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2358",
+  "at": [
+   9048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "はずかしいです…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2364",
+  "at": [
+   9060
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "しょうがないさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2374",
+  "at": [
+   9076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "せっかく遊園地に来たのに………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2380",
+  "at": [
+   9088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "なに、またくればいいさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2390",
+  "at": [
+   9104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "そうよ。{nl}また今度くればいいわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.23A0",
+  "at": [
+   9120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "そうそう。{nl}遊園地は逃げないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.23B4",
+  "at": [
+   9140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "あの…………{nl}また、遥と来てくれますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.23C4",
+  "at": [
+   9156
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "もちろんだよ。{nl}また行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.23D8",
+  "at": [
+   9176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "うん……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2404",
+  "at": [
+   9220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "どうも、ありがとうです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2410",
+  "at": [
+   9232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "いや、気にしなくていいよ。{nl}今日は、ゆっくり休むんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.243C",
+  "at": [
+   9276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "それじゃ、また明日です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2458",
+  "at": [
+   9304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "あの、私もそろそろ帰りますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2464",
+  "at": [
+   9316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "うん、また行こうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2474",
+  "at": [
+   9332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "はい。{nl}では、明日また学校で。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.24D0",
+  "at": [
+   9424
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "あ、遥ちゃん。{nl}足はもう大丈夫。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.24E8",
+  "at": [
+   9448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "はい、もう治りました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.24F4",
+  "at": [
+   9460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "それは良かった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2508",
+  "at": [
+   9480
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "でも、せっかく行ったのに………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2514",
+  "at": [
+   9492
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "まだ気にしてるのか？{nl}大丈夫。{nl}今度は俺が誘うよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2530",
+  "at": [
+   9520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "絶対ですよ！{nl}遥、待ってますからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2540",
+  "at": [
+   9536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "ああ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2550",
+  "at": [
+   9552
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "安心したです♪{nl}では、遥は行きます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2578",
+  "at": [
+   9592,
+   12464
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "あ、<name>。{nl}昨日は、楽しかったですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2590",
+  "at": [
+   9616,
+   12180,
+   12488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "ああ、また行きたいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.259C",
+  "at": [
+   9628,
+   12504
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "ええ、また行きましょうね。{nl}あ、そろそろ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.25AC",
+  "at": [
+   9644,
+   12228,
+   12424,
+   12520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "うん、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.25CC",
+  "at": [
+   9676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "わ、私は、観覧車に乗りたいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.25E0",
+  "at": [
+   9696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "では、観覧車に行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.260C",
+  "at": [
+   9740
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "この観覧車は二人乗りですね。{nl}じゃあ、絵美ちゃんと{nl}<name>が乗るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2628",
+  "at": [
+   9768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "でも…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2638",
+  "at": [
+   9784
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 11,
+  "jp": "その次に、遥と{nl}<name>が乗るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.264C",
+  "at": [
+   9804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "（俺は２回乗るのね………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2660",
+  "at": [
+   9824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "それでは、乗りましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2674",
+  "at": [
+   9844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "お、動き出した。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2690",
+  "at": [
+   9872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "私、遊園地の乗り物の中で、{nl}観覧車が一番好きなんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.26A0",
+  "at": [
+   9888
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "眺めもいいし、{nl}ゆっくりできるからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.26B4",
+  "at": [
+   9908
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "はい。{nl}………あの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.26C4",
+  "at": [
+   9924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "なに？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.26D4",
+  "at": [
+   9940
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "この観覧車って、{nl}男女で乗る人が多いですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.26E4",
+  "at": [
+   9956
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "たぶん、恋人同士だろうね。{nl}ほら、ここのゴンドラって、{nl}狭いから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.26FC",
+  "at": [
+   9980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "……………？？？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2708",
+  "at": [
+   9992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "いや、なんでもない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2718",
+  "at": [
+   10008
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 11,
+  "jp": "あの……私たちって……{nl}どう見えたでしょうか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2728",
+  "at": [
+   10024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "どうって……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2738",
+  "at": [
+   10040
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 11,
+  "jp": "恋人同士",
+  "en": ""
+ },
+ {
+  "id": "s24.273C",
+  "at": [
+   10044
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 11,
+  "jp": "仲のいい兄妹",
+  "en": ""
+ },
+ {
+  "id": "s24.2740",
+  "at": [
+   10048
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 11,
+  "jp": "親子",
+  "en": ""
+ },
+ {
+  "id": "s24.2774",
+  "at": [
+   10100
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "恋人………ですか？{nl}すみません………{nl}私………よくわからないんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2788",
+  "at": [
+   10120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "（絵美ちゃんは黙ってしまった……）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.27B0",
+  "at": [
+   10160,
+   10456,
+   10792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "どうだったですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.27C0",
+  "at": [
+   10176,
+   10472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.27D0",
+  "at": [
+   10192,
+   10488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.27E4",
+  "at": [
+   10212
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "う、ううん………なんでもない…{nl}さ、次は遥ちゃんよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.27FC",
+  "at": [
+   10236
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "じゃあ、<name>。{nl}早く乗るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2814",
+  "at": [
+   10260
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "ああ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2834",
+  "at": [
+   10292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "そう見えます？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2840",
+  "at": [
+   10304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "うん、たぶん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2850",
+  "at": [
+   10320
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "私、一人っ子だったから、{nl}ずっと、お兄ちゃんみたいな人が{nl}ほしかったんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2864",
+  "at": [
+   10340
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "俺も兄弟はいないしなぁ………{nl}絵美ちゃんみたいな妹がいると、{nl}楽しいだろうな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.287C",
+  "at": [
+   10364
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "わあ…………{nl}あ、あの……もし良かったら………{nl}お兄ちゃんって呼んでもいいですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2890",
+  "at": [
+   10384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "え……い、いいけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.28A0",
+  "at": [
+   10400
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "ホントですか？{nl}じゃあ、これからお兄ちゃんって{nl}呼びますね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2908",
+  "at": [
+   10504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "ううん、なんでもないの{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.291C",
+  "at": [
+   10524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "ふう～ん…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2928",
+  "at": [
+   10536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "は、早く乗ろうよ、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.293C",
+  "at": [
+   10556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "じゃあ、いってらっしゃい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2950",
+  "at": [
+   10576
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "お兄ちゃん{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2964",
+  "at": [
+   10596
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "おにいちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2970",
+  "at": [
+   10608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "な、なんでもないよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.298C",
+  "at": [
+   10636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "クスクスクス……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2998",
+  "at": [
+   10648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "どうかした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.29A8",
+  "at": [
+   10664
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "だって………親子には見えませんよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.29B4",
+  "at": [
+   10676
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "うーん、やっぱりそうか。{nl}あと１０年もしたら、どうかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.29C8",
+  "at": [
+   10696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "その時は、私も２３歳ですよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.29D4",
+  "at": [
+   10708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "そりゃそうだ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.29EC",
+  "at": [
+   10732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "じゃあ、やっぱり兄弟かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.29FC",
+  "at": [
+   10748
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "は、はい。{nl}あの………そう、見えますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2A3C",
+  "at": [
+   10812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "楽しかったわ♪{nl}次は、遥ちゃんの番よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2A54",
+  "at": [
+   10836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "それでは、遥たちも行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2A60",
+  "at": [
+   10848
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "うん、それじゃぁ行ってくるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2A74",
+  "at": [
+   10868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "はい、行ってらっしゃい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2AA0",
+  "at": [
+   10912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "今日は、楽しかったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2AB4",
+  "at": [
+   10932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "ホント！{nl}楽しかったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2AC4",
+  "at": [
+   10948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "また来ようね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2AE8",
+  "at": [
+   10984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 12,
+  "jp": "それでは、帰りましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2B9C",
+  "at": [
+   11164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "はいはい、今出ますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2BBC",
+  "at": [
+   11196
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "あれ、遥ちゃん！{nl}帰らなかったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2BD0",
+  "at": [
+   11216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "聞きたいことがあるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2BE0",
+  "at": [
+   11232
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 12,
+  "jp": "どうして、<name>は、{nl}絵美ちゃんの、{nl}おにいちゃんなんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2BFC",
+  "at": [
+   11260
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 12,
+  "jp": "なんでと聞かれても………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2C0C",
+  "at": [
+   11276
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 12,
+  "jp": "実はこういう理由で………",
+  "en": ""
+ },
+ {
+  "id": "s24.2C10",
+  "at": [
+   11280
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 12,
+  "jp": "教えられないな",
+  "en": ""
+ },
+ {
+  "id": "s24.2C14",
+  "at": [
+   11284
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 12,
+  "jp": "お兄ちゃんと呼ばれたかったんだ",
+  "en": ""
+ },
+ {
+  "id": "s24.2C58",
+  "at": [
+   11352
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "………そうだったですか。{nl}では、絵美ちゃんと<name>は、{nl}義兄弟の誓いを結んだんですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2C74",
+  "at": [
+   11380
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "義兄弟………まあ、いわれてみれば、{nl}そんな感じかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2C8C",
+  "at": [
+   11404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "遥、安心したです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2CA0",
+  "at": [
+   11424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "それでは、遥は帰るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2CB4",
+  "at": [
+   11444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "それだけを確認に来たのか………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2CD8",
+  "at": [
+   11480,
+   11680
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "<name>はケチです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2CE8",
+  "at": [
+   11496,
+   11696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "ケ、ケチっていわれてもなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2CFC",
+  "at": [
+   11516
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "でもいいです。{nl}<name>、{nl}兄妹では、結婚できないですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2D14",
+  "at": [
+   11540,
+   11572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "あ、ああ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2D28",
+  "at": [
+   11560
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "遥は、結婚できるです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2D44",
+  "at": [
+   11588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "絵美ちゃんは、遥の妹になるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2D50",
+  "at": [
+   11600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "（なぜそこまで、{nl}　発想が飛躍する………{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2D68",
+  "at": [
+   11624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "では、もう遅いので遥は帰るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2D7C",
+  "at": [
+   11644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "それだけを言いに来たのか………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2DC0",
+  "at": [
+   11712
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "絵美ちゃんに聞くからいいです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2DD4",
+  "at": [
+   11732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "遥ちゃんは走り去ってしまった………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2E18",
+  "at": [
+   11800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "く、空気が冷たい…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2E2C",
+  "at": [
+   11820
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "おにいちゃん！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2E38",
+  "at": [
+   11832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "うわぉっ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2E4C",
+  "at": [
+   11852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "やっぱり、なんか変です…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2E60",
+  "at": [
+   11872
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "遥は今までどおり、{nl}<name>って、呼びますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2E74",
+  "at": [
+   11892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "う、うん、よろしく。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2E98",
+  "at": [
+   11928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "あれ、こんな時間に誰だ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2EA0",
+  "at": [
+   11936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "………もしもし？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2EAC",
+  "at": [
+   11948,
+   18436
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "<name>！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2EBC",
+  "at": [
+   11964
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "わあっ！{nl}は、遥ちゃんか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2ED0",
+  "at": [
+   11984
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "<name>、{nl}遥、絵美ちゃんに聞いたです{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2EE4",
+  "at": [
+   12004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "そ、そうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2EF4",
+  "at": [
+   12020
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "遥に教えてくれてもよかったです。{nl}先輩は、絵美ちゃんと義兄弟に{nl}なったですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2F08",
+  "at": [
+   12040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "ぎ、義兄弟………そうも言えるが。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2F18",
+  "at": [
+   12056
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "じゃあ、いつか絵美ちゃんは、{nl}遥の妹になるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2F28",
+  "at": [
+   12072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "ほへ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2F38",
+  "at": [
+   12088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "それじゃ、おやすみなさいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2F48",
+  "at": [
+   12104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "何だったんだ、いったい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2F74",
+  "at": [
+   12148,
+   12268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "あ、お兄ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2F88",
+  "at": [
+   12168
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "昨日は、楽しかったですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2FA4",
+  "at": [
+   12196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "はい…………{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.2FB8",
+  "at": [
+   12216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "では、私はこれで…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3000",
+  "at": [
+   12288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "昨日、遥ちゃんから{nl}電話がありました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3010",
+  "at": [
+   12304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "あ、理由は分かる{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3024",
+  "at": [
+   12324
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "私たちのこと、{nl}義兄弟っていってました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3034",
+  "at": [
+   12340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "ははは………まあ、そんな感じだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3044",
+  "at": [
+   12356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3058",
+  "at": [
+   12376
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "これからも私のこと、{nl}よろしくお願いします。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3068",
+  "at": [
+   12392
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "う、うん。{nl}",
+  "en": "Y-yeah."
+ },
+ {
+  "id": "s24.3078",
+  "at": [
+   12408
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 14,
+  "jp": "私、次の授業のプリントを{nl}運ぶので………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3110",
+  "at": [
+   12560
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "あっ、<name>。{nl}昨日は楽しかったですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3128",
+  "at": [
+   12584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "うん、また行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.313C",
+  "at": [
+   12604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "はいっ！{nl}絶対に、また行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.314C",
+  "at": [
+   12620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "ああ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3160",
+  "at": [
+   12640
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "じゃあ<name>、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3190",
+  "at": [
+   12688
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 14,
+  "jp": "<name>、持ってるパソコンって{nl}ＴＡＣのパフォームーですよね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.31AC",
+  "at": [
+   12716
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 14,
+  "jp": "そうだよ",
+  "en": ""
+ },
+ {
+  "id": "s24.31B0",
+  "at": [
+   12720
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 14,
+  "jp": "違うよ",
+  "en": ""
+ },
+ {
+  "id": "s24.31DC",
+  "at": [
+   12764
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "えへへ、これ入れてみてください{heart}{nl}役に立つユーティリティーが入ってる{nl}ですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.31F0",
+  "at": [
+   12784,
+   13004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "もしかして、遥ちゃんが作ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3204",
+  "at": [
+   12804,
+   13024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "えへへ、そうです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3210",
+  "at": [
+   12816,
+   13036
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "へえ～。{nl}わかった、今夜入れてみるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3228",
+  "at": [
+   12840,
+   13060
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "よろしくです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3264",
+  "at": [
+   12900
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "ぶうぅ{sigh}{nl}遥、知ってるんですからね！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3274",
+  "at": [
+   12916
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "あれ、そうだったか。{nl}実は機種名って、{nl}あまり気にしてなくて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.328C",
+  "at": [
+   12940
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "自分のパソコンの名称くらい、{nl}きちんと覚えるです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.329C",
+  "at": [
+   12956
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "うん、そうしよう。{nl}ところで、俺のパソコンが{nl}どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.32B8",
+  "at": [
+   12984
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "えへへ、これ入れてみてください{heart}{nl}役に立つユーティリティーが入ってる{nl}んですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.333C",
+  "at": [
+   13116
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "あ、そうだ。{nl}今日、遥ちゃんからもらったソフトを{nl}入れてみようかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3350",
+  "at": [
+   13136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "どれどれ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3360",
+  "at": [
+   13152
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "はて、どこにもインストール{nl}されてないぞ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3374",
+  "at": [
+   13172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "容量は減ってる？{nl}………明日、聞いてみよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.33A0",
+  "at": [
+   13216,
+   13724,
+   16652
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.33B4",
+  "at": [
+   13236,
+   13744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "や、遥ちゃん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.33CC",
+  "at": [
+   13260
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "ねえ、<name>。{nl}１２月５日は、遥の誕生日なんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.33E4",
+  "at": [
+   13284,
+   13792
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "そうなんだ。{nl}おめでとう♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.33F8",
+  "at": [
+   13304
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 15,
+  "jp": "それでですね、５日の土曜日に、{nl}遥の家でパーティーをするです。{nl}来ていただけますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.340C",
+  "at": [
+   13324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "５日の土曜か………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.341C",
+  "at": [
+   13340,
+   13848
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 15,
+  "jp": "もちろん出席するよ",
+  "en": ""
+ },
+ {
+  "id": "s24.3420",
+  "at": [
+   13344,
+   13852
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 15,
+  "jp": "ごめん、用事があるんだ",
+  "en": ""
+ },
+ {
+  "id": "s24.344C",
+  "at": [
+   13388,
+   13892
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "ホントですか？{nl}やったぁ、うれしいです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3464",
+  "at": [
+   13412
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "では５日の土曜日は、{nl}楽しみにして待ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3474",
+  "at": [
+   13428,
+   13932
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "うん、俺も楽しみにしてる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3488",
+  "at": [
+   13448
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "時間は１１時からです。{nl}遥は、今から楽しみです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3498",
+  "at": [
+   13464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "うん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.34A8",
+  "at": [
+   13480,
+   13980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "では、遥は行きますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3514",
+  "at": [
+   13588
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "そうなんですか？{nl}遥は……すごく残念です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3524",
+  "at": [
+   13604
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "ごめん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3534",
+  "at": [
+   13620
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "遥、今夜は悲しくて、{nl}眠れそうにありません………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.35C8",
+  "at": [
+   13768
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "ねえ、<name>。{nl}明日は、遥の誕生日なんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.35F4",
+  "at": [
+   13812
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 16,
+  "jp": "それでですね、明日は遥の家で、{nl}パーティーをするです。{nl}来ていただけますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3608",
+  "at": [
+   13832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "明日はどうだっけ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.365C",
+  "at": [
+   13916
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 17,
+  "jp": "では明日は、{nl}楽しみにして待ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3680",
+  "at": [
+   13952
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 17,
+  "jp": "時間は１１時からです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.368C",
+  "at": [
+   13964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "うん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3728",
+  "at": [
+   14120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "や、絵美ちゃん。{nl}誰か待ってるの？。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.373C",
+  "at": [
+   14140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "<name>を待ってたんですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.374C",
+  "at": [
+   14156
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "俺を？{nl}どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3760",
+  "at": [
+   14176
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "あの、{nl}明日、遥ちゃんに渡すプレゼント、{nl}もう買いました？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3774",
+  "at": [
+   14196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "いや、まだ買ってない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3788",
+  "at": [
+   14216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "やっぱり…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.379C",
+  "at": [
+   14236
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "あの、私と一緒に、{nl}買いに行きませんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.37AC",
+  "at": [
+   14252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "今からか………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.37BC",
+  "at": [
+   14268
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 18,
+  "jp": "いいよ",
+  "en": ""
+ },
+ {
+  "id": "s24.37C0",
+  "at": [
+   14272
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 18,
+  "jp": "今日は用事があるんだ",
+  "en": ""
+ },
+ {
+  "id": "s24.3800",
+  "at": [
+   14336
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 20,
+  "jp": "よかった。{nl}では、行きましょうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3840",
+  "at": [
+   14400
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 21,
+  "jp": "そうなんですか………{nl}残念です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3858",
+  "at": [
+   14424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 21,
+  "jp": "では、私は買い物に行きますので。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3888",
+  "at": [
+   14472
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 21,
+  "jp": "<name>、{nl}遥ちゃんへの誕生日プレゼント、{nl}ちゃんと決めてありますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.38A0",
+  "at": [
+   14496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 21,
+  "jp": "うーんとね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.38B0",
+  "at": [
+   14512
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 21,
+  "jp": "増設メモリー",
+  "en": ""
+ },
+ {
+  "id": "s24.38B4",
+  "at": [
+   14516
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 21,
+  "jp": "ぬいぐるみ",
+  "en": ""
+ },
+ {
+  "id": "s24.38B8",
+  "at": [
+   14520
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 21,
+  "jp": "栄養ドリンク",
+  "en": ""
+ },
+ {
+  "id": "s24.38EC",
+  "at": [
+   14572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 22,
+  "jp": "増設メモリー…………ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.38F8",
+  "at": [
+   14584
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 22,
+  "jp": "うん。　遥ちゃんって{nl}プログラムとかするからね。{nl}メモリーは、多い方がいいでしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3914",
+  "at": [
+   14612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 22,
+  "jp": "私はよく分かりませんが、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3928",
+  "at": [
+   14632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 22,
+  "jp": "だめだと思います。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3934",
+  "at": [
+   14644
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 22,
+  "jp": "だめか…………{nl}絵美ちゃんは、どれがいいと思う？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.394C",
+  "at": [
+   14668,
+   14960
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 22,
+  "jp": "あのぬいぐるみがいいと思います。{nl}遥ちゃん、すっごく欲しそうに{nl}してたから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3960",
+  "at": [
+   14688,
+   14980
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 22,
+  "jp": "へぇ…………{nl}じゃあ、あれを買ってこう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3974",
+  "at": [
+   14708,
+   15000
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 22,
+  "jp": "はい。{nl}きっと、遥ちゃんも喜びます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.39B4",
+  "at": [
+   14772
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 23,
+  "jp": "ええ、私も、{nl}それがいいっなって思ってました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.39C4",
+  "at": [
+   14788
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 23,
+  "jp": "うん、じゃあこれに決めよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3A04",
+  "at": [
+   14852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 24,
+  "jp": "あの………どうして？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3A10",
+  "at": [
+   14864
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 24,
+  "jp": "いやほら、これ飲んで{nl}元気をつけてねって…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3A24",
+  "at": [
+   14884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 24,
+  "jp": "誕生日にですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3A30",
+  "at": [
+   14896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 24,
+  "jp": "やっぱだめだね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3A44",
+  "at": [
+   14916
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 24,
+  "jp": "もう！{nl}まじめに選んであげないと、{nl}遥ちゃんがかわいそうですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3A58",
+  "at": [
+   14936
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 24,
+  "jp": "そ、そうだね…………{nl}絵美ちゃんは、どれがいいと思う？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3AC8",
+  "at": [
+   15048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 24,
+  "jp": "今日はありがとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3ADC",
+  "at": [
+   15068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 24,
+  "jp": "いえ、そんな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3AF0",
+  "at": [
+   15088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 24,
+  "jp": "遥ちゃん、明日のことをすごく{nl}楽しみにしていました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3B00",
+  "at": [
+   15104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 24,
+  "jp": "大丈夫、必ず行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3B10",
+  "at": [
+   15120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 24,
+  "jp": "ええ。{nl}それでは、私は帰りますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3B20",
+  "at": [
+   15136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 24,
+  "jp": "うん、また明日ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3B50",
+  "at": [
+   15184
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ふわーーーーーあ、よく寝た。{nl}………そういえば、{nl}今日は、遥ちゃんの誕生会だったな。{nl}そろそろ出かけないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3B8C",
+  "at": [
+   15244
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "パンパカパーン！{nl}今日は遥の１４歳の誕生日で～す♪{nl}お誕生会で、待ってま～す。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3BB0",
+  "at": [
+   15280
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "…………………{nl}そうだ、今日は遥ちゃんの家に{nl}行くんだった。{nl}早く支度して出かけよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3BE4",
+  "at": [
+   15332
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そろそろ始まる時間だな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3C0C",
+  "at": [
+   15372
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "や、絵美ちゃん。{nl}ドレス、似合ってるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3C24",
+  "at": [
+   15396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "は、恥ずかしいです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3C30",
+  "at": [
+   15408,
+   16360
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そろそろ、入ろうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3C44",
+  "at": [
+   15428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3C70",
+  "at": [
+   15472
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "さて、遥ちゃんは{nl}どこにいるんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3C84",
+  "at": [
+   15492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "いらっしゃいませ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3CA8",
+  "at": [
+   15528
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "いらっしゃいませ。{nl}本日は遥の為に本当に{nl}ありがとうございます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3CC0",
+  "at": [
+   15552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "わあ、遥ちゃんきれい………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3CCC",
+  "at": [
+   15564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D04",
+  "at": [
+   15620,
+   15892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "どうか、しましたか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D10",
+  "at": [
+   15632,
+   15904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "いや、きれいだなって思ってさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D24",
+  "at": [
+   15652,
+   15924
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "まあ{heart}{nl}ありがとうございます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D38",
+  "at": [
+   15672,
+   15944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "遥ちゃん、誕生日おめでとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D44",
+  "at": [
+   15684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "おめでとう。{nl}そうだ、プレゼントを持ってきたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D70",
+  "at": [
+   15728
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "わあっ！{nl}あ、ありがとうです。{nl}これ、すごくほしかったです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D88",
+  "at": [
+   15752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "よかったね、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3D98",
+  "at": [
+   15768
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "うん{heart}{nl}<name>、遥、うれしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3DC8",
+  "at": [
+   15816
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "それでは、遥は他の方々にも{nl}ご挨拶してくるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3DD8",
+  "at": [
+   15832,
+   15992,
+   18172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "うん、それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3DE8",
+  "at": [
+   15848,
+   16008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3E54",
+  "at": [
+   15956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "おめでとう。",
+  "en": ""
+ },
+ {
+  "id": "s24.3E68",
+  "at": [
+   15976
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "それでは、他の方々にも、{nl}ご挨拶してきますので。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3EA0",
+  "at": [
+   16032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "遥ちゃん、緊張してたね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3EB4",
+  "at": [
+   16052
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "クスッ、そうですね。{nl}ところで、{nl}プレゼントはどうしたんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3EC8",
+  "at": [
+   16072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "いや、なかなか買えなくて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3EDC",
+  "at": [
+   16092
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "もう……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3F08",
+  "at": [
+   16136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "今日は、楽しかったですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3F14",
+  "at": [
+   16148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "うん、遥ちゃんも喜んでたし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3F24",
+  "at": [
+   16164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "あ、あの、私の誕生日は、{nl}来年の３月なんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3F34",
+  "at": [
+   16180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "うん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3F44",
+  "at": [
+   16196
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "あ、あの…………{nl}そ、そろそろ、帰りましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3F98",
+  "at": [
+   16280
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "誕生会は、始まってるのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3FAC",
+  "at": [
+   16300
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "あ、<name>。{nl}今日、来れることになったんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3FC4",
+  "at": [
+   16324
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "や、絵美ちゃん。{nl}なんとか時間が取れたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3FDC",
+  "at": [
+   16348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "遥ちゃん、喜びますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.3FFC",
+  "at": [
+   16380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4020",
+  "at": [
+   16416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "あ、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4034",
+  "at": [
+   16436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "昨日は、遥の誕生日でした。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4040",
+  "at": [
+   16448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "ご、ごめん…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4050",
+  "at": [
+   16464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "遥は、悲しいです…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4064",
+  "at": [
+   16484,
+   18452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "あ、遥ちゃん…………{nl}",
+  "en": "Ah, Haruka-chan..."
+ },
+ {
+  "id": "s24.4088",
+  "at": [
+   16520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "あ、絵美ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4098",
+  "at": [
+   16536
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "あ、<name>。{nl}あの……私の誕生日は………{nl}さ、３月の１２日なんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.40B4",
+  "at": [
+   16564
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "うん。{nl}招待してね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.40CC",
+  "at": [
+   16588
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "は、はい。{nl}必ず……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.40E4",
+  "at": [
+   16612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 26,
+  "jp": "では、これで失礼しますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4120",
+  "at": [
+   16672
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "や、遥ちゃん。{nl}昨日の誕生会は、楽しかったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4138",
+  "at": [
+   16696
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "ホントですか。{nl}うれしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4150",
+  "at": [
+   16720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "また、来年もご招待するです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.415C",
+  "at": [
+   16732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "うん、楽しみだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.416C",
+  "at": [
+   16748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "遥も楽しみです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4184",
+  "at": [
+   16772
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "あっ、柊子お姉ちゃんが呼んでるです。{nl}それじゃ、もう行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.41B0",
+  "at": [
+   16816
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "あ、<name>！{nl}<name>は今、お暇ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.41D4",
+  "at": [
+   16852,
+   17252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 26,
+  "jp": "暇でしたら、{nl}遥に付き合ってほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.41E4",
+  "at": [
+   16868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 26,
+  "jp": "今は………どうだっけ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.41F4",
+  "at": [
+   16884
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 26,
+  "jp": "つきあうよ",
+  "en": ""
+ },
+ {
+  "id": "s24.41F8",
+  "at": [
+   16888
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 26,
+  "jp": "忙しいからダメ",
+  "en": ""
+ },
+ {
+  "id": "s24.4224",
+  "at": [
+   16932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 27,
+  "jp": "ホントですか！？{nl}じゃあ、さっそく行くです{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.424C",
+  "at": [
+   16972
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 27,
+  "jp": "だめなのですか？{nl}どうしても、{nl}遥は一緒に行ってほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4260",
+  "at": [
+   16992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 27,
+  "jp": "どこへ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4274",
+  "at": [
+   17012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 27,
+  "jp": "それは、着いてのお楽しみです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4280",
+  "at": [
+   17024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 27,
+  "jp": "うーん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4290",
+  "at": [
+   17040
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 27,
+  "jp": "やっぱり行く",
+  "en": ""
+ },
+ {
+  "id": "s24.4294",
+  "at": [
+   17044
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 27,
+  "jp": "絶対に行かない",
+  "en": ""
+ },
+ {
+  "id": "s24.42C0",
+  "at": [
+   17088
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 28,
+  "jp": "どうしても、だめなのですか………{nl}じゃあ、いいです。{nl}遥は帰ります…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.42DC",
+  "at": [
+   17116
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 28,
+  "jp": "がっくりと肩を落として{nl}帰ってしまった。{nl}悪いことしたかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4344",
+  "at": [
+   17220
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 29,
+  "jp": "あ、<name>！{nl}今日こそは、お暇ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4374",
+  "at": [
+   17268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 29,
+  "jp": "今日は………どうだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4384",
+  "at": [
+   17284
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 29,
+  "jp": "つきあうよ",
+  "en": ""
+ },
+ {
+  "id": "s24.4388",
+  "at": [
+   17288
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 29,
+  "jp": "今日もダメなのだ",
+  "en": ""
+ },
+ {
+  "id": "s24.43B4",
+  "at": [
+   17332
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 30,
+  "jp": "もういいです……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.43C8",
+  "at": [
+   17352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 30,
+  "jp": "遥ちゃん………泣いてたな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.43F8",
+  "at": [
+   17400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 30,
+  "jp": "ついたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4404",
+  "at": [
+   17412
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 30,
+  "jp": "ここは……エフィカスブリッジか。{nl}（まわりはカップルばっかりだ{sigh}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.441C",
+  "at": [
+   17436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 30,
+  "jp": "あ、あのですね…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.442C",
+  "at": [
+   17452
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 30,
+  "jp": "恋人同士は、ここで手をつないで{nl}夕日を見るのだと、{nl}恵お姉ちゃんに教わりました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4444",
+  "at": [
+   17476
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 30,
+  "jp": "は、遥は、<name>と一緒に{nl}夕日が見たいです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.445C",
+  "at": [
+   17500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 30,
+  "jp": "遥ちゃん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4470",
+  "at": [
+   17520
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 30,
+  "jp": "遥と手をつなぐ",
+  "en": ""
+ },
+ {
+  "id": "s24.4474",
+  "at": [
+   17524
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 30,
+  "jp": "お断りだな",
+  "en": ""
+ },
+ {
+  "id": "s24.44AC",
+  "at": [
+   17580
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 31,
+  "jp": "あ………………{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.44B8",
+  "at": [
+   17592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 31,
+  "jp": "（ちっちゃい手だな………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.44C8",
+  "at": [
+   17608
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 31,
+  "jp": "は、遥は、遥はうれしいです。{nl}恵お姉ちゃんも柊子お姉ちゃんも、{nl}遥をお子様扱いします。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.44E0",
+  "at": [
+   17632
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 31,
+  "jp": "クラスのみんなは、{nl}遥は成績がいいだけのちびだって{nl}言うんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.44F8",
+  "at": [
+   17656
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 31,
+  "jp": "学校の先生たちは、{nl}遥を天才だとか神童だとかいって、{nl}遥の成績だけにしか興味がないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4510",
+  "at": [
+   17680
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 31,
+  "jp": "でも、<name>だけは、{nl}遥を一人前の、{nl}普通の女の子として見てくれたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4530",
+  "at": [
+   17712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 31,
+  "jp": "遥は、<name>が好きです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4544",
+  "at": [
+   17732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 31,
+  "jp": "俺は…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4554",
+  "at": [
+   17748
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 31,
+  "jp": "遥のことが好き",
+  "en": ""
+ },
+ {
+  "id": "s24.4558",
+  "at": [
+   17752
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 31,
+  "jp": "遥は嫌い",
+  "en": ""
+ },
+ {
+  "id": "s24.4594",
+  "at": [
+   17812
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "遥じゃ、だめですか…………{nl}遥は、<name>と恋人同士には、{nl}なれないですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.45B4",
+  "at": [
+   17844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "遥は…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.45C8",
+  "at": [
+   17864
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "遥ちゃんは、泣きながら{nl}去っていってしまった。{nl}でも………{nl}きっと、これでよかったんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4618",
+  "at": [
+   17944
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "………うれしいです。{nl}今までの１４年間で、{nl}今日が最高の日です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.462C",
+  "at": [
+   17964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "おおげさだよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.463C",
+  "at": [
+   17980
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "ホントです！！{nl}遥は、<name>と出会えて………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4654",
+  "at": [
+   18004
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "遥ちゃん…………{nl}（遥ちゃんの手は、暖かい………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4680",
+  "at": [
+   18048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "日も暮れたね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4690",
+  "at": [
+   18064,
+   18092
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "はいです…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.469C",
+  "at": [
+   18076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "そろそろ帰ろうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.46B8",
+  "at": [
+   18104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "家まで送るよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.46C8",
+  "at": [
+   18120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "はいです………{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.46F0",
+  "at": [
+   18160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "もう着いちゃったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.470C",
+  "at": [
+   18188
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "<name>！{nl}遥、今日のことは忘れないです。{nl}カレンダーに、マルつけちゃうです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4728",
+  "at": [
+   18216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "それでは、おやすみなさい{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4784",
+  "at": [
+   18308
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "<name>！{nl}もしかして、遥を探してたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4798",
+  "at": [
+   18328
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "うん。{nl}元気かなって思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.47B0",
+  "at": [
+   18352
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "はい{heart}{nl}遥は、<name>といると、{nl}それだけで元気になるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.47CC",
+  "at": [
+   18380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "俺もだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.47DC",
+  "at": [
+   18396
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "えへへ………{heart}{nl}遥、幸せです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4824",
+  "at": [
+   18468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "遥は、あれからずっと考えたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4838",
+  "at": [
+   18488
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "遥と<name>は恋人同士では{nl}なかったですが、{nl}友達ではあったのですよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4854",
+  "at": [
+   18516
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "うん…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4864",
+  "at": [
+   18532
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "そうなのですよね。{nl}たとえ恋人同士でなくても、{nl}楽しくお付き合いは出来るのですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.487C",
+  "at": [
+   18556
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "これからも、{nl}遥の友達でいてほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.488C",
+  "at": [
+   18572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "うん、こちらこそよろしく。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.48A0",
+  "at": [
+   18592
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "はいです。{nl}遥と<name>は、{nl}これからも友達です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.48C4",
+  "at": [
+   18628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "それでは、遥はもう行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.48FC",
+  "at": [
+   18684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "……はい、はい。{nl}おはよう、遥ちゃん{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4924",
+  "at": [
+   18724
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "<name>、おはようです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4938",
+  "at": [
+   18744
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 32,
+  "jp": "遥は、今日の夕方５時、{nl}エフィカスブリッジの前で{nl}待ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.494C",
+  "at": [
+   18764
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "………メッセージが終わった。{nl}そうか、今日はクリスマスイブか……{nl}エフィカスブリッジに５時だな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4960",
+  "at": [
+   18784
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "………それにしても、{nl}このメッセージって、{nl}最初から入ってたのか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4990",
+  "at": [
+   18832
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "さて、そろそろ出かければ、{nl}十分間に合うな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.49A4",
+  "at": [
+   18852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 32,
+  "jp": "い、嫌………離して！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.49B0",
+  "at": [
+   18864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "い、今のは？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.49C0",
+  "at": [
+   18880
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 32,
+  "jp": "やめて…………嫌ぁ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.49CC",
+  "at": [
+   18892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 32,
+  "jp": "絵美ちゃんの声だ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4A08",
+  "at": [
+   18952,
+   19084,
+   19220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "絵美ちゃん！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4A18",
+  "at": [
+   18968,
+   19100,
+   19232
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 33,
+  "jp": "<name>！{nl}た、助けて！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4A2C",
+  "at": [
+   18988
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "貴様！{nl}絵美ちゃんをはなせ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4A3C",
+  "at": [
+   19004
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "変態",
+  "scene": 33,
+  "jp": "な、なんやねん、お前！{nl}人の楽しみを、邪魔すんやないで！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4A54",
+  "at": [
+   19028,
+   19164,
+   19300
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 33,
+  "jp": "きゃあ！！{nl}<name>！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4A68",
+  "at": [
+   19048,
+   19184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "こ、この……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4AB0",
+  "at": [
+   19120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "またしてもお前か！{nl}絵美ちゃんをはなせ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4AC0",
+  "at": [
+   19136
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "変態",
+  "scene": 33,
+  "jp": "な、なんやねん！！{nl}なして、お前がまたノコノコと{nl}出てくるんや！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4B34",
+  "at": [
+   19252
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "貴様！{nl}まだ性懲りもなく、{nl}こんな事をしてるのか！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4B48",
+  "at": [
+   19272
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "変態",
+  "scene": 33,
+  "jp": "う、うるさい！{nl}２度ばかりか、{nl}３度も邪魔しやがって！{nl}この、暇人が！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4B78",
+  "at": [
+   19320
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "だ、誰が暇人だ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4B9C",
+  "at": [
+   19356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "消え去れ悪党！！！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4BB8",
+  "at": [
+   19384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "絵美ちゃん、大丈夫か？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4BC8",
+  "at": [
+   19400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 33,
+  "jp": "え、えう…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4BE4",
+  "at": [
+   19428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 33,
+  "jp": "ふえええぇぇぇぇぇぇぇぇぇ～ん{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4C18",
+  "at": [
+   19480
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 33,
+  "jp": "えっ、えぐ、あ、ありがとう、{nl}<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4C2C",
+  "at": [
+   19500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "どうしてこんな所に？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4C3C",
+  "at": [
+   19516
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 33,
+  "jp": "グスッ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4C48",
+  "at": [
+   19528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 33,
+  "jp": "とにかく、家まで送るよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4C58",
+  "at": [
+   19544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 33,
+  "jp": "はい………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4CA4",
+  "at": [
+   19620,
+   19828,
+   20020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "あ、ありがとうございました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4CB0",
+  "at": [
+   19632,
+   19840,
+   20032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "うん、無事で良かった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4CC0",
+  "at": [
+   19648
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "あの、私…………{nl}{last}さんの事が、好きです。{nl}今なら、はっきりいえます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4CD4",
+  "at": [
+   19668,
+   19880
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "絵美ちゃん{sigh}{nl}俺は……その…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4CE8",
+  "at": [
+   19688,
+   19900
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "ふふ…………わかってます。{nl}初恋は、実らないものですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4CFC",
+  "at": [
+   19708
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "でもいいんです。{nl}{last}さんは、{nl}私の大切な、お兄ちゃんだから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4D10",
+  "at": [
+   19728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "絵美ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4D20",
+  "at": [
+   19744
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "遥ちゃん、きっと待ってますよ。{nl}今日という日を、{nl}ずっと楽しみにしてましたから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4D34",
+  "at": [
+   19764
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "しまった…………{sweat}{nl}それじゃ、俺、行くから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4D48",
+  "at": [
+   19784
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "ええ、行ってらっしゃい。{nl}お兄ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4D90",
+  "at": [
+   19856
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "あの、私…………{nl}<name>の事が、好きです。{nl}今なら、はっきりいえます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4DD0",
+  "at": [
+   19920
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "でも遥ちゃんは、{nl}大切にしてあげてください。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4DE4",
+  "at": [
+   19940
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "それなら、私も……………{nl}<name>をあきらめます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4DF8",
+  "at": [
+   19960,
+   20120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "うん、わかった。{nl}それじゃ、俺、行くから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4E0C",
+  "at": [
+   19980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "ええ………さよなら……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4E50",
+  "at": [
+   20048
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "<name>が来てくれなかったら、{nl}わ、私…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4E64",
+  "at": [
+   20068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "もう大丈夫だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4E74",
+  "at": [
+   20084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "はい………………{nl}それより、遥ちゃんが待ってます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4E88",
+  "at": [
+   20104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "ずっと今日のことを、{nl}楽しみにしてたから………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4EAC",
+  "at": [
+   20140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 35,
+  "jp": "はい。{nl}それでは、失礼します。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4ED4",
+  "at": [
+   20180
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "もうこんな時間だ！！！{nl}遥ちゃん怒ってるかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4EE8",
+  "at": [
+   20200
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 35,
+  "jp": "怒ってる",
+  "en": ""
+ },
+ {
+  "id": "s24.4EEC",
+  "at": [
+   20204
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 35,
+  "jp": "怒ってる",
+  "en": ""
+ },
+ {
+  "id": "s24.4EF0",
+  "at": [
+   20208
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 35,
+  "jp": "怒ってる",
+  "en": ""
+ },
+ {
+  "id": "s24.4F00",
+  "at": [
+   20224
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "や、や、や、やばすぎる～{sweat}{nl}急ごう！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4F28",
+  "at": [
+   20264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "ハア、ハア、ハア………………{nl}だ、だめだったか………あれ？{nl}あそこにいるのは………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4F50",
+  "at": [
+   20304
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "（は、遥ちゃんだ！！！）{nl}お～い！！{nl}遥ちゃ～～ん！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4F68",
+  "at": [
+   20328
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "<name>？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4F8C",
+  "at": [
+   20364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "びええぇぇぇぇぇぇぇぇん！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4F98",
+  "at": [
+   20376
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "は、遥ちゃん…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4FA8",
+  "at": [
+   20392
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "遥、ずっと待ってたです！{nl}もう、来てくれないかと思いました！{nl}遥は……遥はさびしかったです！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4FBC",
+  "at": [
+   20412
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "ごめんよ、遥ちゃん。{nl}（こんなに冷たくなって……{nl}　寒かったろうに………………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4FE4",
+  "at": [
+   20452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "え？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.4FF0",
+  "at": [
+   20464
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "待たせてごめんよ。{nl}実は…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.5004",
+  "at": [
+   20484
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "理由は、いらないです。{nl}今、<name>がここにいるだけで{nl}遥は満足です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.5030",
+  "at": [
+   20528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "遥は………もう大人です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.503C",
+  "at": [
+   20540
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "ああ、そうだね。{nl}遥は、もう大人だ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.5060",
+  "at": [
+   20576
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "メリークリスマス……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.5070",
+  "at": [
+   20592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "あっ………………………{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.50A0",
+  "at": [
+   20640
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "ほら、ちゃんと講義は聞くです。{nl}今のままでは、{nl}単位が取れないですよ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.50C0",
+  "at": [
+   20672
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "ふぁ……………{nl}なんで、遥がここに居るんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.50D4",
+  "at": [
+   20692
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "何を寝ぼけてるですか？{nl}遥は、おんなじ大学生です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.50E4",
+  "at": [
+   20708
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "……そうだった。{nl}遥は飛び級して、{nl}大学に来てしまったんだ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.50F8",
+  "at": [
+   20728
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "詳しくは教えてくれなかったけど、{nl}いったいどうやったんだろう？{nl}そういえば柊子が、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.5110",
+  "at": [
+   20752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 35,
+  "jp": "「３歳下の妹と同学年なんて！」{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.511C",
+  "at": [
+   20764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "……とむくれていたなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.512C",
+  "at": [
+   20780
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "ほら、またボーっとしてたです{sigh}{nl}このままだと、遥が先に、{nl}２年生になってしまうですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.5140",
+  "at": [
+   20800
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 35,
+  "jp": "ああ、ゴメン{sigh}{nl}でも大丈夫。{nl}いざとなったら、{nl}遥に勉強を教えてもらうから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.515C",
+  "at": [
+   20828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "はいです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s24.5188",
+  "at": [
+   20872
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s24.5194",
+  "at": [
+   20884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 35,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s24.51A4",
+  "at": [
+   20900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s24.51B4",
+  "at": [
+   20916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s24.51C0",
+  "at": [
+   20928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s24.51D0",
+  "at": [
+   20944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s24.51DC",
+  "at": [
+   20956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s24.51EC",
+  "at": [
+   20972,
+   21024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s24.51F8",
+  "at": [
+   20984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s24.5208",
+  "at": [
+   21000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s24.5214",
+  "at": [
+   21012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s24.5230",
+  "at": [
+   21040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s24.523C",
+  "at": [
+   21052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s24.524C",
+  "at": [
+   21068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s24.5258",
+  "at": [
+   21080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s24.5264",
+  "at": [
+   21092
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s24.5270",
+  "at": [
+   21104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s24.5278",
+  "at": [
+   21112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ }
+]

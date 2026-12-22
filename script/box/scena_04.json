@@ -1,0 +1,7724 @@
+[
+ {
+  "id": "s04.0984",
+  "at": [
+   2436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s04.0990",
+  "at": [
+   2448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s04.09A0",
+  "at": [
+   2464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s04.09B0",
+  "at": [
+   2480
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s04.09BC",
+  "at": [
+   2492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s04.09CC",
+  "at": [
+   2508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s04.09D8",
+  "at": [
+   2520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s04.09E8",
+  "at": [
+   2536,
+   2588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s04.09F4",
+  "at": [
+   2548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s04.0A04",
+  "at": [
+   2564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s04.0A10",
+  "at": [
+   2576
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s04.0A2C",
+  "at": [
+   2604
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s04.0A38",
+  "at": [
+   2616
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s04.0A48",
+  "at": [
+   2632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s04.0A54",
+  "at": [
+   2644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s04.0A60",
+  "at": [
+   2656
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s04.0A6C",
+  "at": [
+   2668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s04.0A74",
+  "at": [
+   2676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s04.0A8C",
+  "at": [
+   2700
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}私に、何か用事？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0AA4",
+  "at": [
+   2724
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、ちょっと聞きたくってさ。{nl}智恵って、普段は何をしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0AB4",
+  "at": [
+   2740
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私？{nl}そうねえ………小説を読んだり、{nl}書いたりしてるわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0AC8",
+  "at": [
+   2760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ、自分で書くんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0AD8",
+  "at": [
+   2776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "たいした物じゃないけどね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0AE4",
+  "at": [
+   2788
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "今度、見せてもらえるかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0AF0",
+  "at": [
+   2800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そ、そうね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B00",
+  "at": [
+   2816
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もうちょっと、自信がついたらね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B0C",
+  "at": [
+   2828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、楽しみにしてるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B18",
+  "at": [
+   2840,
+   9440
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、それじゃあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B38",
+  "at": [
+   2872,
+   5524,
+   9472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B44",
+  "at": [
+   2884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B54",
+  "at": [
+   2900
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そういえば、{nl}驚いたんじゃないですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B64",
+  "at": [
+   2916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "え、何に？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B74",
+  "at": [
+   2932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "エフィカス学園は、{nl}女の子ばっかりだから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0B84",
+  "at": [
+   2948
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん、そうだな。{nl}とはいえ、俺は男子部だから。{nl}男ばっかりってイメージのほうが、{nl}強いかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0BA0",
+  "at": [
+   2976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そういえば、そうですね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0BAC",
+  "at": [
+   2988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そういう事。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0BBC",
+  "at": [
+   3004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "では、そろそろ行きますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0BC8",
+  "at": [
+   3016,
+   6988,
+   8808,
+   9568
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0BE8",
+  "at": [
+   3048
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}そうだ、少し聞きたいことが{nl}あったんですけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C04",
+  "at": [
+   3076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺に？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C10",
+  "at": [
+   3088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}前の学校って、どんな所でした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C20",
+  "at": [
+   3104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ごく普通の男子校だよ{sigh}{nl}でも、どうして？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C30",
+  "at": [
+   3120
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ちょっと参考にしたかったんです。{nl}私は、男子校って、{nl}よく知りませんから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C44",
+  "at": [
+   3140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（そりゃそうだ………）{nl}何処から話そうかな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C64",
+  "at": [
+   3172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "面白い学校だったんですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C74",
+  "at": [
+   3188
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "また、時間があったら{nl}聞かせてくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C84",
+  "at": [
+   3204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、いいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0C90",
+  "at": [
+   3216,
+   6328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0CB0",
+  "at": [
+   3248,
+   6884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0CBC",
+  "at": [
+   3260
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0CD8",
+  "at": [
+   3288
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうだ、<name>は{nl}本は好きですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0CF0",
+  "at": [
+   3312
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだな…………{nl}それなりに読むほうかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D04",
+  "at": [
+   3332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今、お勧めのＳＦ小説があるんです。{nl}読んでみませんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D14",
+  "at": [
+   3348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、今度、貸してよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D20",
+  "at": [
+   3360
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、いいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D40",
+  "at": [
+   3392
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "は～あ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D4C",
+  "at": [
+   3404
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうしたの？{nl}ため息なんかついて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D5C",
+  "at": [
+   3420
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}もうすぐ、体育祭なんですよね{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D74",
+  "at": [
+   3444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "運動は苦手？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D84",
+  "at": [
+   3460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もう、全然だめなんです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0D94",
+  "at": [
+   3476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子みたいになれたらなぁ……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0DA8",
+  "at": [
+   3496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あらら、行ってしまった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0DC8",
+  "at": [
+   3528
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0DDC",
+  "at": [
+   3548
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "元気無いね{sigh}{nl}疲れてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0DF0",
+  "at": [
+   3568
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ううん、そうじゃないの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0E00",
+  "at": [
+   3584
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ねえ、<name>は、{nl}運動って得意なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0E18",
+  "at": [
+   3608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん……普通だと思うけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0E28",
+  "at": [
+   3624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私も、人並みに運動できたらなぁ……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0E3C",
+  "at": [
+   3644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "落ち込んでるなぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0E5C",
+  "at": [
+   3676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やっ、智恵。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0E68",
+  "at": [
+   3688
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "はぁ………{sweat}{nl}人は、どうして走るのかしら………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0E80",
+  "at": [
+   3712
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あらら…………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0EA0",
+  "at": [
+   3744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、智恵。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0EAC",
+  "at": [
+   3756
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、こんにちは。{nl}エフィカス学園には、なれましたか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0EBC",
+  "at": [
+   3772
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね、ずいぶんなじんだかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0ECC",
+  "at": [
+   3788
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうみたいですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0EDC",
+  "at": [
+   3804
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "朱美が言ってましたよ。{nl}<name>は、順応が早いって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0EF0",
+  "at": [
+   3824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、たしかに。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0F10",
+  "at": [
+   3856
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}もうじき、中間試験ですね。",
+  "en": ""
+ },
+ {
+  "id": "s04.0F2C",
+  "at": [
+   3884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ちゃんと勉強してますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0F38",
+  "at": [
+   3896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まあ、一応は{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0F44",
+  "at": [
+   3908
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "<name>は、{nl}エフィカスに転入できた{nl}くらいですから、大丈夫ですよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0F60",
+  "at": [
+   3936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "でも、油断しちゃ、だめですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0F6C",
+  "at": [
+   3948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、しっかりやるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0F8C",
+  "at": [
+   3980
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}テスト勉強はしてますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0FA4",
+  "at": [
+   4004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは………少しは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0FB0",
+  "at": [
+   4016
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ふふふ………{nl}普段からきちんと勉強していれば、{nl}慌てる必要は無いですよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0FC8",
+  "at": [
+   4040
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "でも、柊子と朱美には、{nl}しっかり勉強させないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0FD8",
+  "at": [
+   4056
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "がんばってね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.0FE8",
+  "at": [
+   4072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、がんばります。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1008",
+  "at": [
+   4104
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}試験の結果は、どうでした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1020",
+  "at": [
+   4128
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まあ、ボチボチかな？{nl}悪くはなかったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1034",
+  "at": [
+   4148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1044",
+  "at": [
+   4164
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子や朱美も、{nl}もうちょっとがんばってくれれば{nl}良かったんだけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1058",
+  "at": [
+   4184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そんなにひどかったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1064",
+  "at": [
+   4196
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "朱美は、まぁ……{nl}及第点だったんだけど{sigh}{nl}柊子が…………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1078",
+  "at": [
+   4216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そんなにひどかったのか……{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1088",
+  "at": [
+   4232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "さぁ、柊子を捕まえて、{nl}きちんと復習させないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1098",
+  "at": [
+   4248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは………がんばってね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.10A8",
+  "at": [
+   4264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、それじゃぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.10C8",
+  "at": [
+   4296
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}最近、調子はどう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.10D8",
+  "at": [
+   4312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうね………順調よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.10E8",
+  "at": [
+   4328
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今書いてる小説が、{nl}面白くなりそうなの♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.10F8",
+  "at": [
+   4344
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ……完成したら、見せてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1108",
+  "at": [
+   4360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}それじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1128",
+  "at": [
+   4392
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1140",
+  "at": [
+   4416
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "こんにちは。{nl}そうだ、図書室には、{nl}面白い本とかある？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1158",
+  "at": [
+   4440
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "面白い本ですか？{nl}たくさんありますよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.116C",
+  "at": [
+   4460
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "お勧めの本がたくさんありますから、{nl}ぜひ、読んでくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.117C",
+  "at": [
+   4476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "じゃあ、今度、寄らせてもらうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.118C",
+  "at": [
+   4492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "はい♪",
+  "en": ""
+ },
+ {
+  "id": "s04.11AC",
+  "at": [
+   4524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.11B8",
+  "at": [
+   4536
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、ちょっと聞きたい事があって。{nl}智恵はどんな所が好きなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.11C8",
+  "at": [
+   4552
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私？　私は………{nl}そうね、図書館とか本屋さんとか、{nl}そういう所が好きかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.11DC",
+  "at": [
+   4572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "でも、それがどうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.11E8",
+  "at": [
+   4584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、なんでもないよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1208",
+  "at": [
+   4616
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}おでかけかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1220",
+  "at": [
+   4640
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まあね。{nl}智恵は？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1230",
+  "at": [
+   4656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "うん、ちょっとお買い物。{nl}それじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1240",
+  "at": [
+   4672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それじゃぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1260",
+  "at": [
+   4704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "や、智恵。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.126C",
+  "at": [
+   4716
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}もうすぐ、文化祭ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1284",
+  "at": [
+   4740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1294",
+  "at": [
+   4756
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、本当に。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.12A4",
+  "at": [
+   4772,
+   6668,
+   10868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃあ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.12C4",
+  "at": [
+   4804
+  ],
+  "n": 7,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}ねえ、<name>は、前の学校でも{nl}部活には入ってなかったのかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.12E8",
+  "at": [
+   4840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、そうだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.12F8",
+  "at": [
+   4856
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もうすぐ文化祭だし、{nl}いい機会だから、いろんなクラブの{nl}展示を見るといいわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.130C",
+  "at": [
+   4876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね、考えておくよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1318",
+  "at": [
+   4888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃぁね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1338",
+  "at": [
+   4920
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、ちょうどよかった。{nl}いくつか、質問してもいい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1348",
+  "at": [
+   4936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "何かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1354",
+  "at": [
+   4948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "長距離恋愛って、出来ると思う？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1360",
+  "at": [
+   4960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ななな、なんでそんな事を？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.136C",
+  "at": [
+   4972
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今書いてる小説の、参考にしたいの。{nl}どうかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.137C",
+  "at": [
+   4988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだな……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1398",
+  "at": [
+   5016
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ありがとう。{nl}参考になったわ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.13A8",
+  "at": [
+   5032
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どういたしまして。{nl}完成したら、読ませてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.13B8",
+  "at": [
+   5048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.13C8",
+  "at": [
+   5064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.13E8",
+  "at": [
+   5096
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}もうじき、修学旅行ね。{nl}仕度は出来てる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1404",
+  "at": [
+   5124
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "もう完全に出来てるよ。{nl}場所は京都だっけ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1418",
+  "at": [
+   5144
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}京都は初めてだから、{nl}すごく楽しみなの♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.142C",
+  "at": [
+   5164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "楽しい旅行になるといいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1438",
+  "at": [
+   5176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1458",
+  "at": [
+   5208
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}今ちょっと、空いてます？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1470",
+  "at": [
+   5232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "空いてるけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.147C",
+  "at": [
+   5244
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "少し聞きたいんですけど、{nl}前の学校に恋人とかは{nl}いなかったんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1490",
+  "at": [
+   5264,
+   5316,
+   12856
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.149C",
+  "at": [
+   5276,
+   5328,
+   12160,
+   14308,
+   16228
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.14A8",
+  "at": [
+   5288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あの………俺、前は男子校だったん{nl}ですけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.14B8",
+  "at": [
+   5304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.14DC",
+  "at": [
+   5340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "………いませんでした{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.14E8",
+  "at": [
+   5352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうなんだ………少し残念ね{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.14FC",
+  "at": [
+   5372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いたら、どうするつもりだったんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.151C",
+  "at": [
+   5404
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}今日も、寒いわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1534",
+  "at": [
+   5428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "さすがに冬だからなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1544",
+  "at": [
+   5444
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "こう寒いと、{nl}鍋が美味しいでしょうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1558",
+  "at": [
+   5464
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "さぁ、今年もがんばらなくっちゃ♪{nl}じゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1570",
+  "at": [
+   5488
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "何をがんばるんだろう………{nl}やっぱり、調理なんだろうけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.15A0",
+  "at": [
+   5536
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}そろそろ球技大会があるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.15B4",
+  "at": [
+   5556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.15C0",
+  "at": [
+   5568
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あまり、嬉しそうじゃないね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.15D0",
+  "at": [
+   5584
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "うん、やっぱり、苦手だから。{nl}しかも団体競技でしょ。{nl}私、見学しようかしら………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.15E4",
+  "at": [
+   5604
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん………それはちょっと{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.15F4",
+  "at": [
+   5620
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうよね………{nl}逃げちゃ、だめよね。{nl}それじゃあ、そろそろ行くから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1608",
+  "at": [
+   5640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それじゃあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1628",
+  "at": [
+   5672
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、こんにちは。{nl}誰かを探してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1638",
+  "at": [
+   5688
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、そうじゃないんだけどね{sigh}{nl}智恵は、何をしてたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.164C",
+  "at": [
+   5708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私は……ちょっと考え事{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.165C",
+  "at": [
+   5724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "小説のネタに、詰まっちゃって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1668",
+  "at": [
+   5736
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そっか……大変だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1678",
+  "at": [
+   5752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ううん、好きでやってることだから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1688",
+  "at": [
+   5768
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "<name>と話してたら、{nl}少しまとまったわ。{nl}それじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.16B4",
+  "at": [
+   5812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.16C0",
+  "at": [
+   5824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ちょっとぶらぶらと{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.16D0",
+  "at": [
+   5840,
+   10584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.16DC",
+  "at": [
+   5852
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ねえ、<name>は、{nl}映画とか、よく見に行くの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.16F4",
+  "at": [
+   5876
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん………{nl}それなりには、行くけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1708",
+  "at": [
+   5896
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ねえ、面白い映画とかあったら、{nl}教えてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1718",
+  "at": [
+   5912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、その時は誘うよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1724",
+  "at": [
+   5924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "よろしくね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1744",
+  "at": [
+   5956
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}今朝は寒かったわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.175C",
+  "at": [
+   5980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "もう、すっかり冬だからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1768",
+  "at": [
+   5992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "早く、春にならないかしら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1778",
+  "at": [
+   6008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私、寒いのは苦手なの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1784",
+  "at": [
+   6020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、あと３ヶ月は先だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1794",
+  "at": [
+   6036
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうよね。{nl}我慢しよっと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.17B8",
+  "at": [
+   6072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.17C4",
+  "at": [
+   6084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やぁ、智恵。{nl}何か、良いことでもあったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.17D8",
+  "at": [
+   6104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "良いことってわけじゃないけどね。{nl}努力が報われたって、言うのかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.17E8",
+  "at": [
+   6120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "？？？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.17F4",
+  "at": [
+   6132
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子の家でね、毎年恒例の{nl}闇鍋をしたのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1808",
+  "at": [
+   6152
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子ったらね、{nl}全部引っ掛ってくれたの♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.181C",
+  "at": [
+   6172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "苦労したかいがあったわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1830",
+  "at": [
+   6192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "何を食べさせたんだろう{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1850",
+  "at": [
+   6224
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}なんか、恐い顔してるよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1864",
+  "at": [
+   6244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "えっ、そう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1870",
+  "at": [
+   6256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1880",
+  "at": [
+   6272
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もうじき期末試験でしょ？{nl}柊子を捕まえようと思ったんだけど、{nl}逃げられちゃったの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1894",
+  "at": [
+   6292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれま…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.18A4",
+  "at": [
+   6308
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今度こそ、平均５０点を{nl}越えさせなくっちゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.18CC",
+  "at": [
+   6348
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "柊子のやつ、{nl}普段は何点とってるんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.18F0",
+  "at": [
+   6384,
+   15544
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1908",
+  "at": [
+   6408
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もう、今年も終わりですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1914",
+  "at": [
+   6420
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね。{nl}来年もよろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1924",
+  "at": [
+   6436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、こちらこそ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1944",
+  "at": [
+   6468
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、こんにちは。{nl}寒いわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1954",
+  "at": [
+   6484
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ほんとに。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1960",
+  "at": [
+   6496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今年は、雪が降るかしら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1970",
+  "at": [
+   6512
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そういえば、雪が降ると、{nl}いつも柊子の家の前に、{nl}大きな雪だるまが作ってあるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1988",
+  "at": [
+   6536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "でも、翌日には必ず壊されてるのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1998",
+  "at": [
+   6552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ちょっと不思議でしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.19A4",
+  "at": [
+   6564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ………たしかに不思議だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.19C4",
+  "at": [
+   6596
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}さすがに１２月は寒いわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.19E0",
+  "at": [
+   6624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "風邪とか、ひかないように{nl}注意してね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.19F0",
+  "at": [
+   6640,
+   12080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、智恵もね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.19FC",
+  "at": [
+   6652
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1A2C",
+  "at": [
+   6700
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}そうだ、図書室の利用について{nl}なんだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1A48",
+  "at": [
+   6728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "一度に借りられるのは８冊までで、{nl}期間は２週間だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1A5C",
+  "at": [
+   6748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、よろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1A7C",
+  "at": [
+   6780
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}ねえ、図書室は、利用してる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1A94",
+  "at": [
+   6804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、まだ全然だよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1AA0",
+  "at": [
+   6816
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうなの………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1AB0",
+  "at": [
+   6832
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私、図書委員だから、{nl}図書室でわからない事があったら、{nl}何でも聞いてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1AC4",
+  "at": [
+   6852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、そうするよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1AF0",
+  "at": [
+   6896
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}私、男子部に行った事は{nl}ないんですが………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B10",
+  "at": [
+   6928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "楽しいですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B1C",
+  "at": [
+   6940
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、全然………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B2C",
+  "at": [
+   6956,
+   7168
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そ、そうなんですか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B3C",
+  "at": [
+   6972
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子達が待ってるから、{nl}そろそろ行きますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B6C",
+  "at": [
+   7020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、今から買い物？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B78",
+  "at": [
+   7032
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}ちょっと、今日発売の雑誌を{nl}買いに行くんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B8C",
+  "at": [
+   7052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ……どんなジャンル？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1B9C",
+  "at": [
+   7068
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "映画の雑誌ですよ。{nl}面白いですから、{nl}今度、読んで見てくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1BB0",
+  "at": [
+   7088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね。{nl}そうさせてもらうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1BD4",
+  "at": [
+   7124
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}何処に行くんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1BEC",
+  "at": [
+   7148
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや{sigh}{nl}あてもなく、ブラブラしてる{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C10",
+  "at": [
+   7184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それでは、そろそろ行きますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C1C",
+  "at": [
+   7196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C3C",
+  "at": [
+   7228,
+   8028,
+   8332,
+   9064,
+   9340,
+   10312,
+   11048,
+   11796,
+   12416,
+   12560,
+   12692,
+   12940,
+   13044,
+   15120,
+   15308,
+   15868
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C54",
+  "at": [
+   7252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 42,
+  "jp": "やっ、何してんの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C60",
+  "at": [
+   7264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵と柊子。{nl}俺は、ちょっとフラフラと……ね{sigh}{nl}智恵たちは、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C78",
+  "at": [
+   7288
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私たちは、朱美を待ってるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C88",
+  "at": [
+   7304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 42,
+  "jp": "でも、まだ来ないんだよ{sigh}{nl}忘れてるのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1C98",
+  "at": [
+   7320
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは………それじゃあ、俺は行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1CA8",
+  "at": [
+   7336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1CB8",
+  "at": [
+   7352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 42,
+  "jp": "バイバーイ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1CD8",
+  "at": [
+   7384
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "朱美！！{nl}どこに行ったの！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1CE8",
+  "at": [
+   7400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どっ、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1CF4",
+  "at": [
+   7412
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "朱美ったら、私の本を、{nl}カレーパン食べながら見たから、{nl}油とカレーがくっついてるの！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D08",
+  "at": [
+   7432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "げげ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D14",
+  "at": [
+   7444
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私は朱美を探すから。{nl}それじゃね！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D2C",
+  "at": [
+   7468
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（智恵の本は汚すな………っと{nl}　よし、覚えたぞ。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D50",
+  "at": [
+   7504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "はぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D5C",
+  "at": [
+   7516
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}体育祭の練習？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D6C",
+  "at": [
+   7532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうなのよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D78",
+  "at": [
+   7544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "はぁ……………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1D8C",
+  "at": [
+   7564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "疲れてるなぁ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1DAC",
+  "at": [
+   7596,
+   9600,
+   10660,
+   10912,
+   12548,
+   12680,
+   14296
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1DB8",
+  "at": [
+   7608,
+   10796,
+   13512,
+   15004
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1DD0",
+  "at": [
+   7632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もう、体育祭ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1DDC",
+  "at": [
+   7644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだね、楽しみだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1DEC",
+  "at": [
+   7660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうね………はぁ…………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1E00",
+  "at": [
+   7680
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん………{nl}肩を落として行ってしまった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1E24",
+  "at": [
+   7716,
+   8840
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}ねえ、朱美を見なかった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1E3C",
+  "at": [
+   7740,
+   8864
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "朱美？{nl}朱美がどうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1E50",
+  "at": [
+   7760,
+   8884
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "家のビデオの調子が{nl}悪くなっちゃったから、{nl}朱美に修理してもらおうと思って{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1E68",
+  "at": [
+   7784,
+   8908
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃぁ、私は朱美を探すから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1E7C",
+  "at": [
+   7804,
+   8928
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーむ……朱美に、{nl}そんな特技があったのか。{nl}意外だったな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1EA4",
+  "at": [
+   7844
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}そういえば、智恵は昔から、{nl}この町に住んでるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1EBC",
+  "at": [
+   7868
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうよ。{nl}この町でわからない事があったら、{nl}何でも聞いてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1ED4",
+  "at": [
+   7892
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もっとも、{nl}食べ物屋さんに関しては、{nl}柊子の方が詳しいと思うけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1EE8",
+  "at": [
+   7912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなんだ……{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1F08",
+  "at": [
+   7944
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}今日は、買い物？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1F1C",
+  "at": [
+   7964
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}どうしても欲しい本があるのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1F30",
+  "at": [
+   7984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃあ、私は行くわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1F3C",
+  "at": [
+   7996,
+   14020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1F74",
+  "at": [
+   8052
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 42,
+  "jp": "やほー♪{nl}ボクもいるよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1F84",
+  "at": [
+   8068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、今日は何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1F94",
+  "at": [
+   8084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "試験も近いし、今日は、{nl}柊子と勉強しようと思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1FA8",
+  "at": [
+   8104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ………がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1FB4",
+  "at": [
+   8116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}柊子も、がんばろうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1FC8",
+  "at": [
+   8136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら……いないわ…………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1FD4",
+  "at": [
+   8148
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ{sigh}{nl}さっき、逃げたけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1FE4",
+  "at": [
+   8164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もぅ！　どうして逃げるのかしら！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.1FF8",
+  "at": [
+   8184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ……{sigh}{nl}追いかけて行っちゃった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.201C",
+  "at": [
+   8220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2028",
+  "at": [
+   8232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ………どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2034",
+  "at": [
+   8244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "うん、ちょっと……歯が痛くて{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2040",
+  "at": [
+   8256
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれま………{nl}医者に行った方がいいよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2050",
+  "at": [
+   8272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "うん……そうね。{nl}そうする………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2068",
+  "at": [
+   8296
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "虫歯かな………{nl}俺も、気をつけよう{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.20A0",
+  "at": [
+   8352
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}智恵の好きな科目って{nl}やっぱり、国語なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.20B4",
+  "at": [
+   8372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.20C4",
+  "at": [
+   8388
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あと、歴史なんかも好きですよ。{nl}本とかで、歴史上の人物とか{nl}出てくるじゃないですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.20D8",
+  "at": [
+   8408
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、なるほど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.20F8",
+  "at": [
+   8440
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}ねえ、柊子を知らない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2110",
+  "at": [
+   8464
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "柊子なら、さっき向こうで{nl}あくびしてたけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2124",
+  "at": [
+   8484
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ホント？{nl}ありがとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.213C",
+  "at": [
+   8508
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "行っちゃった………{nl}寂しいなぁ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2160",
+  "at": [
+   8544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}智恵は、テスト勉強はやってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2174",
+  "at": [
+   8564
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、一応やってるわ。{nl}本当は、柊子や朱美にも{nl}勉強させたいんだけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2188",
+  "at": [
+   8584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "苦労するね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2198",
+  "at": [
+   8600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ううん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.21A8",
+  "at": [
+   8616
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "きっといつかは、{nl}二人とも勉強の面白さに{nl}目覚めてくれるわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.21C0",
+  "at": [
+   8640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.21D4",
+  "at": [
+   8660
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん………{nl}一生、目覚めないと思うな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.21F8",
+  "at": [
+   8696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ふう………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2204",
+  "at": [
+   8708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうしたの、智恵？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2214",
+  "at": [
+   8724
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "さっき、やっと柊子を{nl}捕まえたんだけど、{nl}もう逃げられちゃって{sweat}",
+  "en": ""
+ },
+ {
+  "id": "s04.222C",
+  "at": [
+   8748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "少し、疲れちゃった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2238",
+  "at": [
+   8760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あまり、無理をしない方がいいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2248",
+  "at": [
+   8776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "うん、大丈夫。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2258",
+  "at": [
+   8792
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃあ、私はまた、{nl}柊子を追いかけるから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2308",
+  "at": [
+   8968
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}来月は、文化祭と修学旅行が{nl}あるわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2324",
+  "at": [
+   8996
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ。{nl}試験も無いし、休日もあるし、{nl}いい月だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.233C",
+  "at": [
+   9020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もう……柊子みたいよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2348",
+  "at": [
+   9032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あらら………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2380",
+  "at": [
+   9088
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 42,
+  "jp": "やほー、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2394",
+  "at": [
+   9108
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、何をしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.23A4",
+  "at": [
+   9124
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子の中間の結果が、{nl}ちょっとまずかったの{sigh}{nl}だから、今日は反省会をするのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.23BC",
+  "at": [
+   9148
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなんだ。{nl}復習をするのはいい事だよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.23CC",
+  "at": [
+   9164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}それじゃあ、柊子………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.23E0",
+  "at": [
+   9184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "どうしていないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.23EC",
+  "at": [
+   9196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "今さっき、逃げたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.23F8",
+  "at": [
+   9208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もぅ！　どうして逃げるよ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2404",
+  "at": [
+   9220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "お、俺にいわれても………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2424",
+  "at": [
+   9252
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}智恵は普段、柊子達と{nl}どんな所に行くの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2438",
+  "at": [
+   9272
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうね………{nl}柊子とは、たいてい食べ物屋さんね。{nl}朱美とは、カラオケかしら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.244C",
+  "at": [
+   9292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは、やっぱりそうだったか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.245C",
+  "at": [
+   9308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "わかりやすいわよね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2494",
+  "at": [
+   9364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ちょうど良かったわ。{nl}探してたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.24A4",
+  "at": [
+   9380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺を？　何かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.24B4",
+  "at": [
+   9396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今度、図書室に新しい本が入ったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.24C4",
+  "at": [
+   9412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "とっても面白いから、ぜひ読んでね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.24D0",
+  "at": [
+   9424
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、そうだね。{nl}今度、読むとするよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2510",
+  "at": [
+   9488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうだ、この間の事なんだけどね……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2534",
+  "at": [
+   9524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ、そんな事があったんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2544",
+  "at": [
+   9540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうなの、意外よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2554",
+  "at": [
+   9556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "じゃあ、私はそろそろ行くから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.258C",
+  "at": [
+   9612
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.25A4",
+  "at": [
+   9636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵って、本が好きだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.25B4",
+  "at": [
+   9652
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、そうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.25C0",
+  "at": [
+   9664
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いくつぐらいの時から、読んでるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.25D0",
+  "at": [
+   9680
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "えっと………{nl}いつだったかなぁ………{nl}物心がついてないころだったから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.25E4",
+  "at": [
+   9700
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そんなに昔なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.25F0",
+  "at": [
+   9712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}だから私、幼稚園の頃には、{nl}もう普通に字が書けたのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2604",
+  "at": [
+   9732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "筋金入りの本好きだな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2624",
+  "at": [
+   9764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2630",
+  "at": [
+   9776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうしたの？　智恵？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2640",
+  "at": [
+   9792
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}私の大好きだった本が、{nl}ドラマ化されたんですけど、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2660",
+  "at": [
+   9824
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "なんか、俳優さんとか{nl}思っていた感じが違っていて……{nl}セリフとかも変わっちゃってるし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2674",
+  "at": [
+   9844
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それあるよね。{nl}俺も経験あるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2688",
+  "at": [
+   9864
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "なんだか、{nl}すごくがっかりしちゃったの{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.26AC",
+  "at": [
+   9900
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}智恵ってさ、メガネやめて{nl}コンタクトレンズにしようとか{nl}思わないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.26C4",
+  "at": [
+   9924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "実は、もう試したの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.26D4",
+  "at": [
+   9940
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "でも私、本が好きでしょ？{nl}コンタクトだと目が乾いちゃって、{nl}本を読むのがつらくって、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.26EC",
+  "at": [
+   9964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "結局、メガネに戻しちゃったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.26F8",
+  "at": [
+   9976
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん、{nl}智恵がコンタクトにしてるところを{nl}見てみたかったぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2710",
+  "at": [
+   10000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そっ、そうですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2720",
+  "at": [
+   10016
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "でも、もうコンタクトは、{nl}なくしちゃったの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2730",
+  "at": [
+   10032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん………残念{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2750",
+  "at": [
+   10064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ボ～～～………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.275C",
+  "at": [
+   10076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "お～い、智恵どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2768",
+  "at": [
+   10088
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "昨日、読み終わった{nl}恋愛小説を思い出して………{nl}いい話だったわ………{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2780",
+  "at": [
+   10112
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "「ぼくは、あの橋を{nl}　わたらなきゃいけないんだ！」{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2794",
+  "at": [
+   10132
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "「私も、{nl}　橋の向こうを見てみたい………」{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.27A8",
+  "at": [
+   10152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "「一緒に来てくれるのか？」{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.27B8",
+  "at": [
+   10168
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "いい話だったわ………{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.27C4",
+  "at": [
+   10180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん、一人の世界に入ってる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.27E4",
+  "at": [
+   10212
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}<name>は、子どもの頃{nl}本とか読んでた？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2804",
+  "at": [
+   10244
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん、{nl}あんまり読んでなかったけど{nl}「トムソーヤ」とか「赤毛のアン」{nl}とかかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2820",
+  "at": [
+   10272
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ああ！{nl}私も両方とも大好きなの。{nl}世界の名作よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.285C",
+  "at": [
+   10332
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、こんにちは。{nl}そういえば、智恵の他に、{nl}本とか読む人いないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2874",
+  "at": [
+   10356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子が読んでみたいっていうから{nl}本を貸してあげたんだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2884",
+  "at": [
+   10372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "けど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2894",
+  "at": [
+   10388
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "５ページ読んだだけで{nl}本を返してきたの………{nl}しかも、よだれのあとつきで………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.28A8",
+  "at": [
+   10408
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "しゅ、柊子らしいね………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.28C8",
+  "at": [
+   10440
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ふふふ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.28D4",
+  "at": [
+   10452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なんかうれしそうだね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.28E0",
+  "at": [
+   10464
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "図書券を２枚もらっちゃったの。{nl}これで、ほしかった本が買えるわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.28F0",
+  "at": [
+   10480
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん、うらやましいなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2910",
+  "at": [
+   10512
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2928",
+  "at": [
+   10536
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}そろそろ文化祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2938",
+  "at": [
+   10552
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、そうね。{nl}男子部は、何も準備を{nl}しないのかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.294C",
+  "at": [
+   10572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺を含めて、みんな見学みたいだよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2968",
+  "at": [
+   10600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "せっかくの文化祭なんだから、{nl}何かやればいのにね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2980",
+  "at": [
+   10624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "誰も、男だけで、{nl}何かをやりたくはないのさ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.29B4",
+  "at": [
+   10676
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}文化祭が近づくと、{nl}なんだかドキドキするわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.29D0",
+  "at": [
+   10704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.29E0",
+  "at": [
+   10720
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}文化祭では、中等部や大学部からも{nl}お客さんが来るでしょ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.29F8",
+  "at": [
+   10744
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私たち文芸部としては、{nl}一般の人に作品を見せる{nl}数少ない機会ですもの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2A0C",
+  "at": [
+   10764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なるほど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2A40",
+  "at": [
+   10816
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ねえ、柊子と朱美を見なかった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2A4C",
+  "at": [
+   10828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、見てないけど………{nl}何かあったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2A60",
+  "at": [
+   10848
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "う、ううん{sigh}{nl}何でもないわ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2A80",
+  "at": [
+   10880
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、ああ………またね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2AB0",
+  "at": [
+   10928
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ……ええと{sigh}{nl}<name>ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2AC4",
+  "at": [
+   10948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだよ。{nl}どうかした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2AD8",
+  "at": [
+   10968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今日ね、古い眼鏡なの{sigh}{nl}ちょっと、度が合わなくって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2AE8",
+  "at": [
+   10984
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなんだ。{nl}いつもの眼鏡は、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2AFC",
+  "at": [
+   11004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "昨日、柊子が踏んじゃって………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2B08",
+  "at": [
+   11016
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ご愁傷様です………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2B3C",
+  "at": [
+   11068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ、何を持ってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2B4C",
+  "at": [
+   11084
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "お寺や神社の写真集よ。{nl}もうじき、実物が見られると思うと、{nl}今からワクワクするわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2B60",
+  "at": [
+   11104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "早く、当日になるといいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2B6C",
+  "at": [
+   11116
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、本当にそうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2B8C",
+  "at": [
+   11148
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}ねえ、旅行では、何が一番楽しみ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2BA4",
+  "at": [
+   11172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん、どうだろう？{nl}とにかく、楽しみかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2BB8",
+  "at": [
+   11192
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうよね{sigh}{nl}行ってみなくちゃ、{nl}わからないから楽しいのよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2BD0",
+  "at": [
+   11216
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "柊子は、今から京都の食べ物が{nl}楽しみらしいけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2BE0",
+  "at": [
+   11232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは……それも柊子らしいなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C00",
+  "at": [
+   11264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}智恵は、修学旅行中、{nl}いつものグループで行動するの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C18",
+  "at": [
+   11288
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、柊子達と一緒よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C28",
+  "at": [
+   11304
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "<name>は、やっぱり{nl}男子部のみんなと行動するの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C3C",
+  "at": [
+   11324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなるのかな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C4C",
+  "at": [
+   11340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "楽しい旅行になるといいわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C5C",
+  "at": [
+   11356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃあ、私はそろそろ行くから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C70",
+  "at": [
+   11376
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "楽しい旅行か………{nl}男ばかりの旅行は、{nl}むなしいだろうなぁ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2C98",
+  "at": [
+   11416
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}修学旅行の支度は、{nl}出来てるのかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2CB4",
+  "at": [
+   11444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、もうほとんど出来てるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2CC4",
+  "at": [
+   11460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それなら大丈夫ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2CD4",
+  "at": [
+   11476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "当日、遅刻しないようにね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2CE0",
+  "at": [
+   11488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "大丈夫だってば{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D00",
+  "at": [
+   11520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ねえ、聞きたいことがあるんだけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D0C",
+  "at": [
+   11532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺に？　何かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D18",
+  "at": [
+   11544
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "この間ね、<name>の{nl}アルバイトしているピザ屋さんに{nl}行ったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D34",
+  "at": [
+   11572,
+   13100
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなんだ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D44",
+  "at": [
+   11588
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そこで、アンケートって言われて、{nl}住所や電話番号を聞かれたんだけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D54",
+  "at": [
+   11604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなの？{nl}そんなアンケート、知らないけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D64",
+  "at": [
+   11620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "やっぱりそうよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D74",
+  "at": [
+   11636
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "女の子にだけ聞いていたから、{nl}私も怪しいって思ったの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D84",
+  "at": [
+   11652
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "名札は、覚えてる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2D90",
+  "at": [
+   11664
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "確か、中村って人だったと{nl}思ったけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2DA0",
+  "at": [
+   11680
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（ああ、なるほど{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2DC0",
+  "at": [
+   11712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵、こんなところで{nl}なにしてんの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2DD0",
+  "at": [
+   11728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今、考えてる小説の{nl}場面構成をしてたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2DE0",
+  "at": [
+   11744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ふ～ん。{nl}完成したら、教えてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2DF4",
+  "at": [
+   11764,
+   14264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、そうするわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2E28",
+  "at": [
+   11816
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ、智恵………{nl}何やってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2E3C",
+  "at": [
+   11836
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もうすぐ球技大会でしょ？{nl}だから、ちょっと走ってたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2E4C",
+  "at": [
+   11852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうなんだ………{nl}がんばれよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2E60",
+  "at": [
+   11872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}それじゃあ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2E78",
+  "at": [
+   11896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵は努力家だなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2E98",
+  "at": [
+   11928
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}ねえ、柊子が走ってなかった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2EB0",
+  "at": [
+   11952
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーん、どうだったかな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2EC0",
+  "at": [
+   11968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "さっきまで一緒だったんだけど、{nl}急に走って行っちゃったのよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2ED0",
+  "at": [
+   11984
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "もうじき球技大会だし、{nl}じっとして、いられなかったんじゃ{nl}ないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2EE4",
+  "at": [
+   12004
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "たぶん、そうね。{nl}柊子は元気だから{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2EF4",
+  "at": [
+   12020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まあ、元気が一番だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2F14",
+  "at": [
+   12052
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}もうすぐ球技大会ね。{nl}がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2F40",
+  "at": [
+   12096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2F50",
+  "at": [
+   12112
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ごめんね、今ちょっと、{nl}用事があるから………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2F60",
+  "at": [
+   12128
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、それじゃあ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2F8C",
+  "at": [
+   12172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どっ、どうしたの、智恵？{nl}怖い顔して………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2FA0",
+  "at": [
+   12192
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "怒ってるわけじゃないんだけど……{nl}気をはってないと、{nl}寝ちゃいそうで………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2FB4",
+  "at": [
+   12212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "寝不足？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2FC4",
+  "at": [
+   12228
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "夜遅くまで、本を読んでたから……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2FD4",
+  "at": [
+   12244
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私、そろそろ行かなきゃ。{nl}それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.2FEC",
+  "at": [
+   12268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "こっ、怖い………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.300C",
+  "at": [
+   12300
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}私から本を買ってくれません？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3024",
+  "at": [
+   12324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "え？　どんな本？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3034",
+  "at": [
+   12340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "恋愛小説なんですけど、{nl}間違って同じの買ってしまって……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3044",
+  "at": [
+   12356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん、どうしよっかな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3054",
+  "at": [
+   12372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今なら安くしときますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3060",
+  "at": [
+   12384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "かっ、考えとくよ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3094",
+  "at": [
+   12436
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ねえ、智恵ってさ、{nl}そんなに本を読んでいて{nl}お金とかなくならないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.30A8",
+  "at": [
+   12456
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "どうしても欲しい本は{nl}買っちゃうけど、{nl}本は図書館でも借りられるし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.30C0",
+  "at": [
+   12480
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "新しい本が読みたければ、{nl}立ち読みしたりしてるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.30D4",
+  "at": [
+   12500
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "最近はレンタルビデオ屋で{nl}本のレンタルとかしてるしね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.30E4",
+  "at": [
+   12516
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なるほどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3124",
+  "at": [
+   12580
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵って、いつも、{nl}本を持ち歩いてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3134",
+  "at": [
+   12596
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、暇があると読んでるから{nl}でも、電車とかバスでの立ち読みは{nl}しないけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3148",
+  "at": [
+   12616
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なんで？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3158",
+  "at": [
+   12632
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あれって、込んでるときに{nl}やられると迷惑でしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3168",
+  "at": [
+   12648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "確かにそうだな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.31A8",
+  "at": [
+   12712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ねえ、智恵は普段、{nl}朱美とは、どこに遊びに行くの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.31B8",
+  "at": [
+   12728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "朱美とかとは、カラオケかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.31C8",
+  "at": [
+   12744
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私、歌は苦手だけど、{nl}歌の歌詞とかを見るのは{nl}好きなんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.31DC",
+  "at": [
+   12764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そういった楽しみかたもあるのか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.31FC",
+  "at": [
+   12796
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}今日は、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3214",
+  "at": [
+   12820
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵って、柊子や朱美と{nl}仲がいいけど、{nl}三人の共通点て、何かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.322C",
+  "at": [
+   12844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "「カワイイ」かな………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3244",
+  "at": [
+   12868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "…………………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3254",
+  "at": [
+   12884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "じょっ、冗談よっ{sigh}{nl}もぅ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.326C",
+  "at": [
+   12908
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あーっ、びっくりした………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.32A0",
+  "at": [
+   12960
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵{nl}なんか面白い話ない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.32B4",
+  "at": [
+   12980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ありますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.32C4",
+  "at": [
+   12996
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "「誰もいない夜………{nl}　どこからか声が聞こえる………」{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.32D4",
+  "at": [
+   13012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや……もういいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3308",
+  "at": [
+   13064
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵{nl}たまには体を動かさないと{nl}体に毒だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.331C",
+  "at": [
+   13084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうですね。{nl}でも私、散歩は好きなんですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.333C",
+  "at": [
+   13116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "天気のいい日に公園とか散歩すると、{nl}気持ちいいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.334C",
+  "at": [
+   13132
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なんか、{nl}ホントに、気持ちよさそうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.335C",
+  "at": [
+   13148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.337C",
+  "at": [
+   13180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "フー………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3388",
+  "at": [
+   13192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうしたの？智恵{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3398",
+  "at": [
+   13208
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "本を読むのを少し{nl}ひかえようかなって思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.33A8",
+  "at": [
+   13224,
+   14540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうして？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.33B8",
+  "at": [
+   13240
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "この間、本に見入って{nl}降りる駅過ぎちゃったの{sweat}。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.33C8",
+  "at": [
+   13256
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ははは、{nl}俺は寝過ごすことはあるけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.33EC",
+  "at": [
+   13292
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ねぇ、<name>深見家の三姉妹って{nl}性格がバラバラだと思わない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3404",
+  "at": [
+   13316
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そういえば、三人とも{nl}別々の個性の持ってるな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3414",
+  "at": [
+   13332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "きっと………{nl}人には言えない何かがあるのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3424",
+  "at": [
+   13348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なにかって？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3430",
+  "at": [
+   13360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それは、わからないわ。{nl}でも、きっと謎は解いてみせるわ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3448",
+  "at": [
+   13384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（推理小説の見すぎだな………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3468",
+  "at": [
+   13416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ねえ、柊子を知らない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3474",
+  "at": [
+   13428
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "柊子なら、さっき向こうで{nl}あくびしてたけど………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.348C",
+  "at": [
+   13452
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なんだか、殺気が漂っていたような{nl}気がする………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.34B0",
+  "at": [
+   13488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あーあ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.34BC",
+  "at": [
+   13500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵……どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.34E0",
+  "at": [
+   13536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "また、柊子達に逃げられちゃったの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.34F0",
+  "at": [
+   13552
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もしかして、私のしていることは、{nl}全部……無駄なのかしら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3500",
+  "at": [
+   13568
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そんな事はないよ。{nl}きっと、いつかは二人とも、{nl}わかってくれるさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3518",
+  "at": [
+   13592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "本当に、そう思う？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3524",
+  "at": [
+   13604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ。{nl}だから、元気を出せよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3538",
+  "at": [
+   13624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうね。{nl}私、もう一回がんばってみる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3550",
+  "at": [
+   13648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "がんばれよ～………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3570",
+  "at": [
+   13680
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}ねえ、試験勉強は、{nl}ちゃんと進んでる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.358C",
+  "at": [
+   13708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まあ………一応{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.359C",
+  "at": [
+   13724
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "<name>は、まじめだから{nl}大丈夫よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.35B0",
+  "at": [
+   13744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（それはどうかな………{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.35C0",
+  "at": [
+   13760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "問題は、柊子と朱美よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.35D4",
+  "at": [
+   13780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "………俺も、勉強しようかな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.35F4",
+  "at": [
+   13812
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}冬休みは、どうするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.360C",
+  "at": [
+   13836
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "別に、普段と同じだと思うよ。{nl}智恵は？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3620",
+  "at": [
+   13856
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "私は多分………{nl}柊子の補習に付き合うと思うわ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3630",
+  "at": [
+   13872
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "大変だね………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3640",
+  "at": [
+   13888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そうでもないわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3650",
+  "at": [
+   13904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "一緒に、卒業したいしね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3664",
+  "at": [
+   13924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "俺も、補習に付き合おうかな……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3684",
+  "at": [
+   13956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3690",
+  "at": [
+   13968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}少し、疲れてない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.36A4",
+  "at": [
+   13988
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "う、ううん{sigh}{nl}ちょっと、考え事をしてたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.36B8",
+  "at": [
+   14008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それじゃあ、もう行くわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.36E4",
+  "at": [
+   14052
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ねえ………{nl}今、書いている{nl}小説の事なんだけどね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.36F8",
+  "at": [
+   14072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3708",
+  "at": [
+   14088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ううん{sigh}{nl}やっぱり、いいわ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3720",
+  "at": [
+   14112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵……どうしたのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3740",
+  "at": [
+   14144
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、智恵。{nl}今、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3750",
+  "at": [
+   14160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "えっ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3760",
+  "at": [
+   14176
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ……<name>。{nl}ごめんね、ちょっと、{nl}ボーっとしてたの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.377C",
+  "at": [
+   14204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "何かあったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.378C",
+  "at": [
+   14220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ううん、何でもない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.379C",
+  "at": [
+   14236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "最近、ちょっと疲れてるみたい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.37A8",
+  "at": [
+   14248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あまり、無理はするなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.37F0",
+  "at": [
+   14320
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3800",
+  "at": [
+   14336
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あっ……<name>{sigh}{nl}いつからいたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3818",
+  "at": [
+   14360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いつからって……たった今{sigh}{nl}体調でも悪いの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.382C",
+  "at": [
+   14380
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ううん{sigh}{nl}色々とね、考える事があって………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.383C",
+  "at": [
+   14396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "柊子の成績の事とか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.384C",
+  "at": [
+   14412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "そ、そうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.385C",
+  "at": [
+   14428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "それもあるわね………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.387C",
+  "at": [
+   14460
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}今日は、何かしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3894",
+  "at": [
+   14484
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵って、映画とか見るのは{nl}好きなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.38A8",
+  "at": [
+   14504
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、好きですよ。{nl}年に、必ず何本か見てます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.38BC",
+  "at": [
+   14524
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "でも、ビデオで見る事の方が、{nl}多いんです{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.38DC",
+  "at": [
+   14556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "やっぱり、お金の問題ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.38EC",
+  "at": [
+   14572
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ビデオは家族で見るから、{nl}お金を出してもらえるんですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.38FC",
+  "at": [
+   14588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、なるほどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.391C",
+  "at": [
+   14620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "好きです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3928",
+  "at": [
+   14632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "え？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3934",
+  "at": [
+   14644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あなたを愛してます{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3940",
+  "at": [
+   14656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "とっ、智恵{sigh}{nl}いきなり何を………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3954",
+  "at": [
+   14676
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "う～～ん{nl}これじゃ、ありがちね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3968",
+  "at": [
+   14696
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "もっと、読者を引きつける{nl}言葉を考えないと………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3980",
+  "at": [
+   14720
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（なんだ、{nl}　小説のセリフを考えてたのか……）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.39A4",
+  "at": [
+   14756
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あら、<name>♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.39B8",
+  "at": [
+   14776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "おっ、智恵。{nl}なんか、うれしそうだね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.39CC",
+  "at": [
+   14796
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今度、ホラー映画の{nl}オールナイトがあるんです。{nl}楽しみで、楽しみで。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.39E0",
+  "at": [
+   14816
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ホラー映画のオールナイト？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.39EC",
+  "at": [
+   14828
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、夕方から朝まで{nl}ホラー映画２０連発。{nl}あ～、楽しみ～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A00",
+  "at": [
+   14848
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "聞いただけで、背筋が凍りそうだ……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A20",
+  "at": [
+   14880
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "おっ、智恵、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A30",
+  "at": [
+   14896
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "この季節になると、{nl}カップルとか多いとか思いません？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A40",
+  "at": [
+   14912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そういえば、多いかな？………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A4C",
+  "at": [
+   14924
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "公園でベンチに座って、{nl}池を眺めるカップルたちとか………{nl}ああ………ステキ………{heart}{heart}{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A60",
+  "at": [
+   14944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "たしかに、うらやましいけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A80",
+  "at": [
+   14976
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ………でも……{nl}ん……あーでもない……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3A90",
+  "at": [
+   14992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "智恵、なにしてんの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3AB4",
+  "at": [
+   15028
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "今、コメディ路線の{nl}小説を考えてるんだけど{nl}なかなか、演出がうまくいかなくて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3AC8",
+  "at": [
+   15048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どんな話しなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3AD8",
+  "at": [
+   15064
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "プロレス好きの少女と{nl}カラオケ好きの少女がおこす{nl}笑いと涙のドタバタ人生よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3AEC",
+  "at": [
+   15084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なんか親近感のわく{nl}舞台設定だな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B28",
+  "at": [
+   15144
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}こんにちはです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B40",
+  "at": [
+   15168
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やぁ、二人で何の相談？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B4C",
+  "at": [
+   15180
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "どうやって柊子お姉ちゃんを{nl}捕まえるか、相談してたです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B60",
+  "at": [
+   15200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ほら、今月は期末試験があるでしょ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B70",
+  "at": [
+   15216
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "何とか、柊子にテスト勉強を{nl}させたくて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B80",
+  "at": [
+   15232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そんなに成績がまずいの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B8C",
+  "at": [
+   15244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3B9C",
+  "at": [
+   15260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "だから、今回こそは捕まえて、{nl}勉強させるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3BAC",
+  "at": [
+   15276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは……がんばってね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3BE4",
+  "at": [
+   15332
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "やっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3BF8",
+  "at": [
+   15352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、何をしてたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C08",
+  "at": [
+   15368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "柊子の昔話よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C14",
+  "at": [
+   15380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "へえ、柊子の。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C24",
+  "at": [
+   15396
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ、柊子って、{nl}昔から変わらないわねって話。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C38",
+  "at": [
+   15416
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "今のまま深見製菓を継いだら、{nl}きっと面白いわよね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C4C",
+  "at": [
+   15436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 42,
+  "jp": "どこらへんが、面白いって？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C5C",
+  "at": [
+   15452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "あっ、柊子{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C70",
+  "at": [
+   15472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "じゃ、じゃぁね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C84",
+  "at": [
+   15492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 42,
+  "jp": "二人とも待て！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3C98",
+  "at": [
+   15512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うーむ………愉快な３人組だなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3CD0",
+  "at": [
+   15568
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "あれ、<name>かい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3CE4",
+  "at": [
+   15588
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれれ、どうして智恵が{nl}悦子さんと一緒なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3CF8",
+  "at": [
+   15608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "え、あの………何でもないわ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3D0C",
+  "at": [
+   15628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、智恵？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3D1C",
+  "at": [
+   15644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 42,
+  "jp": "さて、あたしも行くとしようかね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3D30",
+  "at": [
+   15664
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "………取り残されてしまった{sweat}{nl}他へ行こっと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3D54",
+  "at": [
+   15700
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3D74",
+  "at": [
+   15732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ……行っちゃった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3D84",
+  "at": [
+   15748
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}智恵さんに、何か？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3D9C",
+  "at": [
+   15772
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、まりあ先生。{nl}智恵がどうかしたんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3DB0",
+  "at": [
+   15792
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 42,
+  "jp": "いいえ。{nl}彼女は、わからない所の{nl}質問に来たんですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3DC8",
+  "at": [
+   15816
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 42,
+  "jp": "それより、あなたこそ{nl}どうしたんですか？{nl}きちんと勉強をしていますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3DDC",
+  "at": [
+   15836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "さ、さいなら{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3E14",
+  "at": [
+   15892
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あ、<name>です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3E28",
+  "at": [
+   15912
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ？{nl}二人で何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3E3C",
+  "at": [
+   15932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんと、{nl}朱美さんを捕まえるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3E50",
+  "at": [
+   15952
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ほら、あの二人って、{nl}テスト前は必ず逃げるから{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3E60",
+  "at": [
+   15968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なるほど…………{sweat}{nl}がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3E70",
+  "at": [
+   15984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3E80",
+  "at": [
+   16000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3EA0",
+  "at": [
+   16032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3EAC",
+  "at": [
+   16044
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ、<name>。{nl}朱美と、古典文学について{nl}話してたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3ECC",
+  "at": [
+   16076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "珍しく、ちゃんと聞いてくれてるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3ED8",
+  "at": [
+   16088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "朱美？{nl}どこにいるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3EEC",
+  "at": [
+   16108
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ここにいるわよ？",
+  "en": ""
+ },
+ {
+  "id": "s04.3EFC",
+  "at": [
+   16124
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "ほら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3F08",
+  "at": [
+   16136
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あ、ほんとだ。{nl}でも、朱美が古典文学とは{nl}珍しいね。{nl}………朱美？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3F20",
+  "at": [
+   16160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "ぐう……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3F2C",
+  "at": [
+   16172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "立ったまま寝てるんだけど{sigh}{nl}目まであけて、器用なやつ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3F40",
+  "at": [
+   16192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 42,
+  "jp": "あ～け～み～！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3F50",
+  "at": [
+   16208
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "…………………へ？{nl}ここどこ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3F70",
+  "at": [
+   16240
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 42,
+  "jp": "え、えーと…………{sweat}{nl}あはははははは…………{sweat}{nl}あたし、何してたんだっけ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s04.3F84",
+  "at": [
+   16260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "雲行きが怪しくなってきたな{sigh}{nl}退散しよう。{nl}",
+  "en": ""
+ }
+]

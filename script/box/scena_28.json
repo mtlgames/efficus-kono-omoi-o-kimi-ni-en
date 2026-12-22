@@ -1,0 +1,1535 @@
+[
+ {
+  "id": "s28.0028",
+  "at": [
+   40
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "今日は球技大会か。{nl}柊子がきっと、{nl}はしゃいでるだろうなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0058",
+  "at": [
+   88
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 1,
+  "jp": "今日は球技大会です。{nl}ちょっと気が重いですけど{sweat}{nl}それでも元気に起きるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0070",
+  "at": [
+   112
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "・・・そういえばそうだった{sigh}{nl}早く学校に行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.00A4",
+  "at": [
+   164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "おはよう！{nl}今日、球技大会でしょ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.00B8",
+  "at": [
+   184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "良かったらうちのクラスの応援に{nl}来てくれないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.00C8",
+  "at": [
+   200
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "かまわないよ。{nl}柊子は何に出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.00E0",
+  "at": [
+   224
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "ボクはソフトボールに出るんだ♪{nl}そういえば<name>は、{nl}競技に出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.00FC",
+  "at": [
+   252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "俺はたしか…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.010C",
+  "at": [
+   268
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 1,
+  "jp": "一応は出る",
+  "en": ""
+ },
+ {
+  "id": "s28.0110",
+  "at": [
+   272
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 1,
+  "jp": "今日は見学",
+  "en": ""
+ },
+ {
+  "id": "s28.013C",
+  "at": [
+   316
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 2,
+  "jp": "たしか、男子部の競技は、{nl}午前中で終わりだっけ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.014C",
+  "at": [
+   332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "ああ。{nl}男子部は、人数が少ないからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0164",
+  "at": [
+   356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 2,
+  "jp": "じゃあ、絶対に勝ち進むから、{nl}午後には応援に来てね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0174",
+  "at": [
+   372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "ああ、そうするよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0184",
+  "at": [
+   388
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 2,
+  "jp": "約束だよ♪{nl}それじゃーねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0244",
+  "at": [
+   580,
+   812,
+   1120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "さて、そろそろ始まるな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0258",
+  "at": [
+   600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 14,
+  "jp": "やっほー♪{nl}応援に来たよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0268",
+  "at": [
+   616
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "あ、柊子。{nl}来てくれたんだ。{nl}競技のほうはいいの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0284",
+  "at": [
+   644
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 14,
+  "jp": "うん。{nl}今は、他のクラスが試合中なんだ。{nl}試合、がんばってね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0298",
+  "at": [
+   664
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "よっし、がんばるぞ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.02C0",
+  "at": [
+   704
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 14,
+  "jp": "すごかったね！{nl}優勝だよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.02D0",
+  "at": [
+   720,
+   1012
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "ああ。{nl}でも、もうへとへとだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.02E4",
+  "at": [
+   740
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 14,
+  "jp": "あはは、お疲れさま♪{nl}それじゃ、午後はよろしくね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.02F4",
+  "at": [
+   756,
+   2928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "ああ、必ず行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0340",
+  "at": [
+   832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "や、調子はどう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.034C",
+  "at": [
+   844
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "あ、朱美。{nl}応援に来てくれたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0364",
+  "at": [
+   868
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "うん……{nl}がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0374",
+  "at": [
+   884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "ああ、がんばるよ。{nl}ところで、なんで制服なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.038C",
+  "at": [
+   908
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "それは、あたしが見学だからよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0398",
+  "at": [
+   920
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "………なるほど{sweat}{nl}それじゃ、行ってくるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.03B0",
+  "at": [
+   944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.03D4",
+  "at": [
+   980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "すごいねー、優勝じゃない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.03E8",
+  "at": [
+   1000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "案外、やるじゃん♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0408",
+  "at": [
+   1032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "ま、勝ったからいいじゃない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.041C",
+  "at": [
+   1052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 15,
+  "jp": "それじゃ、あたしはそろそろ行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0428",
+  "at": [
+   1064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0474",
+  "at": [
+   1140
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 16,
+  "jp": "あ、<name>。{nl}これから試合？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.048C",
+  "at": [
+   1164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "ああ、そうだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.04A0",
+  "at": [
+   1184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 16,
+  "jp": "あ、あの……{nl}試合、がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.04B0",
+  "at": [
+   1200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "ああ、がんばってくるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.04D4",
+  "at": [
+   1236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 16,
+  "jp": "すごいわね、優勝するなんて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.04E0",
+  "at": [
+   1248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "はは、もともと３チームしかないし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.04F0",
+  "at": [
+   1264
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 16,
+  "jp": "それでもすごいわよ。{nl}おめでとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0500",
+  "at": [
+   1280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "ありがとう。{nl}ところで、智恵は何に出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0518",
+  "at": [
+   1304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 16,
+  "jp": "私は柊子と一緒にソフトボールよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0524",
+  "at": [
+   1316
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "そうか。{nl}それじゃ、後で行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.053C",
+  "at": [
+   1340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 16,
+  "jp": "うん。{nl}よろしくね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0580",
+  "at": [
+   1408
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "<name>。{nl}これから試合？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0594",
+  "at": [
+   1428
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "あ、夏樹ちゃん。{nl}そうだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.05AC",
+  "at": [
+   1452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "じゃあ私、応援するね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.05B8",
+  "at": [
+   1464
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "ありがとう。{nl}夏樹ちゃんは、何に出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.05D0",
+  "at": [
+   1488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "私は見学なの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.05DC",
+  "at": [
+   1500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.05F0",
+  "at": [
+   1520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "うん。{nl}だから、ここで見てるね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0600",
+  "at": [
+   1536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "うん、それじゃ、行ってくるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0624",
+  "at": [
+   1572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "すごいね、優勝よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0630",
+  "at": [
+   1584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "はは、でもさすがに疲れたよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0640",
+  "at": [
+   1600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "うん。{nl}ゆっくり休んでね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0650",
+  "at": [
+   1616
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "夏樹ちゃんは、午後はどうするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0664",
+  "at": [
+   1636
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "うん。{nl}柊子ちゃんの応援に、{nl}行こうと思ってるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0678",
+  "at": [
+   1656
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "それじゃあ、後で行くよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.068C",
+  "at": [
+   1676
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "うん。{nl}それじゃぁ、またね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.06AC",
+  "at": [
+   1708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "さてと、そろそろ試合だな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.06D0",
+  "at": [
+   1744
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "ふう………全然、勝てなかった{sweat}{nl}所詮はこんなものか………{nl}さて、気を取り直して、{nl}柊子の応援にでも行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.071C",
+  "at": [
+   1820,
+   1936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "お、やってるやってる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0730",
+  "at": [
+   1840,
+   1956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 18,
+  "jp": "あっ、やっと来た。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.073C",
+  "at": [
+   1852,
+   1988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "様子はどう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0750",
+  "at": [
+   1872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 18,
+  "jp": "もう圧勝！{nl}いやー、ウチって強いわ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0760",
+  "at": [
+   1888,
+   2024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "どれどれ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.07B8",
+  "at": [
+   1976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 18,
+  "jp": "こっちですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.07D8",
+  "at": [
+   2008
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 18,
+  "jp": "すごいのよ。{nl}柊子ちゃんが大活躍してるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.080C",
+  "at": [
+   2060
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "よぉっし！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.081C",
+  "at": [
+   2076
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "おっ！{nl}いった！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0830",
+  "at": [
+   2096
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "やったぁ！{nl}ホームラン！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0840",
+  "at": [
+   2112
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "あいかわらず、すごいな。{nl}点差は………２８対４{sweat}{nl}どういう試合だ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.087C",
+  "at": [
+   2172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "勝った、勝った！{nl}圧勝だよ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.088C",
+  "at": [
+   2188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "すごいじゃないか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.089C",
+  "at": [
+   2204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "あ、来てくれたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.08A8",
+  "at": [
+   2216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "ああ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.08B8",
+  "at": [
+   2232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "今日はすっごく調子がいいんだ。{nl}次も応援してね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.08C8",
+  "at": [
+   2248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "ああ、がんばれよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0914",
+  "at": [
+   2324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "えっへへー、優勝だよ、優勝。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0920",
+  "at": [
+   2336
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "おめでとう♪{nl}しかし大活躍だったね。{nl}ホームラン連発じゃないか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0938",
+  "at": [
+   2360
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "スポーツは大得意だからね。{nl}毎日が球技大会だったら、{nl}嬉しいんだけどな♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.094C",
+  "at": [
+   2380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "おいおい………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0960",
+  "at": [
+   2400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 18,
+  "jp": "それじゃ、そろそろ帰ろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.096C",
+  "at": [
+   2412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "ああ、そうしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.09A4",
+  "at": [
+   2468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "さて、そろそろ時間だな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.09B8",
+  "at": [
+   2488
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "<name>！{nl}これから試合ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.09D4",
+  "at": [
+   2516
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "がんばってくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.09E0",
+  "at": [
+   2528
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "あ、遥ちゃんと絵美ちゃん。{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.09F8",
+  "at": [
+   2552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "遥たちは応援に来たです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0A04",
+  "at": [
+   2564
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "はは、ありがとう。{nl}でも、そちらの方はいいの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0A1C",
+  "at": [
+   2588
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "遥たちのクラスは、{nl}もう負けてしまったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0A34",
+  "at": [
+   2612
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "だから、遥と絵美ちゃんは、{nl}ここで応援するです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0A44",
+  "at": [
+   2628
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "うん、わかった。{nl}それじゃ、行ってくるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0A58",
+  "at": [
+   2648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "はいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0A6C",
+  "at": [
+   2668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "行ってらっしゃい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0A94",
+  "at": [
+   2708
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "<name>、すごいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0AAC",
+  "at": [
+   2732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "優勝、おめでとうございます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0AB8",
+  "at": [
+   2744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "ありがとう。{nl}二人の応援のおかげだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0AD0",
+  "at": [
+   2768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "そんな…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0AE4",
+  "at": [
+   2788
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "照れちゃうです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0AF0",
+  "at": [
+   2800
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "それじゃ、{nl}俺はそろそろ行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0B08",
+  "at": [
+   2824
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 18,
+  "jp": "はいです。{nl}それでは、遥たちはクラスに{nl}戻るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0B24",
+  "at": [
+   2852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 18,
+  "jp": "失礼しますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0B50",
+  "at": [
+   2896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 19,
+  "jp": "あれ、見学なんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0B64",
+  "at": [
+   2916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 19,
+  "jp": "だったら、大丈夫だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0B80",
+  "at": [
+   2944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 19,
+  "jp": "うん、それじゃねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s28.0BB0",
+  "at": [
+   2992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 20,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s28.0BBC",
+  "at": [
+   3004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 20,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s28.0BCC",
+  "at": [
+   3020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 21,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s28.0BDC",
+  "at": [
+   3036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 21,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s28.0BE8",
+  "at": [
+   3048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 21,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s28.0BF8",
+  "at": [
+   3064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s28.0C04",
+  "at": [
+   3076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s28.0C14",
+  "at": [
+   3092,
+   3144
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s28.0C20",
+  "at": [
+   3104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s28.0C30",
+  "at": [
+   3120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 24,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s28.0C3C",
+  "at": [
+   3132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 24,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s28.0C58",
+  "at": [
+   3160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 25,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s28.0C64",
+  "at": [
+   3172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 25,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s28.0C74",
+  "at": [
+   3188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s28.0C80",
+  "at": [
+   3200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s28.0C8C",
+  "at": [
+   3212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s28.0C98",
+  "at": [
+   3224
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 27,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s28.0CA0",
+  "at": [
+   3232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 27,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ }
+]

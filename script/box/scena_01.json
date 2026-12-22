@@ -1,0 +1,230 @@
+[
+ {
+  "id": "s01.008C",
+  "at": [
+   140
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "はあ………{sweat}{nl}朝っぱらから男に囲まれて………{nl}やだなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.00A0",
+  "at": [
+   160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "さて、授業が始まるな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.00BC",
+  "at": [
+   188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "ふぅ、今日も１日の始まりだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.00D8",
+  "at": [
+   216
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "ふわぁ～あ{sweat}{nl}眠い…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.00E8",
+  "at": [
+   232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "もう授業時間か。{nl}今日は、寝てようかな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0108",
+  "at": [
+   264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "早く昼休みにならないかな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0124",
+  "at": [
+   292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "今日１日は、何をしようかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0130",
+  "at": [
+   304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "そうだな、{nl}昼になってから考えよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0150",
+  "at": [
+   336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "さて、残りの時間もがんばろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.016C",
+  "at": [
+   364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "なんだか、腹が減ってしまった。{nl}ちゃんと昼は食べたんだけどなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.018C",
+  "at": [
+   396
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "授業が終わったら何しようかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.01A8",
+  "at": [
+   424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "早く終わらないかな………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.01C4",
+  "at": [
+   452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "退屈な時間が過ぎ去ってゆく……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0220",
+  "at": [
+   544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "よし、終わった終わった♪{nl}早速、遊びに行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0238",
+  "at": [
+   568
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "ふーーーーーー{sigh}{nl}今日は、なんだか疲れたな{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0250",
+  "at": [
+   592
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "やっと昼休みか。{nl}早く、この男だけの世界から{nl}抜け出そう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.026C",
+  "at": [
+   620
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "やっと開放されたよ。{nl}さて、何処に行こうかな♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.0284",
+  "at": [
+   644
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "よし、これで自由だ。{nl}今日は、何をしようかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s01.029C",
+  "at": [
+   668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "待ちに待った放課後だ♪{nl}",
+  "en": ""
+ }
+]

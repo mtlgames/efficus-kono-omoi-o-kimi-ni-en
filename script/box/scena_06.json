@@ -1,0 +1,6766 @@
+[
+ {
+  "id": "s06.06A0",
+  "at": [
+   1696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 32,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s06.06AC",
+  "at": [
+   1708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 32,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s06.06BC",
+  "at": [
+   1724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 33,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s06.06CC",
+  "at": [
+   1740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 33,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s06.06D8",
+  "at": [
+   1752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 33,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s06.06E8",
+  "at": [
+   1768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s06.06F4",
+  "at": [
+   1780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s06.0704",
+  "at": [
+   1796,
+   1848
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s06.0710",
+  "at": [
+   1808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s06.0720",
+  "at": [
+   1824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s06.072C",
+  "at": [
+   1836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 36,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s06.0748",
+  "at": [
+   1864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 37,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s06.0754",
+  "at": [
+   1876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 37,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s06.0764",
+  "at": [
+   1892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s06.0770",
+  "at": [
+   1904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s06.077C",
+  "at": [
+   1916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s06.0788",
+  "at": [
+   1928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s06.0790",
+  "at": [
+   1936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s06.07A8",
+  "at": [
+   1960,
+   5356,
+   7296,
+   7408,
+   7580,
+   7992,
+   8136,
+   8336,
+   8452,
+   10396,
+   10536,
+   10628,
+   11144
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.07BC",
+  "at": [
+   1980
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}夏樹ちゃんは、{nl}どうして転校してきたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.07D0",
+  "at": [
+   2000
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私は………{nl}お父さんが転勤したから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.07E0",
+  "at": [
+   2016
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あっ、俺と同じだ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.07F0",
+  "at": [
+   2032,
+   2960,
+   3484,
+   8640,
+   8956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0800",
+  "at": [
+   2048
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "お互い、大変ね。{nl}それじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0824",
+  "at": [
+   2084,
+   2400,
+   3036,
+   3148,
+   3640,
+   3748,
+   3884,
+   4004,
+   12288,
+   12432,
+   12576,
+   12724,
+   13192,
+   13492,
+   13616,
+   13776,
+   13968,
+   14088,
+   14272,
+   14444
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.083C",
+  "at": [
+   2108
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0848",
+  "at": [
+   2120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}エフィカス学園はどう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.085C",
+  "at": [
+   2140
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうね、基本的には女子校なのね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.086C",
+  "at": [
+   2156
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "お友達も出来て、とっても楽しいわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0878",
+  "at": [
+   2168
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "<name>は？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0888",
+  "at": [
+   2184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだなぁ……こっちは、{nl}基本的には男子校かな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0898",
+  "at": [
+   2200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "同じ学校なのに、面白いね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.08A4",
+  "at": [
+   2212
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーむ………{nl}面白いと言っていいのか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.08B8",
+  "at": [
+   2232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふふふ。{nl}それじゃ、そろそろ行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.08C8",
+  "at": [
+   2248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、それじゃあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.08E8",
+  "at": [
+   2280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やぁ、夏樹ちゃん。{nl}もうすぐ、体育祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.08FC",
+  "at": [
+   2300
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そ、そうね…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0908",
+  "at": [
+   2312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれ、どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0918",
+  "at": [
+   2328
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "な、なんでもないの{sigh}{nl}それじゃあ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0930",
+  "at": [
+   2352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれれ、行ってしまった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0950",
+  "at": [
+   2384,
+   3988
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、夏樹ちゃん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0974",
+  "at": [
+   2420
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ねえ、夏樹ちゃんは、{nl}何に出場するの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0984",
+  "at": [
+   2436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "出場………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0990",
+  "at": [
+   2448
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ほら、体育祭。{nl}俺は、１５００ｍなんだけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.09A4",
+  "at": [
+   2468
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "体育祭か………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.09B0",
+  "at": [
+   2480
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.09C0",
+  "at": [
+   2496
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ううん………{nl}私、ちょっと急いでるから{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.09D8",
+  "at": [
+   2520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん………どうしたんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.09F8",
+  "at": [
+   2552
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A10",
+  "at": [
+   2576
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あのさ、夏樹ちゃんって、{nl}どんな所が好き？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A20",
+  "at": [
+   2592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私は………そうね、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A30",
+  "at": [
+   2608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "日の当たる、{nl}静かなところが好きよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A40",
+  "at": [
+   2624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "公園とかかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A50",
+  "at": [
+   2640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、そんな感じかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A70",
+  "at": [
+   2672
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、夏樹ちゃん。{nl}ねえ、夏樹ちゃんが{nl}前に通ってた高校って、{nl}どんな所だったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A88",
+  "at": [
+   2696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうね……普通の女子高よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0A94",
+  "at": [
+   2708,
+   12796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0AA4",
+  "at": [
+   2724
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ごめんね{sigh}{nl}面白くなくって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0AB4",
+  "at": [
+   2740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "いや、そんな事はないよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0AD4",
+  "at": [
+   2772
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}もうすぐ、中間試験ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0AEC",
+  "at": [
+   2796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだよなぁ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0AFC",
+  "at": [
+   2812
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふふ………転入試験のほうが{nl}難しいって聞いたから、{nl}ちょっと安心かな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0B10",
+  "at": [
+   2832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "どうかなー{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0B20",
+  "at": [
+   2848
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もう、不安になっちゃうじゃない{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0B2C",
+  "at": [
+   2860
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ははは、とにかくがんばろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0B3C",
+  "at": [
+   2876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、がんばりましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0B5C",
+  "at": [
+   2908
+  ],
+  "n": 7,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}ねえ、<name>は、{nl}どの学科が得意なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0B80",
+  "at": [
+   2944
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "得意かぁ………どれといわれると、{nl}やっぱり英語かなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0BA0",
+  "at": [
+   2976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "今度、教えてもらえるかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0BAC",
+  "at": [
+   2988
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、いいよ。{nl}つたない英語だけどね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0BD0",
+  "at": [
+   3024,
+   3168,
+   3736,
+   4112,
+   4464,
+   4644,
+   5268,
+   6144,
+   7524,
+   7696,
+   10520,
+   13180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0BF0",
+  "at": [
+   3056
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ねえ、夏樹ちゃんが得意な学科って、{nl}何かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0C00",
+  "at": [
+   3072
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうね………{nl}やっぱり国語かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0C14",
+  "at": [
+   3092
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "わからない所があったら、{nl}いつでも聞いてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0C28",
+  "at": [
+   3112
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "なんてね{sigh}{nl}そこまで自信はないけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0C6C",
+  "at": [
+   3180
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、<name>が、{nl}前に通ってた学校って、{nl}どんな所だったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0C88",
+  "at": [
+   3208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "汗と筋肉が脈動する男子高校。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0C94",
+  "at": [
+   3220,
+   3684
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0CA4",
+  "at": [
+   3236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "なんだか、すごそうなところね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0CB0",
+  "at": [
+   3248
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、たしかに{nl}すごいところだった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0CD4",
+  "at": [
+   3284
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やぁ、夏樹ちゃん。{nl}そろそろ、この学園にも{nl}慣れてきたね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0CE8",
+  "at": [
+   3304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、そうね。{nl}最初は不安だったんだけど、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0CFC",
+  "at": [
+   3324
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "今では、転校してきて{nl}良かったって思うわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0D0C",
+  "at": [
+   3340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "俺もだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0D1C",
+  "at": [
+   3356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん。{nl}それじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0D40",
+  "at": [
+   3392
+  ],
+  "n": 7,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、<name>って、{nl}もしかして、変わってるのかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0D64",
+  "at": [
+   3428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なぜに？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0D70",
+  "at": [
+   3440
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "だって、<name>以外の男の子が、{nl}女の子と話してるところって、{nl}見たことないの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0D8C",
+  "at": [
+   3468
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん………{nl}みんな、照れ屋なんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0DA8",
+  "at": [
+   3496
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうそう。{nl}だから、俺が変わってるって{nl}わけではないよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0DC0",
+  "at": [
+   3520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、わかった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0DD0",
+  "at": [
+   3536,
+   4732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "それじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0DF0",
+  "at": [
+   3568
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}もうすぐ文化祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0E04",
+  "at": [
+   3588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そう………ね{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0E18",
+  "at": [
+   3608,
+   3704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれれ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0E4C",
+  "at": [
+   3660
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}夏樹ちゃんは、{nl}文化祭はどうするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0EB8",
+  "at": [
+   3768
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そういえば、文化祭は{nl}何処にいたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0ECC",
+  "at": [
+   3788
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私ね、どうしてもはずせない{nl}用事があって、文化祭には{nl}行けなかったの{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0EE0",
+  "at": [
+   3808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0EF0",
+  "at": [
+   3824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "でも、来年は行きたいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0EFC",
+  "at": [
+   3836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね、一緒に行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0F0C",
+  "at": [
+   3852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0F40",
+  "at": [
+   3904
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}もう、修学旅行の仕度は出来た？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0F54",
+  "at": [
+   3924
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ほとんど出来てるけど、{nl}あと、ちょっとかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0F64",
+  "at": [
+   3940
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0F74",
+  "at": [
+   3956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、とっても♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0FB8",
+  "at": [
+   4024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "もうすぐ、球技大会だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0FC4",
+  "at": [
+   4036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、そうね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0FD4",
+  "at": [
+   4052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "がんばってね、応援してるわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0FE0",
+  "at": [
+   4064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、ありがとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.0FF0",
+  "at": [
+   4080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "それじゃ、そろそろ行くから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.101C",
+  "at": [
+   4124
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}ねえ、智恵ちゃんって、すごいのね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1034",
+  "at": [
+   4148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1040",
+  "at": [
+   4160
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "智恵ちゃん、{nl}図書館にある本のタイトルを、{nl}全部憶えてるのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1054",
+  "at": [
+   4180
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "それはすごい！{nl}もしかして、全部読んだのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1064",
+  "at": [
+   4196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "どうかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1074",
+  "at": [
+   4212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "でも、智恵ちゃんなら、ありえそうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1094",
+  "at": [
+   4244
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もう、ずん吉ったら、{nl}何処に行っちゃったのかしら………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.10A4",
+  "at": [
+   4260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれ、夏樹ちゃん。{nl}どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.10B8",
+  "at": [
+   4280
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}な、なんでもないの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.10D8",
+  "at": [
+   4312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "誰かを、探してたのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.10F8",
+  "at": [
+   4344,
+   12896,
+   13028,
+   13312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1104",
+  "at": [
+   4356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "や、夏樹ちゃん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1118",
+  "at": [
+   4376
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、もうじき期末試験ね。{nl}勉強してる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1128",
+  "at": [
+   4392
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "実は、あんまりやってない{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1134",
+  "at": [
+   4404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふふ……私も{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1144",
+  "at": [
+   4420
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "しっかりしなくちゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1150",
+  "at": [
+   4432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.117C",
+  "at": [
+   4476
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}期末試験が終わったら、{nl}今年の学校行事も終わりね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1198",
+  "at": [
+   4504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "まだ終業式があるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.11A8",
+  "at": [
+   4520,
+   4804,
+   6224,
+   8372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.11B8",
+  "at": [
+   4536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "でも、もうこんな時期なんだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.11C4",
+  "at": [
+   4548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "早いよなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.11D0",
+  "at": [
+   4560
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん。{nl}もっと早くに転校してくれば{nl}良かったな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.11E8",
+  "at": [
+   4584
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "でも、その頃はまだ、{nl}<name>はいないんだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1204",
+  "at": [
+   4612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "何が言いたかったんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1234",
+  "at": [
+   4660
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}もうじき、クリスマスね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1250",
+  "at": [
+   4688
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "パーティーとか、するのかしら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.125C",
+  "at": [
+   4700
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん、どうだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.126C",
+  "at": [
+   4716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "楽しいクリスマスになるといいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1290",
+  "at": [
+   4752
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "クリスマスか………{nl}楽しければいいなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.12B4",
+  "at": [
+   4788
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}もう、今年も終りだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.12D4",
+  "at": [
+   4820
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ……クリスマスは、{nl}何か予定あるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.12E4",
+  "at": [
+   4836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん、どうだったかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.12F4",
+  "at": [
+   4852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もし空いてたら………{nl}ううん、なんでもない{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.130C",
+  "at": [
+   4876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ………行っちゃった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.132C",
+  "at": [
+   4908
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}今日も寒いね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1344",
+  "at": [
+   4932
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "もう１２月だからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1354",
+  "at": [
+   4948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "風邪ひかないように、{nl}気をつけてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1368",
+  "at": [
+   4968,
+   5092,
+   10584,
+   14388
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "それじゃあ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1388",
+  "at": [
+   5000
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.13A0",
+  "at": [
+   5024
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}今、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.13B0",
+  "at": [
+   5040
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "まだわからないことが多いから、{nl}色々と見て回っているの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.13C0",
+  "at": [
+   5056
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}ねえ、俺が案内しようか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.13D4",
+  "at": [
+   5076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ううん、大丈夫よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.13F0",
+  "at": [
+   5104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1410",
+  "at": [
+   5136
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}そういえば、夏樹ちゃんの趣味は何？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1420",
+  "at": [
+   5152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "え……どうして？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.142C",
+  "at": [
+   5164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "いや、なんとなく聞きたくって{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1438",
+  "at": [
+   5176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私の趣味は………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1448",
+  "at": [
+   5192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "日向ぼっこかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1454",
+  "at": [
+   5204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "日向ぼっこ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1464",
+  "at": [
+   5220
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ。{nl}太陽に当たると、気持ちいいのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1474",
+  "at": [
+   5236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "へえ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.14A0",
+  "at": [
+   5280
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ごめんね、今、まりあ先生に{nl}呼ばれてるの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.14BC",
+  "at": [
+   5308
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうか……{nl}それじゃあ、また今度ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.14CC",
+  "at": [
+   5324,
+   8764,
+   12676,
+   12848,
+   13280,
+   13584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1500",
+  "at": [
+   5376
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}いよいよ、エフィカスで{nl}最初の行事だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1518",
+  "at": [
+   5400
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、がんばってね。{nl}応援してるわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1528",
+  "at": [
+   5416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、がんばるよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1548",
+  "at": [
+   5448
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}もうじき体育祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.155C",
+  "at": [
+   5468
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ。{nl}がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1574",
+  "at": [
+   5492
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あっと……夏樹ちゃんのでる種目を、{nl}聞きたかったのにな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1598",
+  "at": [
+   5528
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、柊子ちゃんの妹さんの、{nl}遥ちゃんって知ってる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.15B4",
+  "at": [
+   5556
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、知ってるよ。{nl}（そういえば、この学園で{nl}　最初に知り合った子が、{nl}　遥ちゃんだったな………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.15D0",
+  "at": [
+   5584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もう知ってたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.15E0",
+  "at": [
+   5600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ちっちゃくって、可愛いよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.15EC",
+  "at": [
+   5612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ……そうだね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.160C",
+  "at": [
+   5644
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、<name>。{nl}朱美ちゃんの家って、{nl}どこかわかる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1628",
+  "at": [
+   5672
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "……いや、知らないけど。{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.163C",
+  "at": [
+   5692
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "朱美ちゃんに借りた教科書を{nl}返そうと思ったんだけど、{nl}ついつい忘れちゃって{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1654",
+  "at": [
+   5716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "家に届けようと思ったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1660",
+  "at": [
+   5728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーむ……とはいえ、わからないし{sigh}{nl}明日にした方がいいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1670",
+  "at": [
+   5744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうね、そうするわ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1684",
+  "at": [
+   5764
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そういえば、朱美の家って{nl}何処なんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.16A8",
+  "at": [
+   5800
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、夏樹ちゃん。{nl}夏樹ちゃんって、{nl}柊子たちと仲いいよね。{nl}ケンカとかしないんじゃない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.16C0",
+  "at": [
+   5824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私はしないけど…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.16CC",
+  "at": [
+   5836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "柊子と朱美がケンカするとか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.16D8",
+  "at": [
+   5848
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あの二人の場合、ケンカになっても{nl}たいしたことないんだけど、{nl}智恵ちゃんが怒ったときは大変。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.16EC",
+  "at": [
+   5868
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなの？{nl}普段は大人しそうに見えるけど…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.16FC",
+  "at": [
+   5884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ものすごく恐いのよ。{nl}普段からは想像できないもの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.170C",
+  "at": [
+   5900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん、そうなのか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.172C",
+  "at": [
+   5932
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、試験勉強はしてる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1744",
+  "at": [
+   5956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "一応、少しはやってるよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1750",
+  "at": [
+   5968
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1760",
+  "at": [
+   5984
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "転校して最初の試験だし、{nl}しっかりしなくちゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1770",
+  "at": [
+   6000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1790",
+  "at": [
+   6032
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}試験勉強、進んでる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.17A8",
+  "at": [
+   6056
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ボチボチと……かな{sigh}{nl}夏樹ちゃんは？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.17BC",
+  "at": [
+   6076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "少しはね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.17C8",
+  "at": [
+   6088
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "エフィカスって、{nl}私が前にいた学校より進んでるから、{nl}追いつくのが大変なの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.17DC",
+  "at": [
+   6108
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "たしかに……{sigh}{nl}進学校だからなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.180C",
+  "at": [
+   6156
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、智恵ちゃんを知らない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1828",
+  "at": [
+   6184
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ノートを見せてもらおうと{nl}思ったんだけど、{nl}何処にもいないの{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.183C",
+  "at": [
+   6204
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん……{nl}柊子達の所じゃないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1860",
+  "at": [
+   6240
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "それじゃあ、そろそろ行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.186C",
+  "at": [
+   6252,
+   10596
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.188C",
+  "at": [
+   6284
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、遥ちゃんって、{nl}すごく仲良しの子がいるのね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.189C",
+  "at": [
+   6300
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "仲良しの子？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.18AC",
+  "at": [
+   6316
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ。{nl}いつも一緒にいて、{nl}すごく微笑ましいの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.18C4",
+  "at": [
+   6340
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "その子もね、{nl}すごくちっちゃくて、{nl}可愛いのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.18E0",
+  "at": [
+   6368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "へえ…誰だろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1900",
+  "at": [
+   6400
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、遥ちゃんって、{nl}すごく頭がいいのね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.191C",
+  "at": [
+   6428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うん、そうらしいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.192C",
+  "at": [
+   6444
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私ね、この前、色々と{nl}教わっちゃった♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1944",
+  "at": [
+   6468
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "何を教わったんだろう………？{nl}変なことじゃ、{nl}なければいいけど{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.196C",
+  "at": [
+   6508
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "お～い、そこのイカした彼氏～{nl}私と一緒にお茶しない{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.197C",
+  "at": [
+   6524
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なにやってるの？{nl}夏樹ちゃん{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1990",
+  "at": [
+   6544
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あれ、おかしいいなぁ…これやると、{nl}お茶をごちそうしてくれるって{nl}朱美ちゃんが教えてくれたのに…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.19A4",
+  "at": [
+   6564
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "夏樹ちゃん、そういうことは{nl}やめといたほうがいいよ{sigh}{nl}（朱美も、ろくなこと教えないな）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.19CC",
+  "at": [
+   6604
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}試験、難しかったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.19E4",
+  "at": [
+   6628
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん、確かに{sigh}{nl}夏樹ちゃんは？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.19F4",
+  "at": [
+   6644
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "多分、大丈夫だと思う。{nl}智恵ちゃんが親切に{nl}教えてくれたから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A08",
+  "at": [
+   6664
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうか、智恵が教えてくれたんだ。{nl}じゃあ、問題ないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A1C",
+  "at": [
+   6684,
+   7960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、そうだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A3C",
+  "at": [
+   6716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "お腹痛い…{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A48",
+  "at": [
+   6728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "どうしたの？{nl}夏樹ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A58",
+  "at": [
+   6744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私、貧血グセがあるから{nl}直そうと思って…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A68",
+  "at": [
+   6760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ふむふむ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A78",
+  "at": [
+   6776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "貧血には{nl}レバーがいいっていうから…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A88",
+  "at": [
+   6792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "食べ過ぎちゃったんだ…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1A94",
+  "at": [
+   6804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "…うん{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1AA0",
+  "at": [
+   6816
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "な、なるほど{sigh}{nl}（とりあえず保健室かな{sigh}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1AC4",
+  "at": [
+   6852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "お～い、夏樹ちゃ～ん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1AD0",
+  "at": [
+   6864
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あら、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1AE4",
+  "at": [
+   6884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "夏樹ちゃんって{nl}けっこう歩くの早いんだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1AF8",
+  "at": [
+   6904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "……{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B04",
+  "at": [
+   6916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ど、どうしたの夏樹ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B10",
+  "at": [
+   6928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "…今、{nl}私、走ってたんだけど…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B20",
+  "at": [
+   6944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ご、ごめん…{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B40",
+  "at": [
+   6976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "えへへへ、見て見て{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B4C",
+  "at": [
+   6988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ん？どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B58",
+  "at": [
+   7000
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "このボールペン、かわいいでしょ？{nl}ペン先を出すと、{nl}上についてるピエロが、ベロ出すの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B6C",
+  "at": [
+   7020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、けっこういいかも。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1B7C",
+  "at": [
+   7036
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふふふ{nl}あ～げない{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1BA0",
+  "at": [
+   7072
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "夏樹ちゃんって、{nl}誰と一番、仲がいいの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1BB0",
+  "at": [
+   7088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "う～ん…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1BC0",
+  "at": [
+   7104
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "皆……かな。{nl}柊子ちゃんも、朱美ちゃんも{nl}智恵ちゃんも、皆大好き♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1BD8",
+  "at": [
+   7128
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もちろん<name>もよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1BEC",
+  "at": [
+   7148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なんだか照れちゃうな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1C0C",
+  "at": [
+   7180
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やぁ、夏樹ちゃん。{nl}夏樹ちゃんって、{nl}遥ちゃんと、気が合いそうだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1C20",
+  "at": [
+   7200
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "遥ちゃんって、柊子ちゃんの妹の？{nl}何度か、あったことあるけど…{nl}なんで？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1C34",
+  "at": [
+   7220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "少し、子供っぽいかなって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1C44",
+  "at": [
+   7236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そんなことないと思う{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1C54",
+  "at": [
+   7252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "でも、そうなのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1C60",
+  "at": [
+   7264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ははは、ごめん{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1C94",
+  "at": [
+   7316
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}そろそろ文化祭だけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1CA8",
+  "at": [
+   7336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうよね………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1CBC",
+  "at": [
+   7356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "………行っちゃった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1CDC",
+  "at": [
+   7388
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1D04",
+  "at": [
+   7428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そろそろ文化祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1D10",
+  "at": [
+   7440
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "う、うん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1D1C",
+  "at": [
+   7452
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "夏樹ちゃんは、{nl}文化祭はどうするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1D30",
+  "at": [
+   7472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私ね………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1D44",
+  "at": [
+   7492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれれ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1D78",
+  "at": [
+   7544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれ……ドボトボと行ってしまった。{nl}大丈夫かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1DB4",
+  "at": [
+   7604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、遥ちゃんって、{nl}中学生だったのね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1DC8",
+  "at": [
+   7624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "時々、中等部の制服を着てるから、{nl}変だなって思ってはいたんだけど…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1DDC",
+  "at": [
+   7644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私、びっくりしちゃった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1DF0",
+  "at": [
+   7664
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "今まで、小学生と思っていたのか{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1E1C",
+  "at": [
+   7708
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、悦子さんって知ってる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1E34",
+  "at": [
+   7732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ…一応は{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1E44",
+  "at": [
+   7748
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ちょっと変わってるけど、{nl}面白い人ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1E5C",
+  "at": [
+   7772
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "まあ、面白いといえば、{nl}面白い人だよ…うん{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1E80",
+  "at": [
+   7808
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、夏樹ちゃん。{nl}なにか、嬉しそうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1E94",
+  "at": [
+   7828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、もうすぐ修学旅行だから、{nl}今からすごく楽しみにしてるの♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1EA4",
+  "at": [
+   7844
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうか、修学旅行か。{nl}来週からだもんな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1EC8",
+  "at": [
+   7880
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、{nl}修学旅行って、皆と一緒に{nl}行動したりして、きっと楽しいよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1EDC",
+  "at": [
+   7900
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね。{nl}まくら投げやったりして楽しいよ。{nl}夏樹ちゃんは初めてなんだ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1EF4",
+  "at": [
+   7924
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、小学校や中学校の頃は{nl}休んじゃったから…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1F04",
+  "at": [
+   7940
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "でも、今回はいけるんだし。{nl}柊子達と一緒に楽しもうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1F50",
+  "at": [
+   8016
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もうすぐ、修学旅行ね。{nl}<name>は、もう準備は{nl}出来てるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1F68",
+  "at": [
+   8040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、ほとんどオッケーだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1F78",
+  "at": [
+   8056
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "じゃあ、もう当日を待つだけね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1F88",
+  "at": [
+   8072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "早く、出発の日にならないかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1F94",
+  "at": [
+   8084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "もう少しだよ。{nl}楽しい旅行にしようね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1FA8",
+  "at": [
+   8104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、そうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1FDC",
+  "at": [
+   8156
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、旅行中は、{nl}ずっと男子部にいるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1FEC",
+  "at": [
+   8172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん……わからないや{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.1FFC",
+  "at": [
+   8188
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もし時間があったら、{nl}こっちにも遊びに来てね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.200C",
+  "at": [
+   8204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、そうするよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.202C",
+  "at": [
+   8236
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}修学旅行、楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2040",
+  "at": [
+   8256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2050",
+  "at": [
+   8272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "一緒のグループなら、{nl}もっと楽しみなのに………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2060",
+  "at": [
+   8288
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "えっ、どうかした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2070",
+  "at": [
+   8304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ううん{sigh}　なんでもない{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.20A4",
+  "at": [
+   8356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}もうすぐ、修学旅行だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.20C4",
+  "at": [
+   8388
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "先週、文化祭があったばかりなのに、{nl}早いわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.20D4",
+  "at": [
+   8404
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "今月は、色々と行事があるからね。{nl}楽しい月にしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.20E4",
+  "at": [
+   8420
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.211C",
+  "at": [
+   8476
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえねえ、さっきね、{nl}遥ちゃんが、同じくらいの子と、{nl}一緒に遊んでたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2134",
+  "at": [
+   8500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "とっても仲が良さそうで…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2140",
+  "at": [
+   8512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "たぶん、絵美ちゃんじゃないかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.214C",
+  "at": [
+   8524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "知り合いなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.215C",
+  "at": [
+   8540
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "<name>って、友達が多いのね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.216C",
+  "at": [
+   8556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "まあ…一応ね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.218C",
+  "at": [
+   8588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、男子部は楽しい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2198",
+  "at": [
+   8600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "いや、苦しい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.21A4",
+  "at": [
+   8612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "苦しい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.21B0",
+  "at": [
+   8624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "男ばっかりで、息が詰まるよ{sigh}{nl}やっぱり、俺は共学がいいな{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.21D0",
+  "at": [
+   8656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "でも、いつも女子部に{nl}遊びに来るよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.21E0",
+  "at": [
+   8672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "憩いの一時だからね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2200",
+  "at": [
+   8704
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2210",
+  "at": [
+   8720
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}今ね、買い物の途中なの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2228",
+  "at": [
+   8744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}それじゃあ、また今度ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.225C",
+  "at": [
+   8796
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ね、<name>って{nl}ピザ屋さんで{nl}バイトしてるんでしょ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2278",
+  "at": [
+   8824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うん、そうだけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2288",
+  "at": [
+   8840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "おいしいの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2294",
+  "at": [
+   8852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "けっこう、いけると思うよ。{nl}今度、食べにきなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.22A8",
+  "at": [
+   8872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "やったー！{nl}ごちそうさま～{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.22CC",
+  "at": [
+   8908
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、球技大会では、{nl}どの種目に出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.22E8",
+  "at": [
+   8936
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "実はまだ決まってないんだ。{nl}ウチのクラスは、{nl}まとまりが悪くて{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.230C",
+  "at": [
+   8972
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "応援するから、がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2318",
+  "at": [
+   8984,
+   10572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ、がんばるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2338",
+  "at": [
+   9016
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃん。{nl}今月も、あとちょっとだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.234C",
+  "at": [
+   9036
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうね。{nl}転校して来て、{nl}もう２ヶ月経っちゃったのね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2364",
+  "at": [
+   9060
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もっと、時間がゆっくり進めば{nl}いいのにね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.237C",
+  "at": [
+   9084
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "それはそれで、困る………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.239C",
+  "at": [
+   9116
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、<name>は、{nl}スポーツ少年なんだって？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.23B8",
+  "at": [
+   9144
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ちょっと、うらやましいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.23C4",
+  "at": [
+   9156
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "スポーツ少年………{sigh}{nl}それ、誰から聞いたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.23D8",
+  "at": [
+   9176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "朱美ちゃんよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.23EC",
+  "at": [
+   9196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "朱美のやつ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.240C",
+  "at": [
+   9228
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "夏樹ちゃんってさ、{nl}変わった名字だよね。{nl}最初、「ごひゃくくら」って{nl}読んじゃったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2424",
+  "at": [
+   9252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "やっぱり、そう？{nl}前の学校でも言われたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2434",
+  "at": [
+   9268
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん、{nl}やっぱりそうなのか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2458",
+  "at": [
+   9304
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふ～…{nl}柊子ちゃんや朱美ちゃんが{nl}うらやましいな…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.246C",
+  "at": [
+   9324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "どうして？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.247C",
+  "at": [
+   9340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "いつも、あんなに元気だから…{nl}私も、あんなふうになりたいな…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.248C",
+  "at": [
+   9356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "いや、夏樹ちゃんは{nl}そのままでいいと思うよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.24A0",
+  "at": [
+   9376
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふふふ、{nl}ありがとう、優しいのね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.24C4",
+  "at": [
+   9412
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "秋って、食べ物が{nl}おいしく感じる季節よねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.24D4",
+  "at": [
+   9428
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね。{nl}「食欲の秋」っていうからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.24E8",
+  "at": [
+   9448
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "やっぱり？{nl}そうよね～{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.250C",
+  "at": [
+   9484
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "秋といえば{nl}落ち葉よね…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.251C",
+  "at": [
+   9500
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうかな？{nl}まぁ…そうともいえるか…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2530",
+  "at": [
+   9520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "思い出すな……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.253C",
+  "at": [
+   9532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なにを？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.254C",
+  "at": [
+   9548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ううん、なんでもない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.256C",
+  "at": [
+   9580
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "夏樹ちゃんって、{nl}朱美とかと、どこで遊んでるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.257C",
+  "at": [
+   9596
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "この前は、{nl}一緒にゲームセンターに行ったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2590",
+  "at": [
+   9616
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "朱美ちゃんに、クマのぬいぐるみ{nl}取ってもらっちゃった。{nl}すごく、かわいいのよ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.25A4",
+  "at": [
+   9636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "へえ、そうだったんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.25C4",
+  "at": [
+   9668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふふふ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.25D0",
+  "at": [
+   9680
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なんか、うれしそうだね。{nl}夏樹ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.25E4",
+  "at": [
+   9700
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "街を歩いてたら、{nl}カルガモの親子づれ見ちゃった{heart}{nl}初めてだったから、{nl}すっごく、うれしかったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.25FC",
+  "at": [
+   9724
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、俺も見たことあるよ。{nl}かわいいよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.260C",
+  "at": [
+   9740
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "なんか、見てるだけで{nl}幸せな気分になちゃった{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2630",
+  "at": [
+   9776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やぁ、夏樹ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.263C",
+  "at": [
+   9788
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>ねぇ、聞いてくれる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2650",
+  "at": [
+   9808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なに？どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.265C",
+  "at": [
+   9820
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "この前、横断歩道わたろうとしたら{nl}音楽が流れたきたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.266C",
+  "at": [
+   9836
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うん、あるね。{nl}そうゆう、横断歩道。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.267C",
+  "at": [
+   9852
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私、つい音楽に気をとられて{nl}気が付いたら、{nl}信号赤になってたの{sweat}{nl}それを話したら、{nl}柊子ちゃんに笑われちゃって…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2698",
+  "at": [
+   9880
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ははは、{nl}夏樹ちゃんらしいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.26BC",
+  "at": [
+   9916
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}昨夜ね、雨が降ったのよ。{nl}気付いた？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.26D8",
+  "at": [
+   9944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "いや、寝てた{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.26E8",
+  "at": [
+   9960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ふふ…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.26F8",
+  "at": [
+   9976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "どうせなら、雪が降ればいいのにね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2704",
+  "at": [
+   9988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2724",
+  "at": [
+   10020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、探してたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2730",
+  "at": [
+   10032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "俺を？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2740",
+  "at": [
+   10048
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "さっきね、遥ちゃんに、{nl}ボイスガンっていうのをもらったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2754",
+  "at": [
+   10068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "それで、早速、見せようと思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2760",
+  "at": [
+   10080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ボイスガン…{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2770",
+  "at": [
+   10096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "いくね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.277C",
+  "at": [
+   10108
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うわっ、危ない！！{nl}人に向けちゃダメだよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2790",
+  "at": [
+   10128
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "えっ{sigh}{nl}だって、人に向けて使うんだって{nl}聞いたわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.27A4",
+  "at": [
+   10148
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "それは痴漢撃退用のやつだってば{sigh}{nl}むやみに使っちゃダメだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.27C8",
+  "at": [
+   10184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、夏樹ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.27D4",
+  "at": [
+   10196
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}今、悦子さんとお話をしてたの。{nl}とても面白い人よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.27F0",
+  "at": [
+   10224
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうかもしれないな。{nl}しかも謎の多い人だし{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2804",
+  "at": [
+   10244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あはは、いえてるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2824",
+  "at": [
+   10276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "もう１２月だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2830",
+  "at": [
+   10288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もうすぐ冬休みね。{nl}皆、クリスマスはどうするのかなあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2840",
+  "at": [
+   10304
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "きっと、皆で集まって{nl}大騒ぎするんじゃないかな？{nl}あの連中はそういうのが好きだから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2858",
+  "at": [
+   10328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "いいなあ…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2864",
+  "at": [
+   10340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "もちろん夏樹ちゃんも{nl}呼ばれると思うよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2878",
+  "at": [
+   10360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "本当？{nl}そうだと嬉しいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.28B4",
+  "at": [
+   10420
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、さっき智恵ちゃんがね、{nl}怖い顔して走って行ったの{sigh}{nl}何か、あったのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.28C8",
+  "at": [
+   10440
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "たぶん、柊子を追いかけて{nl}いるんだよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.28DC",
+  "at": [
+   10460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "きっとそうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.28EC",
+  "at": [
+   10476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "智恵ちゃんも、大変ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.28F8",
+  "at": [
+   10488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "まったくだ………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2940",
+  "at": [
+   10560
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "試験勉強、がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.299C",
+  "at": [
+   10652
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "今日ね、智恵ちゃんの家で、{nl}勉強会をするの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.29B0",
+  "at": [
+   10672
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "柊子ちゃんや朱美ちゃんも{nl}来るんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.29C4",
+  "at": [
+   10692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "私、すごく楽しみなの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.29D8",
+  "at": [
+   10712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "はたして、あの二人が{nl}素直に来るだろうか………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.29FC",
+  "at": [
+   10748
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}もう、今年の学校行事は{nl}終わっちゃったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2A18",
+  "at": [
+   10776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね………{nl}後は、終業式を残すのみか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2A28",
+  "at": [
+   10792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、冬休みは、どうするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2A34",
+  "at": [
+   10804
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "冬休みか………{nl}特に、予定はないなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2A48",
+  "at": [
+   10824
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もしよかったら、冬休みに、{nl}一緒に遊びに行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2A58",
+  "at": [
+   10840
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね。{nl}そうしようか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2A68",
+  "at": [
+   10856
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2A88",
+  "at": [
+   10888
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あっ、<name>。{nl}ねえ、今年も、{nl}もう１ヶ月ないのよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2AA4",
+  "at": [
+   10916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ああ……早いものだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2AB4",
+  "at": [
+   10932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、来年もこうして、{nl}私とお話してくれる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2AC4",
+  "at": [
+   10948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "もちろんだよ{sigh}{nl}一体、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2AD8",
+  "at": [
+   10968
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ううん、なんでもないの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2AE8",
+  "at": [
+   10984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ちょっと………ね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2AFC",
+  "at": [
+   11004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "夏樹ちゃん………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2B1C",
+  "at": [
+   11036
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、<name>。{nl}今月はね、雪が降るかも{nl}しれないんだって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2B3C",
+  "at": [
+   11068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "今朝の、天気予報でいってたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2B48",
+  "at": [
+   11080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうか…降るといいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2B54",
+  "at": [
+   11092
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2B64",
+  "at": [
+   11108
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "クリスマスに降ったら、{nl}きっと素敵よね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2BA0",
+  "at": [
+   11168
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ…最近の智恵ちゃん、{nl}おとなしいわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2BB0",
+  "at": [
+   11184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだね…{nl}少し疲れたんじゃないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2BC0",
+  "at": [
+   11200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そうね…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2BD0",
+  "at": [
+   11216
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "もしかして、嵐の前の静けさ{nl}だったりして。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2BE0",
+  "at": [
+   11232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "それは怖いな…{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2C00",
+  "at": [
+   11264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "<name>って、外国とか{nl}行ったときある？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2C14",
+  "at": [
+   11284
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "どうしたの急に？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2C24",
+  "at": [
+   11300
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "昨日、テレビで{nl}色々な国へ旅行する番組やってたの。{nl}私も旅行に行きたくなっちゃって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2C38",
+  "at": [
+   11320
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "たしかにいいけど、{nl}学生のうちじゃ、行けるとしたら{nl}国内ぐらいじゃないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2C50",
+  "at": [
+   11344
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "国内もいいね{heart}{nl}北海道とか九州とか{nl}私も行ってみたいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2C78",
+  "at": [
+   11384
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ファーストフードのお店で、{nl}小さい、おもちゃがあってね、{nl}私、ほしいんだけど、{nl}どうやったらもらえるのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2C90",
+  "at": [
+   11408
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "店によってちがうみたいだけど、{nl}俺のときは、なんとかセットを{nl}頼んだときに、付いてきたよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2CA8",
+  "at": [
+   11432
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "え、いいな、いいなぁ～{nl}私もほしいいなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2CB8",
+  "at": [
+   11448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "今度、もらったらあげるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2CC8",
+  "at": [
+   11464
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "本当に！{nl}ありがとう、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2CF4",
+  "at": [
+   11508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2D00",
+  "at": [
+   11520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ど、どうしたの{sigh}{nl}じーーっと見つめて？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2D10",
+  "at": [
+   11536
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "この前ね、智恵ちゃんと、{nl}エッセイ風のお話を書こうかって、{nl}話をしてたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2D24",
+  "at": [
+   11556
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "それで、<name>にも{nl}出てもらおうかなって思って、{nl}観察してたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2D40",
+  "at": [
+   11584
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "え？{nl}俺、かっこいい役？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2D54",
+  "at": [
+   11604
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、{nl}おちゃめな四人組に、{nl}からかわれたり、{nl}いじめられたりする役。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2D6C",
+  "at": [
+   11628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "ひどい役だな…{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2D8C",
+  "at": [
+   11660
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねぇ、<name>は{nl}エレベーターとかよく乗る？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2DA4",
+  "at": [
+   11684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "え？そうだな…{nl}デパートとかでは乗るかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2DB4",
+  "at": [
+   11700
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "そっか…{nl}私、エレベーターってダメなの{sweat}{nl}移動してるときに、{nl}気持ち悪くなっちゃって…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2DCC",
+  "at": [
+   11724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なるほど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2DD8",
+  "at": [
+   11736
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "かといって、{nl}階段だと疲れちゃうし…{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2DE8",
+  "at": [
+   11752
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "だったら、{nl}エスカレーターに乗ればいいよ。{nl}あれなら、疲れないし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2E00",
+  "at": [
+   11776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うふふ、そうよね。{nl}これからはそうするね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2E24",
+  "at": [
+   11812
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やぁ、夏樹ちゃん。{nl}夏樹ちゃんって、{nl}嫌いな食べ物ってないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2E3C",
+  "at": [
+   11836
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "特にないけど、{nl}あんまり食べられないの。{nl}この前も、ファーストフードで{nl}食べきれなくて、残しちゃったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2E54",
+  "at": [
+   11860
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}ちょっと、もったいないね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2E64",
+  "at": [
+   11876
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "朱美ちゃんもそう言って{nl}私が残したもの、食べてくれるの。{nl}すごく、やさしいよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2E78",
+  "at": [
+   11896
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そ、そうだね{sweat}{nl}（食い意地がはっている{nl}　だけだと、思うな{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2EA0",
+  "at": [
+   11936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "くしゅん！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2EAC",
+  "at": [
+   11948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれ、夏樹ちゃん。{nl}風邪でもひいたのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2EC0",
+  "at": [
+   11968
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ううん、風邪じゃないわ{sigh}{nl}きっと誰かがウワサをしているのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2ED0",
+  "at": [
+   11984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うーん、それならいいんだけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2EE0",
+  "at": [
+   12000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、大丈夫よ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F00",
+  "at": [
+   12032
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、<name>。{nl}お正月はどうしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F18",
+  "at": [
+   12056
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうだなあ、多分、{nl}家でゴロゴロしていると思うけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F2C",
+  "at": [
+   12076
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うふふ、私と一緒なんだ。{nl}私も家族そろって家でお正月を{nl}楽しんでいるのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F40",
+  "at": [
+   12096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やっぱり、それが一番だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F50",
+  "at": [
+   12112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、私もそう思う。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F70",
+  "at": [
+   12144
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ねえ、<name>。{nl}来年は３年生になるでしょ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F88",
+  "at": [
+   12168
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "うん、そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2F98",
+  "at": [
+   12184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "同じクラスになれるといいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2FA4",
+  "at": [
+   12196
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "それはムリじゃないかな{sigh}{nl}男子と女子は別々だからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2FB8",
+  "at": [
+   12216
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "あ、そうか{sigh}{nl}なんか、つまらないね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2FC8",
+  "at": [
+   12232
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "はは、そうだね。{nl}でも、昼休みはいつもみたいに{nl}遊びに来れるから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.2FE0",
+  "at": [
+   12256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "うん、待ってるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3018",
+  "at": [
+   12312,
+   12456
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "やっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.302C",
+  "at": [
+   12332,
+   12476
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、夏樹ちゃんと柊子。{nl}何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.303C",
+  "at": [
+   12348
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "ボクは、夏樹ちゃんに学校を{nl}案内してるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.304C",
+  "at": [
+   12364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}それじゃ、また後でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3060",
+  "at": [
+   12384,
+   12528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3070",
+  "at": [
+   12400,
+   12544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "まったねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.30D0",
+  "at": [
+   12496
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "柊子ちゃんに、町を{nl}案内しもらってるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.30E0",
+  "at": [
+   12512
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}それじゃ、また今度ね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3138",
+  "at": [
+   12600,
+   12748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "おや、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3144",
+  "at": [
+   12612
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれ、朱美。{nl}夏樹ちゃんと、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3154",
+  "at": [
+   12628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "夏樹に、学校を案内してるのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3160",
+  "at": [
+   12640
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "何？{nl}夏樹ちゃんに、用事？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3170",
+  "at": [
+   12656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "いや、そうじゃないんだけどね{sigh}{nl}それじゃ、また後で。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3194",
+  "at": [
+   12692,
+   12864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "それじゃねー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.31D8",
+  "at": [
+   12760
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれ、朱美も一緒なんだ。{nl}二人で何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.31EC",
+  "at": [
+   12780
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "朱美ちゃんに、{nl}色々と案内してもらってる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.320C",
+  "at": [
+   12812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "あら？{nl}あたしは邪魔かな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.321C",
+  "at": [
+   12828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "こらこら{sigh}{nl}それじゃ、また後で。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3270",
+  "at": [
+   12912
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3284",
+  "at": [
+   12932
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、何やってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3290",
+  "at": [
+   12944
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "夏樹ちゃんを案内してるの。{nl}まだ、転校したてで、{nl}学校になれてないから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.32A4",
+  "at": [
+   12964,
+   13116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうなんだ。{nl}それじゃ、また後で。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.32B4",
+  "at": [
+   12980,
+   13132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "ええ、それじゃぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.32C4",
+  "at": [
+   12996,
+   13148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.32F4",
+  "at": [
+   13044,
+   13516,
+   14292
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "あら、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3308",
+  "at": [
+   13064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれれ、智恵が一緒にいる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3314",
+  "at": [
+   13076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3320",
+  "at": [
+   13088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "いや、なんでもない{sigh}{nl}町を案内してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3330",
+  "at": [
+   13104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "ええ、そうなの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.33A0",
+  "at": [
+   13216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "おや？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.33AC",
+  "at": [
+   13228
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれれ、なんで朱美が{nl}一緒にいるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.33C0",
+  "at": [
+   13248
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "ふぅーん………{nl}なんでねぇ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.33D0",
+  "at": [
+   13264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "じゃ、じゃあ、またね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3410",
+  "at": [
+   13328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "やほー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.341C",
+  "at": [
+   13340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "おや？{nl}二人で、何してたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3430",
+  "at": [
+   13360
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "<name>の話をしてたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3440",
+  "at": [
+   13376
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "俺の話？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3450",
+  "at": [
+   13392
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "うん、<name>は、{nl}面白いなって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3468",
+  "at": [
+   13416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "面白い………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3474",
+  "at": [
+   13428
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "<name>は、何してたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3484",
+  "at": [
+   13444
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "い、いや、大した事じゃないよ{sigh}{nl}じゃぁね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.34A8",
+  "at": [
+   13480
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "や、夏樹ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.34E0",
+  "at": [
+   13536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれ、いたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.34F0",
+  "at": [
+   13552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "「いたんだ」はないでしょ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.34FC",
+  "at": [
+   13564
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "い、いや、その………{nl}それじゃ、またね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3548",
+  "at": [
+   13640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "やっ、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3554",
+  "at": [
+   13652
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、夏樹ちゃんと柊子。{nl}俺はちょっと、うろうろ{nl}してたんだけどね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3568",
+  "at": [
+   13672
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "あはは、<name>らしいや。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.357C",
+  "at": [
+   13692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "柊子達は、何してたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.358C",
+  "at": [
+   13708
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "修学旅行の相談だよ。{nl}もうじきだからね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.359C",
+  "at": [
+   13724
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "なるほどね。{nl}それじゃ、そろそろ行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.35B0",
+  "at": [
+   13744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ええ、それじゃぁね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.35E8",
+  "at": [
+   13800
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "やっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.35FC",
+  "at": [
+   13820
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、何してるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.360C",
+  "at": [
+   13836
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "<name>の噂話♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.361C",
+  "at": [
+   13852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "俺の噂？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.362C",
+  "at": [
+   13868
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "<name>って、{nl}行動力あるねって、話してたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3640",
+  "at": [
+   13888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "そうかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3650",
+  "at": [
+   13904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "そうよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3660",
+  "at": [
+   13920
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 39,
+  "jp": "あ、そろそろいかないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3670",
+  "at": [
+   13936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "それじゃぁ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.36A8",
+  "at": [
+   13992
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 39,
+  "jp": "おや、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.36BC",
+  "at": [
+   14012
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれれ、夏樹ちゃん。{nl}悦子さんと、何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.36D0",
+  "at": [
+   14032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "な、なんでもないの{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.36E4",
+  "at": [
+   14052
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あれれ？{nl}ねえ、悦子さん………もういないし{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3720",
+  "at": [
+   14112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "またね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3730",
+  "at": [
+   14128
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 39,
+  "jp": "あら、何をしているのです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.373C",
+  "at": [
+   14140
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、まりあ先生。{nl}夏樹ちゃんと、{nl}何を話してたんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3750",
+  "at": [
+   14160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 39,
+  "jp": "ちょっと成績についてです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3760",
+  "at": [
+   14176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 39,
+  "jp": "彼女、なかなか優秀ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3770",
+  "at": [
+   14192
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 39,
+  "jp": "英語が苦手なのが、{nl}担任としてはつらいところですが。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3780",
+  "at": [
+   14208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "へえ～………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3790",
+  "at": [
+   14224
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 39,
+  "jp": "そ・れ・で、あなたは{nl}何をしているのです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.37A0",
+  "at": [
+   14240
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "さ、さいなら～{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.37E8",
+  "at": [
+   14312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やっ、２人そろって、何してたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.37F8",
+  "at": [
+   14328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "ケルト神話について、話してたの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3804",
+  "at": [
+   14340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "む、難しそうだね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3814",
+  "at": [
+   14356
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "そんな事ないわよ。{nl}今度、本を貸してあげるね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3824",
+  "at": [
+   14372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "あ、ああ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3844",
+  "at": [
+   14404
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 39,
+  "jp": "またね、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3884",
+  "at": [
+   14468
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "や、<name>",
+  "en": ""
+ },
+ {
+  "id": "s06.3894",
+  "at": [
+   14484
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "やあ、夏樹ちゃんと柊子。{nl}何してたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.38A8",
+  "at": [
+   14504
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "今度二人で、{nl}何処かに遊びに行こうって{nl}話になって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.38C0",
+  "at": [
+   14528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "何処にしようか決めてたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.38CC",
+  "at": [
+   14540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 39,
+  "jp": "それで、何処になったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.38DC",
+  "at": [
+   14556
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "まだ決まってないんだ{sigh}{nl}もう少し、検討しなくちゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.38F0",
+  "at": [
+   14576
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 39,
+  "jp": "それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s06.3900",
+  "at": [
+   14592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 39,
+  "jp": "じゃあ、またね。{nl}",
+  "en": ""
+ }
+]

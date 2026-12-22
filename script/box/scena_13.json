@@ -1,0 +1,350 @@
+[
+ {
+  "id": "s13.00DC",
+  "at": [
+   220
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "うーん……もう朝か……………{nl}さっさと起きて、学校へ行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.00F8",
+  "at": [
+   248
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "眠い…………{nl}などとは言ってられないな{sweat}{nl}早く起きよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0118",
+  "at": [
+   280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "眠い………{nl}お休み………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.012C",
+  "at": [
+   300
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "うーーーー{sweat}{nl}仕方ない、起きるか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0148",
+  "at": [
+   328
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "うん、今日はすっきり起きれたな。{nl}さて、学校へ行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0164",
+  "at": [
+   356
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "うーーーーー{sweat}{nl}学校作ったやつ、死刑！{nl}なんて言っててもしょうがない。{nl}とっとと起きよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.018C",
+  "at": [
+   396
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "ふぁ～。{nl}今日は休日だ。{nl}遊びに行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.01BC",
+  "at": [
+   444
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "んん………{nl}うわっ、な、なんだ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.01E8",
+  "at": [
+   488
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 9,
+  "jp": "あっさでっすよ～{heart}{nl}はやく起きないと遅刻しちゃうぞ！{nl}遥ちゃんからのお願いです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0200",
+  "at": [
+   512
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 9,
+  "jp": "お、{nl}き、{nl}てっ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.022C",
+  "at": [
+   556
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 9,
+  "jp": "な、なんなんだ？{nl}まさか昨日入れたソフトはこれか！？{nl}とにかく、遥ちゃんに聞かないとな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0288",
+  "at": [
+   648
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "朝です。{nl}起きるですよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.029C",
+  "at": [
+   668
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "うー………{nl}おはよう、遥ちゃん{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.02C0",
+  "at": [
+   704
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "あっさでーす♪{nl}早く起きないと、遅刻するですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.02D4",
+  "at": [
+   724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "………起きよう{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.02F4",
+  "at": [
+   756
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "早く起きるです。{nl}遅刻すると、怒られるですよ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0308",
+  "at": [
+   776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "うむー………{nl}もうこんな時間か。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.032C",
+  "at": [
+   812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "グッドモーニングです。{nl}起きるですよ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0340",
+  "at": [
+   832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "グッドモーニング、遥ちゃん{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0360",
+  "at": [
+   864
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 10,
+  "jp": "さわやかな朝です！{nl}今日も元気に起きるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0374",
+  "at": [
+   884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "元気じゃないけど………{nl}起きよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.03A4",
+  "at": [
+   932
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "そういえば、今日は柊子と{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.03EC",
+  "at": [
+   1004
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 13,
+  "jp": "そういえば、今日は智恵と{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0434",
+  "at": [
+   1076
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "そういえば、今日は朱美と{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.047C",
+  "at": [
+   1148
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "そういえば、今日は夏樹ちゃんと{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.04C4",
+  "at": [
+   1220
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 19,
+  "jp": "そういえば、今日は遥ちゃんと{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.050C",
+  "at": [
+   1292
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 21,
+  "jp": "そういえば、今日は絵美ちゃんと{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.0554",
+  "at": [
+   1364
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 23,
+  "jp": "そういえば、今日は恵さんと{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s13.059C",
+  "at": [
+   1436
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そういえば、今日は泉さんと{nl}デートの日だったな。{nl}忘れないようにしないと。{nl}",
+  "en": ""
+ }
+]

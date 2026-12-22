@@ -1,0 +1,7294 @@
+[
+ {
+  "id": "s09.0A68",
+  "at": [
+   2664
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 34,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s09.0A74",
+  "at": [
+   2676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 34,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0A84",
+  "at": [
+   2692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s09.0A94",
+  "at": [
+   2708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s09.0AA0",
+  "at": [
+   2720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 35,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s09.0AB0",
+  "at": [
+   2736
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 37,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0ABC",
+  "at": [
+   2748
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 37,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0ACC",
+  "at": [
+   2764,
+   2816
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 37,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s09.0AD8",
+  "at": [
+   2776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 37,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0AE8",
+  "at": [
+   2792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s09.0AF4",
+  "at": [
+   2804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0B10",
+  "at": [
+   2832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s09.0B1C",
+  "at": [
+   2844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 39,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s09.0B2C",
+  "at": [
+   2860
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s09.0B38",
+  "at": [
+   2872
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s09.0B44",
+  "at": [
+   2884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 40,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s09.0B50",
+  "at": [
+   2896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0B58",
+  "at": [
+   2904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0B70",
+  "at": [
+   2928,
+   9376,
+   9496,
+   13272
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、<name>です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0B88",
+  "at": [
+   2952
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥に、なにか用事ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0B94",
+  "at": [
+   2964
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "いや、姿を見掛けたもんで………{sigh}{nl}エフィカスのこととか、{nl}色々と聞こうと思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0BA8",
+  "at": [
+   2984
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです。{nl}なんでも、聞いてください♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0BB8",
+  "at": [
+   3000
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "ええとね……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0BD4",
+  "at": [
+   3028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "わかったですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0BE0",
+  "at": [
+   3040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、大体わかったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0BEC",
+  "at": [
+   3052,
+   6028,
+   11028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "では、遥は行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C0C",
+  "at": [
+   3084
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あ、遥ちゃん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C1C",
+  "at": [
+   3100,
+   7436,
+   8308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、こんにちはです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C28",
+  "at": [
+   3112
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "そういえば、遥ちゃんは、{nl}柊子の妹だよね。{nl}柊子って、普段はどんな感じ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C3C",
+  "at": [
+   3132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "そうですねえ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C4C",
+  "at": [
+   3148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "普段も全然変わらないですよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C5C",
+  "at": [
+   3164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "たくさん食べて、{nl}たくさん運動するです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C70",
+  "at": [
+   3184
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "でも、物忘れが激しいですから、{nl}注意した方がいいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C80",
+  "at": [
+   3200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "はは、ありがとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0C90",
+  "at": [
+   3216
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです。{nl}では、遥は行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0CB4",
+  "at": [
+   3252,
+   3540,
+   4660,
+   5752,
+   5832,
+   5956,
+   6144,
+   6284,
+   15324,
+   15512,
+   15936,
+   16064
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0CC8",
+  "at": [
+   3272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やぁ、遥ちゃん。{nl}遥ちゃんは、中等部だよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0CDC",
+  "at": [
+   3292
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです。{nl}遥は、中等部の２年生です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0CF0",
+  "at": [
+   3312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "先輩も、一度遊びに来るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0CFC",
+  "at": [
+   3324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "はは、今度ね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0D1C",
+  "at": [
+   3356,
+   3424,
+   8528,
+   14408,
+   14628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0D30",
+  "at": [
+   3376
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あれま………{nl}悲しそうに歩いていってしまった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0D54",
+  "at": [
+   3412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あ、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0D74",
+  "at": [
+   3444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "いったい、どうしたんだろう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0D94",
+  "at": [
+   3476,
+   12204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "遥ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0DA0",
+  "at": [
+   3488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥には、夢も希望も無いです………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0DB4",
+  "at": [
+   3508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "おーい……………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0DE8",
+  "at": [
+   3560
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん。{nl}もうすぐ、体育祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0DFC",
+  "at": [
+   3580,
+   11536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E10",
+  "at": [
+   3600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あれれ………？{nl}何か、まずいことを言ったかな{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E34",
+  "at": [
+   3636
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}もうすぐ、中間試験ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E4C",
+  "at": [
+   3660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "もしかして、中等部も同じ日なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E58",
+  "at": [
+   3672
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "中等部の中間試験は、{nl}もう少し先です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E6C",
+  "at": [
+   3692
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "でも、遥は高等部の中間試験も{nl}受けるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E7C",
+  "at": [
+   3708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "えっ！そうなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E88",
+  "at": [
+   3720
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです。{nl}どっちが良い点を取れるか、{nl}競争です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0E9C",
+  "at": [
+   3740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うーむ………負けると悲しいなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0EBC",
+  "at": [
+   3772
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}もうすぐ中間試験ですけど、{nl}ちゃんと勉強してるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0ED8",
+  "at": [
+   3800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うーん……一応は{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0EE8",
+  "at": [
+   3816
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "柊子お姉ちゃんも、{nl}少しくらいはテスト勉強を{nl}してほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0EFC",
+  "at": [
+   3836
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "そればっかりは、{nl}本人の意思だからなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F0C",
+  "at": [
+   3852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "今回は、監禁してでも{nl}勉強させるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F30",
+  "at": [
+   3888
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}先輩は、兄弟はいないですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F48",
+  "at": [
+   3912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、一人っ子だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F54",
+  "at": [
+   3924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "寂しくはないですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F60",
+  "at": [
+   3936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うーん……もう慣れたなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F6C",
+  "at": [
+   3948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "そうなんですか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F7C",
+  "at": [
+   3964
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "寂しかったら、いつでも遥の家に、{nl}遊びに来てくださいね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0F8C",
+  "at": [
+   3980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "ははは、ありがとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0FAC",
+  "at": [
+   4012,
+   5464,
+   7292,
+   10704,
+   11140
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0FBC",
+  "at": [
+   4028
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、こんにちはです。{nl}そういえば、<name>は{nl}プログラムには興味あるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0FD8",
+  "at": [
+   4056
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "少しくらいなら………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0FE8",
+  "at": [
+   4072
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "興味があるなら、{nl}遥が教えてあげるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.0FF8",
+  "at": [
+   4088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "プログラムか………いいかも{sigh}{nl}今度、教えてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1008",
+  "at": [
+   4104,
+   4280
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1028",
+  "at": [
+   4136
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}何してるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1040",
+  "at": [
+   4160,
+   4336,
+   4508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、遥ちゃんを探してたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.104C",
+  "at": [
+   4172,
+   4520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥をですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.105C",
+  "at": [
+   4188,
+   4364,
+   4536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "ちょっと照れちゃうです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.106C",
+  "at": [
+   4204,
+   4380,
+   4552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥に、何かご用ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1078",
+  "at": [
+   4216
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、遥ちゃんは、{nl}どんな所が好き？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.108C",
+  "at": [
+   4236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥は、公園とか遊園地が好きです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.109C",
+  "at": [
+   4252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "今度、一緒に行くです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.10A8",
+  "at": [
+   4264
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "そうだね。{nl}今度、一緒に行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.10D8",
+  "at": [
+   4312,
+   4484
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、<name>。{nl}何してるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.10FC",
+  "at": [
+   4348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "遥をですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1128",
+  "at": [
+   4392
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、柊子のことで{nl}聞きたいんだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.113C",
+  "at": [
+   4412
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "なんだぁ、柊子お姉ちゃんの{nl}ことですか{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1150",
+  "at": [
+   4432
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥は忙しいですから、{nl}また今度にするです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1160",
+  "at": [
+   4448
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "う、うん…………{nl}そうする{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.11D4",
+  "at": [
+   4564
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、恵さんのことで{nl}聞きたいんだけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.11E8",
+  "at": [
+   4584
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "恵お姉ちゃんのことですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.11F8",
+  "at": [
+   4600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "男の人は、みんな恵お姉ちゃんの事を{nl}聞きたがるです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1210",
+  "at": [
+   4624
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あ、遥ちゃん{sigh}{nl}………行っちゃった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1248",
+  "at": [
+   4680
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、もうすぐ文化祭だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1258",
+  "at": [
+   4696
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです！{nl}遥は、すごく楽しみです♪{nl}<name>も楽しんでくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1284",
+  "at": [
+   4740,
+   5084
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やぁ、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1294",
+  "at": [
+   4756,
+   16216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、こんにちはです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.12A0",
+  "at": [
+   4768
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "遥ちゃんは、{nl}文化祭の準備とかはしないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.12B4",
+  "at": [
+   4788
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はい、しないです。{nl}遥のクラスは催しはしませんし、{nl}クラブとかにも入ってないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.12C8",
+  "at": [
+   4808,
+   13960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "そうなんだ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.12E8",
+  "at": [
+   4840,
+   5348,
+   6472,
+   16376
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.12FC",
+  "at": [
+   4860
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん。{nl}遥ちゃんは、文化祭は一人？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.130C",
+  "at": [
+   4876
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥は、絵美ちゃんと一緒に{nl}見学するです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1320",
+  "at": [
+   4896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "毎年恒例なんですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.132C",
+  "at": [
+   4908,
+   11852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.133C",
+  "at": [
+   4924,
+   7644,
+   11740,
+   13512,
+   13884,
+   14376,
+   14968,
+   15780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.134C",
+  "at": [
+   4940
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "もし遥たちに会ったら、{nl}声をかけてくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.135C",
+  "at": [
+   4956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、わかった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.137C",
+  "at": [
+   4988
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}<name>は、もうじき、{nl}修学旅行に行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.13A0",
+  "at": [
+   5024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥も、一緒に行きたいです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.13AC",
+  "at": [
+   5036
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "ちゃ、ちゃんとお土産を{nl}買ってくるから{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.13BC",
+  "at": [
+   5052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.13EC",
+  "at": [
+   5100
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1404",
+  "at": [
+   5124
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "来週、<name>は{nl}修学旅行ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.141C",
+  "at": [
+   5148
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、そうだよ。{nl}京都に行って来る。{nl}お土産は、何がいい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1434",
+  "at": [
+   5172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥は、木彫りの熊がいいです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1440",
+  "at": [
+   5184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "それは北海道のお土産だよ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1460",
+  "at": [
+   5216
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}もうすぐ、球技大会ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1478",
+  "at": [
+   5240
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "遥ちゃんは、何の競技に出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1484",
+  "at": [
+   5252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥はバレーボールです。{nl}今回は、補欠なので気が楽です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1498",
+  "at": [
+   5272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "絵美ちゃんも、{nl}一緒に補欠なんですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.14A8",
+  "at": [
+   5288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "そうなんだ。{nl}がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.14BC",
+  "at": [
+   5308
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです。{nl}でも、出ないですむ方が、{nl}遥は嬉しいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.14F8",
+  "at": [
+   5368
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん。{nl}そうだ、遥ちゃんに{nl}聞きたいことがあったんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1510",
+  "at": [
+   5392
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "なんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.151C",
+  "at": [
+   5404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あのね…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1530",
+  "at": [
+   5424
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、恵お姉ちゃんからの{nl}呼び出しです。{nl}また、今度にするですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1564",
+  "at": [
+   5476
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}もしかして、遥を探してたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.157C",
+  "at": [
+   5500,
+   6356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "まあね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1588",
+  "at": [
+   5512
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥も、<name>を{nl}探してたですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.15A8",
+  "at": [
+   5544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、柊子お姉ちゃんが呼んでるです。{nl}遥は、行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.15B8",
+  "at": [
+   5560,
+   6992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、それじゃぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.15D8",
+  "at": [
+   5592
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}いよいよ期末試験です。{nl}ちゃんと、勉強してるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.15F4",
+  "at": [
+   5620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "ははは、それなりかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1604",
+  "at": [
+   5636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "それなりですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1614",
+  "at": [
+   5652
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "ちゃんとやらなくっちゃ、{nl}ダメですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1628",
+  "at": [
+   5672
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥と<name>は、{nl}一緒に大学部に進むですからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1640",
+  "at": [
+   5696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "はは………わかったよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1654",
+  "at": [
+   5716
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "俺が大学４年生のときに、{nl}遥ちゃんが１年生か………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1690",
+  "at": [
+   5776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "ちゃんと、試験勉強を{nl}するですよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.16A8",
+  "at": [
+   5800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あらら、行っちゃった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.16E0",
+  "at": [
+   5856
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥、お願いがあるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.16EC",
+  "at": [
+   5868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "なんだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.16FC",
+  "at": [
+   5884
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "柊子お姉ちゃんにあったら、{nl}ちゃんと勉強するようにって、{nl}言ってほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1710",
+  "at": [
+   5904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "う、うん、わかった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1724",
+  "at": [
+   5924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "遥ちゃんも、苦労するなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1758",
+  "at": [
+   5976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "そろそろ、クリスマスですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1764",
+  "at": [
+   5988
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "もうそんな時期だね。{nl}遥ちゃんは、クリスマスは{nl}どうするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.177C",
+  "at": [
+   6012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "まだ秘密です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1798",
+  "at": [
+   6040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "じゃあ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.17B8",
+  "at": [
+   6072
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}もうすぐ、今年も終りですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.17D4",
+  "at": [
+   6100
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "来年も、よろしくです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.17E0",
+  "at": [
+   6112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、よろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1818",
+  "at": [
+   6168
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "<name>は、毎年クリスマスは、{nl}何して過ごすですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.182C",
+  "at": [
+   6188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うーん、特に決まってないなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.183C",
+  "at": [
+   6204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "去年は、どうしてたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1848",
+  "at": [
+   6216
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "去年か………{nl}四畳半の部屋で、先輩と二人、{nl}寂しくケーキを食べたなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1860",
+  "at": [
+   6240
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "なんだか、すごくせつないです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.186C",
+  "at": [
+   6252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、悲しいクリスマスだったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.18A0",
+  "at": [
+   6304,
+   12776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん。{nl}今日は寒いね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.18B4",
+  "at": [
+   6324
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいですね。{nl}とっても寒いです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.18C8",
+  "at": [
+   6344
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "でも、１２月だから仕方ないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.18E8",
+  "at": [
+   6376
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、悦子さんからの秘密通信です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.18F4",
+  "at": [
+   6388
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "ひ、秘密通信………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1900",
+  "at": [
+   6400
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥は、もう行くです。{nl}ごめんなさいです{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1918",
+  "at": [
+   6424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あ、怪しい…………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1938",
+  "at": [
+   6456
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "遥ちゃん、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1960",
+  "at": [
+   6496
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥は、<name>に会えると、{nl}すごく元気になるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1978",
+  "at": [
+   6520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "俺も、遥ちゃんといると{nl}元気になるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.198C",
+  "at": [
+   6540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥、照れちゃうです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.19A0",
+  "at": [
+   6560
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あれ、絵美ちゃんが呼んでるです。{nl}遥、そろそろ行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.19C4",
+  "at": [
+   6596,
+   9136,
+   12180,
+   14032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.19D0",
+  "at": [
+   6608
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、<name>。{nl}どうかしたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.19E8",
+  "at": [
+   6632
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "いや、たまたま通りがかったら、{nl}遥ちゃんがいたんで{sigh}{nl}ご挨拶をと、思ってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.19FC",
+  "at": [
+   6652
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "それはごていねいに、{nl}ありがとうです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1A20",
+  "at": [
+   6688
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、<name>。{nl}もう、学校には慣れたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1A38",
+  "at": [
+   6712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "う～ん、{nl}教室の場所とか{nl}まだよく、覚えてないけど……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1A50",
+  "at": [
+   6736
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "そうですか。{nl}でも、すぐに慣れるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1A60",
+  "at": [
+   6752,
+   16032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "うん、そうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1A80",
+  "at": [
+   6784
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あっ、<name>。{nl}こんにちはです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1A98",
+  "at": [
+   6808
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん。{nl}ちょっと元気がないけど、{nl}なにかあったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1AAC",
+  "at": [
+   6828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "今日は、英語のプリントを{nl}２００枚も渡されたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1AC0",
+  "at": [
+   6848
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥、英語は苦手です{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1ACC",
+  "at": [
+   6860
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "２００枚！？{nl}中等部は、そんなにたくさんの{nl}課題が出るの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1AE4",
+  "at": [
+   6884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "そうではないです。{nl}これは、遥だけの課題です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1AF4",
+  "at": [
+   6900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "そうなんだ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1B04",
+  "at": [
+   6916
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 41,
+  "jp": "がんばってね",
+  "en": ""
+ },
+ {
+  "id": "s09.1B08",
+  "at": [
+   6920
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 41,
+  "jp": "いくらなんでも多すぎるな{sigh}",
+  "en": ""
+ },
+ {
+  "id": "s09.1B30",
+  "at": [
+   6960
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです。{nl}遥は頑張るです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1B44",
+  "at": [
+   6980,
+   7120,
+   9452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "それでは、遥は行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1B68",
+  "at": [
+   7016
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "確かに多いです………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1B74",
+  "at": [
+   7028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "半分、手伝ってあげるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1B84",
+  "at": [
+   7044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "それはだめです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1B94",
+  "at": [
+   7060
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥が、自分でやらないと{nl}先生に怒られてしまうです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1BA8",
+  "at": [
+   7080
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "でも、遥を心配してくれるですね。{nl}遥はとっても嬉しいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1BBC",
+  "at": [
+   7100
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "このくらい、すぐに終わらせちゃう{nl}ですよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1BE4",
+  "at": [
+   7140
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "遥ちゃんも、大変だなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C04",
+  "at": [
+   7172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}遥ちゃんって、頭がいいんだってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C18",
+  "at": [
+   7192
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "えへへへ{heart}{nl}そうでもないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C2C",
+  "at": [
+   7212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "でも遥は、運動が苦手です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C38",
+  "at": [
+   7224
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "運動だったら、{nl}柊子に体を鍛えてもらったら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C4C",
+  "at": [
+   7244
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "鍛える前に{nl}体を壊してしまうです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C5C",
+  "at": [
+   7260
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あっ{sigh}　言えてるかも{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C84",
+  "at": [
+   7300
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1C9C",
+  "at": [
+   7324
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>は、電家製品で{nl}なにか欲しいものはあるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1CB0",
+  "at": [
+   7344
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん………{nl}特にないけど……なんで？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1CC4",
+  "at": [
+   7364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "だいたいのものなら、{nl}遥がつくってあげるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1CD4",
+  "at": [
+   7380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ＭＤコンポとかも？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1CE0",
+  "at": [
+   7392
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "お茶の子さいさいです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1CEC",
+  "at": [
+   7404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "すごいな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1D18",
+  "at": [
+   7448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1D24",
+  "at": [
+   7460
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "ねえ、<name>。{nl}<name>は、どうして{nl}勉強するですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1D44",
+  "at": [
+   7492
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "そうだな………{nl}もうすぐ、テストだからかな{sigh}{nl}遥ちゃんは？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1D5C",
+  "at": [
+   7516
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥は、みんなが認めてくれるから、{nl}勉強するです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1D74",
+  "at": [
+   7540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "それでいいんだろうか………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1D94",
+  "at": [
+   7572
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あ……<name>です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1DA8",
+  "at": [
+   7592
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "遥ちゃん……？{nl}ちょっと、疲れてない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1DB8",
+  "at": [
+   7608
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです。{nl}テスト勉強と課題で、{nl}ちょっと疲れてたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1DCC",
+  "at": [
+   7628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あまり、無理しちゃダメだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1DEC",
+  "at": [
+   7660
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "心配してくれるですか？{nl}遥は、嬉しいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E04",
+  "at": [
+   7684
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "大丈夫かなぁ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E24",
+  "at": [
+   7716,
+   8420,
+   8776,
+   9024,
+   10068,
+   10716,
+   11152,
+   13104,
+   14044,
+   14712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E3C",
+  "at": [
+   7740
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>は、{nl}勉強できるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E50",
+  "at": [
+   7760
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん………{nl}そこそこ、できるほうなのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E64",
+  "at": [
+   7780
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "それは、よかったです。{nl}今度、教えてもらいに行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E74",
+  "at": [
+   7796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "え、ええ！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E80",
+  "at": [
+   7808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "約束ですよ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1E94",
+  "at": [
+   7828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ヤバイ事を言ったような気がする{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1EB4",
+  "at": [
+   7860
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}なにをソワソワしてるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1ECC",
+  "at": [
+   7884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、試験前だからね。{nl}ちょっとだけ、緊張してるのかなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1EE0",
+  "at": [
+   7904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "うらやましいです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1EEC",
+  "at": [
+   7916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "え、なんで？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1EF8",
+  "at": [
+   7928
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんは、{nl}緊張するどころか、{nl}勉強すらしないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1F0C",
+  "at": [
+   7948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はははは、柊子らしいといえば、{nl}柊子らしいかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1F30",
+  "at": [
+   7984
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}遥ちゃんって、三人姉妹だから{nl}毎日が楽しそうでいいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1F48",
+  "at": [
+   8008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "確かに、退屈はしないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1F58",
+  "at": [
+   8024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "そのかわり、毎日騒がしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1F64",
+  "at": [
+   8036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ははは、そうかもね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1F84",
+  "at": [
+   8068
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}壊れた電家製品があったら{nl}遥に言ってください。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1FA4",
+  "at": [
+   8100
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥が、新しいのを、{nl}作ってあげるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1FB4",
+  "at": [
+   8116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ありがとう。{nl}でも、今のところないな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1FC8",
+  "at": [
+   8136
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "そうですか、{nl}遠慮なく言ってくださいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1FD8",
+  "at": [
+   8152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、ありがとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.1FF8",
+  "at": [
+   8184
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あっ、遥ちゃん。{nl}遥ちゃんって頭がいいから{nl}ロボットとか{nl}造れちゃうんじゃないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2014",
+  "at": [
+   8212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "ええ！なんで知ってるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2024",
+  "at": [
+   8228
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "実は今、制作中です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2030",
+  "at": [
+   8240
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ほんとに？　すごいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2040",
+  "at": [
+   8256
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "でも、バランサーと、{nl}ＡＩのプログラムに{nl}まだ、問題があるです………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2054",
+  "at": [
+   8276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う～ん、見てみたいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2080",
+  "at": [
+   8320
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}今日は、何をしてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2094",
+  "at": [
+   8340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥は、のんびりと{nl}ブラブラしてたです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.20A4",
+  "at": [
+   8356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "のんびりブラブラ………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.20B4",
+  "at": [
+   8372
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです。{nl}それでは、遥は行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.20C4",
+  "at": [
+   8388,
+   9564,
+   13544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.20FC",
+  "at": [
+   8444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "こんにちはです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2108",
+  "at": [
+   8456,
+   11488,
+   12044
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2118",
+  "at": [
+   8472
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "今、遥はすごく忙しいですから、{nl}また後にするです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2130",
+  "at": [
+   8496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれま……行っちゃった{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.215C",
+  "at": [
+   8540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "何してるの？遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.216C",
+  "at": [
+   8556
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥は、アインシュタインの{nl}「相対性理論」について{nl}考えてるところです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2184",
+  "at": [
+   8580
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "こんなことが理解できないようだと、{nl}中等部を卒業できないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2194",
+  "at": [
+   8596
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（わかんなくても、大丈夫だと{nl}　思うけど………{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.21B8",
+  "at": [
+   8632
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}ところで、遥ちゃんって{nl}インターネットとかやってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.21CC",
+  "at": [
+   8652
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "やってるです。{nl}昔は、ホームページも{nl}やってたんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.21E4",
+  "at": [
+   8676
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "でも、だれも見てくれないので{nl}やめちゃったです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.21F4",
+  "at": [
+   8692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どんなホームページだったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2204",
+  "at": [
+   8708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "理数系の専門ページです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2214",
+  "at": [
+   8724
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "いろんな大学の、{nl}入学試験の問題を集めた、{nl}疑似入学試験がウリだったですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2228",
+  "at": [
+   8744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "たしかに……人を選ぶなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.225C",
+  "at": [
+   8796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん{nl}なんだか、うれしそうだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2270",
+  "at": [
+   8816
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです！{nl}今日、通信販売で買った{nl}商品が、届くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2284",
+  "at": [
+   8836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なにを買ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2294",
+  "at": [
+   8852
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "一口飲めば３０センチ身長が伸びる！{nl}「ノビールＺスペシャル」です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.22A8",
+  "at": [
+   8872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "これで、柊子お姉ちゃんに{nl}チビってバカにされずにすむです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.22B8",
+  "at": [
+   8888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "（なんか、怪しい商品だな………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.22D8",
+  "at": [
+   8920
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん{nl}ところで、遥ちゃんの家って{nl}お菓子を作ってるんだって？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.22EC",
+  "at": [
+   8940
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "そうです。{nl}工場で製造してるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2300",
+  "at": [
+   8960
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "できたての、クッキーは{nl}すっごく、おいしーです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2314",
+  "at": [
+   8980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "今度、食べさせてあげるですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2320",
+  "at": [
+   8992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、楽しみにしてるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2358",
+  "at": [
+   9048
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "聞いて下さいです。{nl}柊子お姉ちゃんたら、{nl}ずるいんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.236C",
+  "at": [
+   9068,
+   9160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2378",
+  "at": [
+   9080
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥の能力テストをするって{nl}ウソをついて、{nl}自分の宿題、遥にやらせたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.238C",
+  "at": [
+   9100
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "それは、ずるいね。{nl}（柊子のやつ……{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.23BC",
+  "at": [
+   9148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥、困ったです………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.23D8",
+  "at": [
+   9176
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんの提案で{nl}朝、家族でマラソンすることに{nl}なったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.23F0",
+  "at": [
+   9200
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥、なんとかして、{nl}中止させるです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2400",
+  "at": [
+   9216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なんか、遥ちゃん怖い………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2420",
+  "at": [
+   9248,
+   9900
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}どうしたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2438",
+  "at": [
+   9272
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "遥ちゃんって、柊子や恵さんと、{nl}年が離れているのに、{nl}すごく、仲がいいなぁと思って。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.244C",
+  "at": [
+   9292
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "そんなことないです。{nl}特に柊子お姉ちゃんとは、{nl}よくケンカするです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2460",
+  "at": [
+   9312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "え？そうなの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.246C",
+  "at": [
+   9324
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "でも、次の日には、{nl}元どうりになってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.247C",
+  "at": [
+   9340
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ははは、ケンカするほど{nl}仲がいいってやつだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.24B8",
+  "at": [
+   9400
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>は、文化祭の準備は{nl}しないですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.24CC",
+  "at": [
+   9420
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、男子部は全員、見学だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.24DC",
+  "at": [
+   9436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "では、遥たちとおんなじです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.24F8",
+  "at": [
+   9464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、それじゃあ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.252C",
+  "at": [
+   9516
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}今日も元気だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.253C",
+  "at": [
+   9532
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです。{nl}遥は、今日も元気です♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2550",
+  "at": [
+   9552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "それでは、そろそろ行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.257C",
+  "at": [
+   9596
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}文化祭は、楽しみだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2590",
+  "at": [
+   9616
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです。{nl}遥は、すっごく楽しみです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.25A4",
+  "at": [
+   9636
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>も、{nl}楽しんでくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.25B8",
+  "at": [
+   9656
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、そうするよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.25D8",
+  "at": [
+   9688
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}なんか、とっても嬉しそうです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.25F0",
+  "at": [
+   9712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、もうすぐ文化祭かと思うと{nl}楽しみでね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2600",
+  "at": [
+   9728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥も楽しみです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2610",
+  "at": [
+   9744
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんも、{nl}文化祭を楽しみにしてるみたいで、{nl}最近はその話題でもちきりです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2624",
+  "at": [
+   9764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "楽しみだな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2644",
+  "at": [
+   9796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あっ、遥ちゃん。{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2658",
+  "at": [
+   9816
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥が時間をかけて作ったプログラムが{nl}昨日、一瞬でパーになったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2668",
+  "at": [
+   9832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうして？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2678",
+  "at": [
+   9848
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "ブレーカーが落ちたです。{nl}柊子お姉ちゃんが、掃除機つけたまま{nl}電子レンジを使うからです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.268C",
+  "at": [
+   9868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "それは、大変だったね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.26C4",
+  "at": [
+   9924
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "いや、誰かいないかなって{nl}歩いていただけなんだけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.26D4",
+  "at": [
+   9940
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "そうだったですか。{nl}恵お姉ちゃんと、柊子お姉ちゃんの{nl}居場所ならわかるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.26E8",
+  "at": [
+   9960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "え、どうやって？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.26F8",
+  "at": [
+   9976
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんと恵お姉ちゃんには{nl}発信器をつけてあるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.270C",
+  "at": [
+   9996
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "レーダーで１０キロ以内なら{nl}探知できるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2720",
+  "at": [
+   10016
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "でも、柊子お姉ちゃんは、{nl}逃げる時はカラスにつけるですから、{nl}探すのが大変です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2734",
+  "at": [
+   10036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "遥ちゃんってスパイみたい{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.276C",
+  "at": [
+   10092
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>は修学旅行に{nl}行っちゃうですよね{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2780",
+  "at": [
+   10112
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん……まぁね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.278C",
+  "at": [
+   10124
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんも、{nl}出かけちゃうです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.279C",
+  "at": [
+   10140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "１週間で帰ってくるから、{nl}待っててね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.27AC",
+  "at": [
+   10156
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです。{nl}遥は、一日千秋の思いで{nl}待ってるです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.27C0",
+  "at": [
+   10176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "それは、大げさだよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.27E0",
+  "at": [
+   10208
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}もう、旅行の支度は{nl}出来てるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.27FC",
+  "at": [
+   10236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ああ、出来てるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.280C",
+  "at": [
+   10252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんは、{nl}まだ出来てないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2820",
+  "at": [
+   10272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "だから、今日は遥が、{nl}柊子お姉ちゃんの支度をするです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2830",
+  "at": [
+   10288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "はは……あまり変な物を入れちゃ、{nl}だめだよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2854",
+  "at": [
+   10324
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}<name>は、{nl}もうお出かけですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2874",
+  "at": [
+   10356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "まだ、もう少しあるけどね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2884",
+  "at": [
+   10372
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "向こうで、知らない人に{nl}ついってっちゃ、だめですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2894",
+  "at": [
+   10388
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "子供じゃないんだから、{nl}大丈夫だよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.28B8",
+  "at": [
+   10424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれ、遥ちゃん………？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.28C4",
+  "at": [
+   10436
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>……遥は、心配です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.28D4",
+  "at": [
+   10452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "えっ、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.28E4",
+  "at": [
+   10468
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "柊子お姉ちゃんを一人で{nl}旅行に出すのは、{nl}妹として、すごく心配です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.28F8",
+  "at": [
+   10488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "でも、柊子も子供じゃないんだし{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2908",
+  "at": [
+   10504
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "でも、柊子お姉ちゃんは、{nl}目を離すと、すぐにいなくなるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.291C",
+  "at": [
+   10524
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>、柊子お姉ちゃんを、{nl}よろしくお願いするですね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2930",
+  "at": [
+   10544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "う、うん………わかったよ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2950",
+  "at": [
+   10576
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あっ、遥ちゃん。{nl}修学旅行のお土産、楽しみにしてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2960",
+  "at": [
+   10592
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "ありがとうです。{nl}実は、<name>に{nl}お願いがあるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.297C",
+  "at": [
+   10620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "なに？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2988",
+  "at": [
+   10632
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "修学旅行のお土産を{nl}絵美ちゃんの分も{nl}買ってきてほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.299C",
+  "at": [
+   10652
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "もちろん。{nl}優しいね遥ちゃんは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.29B0",
+  "at": [
+   10672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "えへへへ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.29F4",
+  "at": [
+   10740
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 42,
+  "jp": "あら、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A08",
+  "at": [
+   10760
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "あれれ、まりあ先生。{nl}何してるんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A18",
+  "at": [
+   10776
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 42,
+  "jp": "少し、遥さんと話を{nl}していたんですよ。{nl}それでは、私はもう行きますから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A2C",
+  "at": [
+   10796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "ねえ、遥ちゃん。{nl}まりあ先生と、何の話をしてたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A40",
+  "at": [
+   10816
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "遥とまりあ先生は、{nl}遥の成績について、話してたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A50",
+  "at": [
+   10832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "成績………落ちてるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A60",
+  "at": [
+   10848
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "そんな事はないですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A70",
+  "at": [
+   10864
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "ただ、無理をしてまで、{nl}勉強する必要はないって{nl}言われたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A84",
+  "at": [
+   10884
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "<name>はどう思うですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2A98",
+  "at": [
+   10904
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 42,
+  "jp": "まりあ先生の言うとおりだよ",
+  "en": ""
+ },
+ {
+  "id": "s09.2A9C",
+  "at": [
+   10908
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 42,
+  "jp": "もっと勉強した方がいいな",
+  "en": ""
+ },
+ {
+  "id": "s09.2ABC",
+  "at": [
+   10940
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "そうなんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2AC8",
+  "at": [
+   10952
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "遥ちゃんは、まだ中学生なんだし、{nl}もっと、自由に遊んでも{nl}いいんじゃないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2AE0",
+  "at": [
+   10976
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "はいです。{nl}では、遥はもっと遊ぶ事にするです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2AF4",
+  "at": [
+   10996
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "<name>も、一緒に遊ぶですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2B04",
+  "at": [
+   11012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "うん、そうしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2B20",
+  "at": [
+   11040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "それじゃぁ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2B38",
+  "at": [
+   11064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "そうですよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2B44",
+  "at": [
+   11076
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "遥は他に取り柄がないですから、{nl}勉強しなくなったら、{nl}誰も、遥の事を認めてくれないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2B60",
+  "at": [
+   11104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "そんな事はないよ、遥ちゃん。{nl}………もういないか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2BA8",
+  "at": [
+   11176
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "遥も<name>と一緒に{nl}修学旅行に行きたかったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2BC0",
+  "at": [
+   11200
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "そうだね。{nl}一緒に行けたら、よかったのに。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2BD4",
+  "at": [
+   11220
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "<name>もそう思うですか{heart}{nl}遥は、嬉しいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2BE8",
+  "at": [
+   11240
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "はは、それじゃ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2BF8",
+  "at": [
+   11256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "はい、またです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2C18",
+  "at": [
+   11288
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "あっ、<name>。{nl}ふふふふふ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2C30",
+  "at": [
+   11312
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "え？どうしたの？{nl}なにか顔についてる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2C44",
+  "at": [
+   11332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "柊子お姉ちゃんに修学旅行の写真を{nl}見せてもらったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2C58",
+  "at": [
+   11352
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "<name>、面白いです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2C68",
+  "at": [
+   11368
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "え？え？え？{nl}なに？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2C7C",
+  "at": [
+   11388
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "遥、思い出しただけで、{nl}お腹よじれちゃうです{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2C8C",
+  "at": [
+   11404
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "（いったい、{nl}　どんな写真なんだ！！）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2CC8",
+  "at": [
+   11464,
+   12060
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 44,
+  "jp": "あっ、<name>。{nl}こんにちはです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2CF0",
+  "at": [
+   11504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 44,
+  "jp": "もう、１１月も終わりですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2CFC",
+  "at": [
+   11516
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "そうだね。{nl}その前に、球技大会があるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2D30",
+  "at": [
+   11568
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 44,
+  "jp": "あっ、<name>。{nl}遥、今はちょっと忙しいです{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2D48",
+  "at": [
+   11592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "あれ、何か用事があるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2D70",
+  "at": [
+   11632
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "もうすぐ球技大会があるですから、{nl}絵美ちゃんと一緒に、{nl}バレーの練習をするです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2D8C",
+  "at": [
+   11660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "がんばってるなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2DAC",
+  "at": [
+   11692
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあっ、遥ちゃん。{nl}球技大会の日が近づいてきたね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2DBC",
+  "at": [
+   11708
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そうですね。{nl}柊子お姉ちゃんは、{nl}球技大会に向けて猛特訓中です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2DD0",
+  "at": [
+   11728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "猛特訓？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2DEC",
+  "at": [
+   11756
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥に時速３００キロが出る{nl}ピッチングマシーンを造らせて{nl}それで、毎日特訓してるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2E00",
+  "at": [
+   11776
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "時速３００キロの球なんて{nl}打てるのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2E24",
+  "at": [
+   11812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あっ、遥ちゃん。{nl}遥ちゃんって球技は得意なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2E38",
+  "at": [
+   11832
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "苦手です{sigh}{nl}球技大会の日が近づいてくると{nl}遥の心は、辛くなるです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2E5C",
+  "at": [
+   11868
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "<name>は、{nl}球技は得意なんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2E70",
+  "at": [
+   11888
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そんなに得意ってわけじゃないけど{nl}苦手ってわけでもないかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2E84",
+  "at": [
+   11908
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そうですか………{nl}ちょっと、うらやましいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2EA8",
+  "at": [
+   11944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "うー………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2EB4",
+  "at": [
+   11956,
+   12472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたの遥ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2EC4",
+  "at": [
+   11972
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "昨日、柊子お姉ちゃんと{nl}恵お姉ちゃんがご飯をつくったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2ED8",
+  "at": [
+   11992
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "それを食べてから、{nl}体の調子が悪いです………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2EE8",
+  "at": [
+   12008
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "お、お大事に………{nl}（何を食べさせられたんだろう？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2F34",
+  "at": [
+   12084
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ねえ、遥ちゃんって、{nl}童話にでてくる「親指姫」{nl}みたいだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2F4C",
+  "at": [
+   12108
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "それは、{nl}遥がチビだってことですか！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2F5C",
+  "at": [
+   12124
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、親指姫みたく{nl}かわいいなって{sweat}………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2F70",
+  "at": [
+   12144
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そうですか、{nl}なら、いいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2FA0",
+  "at": [
+   12192
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2FB8",
+  "at": [
+   12216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2FC4",
+  "at": [
+   12228
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "お～い、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2FD4",
+  "at": [
+   12244
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "わぁ！ビックリしたです{sweat}{nl}いつのまに、遥の前にいたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2FE4",
+  "at": [
+   12260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "さっきからだよ。{nl}どうしたの、ボーとして。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.2FF8",
+  "at": [
+   12280
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "昨日、できなかった{nl}プログラムを考えていたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3008",
+  "at": [
+   12296
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんだ。{nl}でも、ボーっとしてたら、危ないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3018",
+  "at": [
+   12312
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}これからは気をつけるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.303C",
+  "at": [
+   12348
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}遥も、恵お姉ちゃんみたいに{nl}いっぱい、食べれば{nl}胸とか大きくなるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.305C",
+  "at": [
+   12380
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん………{nl}そうゆうわけでもないような{nl}気がするけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3070",
+  "at": [
+   12400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "早く遥も、大きくなりたいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3084",
+  "at": [
+   12420
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "無理する事はないよ、{nl}遥ちゃん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.30A8",
+  "at": [
+   12456
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "イタタタ………もう！{nl}右腕が痛くてたまらないです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.30C4",
+  "at": [
+   12484
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "昨日、遥が嫌だっていったのに{nl}柊子お姉ちゃんに{nl}関節技をかけられたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.30D8",
+  "at": [
+   12504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "それは、大変だったね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.30E8",
+  "at": [
+   12520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "後で、目にもの見せてやるです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.30F4",
+  "at": [
+   12532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "もっ、燃えてるね………遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3114",
+  "at": [
+   12564
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、遥ちゃん{nl}何か、いい香りがするね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3128",
+  "at": [
+   12584
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "えへへ{nl}恵お姉ちゃんに香水を{nl}かけてもらったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.313C",
+  "at": [
+   12604
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんか、大人の女って感じだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3148",
+  "at": [
+   12616
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "えへへ{heart}{nl}うれしいです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.316C",
+  "at": [
+   12652
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "<name>、もう１２月です。{nl}今月は、期末試験があるですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3180",
+  "at": [
+   12672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う………{sweat}　たしかに{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3190",
+  "at": [
+   12688
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥は、今回こそ柊子お姉ちゃんに、{nl}平均点以上をとらせるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.31A4",
+  "at": [
+   12708
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そのために、今回は色々と{nl}考えたですよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.31B4",
+  "at": [
+   12724
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんだ{sigh}{nl}がんばってね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.31C4",
+  "at": [
+   12740
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}遥は、頑張るです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.31F8",
+  "at": [
+   12792
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そうですね。{nl}冬は寒いのが、いやですけど{nl}雪が降るから好きです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.320C",
+  "at": [
+   12812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうだね、雪が積もったら{nl}雪ダルマでも作ろうか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3220",
+  "at": [
+   12832
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はい、楽しみです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3240",
+  "at": [
+   12864
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あっ、遥ちゃん。{nl}今日も寒いね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3254",
+  "at": [
+   12884
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "ほんとです。{nl}こんな日は、暖かい飲み物で{nl}体を暖めるにかぎるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3268",
+  "at": [
+   12904
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうだね。{nl}俺、ココアとか{nl}飲みたくなっちゃった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3280",
+  "at": [
+   12928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はい！　遥もです。{nl}あれを飲むと、体が元気になるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.32A4",
+  "at": [
+   12964
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}<name>は、{nl}冬休みの予定とかあるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.32C4",
+  "at": [
+   12996
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん。{nl}まだ、冬休みの予定は考えてないな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.32D4",
+  "at": [
+   13012
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そうですか。{nl}遥は毎年、家族で{nl}スキーに行ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.32E8",
+  "at": [
+   13032
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へ～、いいね。{nl}じゃ、遥ちゃんはスキー上手なんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.32FC",
+  "at": [
+   13052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "…………………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3310",
+  "at": [
+   13072
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あっ、遥ちゃん{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3348",
+  "at": [
+   13128
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥、柊子お姉ちゃんのために、{nl}いい物を作ったです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3358",
+  "at": [
+   13144
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いい物？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3364",
+  "at": [
+   13156
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "記憶力増強ヘルメットです。{nl}頭に電気ショックをあたえて、{nl}脳細ぼうを活発化させるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.337C",
+  "at": [
+   13180
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "これで、柊子お姉ちゃんの{nl}記憶力も良くなるですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.338C",
+  "at": [
+   13196
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へぇ………すごいな。{nl}まてよ………電気ショック？{nl}ねえ、遥ちゃん。{nl}それって、何を改造して作ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.33A8",
+  "at": [
+   13224
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "スタンガンです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.33B4",
+  "at": [
+   13236
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "柊子が死んじゃうから、{nl}止めなさい{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.33EC",
+  "at": [
+   13292
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、遥ちゃん。{nl}………ねえ、何を持ってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3400",
+  "at": [
+   13312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "これは、ショックガンです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.340C",
+  "at": [
+   13324
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "（あの、有効射程の長い{nl}　スタンガンか………{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3420",
+  "at": [
+   13344
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "これで、柊子お姉ちゃんを{nl}捕まえるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3438",
+  "at": [
+   13368
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "柊子は猛獣か………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3458",
+  "at": [
+   13400
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}柊子お姉ちゃんを知らないですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3470",
+  "at": [
+   13424
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ああ、知らないけど………{nl}遥ちゃんのテスト勉強は、{nl}大丈夫なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3488",
+  "at": [
+   13448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "心配してくれるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3494",
+  "at": [
+   13460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "うん……まあね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.34A4",
+  "at": [
+   13476
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥は大丈夫です♪{nl}もう、予習も復習も、{nl}全部完了してるですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.34B8",
+  "at": [
+   13496
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんだ。{nl}なら、安心だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.34D8",
+  "at": [
+   13528
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "それでは遥は、柊子お姉ちゃんを{nl}探すですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3508",
+  "at": [
+   13576
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}ちゃんと、勉強してるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3520",
+  "at": [
+   13600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん。{nl}まぁ、そこそこは………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3534",
+  "at": [
+   13620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そこそこじゃ、ダメです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3540",
+  "at": [
+   13632
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そ、そうだね{sigh}{nl}でも、遥ちゃん同じ学年なら{nl}わからない問題とか{nl}教えてもらえたのにね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.355C",
+  "at": [
+   13660
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "エヘヘ{heart}{nl}遥が毎日、勉強を{nl}教えてあげられたです{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3570",
+  "at": [
+   13680
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "（毎日か………{nl}　それも困るな………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3594",
+  "at": [
+   13716
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれれ、遥ちゃん？{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.35A4",
+  "at": [
+   13732
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "今年の冬休みに、柊子お姉ちゃんと{nl}スキーに行く予定だったですが、{nl}柊子お姉ちゃんは、{nl}補習が確定してしまったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.35C4",
+  "at": [
+   13764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "気の毒に………{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.35E4",
+  "at": [
+   13796
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>です。{nl}<name>は、冬休みの予定は、{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3604",
+  "at": [
+   13828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "もう決まってるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3610",
+  "at": [
+   13840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、別に決まってないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3620",
+  "at": [
+   13856
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "では、冬休みは、{nl}遥と遊びに行くです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3630",
+  "at": [
+   13872
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうだね、楽しみにしてるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.365C",
+  "at": [
+   13916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "むー………むむむ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3668",
+  "at": [
+   13928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたの遥ちゃん{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3674",
+  "at": [
+   13940
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "コンピュータのメモリーを買おうか{nl}クマさんのスクリーンセイバーを{nl}買おうか、悩んでるところです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3694",
+  "at": [
+   13972
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "むむむー………むー……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.36A8",
+  "at": [
+   13992
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれれ………{nl}悩みながら行ってしまった{sigh}{nl}大丈夫かな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.36F4",
+  "at": [
+   14068
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ！！　思い出したです！{nl}電気製品４０％ＯＦＦバーゲン{nl}の日だったです！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3708",
+  "at": [
+   14088
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうだったけ？{nl}俺は知らなかった………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.371C",
+  "at": [
+   14108
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "過ぎたことはしかたないです。{nl}あきらめるです。{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3740",
+  "at": [
+   14144
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "<name>、聞いて下さい。{nl}昨日、柊子お姉ちゃんが{nl}テレビ壊しちゃったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3758",
+  "at": [
+   14168
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんでまた。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3768",
+  "at": [
+   14184
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "プロレス見ていて、白熱して、{nl}テレビにかかと蹴りしたです。{nl}困ったものです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.377C",
+  "at": [
+   14204
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "じゃあ、当分の間、{nl}テレビ見れないんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3790",
+  "at": [
+   14224
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "テレビなら、{nl}昨日のうちに遥が直したです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.37A0",
+  "at": [
+   14240
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "え！遥ちゃんが？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.37AC",
+  "at": [
+   14252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "そうです。電家製品が壊れたら{nl}全て遥が直すです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.37C4",
+  "at": [
+   14276
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "改めて遥ちゃんの{nl}すごさを知ったな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.37E8",
+  "at": [
+   14312
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "えへへ、{nl}やったーです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.37F8",
+  "at": [
+   14328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたの？遥ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3808",
+  "at": [
+   14344
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "先月より身長が、{nl}５ｍｍも伸びたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3818",
+  "at": [
+   14360
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そ、それは、よかったね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3854",
+  "at": [
+   14420
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたの？　遥ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3864",
+  "at": [
+   14436
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥がいない間に、{nl}お父さんのお土産のケーキを{nl}柊子お姉ちゃんが食べちゃったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3878",
+  "at": [
+   14456
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ははははは、{nl}柊子らしいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.388C",
+  "at": [
+   14476
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "もう………{nl}笑いごとじゃないです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.38B0",
+  "at": [
+   14512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "むむむ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.38BC",
+  "at": [
+   14524
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれ、遥ちゃん{nl}どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.38CC",
+  "at": [
+   14540
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "柊子お姉ちゃんに出された{nl}問題が全然、解けないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.38E0",
+  "at": [
+   14560
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "<name>も、{nl}一緒に考えてほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.38F4",
+  "at": [
+   14580
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "遥ちゃんにわからないものを{nl}俺がわかるかな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3904",
+  "at": [
+   14596
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "カメが、いつも持ち歩いてる{nl}飲み物ってなんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3914",
+  "at": [
+   14612
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "それって、なぞなぞじゃないの？{nl}答えは、コーラ（甲羅）だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3930",
+  "at": [
+   14640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3940",
+  "at": [
+   14656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "柊子お姉ちゃんは、{nl}問題集１０００ページの刑です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3958",
+  "at": [
+   14680
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "真面目に考えてたのか………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.398C",
+  "at": [
+   14732
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、遥ちゃん。{nl}ところで、遥ちゃんって{nl}テレビゲームとかやるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.39A0",
+  "at": [
+   14752
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}でも、最近は自分で作ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.39B0",
+  "at": [
+   14768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へぇ～……今度やらせてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.39C0",
+  "at": [
+   14784
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}楽しみにして、待っててほしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.39E4",
+  "at": [
+   14820
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.39F8",
+  "at": [
+   14840
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、遥ちゃん。{nl}なんかうれしそうだね{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3A0C",
+  "at": [
+   14860
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "昨日、柊子お姉ちゃんと{nl}ボウリングに行ったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3A20",
+  "at": [
+   14880
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥、柊子お姉ちゃんに{nl}勝っちゃったですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3A30",
+  "at": [
+   14896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "えっ！　柊子に勝ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3A3C",
+  "at": [
+   14908
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}遥は、運動は苦手ですが、{nl}ボウリングは得意です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3A54",
+  "at": [
+   14932
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "投げるポイントを割り出せば{nl}簡単です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3A64",
+  "at": [
+   14948
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんにしてもすごいな………{nl}おめでとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3A98",
+  "at": [
+   15000
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、遥ちゃん。{nl}今度、なにかして遊ぼうか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3AAC",
+  "at": [
+   15020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "なにして、遊ぶですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3AB8",
+  "at": [
+   15032
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "え？　そうだな………{nl}トランプとか、どう？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3ACC",
+  "at": [
+   15052
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "ホントですか！？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3ADC",
+  "at": [
+   15068
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "お姉ちゃん達は、{nl}遥とはゲームしてくれないから{nl}すっごく、うれしいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3AF0",
+  "at": [
+   15088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんで？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3B00",
+  "at": [
+   15104
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥は、カードの位置を、{nl}全部、記憶するですから、{nl}トランプでは絶対負けないです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3B14",
+  "at": [
+   15124
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "すごい、記憶力だな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3B34",
+  "at": [
+   15156
+  ],
+  "n": 6,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}<name>は、パソコンに、{nl}何かこだわってるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3B54",
+  "at": [
+   15188
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん………{nl}これといっては………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3B64",
+  "at": [
+   15204
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥は、壁紙もマウスパッドも{nl}み～んな、クマさんにしてるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3B74",
+  "at": [
+   15220
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ははは{sigh}{nl}いいね、かわいくって。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3B88",
+  "at": [
+   15240
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}すっごく、かわいいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3BAC",
+  "at": [
+   15276
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "………これはもうダメだね。{nl}新しいやつ、買ってもらわないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3BBC",
+  "at": [
+   15292
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "お姉ちゃんも、そう思うですか。{nl}遥も、修理できなかったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3BCC",
+  "at": [
+   15308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ねえ、どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3BF4",
+  "at": [
+   15348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "うん、大した事じゃないんだけどね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C04",
+  "at": [
+   15364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥のスタンガンが、{nl}壊れてしまったです{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C14",
+  "at": [
+   15380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "スタンガン…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C20",
+  "at": [
+   15392
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "護身用にって、{nl}お父さんが買ってくれたです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C34",
+  "at": [
+   15412
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "それが壊れちゃってさ{sigh}{nl}今度、新しいのを買わないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C44",
+  "at": [
+   15428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうだったんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C54",
+  "at": [
+   15444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 45,
+  "jp": "それじゃ、そろそろ行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C60",
+  "at": [
+   15456
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "遥も行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3C74",
+  "at": [
+   15476
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "スタンガンか………{nl}物騒な物を持ってるなぁ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3CB0",
+  "at": [
+   15536,
+   16232,
+   16400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3CBC",
+  "at": [
+   15548
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やぁ、遥ちゃん、絵美ちゃん。{nl}今日も一緒なんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3CD0",
+  "at": [
+   15568
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです！{nl}絵美ちゃんとは、いつも一緒です♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3CE0",
+  "at": [
+   15584
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そういえば、二人はいつ頃に{nl}知り合ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3CF4",
+  "at": [
+   15604
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "小学校の、１年からです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D00",
+  "at": [
+   15616
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "へえ、かなり長いんだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D0C",
+  "at": [
+   15628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D1C",
+  "at": [
+   15644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "これからも、ずっと一緒です♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D2C",
+  "at": [
+   15660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "そろそろ、私たち行きますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D3C",
+  "at": [
+   15676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "じゃあ、またです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D5C",
+  "at": [
+   15708
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}絵美ちゃんを知らないですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D74",
+  "at": [
+   15732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "絵美ちゃん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D84",
+  "at": [
+   15748
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "さっきまで一緒にいたですけど、{nl}いなくなっちゃったです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3D94",
+  "at": [
+   15764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "一緒に探してあげるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3DB4",
+  "at": [
+   15796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "あ、遥ちゃん。{nl}ここにいたのね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3DC4",
+  "at": [
+   15812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3DD0",
+  "at": [
+   15824
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3DE8",
+  "at": [
+   15848
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "良かったです。{nl}絵美ちゃんが見つかったです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3DFC",
+  "at": [
+   15868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "それでは、遥たちは行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3E0C",
+  "at": [
+   15884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "失礼します。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3E20",
+  "at": [
+   15904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "仲が良いなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3E58",
+  "at": [
+   15960
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "<name>、こんにちは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3E68",
+  "at": [
+   15976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、今日も一緒だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3E78",
+  "at": [
+   15992
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです♪{nl}遥は、絵美ちゃんと一緒です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3E8C",
+  "at": [
+   16012
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "今、お花の話をしていたんです。{nl}<name>も、どうですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3ED8",
+  "at": [
+   16088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、どうしたんだい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3EE4",
+  "at": [
+   16100
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれれ、悦子さん？{nl}どうして遥ちゃんと一緒にいるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3EF4",
+  "at": [
+   16116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "いや、なにね。{nl}細かいパーツを、ちょっとね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3F04",
+  "at": [
+   16132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "パーツ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3F10",
+  "at": [
+   16144
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "それじゃ、あたしゃもう行くよ。{nl}じゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3F24",
+  "at": [
+   16164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "それでは、またです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3F38",
+  "at": [
+   16184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なにやら、怪しいことをしてるなぁ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3F74",
+  "at": [
+   16244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、二人で何をしてたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3F84",
+  "at": [
+   16260
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "絵美ちゃんのサーモスタットを、{nl}遥が修理したです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3F94",
+  "at": [
+   16276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "サーモスタット？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3FA4",
+  "at": [
+   16292
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "水槽の温度を、一定に保つ機械です。{nl}調子が悪かったので、{nl}遥ちゃんに修理をお願いしたんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3FB8",
+  "at": [
+   16312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なるほど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3FC8",
+  "at": [
+   16328
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "では、遥たちは行くです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.3FD8",
+  "at": [
+   16344
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "では、これで失礼しますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.401C",
+  "at": [
+   16412
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、遥ちゃんと絵美ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.4028",
+  "at": [
+   16424
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "今、<name>の話を{nl}していたんですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.4040",
+  "at": [
+   16448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "俺の？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.404C",
+  "at": [
+   16460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "ええ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.4058",
+  "at": [
+   16472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どんな話？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.4068",
+  "at": [
+   16488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "それは……………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.4080",
+  "at": [
+   16512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、絵美ちゃん{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s09.4094",
+  "at": [
+   16532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あれれ………？{nl}",
+  "en": ""
+ }
+]

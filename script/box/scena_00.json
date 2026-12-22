@@ -1,0 +1,1083 @@
+[
+ {
+  "id": "s00.01E4",
+  "at": [
+   484
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはよう、柊子{nl}一緒に学校に行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.01F0",
+  "at": [
+   496
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはよう、朱美{nl}一緒に学校に行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.01FC",
+  "at": [
+   508
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはよう、智恵{nl}一緒に学校に行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0208",
+  "at": [
+   520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはよう、遥ちゃん{nl}一緒に学校に行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0214",
+  "at": [
+   532
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはよう、絵美ちゃん{nl}一緒に学校に行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0220",
+  "at": [
+   544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはようございます、恵さん{nl}一緒に学校に行きませんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.022C",
+  "at": [
+   556
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはようございます、泉さん{nl}一緒に学校に行きませんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0238",
+  "at": [
+   568
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはようございます、まりあ先生{nl}一緒に学校に行きませんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0244",
+  "at": [
+   580
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 16,
+  "jp": "おはよう、夏樹{nl}一緒に学校に行かない？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02A0",
+  "at": [
+   672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 17,
+  "jp": "別にいいよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02AC",
+  "at": [
+   684
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 17,
+  "jp": "別にいいよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02B8",
+  "at": [
+   696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 17,
+  "jp": "いいですよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02C4",
+  "at": [
+   708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 17,
+  "jp": "はいです{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02D0",
+  "at": [
+   720
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 17,
+  "jp": "いいですよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02DC",
+  "at": [
+   732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 17,
+  "jp": "いいわよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02E8",
+  "at": [
+   744
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 17,
+  "jp": "いいわよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.02F4",
+  "at": [
+   756
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 17,
+  "jp": "いいわよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0300",
+  "at": [
+   768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 17,
+  "jp": "いいですよ{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.037C",
+  "at": [
+   892
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "柊子{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0384",
+  "at": [
+   900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "朱美{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.038C",
+  "at": [
+   908
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "智恵{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0394",
+  "at": [
+   916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "遥ちゃん{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.039C",
+  "at": [
+   924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "絵美ちゃん{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.03A4",
+  "at": [
+   932
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "恵さん{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.03AC",
+  "at": [
+   940
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "泉さん{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.03B4",
+  "at": [
+   948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "まりあ先生{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.03BC",
+  "at": [
+   956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 18,
+  "jp": "夏樹{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0414",
+  "at": [
+   1044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 19,
+  "jp": "うん、じゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0420",
+  "at": [
+   1056
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 19,
+  "jp": "うん、じゃあね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.042C",
+  "at": [
+   1068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 19,
+  "jp": "はい、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0438",
+  "at": [
+   1080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 19,
+  "jp": "はいです。またです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0444",
+  "at": [
+   1092
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 19,
+  "jp": "はい、また誘って下さいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0450",
+  "at": [
+   1104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 19,
+  "jp": "ええ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.045C",
+  "at": [
+   1116
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 19,
+  "jp": "ええ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0468",
+  "at": [
+   1128
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 19,
+  "jp": "ええ、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0474",
+  "at": [
+   1140
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 19,
+  "jp": "はい、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.048C",
+  "at": [
+   1164
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 19,
+  "jp": "それじゃ、<name>またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.04C0",
+  "at": [
+   1216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 19,
+  "jp": "さぁ、学校に着いた。",
+  "en": ""
+ },
+ {
+  "id": "s00.04EC",
+  "at": [
+   1260
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 19,
+  "jp": "ううー………どうしよう{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.04F8",
+  "at": [
+   1272
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 19,
+  "jp": "どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0508",
+  "at": [
+   1288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 19,
+  "jp": "智恵が風邪で休んじゃったんだよ。{nl}心配だぁー{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0518",
+  "at": [
+   1304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 19,
+  "jp": "（本当に心配そうだ。{nl}　いい娘だな、柊子って。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.052C",
+  "at": [
+   1324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 19,
+  "jp": "それに、もうじきテストなんだよ～{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0538",
+  "at": [
+   1336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 19,
+  "jp": "（なるほど、死活問題であったか{sweat}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0574",
+  "at": [
+   1396
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 20,
+  "jp": "あっ、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0588",
+  "at": [
+   1416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "もう、風邪は大丈夫なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.059C",
+  "at": [
+   1436
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 20,
+  "jp": "ええ、もう大丈夫。{nl}昨日はありがとう、{nl}お見舞いに来てくれて。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.05B0",
+  "at": [
+   1456
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "いや、元気になってよかったよ。{nl}それじゃ。無理しないでね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.05C4",
+  "at": [
+   1476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 20,
+  "jp": "うん、それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.05EC",
+  "at": [
+   1516
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 20,
+  "jp": "<name>、おはよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.05FC",
+  "at": [
+   1532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "おはよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0608",
+  "at": [
+   1544
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "（そういえば智恵は昨日休んだん{nl}　だっけな。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0618",
+  "at": [
+   1560
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "風邪はもう平気なの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0624",
+  "at": [
+   1572
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 20,
+  "jp": "ええ、一日ぐっすり眠ったら、{nl}すっかり良くなっちゃった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0638",
+  "at": [
+   1592
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 20,
+  "jp": "今日からテスト勉強の遅れた分を{nl}取り戻さなくちゃ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0648",
+  "at": [
+   1608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "（そうしないと柊子や朱美が大変だ{nl}　からな………。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0678",
+  "at": [
+   1656
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "あ、<name>、{nl}おはようございます。{nl}えへへ、朝起きれましたぁ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0694",
+  "at": [
+   1684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "あ、ちょうど良かった。{nl}昨日のソフトなんだけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.06AC",
+  "at": [
+   1708
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "えへへ………{nl}遥ちゃん特製の、{nl}スペシャル目覚しです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.06C0",
+  "at": [
+   1728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "なるほど。{nl}たしかにバッチリ目が覚めた{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.06D8",
+  "at": [
+   1752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "これでもう遅刻しなくなりますね{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.06E4",
+  "at": [
+   1764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "（……喜んでいいのだろうか？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.06F8",
+  "at": [
+   1784
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "早くしないと、遅刻しちゃうですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0704",
+  "at": [
+   1796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "うん、行こうか。{nl}（………まあいいか。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0734",
+  "at": [
+   1844
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "<name>！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0744",
+  "at": [
+   1860
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "あ、遥ちゃん。{nl}ちょっと聞きたいことがあったんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.075C",
+  "at": [
+   1884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "何ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0768",
+  "at": [
+   1896
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "遥ちゃんの目覚しソフト、{nl}ディスプレイされないんだけど{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0780",
+  "at": [
+   1920
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "あれは、事故などで消えないように{nl}してるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.0790",
+  "at": [
+   1936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "でも、日曜とかはどうなってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.07A4",
+  "at": [
+   1956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 20,
+  "jp": "設定は、ツールバーに入ってるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.07B0",
+  "at": [
+   1968
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 20,
+  "jp": "なるほど、サンキュー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s00.07C8",
+  "at": [
+   1992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 20,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s00.07D4",
+  "at": [
+   2004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 20,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s00.07E4",
+  "at": [
+   2020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 21,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s00.07F4",
+  "at": [
+   2036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 21,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s00.0800",
+  "at": [
+   2048
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 21,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s00.0810",
+  "at": [
+   2064
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s00.081C",
+  "at": [
+   2076
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s00.082C",
+  "at": [
+   2092,
+   2144
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s00.0838",
+  "at": [
+   2104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 23,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s00.0848",
+  "at": [
+   2120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 24,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s00.0854",
+  "at": [
+   2132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 24,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s00.0870",
+  "at": [
+   2160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 25,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s00.087C",
+  "at": [
+   2172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 25,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s00.088C",
+  "at": [
+   2188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s00.0898",
+  "at": [
+   2200
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s00.08A4",
+  "at": [
+   2212
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s00.08B0",
+  "at": [
+   2224
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 27,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s00.08B8",
+  "at": [
+   2232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 27,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ }
+]

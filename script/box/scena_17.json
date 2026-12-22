@@ -1,0 +1,2404 @@
+[
+ {
+  "id": "s17.001C",
+  "at": [
+   28
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "夏も終わり………{nl}これから、めっきり寒くなる季節。{nl}俺は突然、両親の都合で転校する事に{nl}なった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0034",
+  "at": [
+   52
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あまりに急な話に、驚きはしたが、{nl}俺自信、反対する気はなかった。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0044",
+  "at": [
+   68
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "教師の勧めるままに入った高校は、{nl}よりによって体育会系の{nl}男子校だったし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0058",
+  "at": [
+   88
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "このまま空しく{nl}３年間が過ぎていくのかと、{nl}悩んでた時期だったからな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.006C",
+  "at": [
+   108
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "二つ返事で、転校に賛成して、{nl}結局、俺は今こうして、{nl}見知らぬ学校の前にいるわけだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0080",
+  "at": [
+   128
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "今度こそ、楽しい高校生活を{nl}過ごせるといいけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.009C",
+  "at": [
+   156
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "何をしてるのですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.00A8",
+  "at": [
+   168
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "えっ？{nl}あ、ああ。ちょっと、考え事を………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.00B8",
+  "at": [
+   184
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "（ちっちゃい子だな。小学生かな？{nl}　でも、たしかこの制服は、{nl}　中等部だったような気がするけど）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.00D0",
+  "at": [
+   208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "怪しい人ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.00DC",
+  "at": [
+   220
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "いや、全然怪しくない{sigh}{nl}明日から、{nl}ここに通う事になったんだ。{nl}一応、高等部の二年生だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.00FC",
+  "at": [
+   252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "では、遥の先輩になるですね。{nl}遥は、深見遥というです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.010C",
+  "at": [
+   268
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "うん、俺は{last}{first}。{nl}よろしくね、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0120",
+  "at": [
+   288
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "はいです。{nl}先輩は、この学園に来たのは{nl}はじめてですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0134",
+  "at": [
+   308,
+   384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "うん、そうだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0144",
+  "at": [
+   324
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "では、遥が学園を案内するです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0170",
+  "at": [
+   368
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "先輩は、高等部ですから、{nl}男子部の校舎に通うですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.018C",
+  "at": [
+   396
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "（エフィカス学園は、中等部、{nl}　高等部、大学部の３つが、{nl}　１つの敷地内に在る大きな学園だ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.01A0",
+  "at": [
+   416
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "　ずっと男子禁制だったが、{nl}　数年前から、段々と共学に{nl}　変わっているそうだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.01B4",
+  "at": [
+   436
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "　とはいえ、{nl}　完全に共学なのは中等部のみで、{nl}　高等部は男女で校舎が別れてるし、{nl}　比率としても圧倒的に女子が多い。{nl}　大学部はいまだ女子大だそうだし{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.01D8",
+  "at": [
+   472
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "でも、遥は男子部に入ったことがない{nl}ですから、中等部を案内するです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.01E8",
+  "at": [
+   488
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "お～い………{sweat}{nl}（俺は中学に通うわけでは無いぞ{sigh}）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0200",
+  "at": [
+   512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "何をしているのです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0214",
+  "at": [
+   532
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "遥さん、{nl}そろそろ授業が始まりますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0228",
+  "at": [
+   552
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "それに、あなたは誰ですか？{nl}見たところ、私服のようですが、{nl}学校はどうなさったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.023C",
+  "at": [
+   572
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "え～っと{sigh}{nl}俺は、明日からここに通う事に{nl}なりました{last}{first}です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0254",
+  "at": [
+   596
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "遥は、先輩を案内してるです{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0268",
+  "at": [
+   616
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "あら、あなたでしたの。{nl}転校生の事は聞いていますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.027C",
+  "at": [
+   636
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "私は、高等部で英語を担当している{nl}倉田まりあです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0290",
+  "at": [
+   656
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "遥さん、{nl}彼は私が案内しますから、{nl}あなたは授業に行きなさい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.02AC",
+  "at": [
+   684
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "はいです。{nl}では先輩、遥は行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.02C8",
+  "at": [
+   712
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ずいぶんと小さな子ですね。{nl}彼女、中学生なんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.02DC",
+  "at": [
+   732
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "見た目は小さいですけどね。{nl}あれでも天才少女といわれています。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.02F0",
+  "at": [
+   752
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "おそらく、{nl}あなたよりも学力は上でしょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0300",
+  "at": [
+   768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ずばっと言いますね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0310",
+  "at": [
+   784
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "事実です。{nl}さ、行きますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.033C",
+  "at": [
+   828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "ここが、あなたの通う男子部です。{nl}さっ、次に行きますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.034C",
+  "at": [
+   844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "えっ、もう終わり？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.035C",
+  "at": [
+   860
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "行きますよ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0384",
+  "at": [
+   900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "ここが、女子部の校舎です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0394",
+  "at": [
+   916
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "校舎も性別も違いますが、{nl}同じ高校生同士、{nl}仲良くしてくださいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.03A8",
+  "at": [
+   936
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "なんで、校舎が別れてるんですか？{nl}クラスが同じの方が、{nl}仲良くできると思うけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.03C0",
+  "at": [
+   960
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "今の男女比のまま、{nl}同じクラスにしたら、{nl}どうなると思いますか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.03D4",
+  "at": [
+   980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "そりゃあ、天国？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.03E4",
+  "at": [
+   996
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "あなた、なかなか大物ですね。{nl}ですが、現実は厳しいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.03F4",
+  "at": [
+   1012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "へえ～………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0420",
+  "at": [
+   1056
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "美術室や音楽室など、{nl}必要なものはすべて、{nl}この校舎にそろっています。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0438",
+  "at": [
+   1080
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "ですからそれらの部屋を使うときは、{nl}こちらの校舎に移動することに{nl}なります。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.044C",
+  "at": [
+   1100
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "男子部のほうには何があるんです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.045C",
+  "at": [
+   1116
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "あれはプレハブのようなものです。{nl}教室以外は、何もありません。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.046C",
+  "at": [
+   1132
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "そうですか………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0480",
+  "at": [
+   1152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "あっれ～、誰、それ？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0494",
+  "at": [
+   1172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "誰かの父兄さん？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.04A4",
+  "at": [
+   1188
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "深見さん。{nl}人に対して「それ」とはなんですか！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.04B8",
+  "at": [
+   1208
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "彼は明日からここに通う生徒です。{nl}あなたと同じ、２年生ですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.04CC",
+  "at": [
+   1228
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "そうなんだ。{nl}ボクは深見柊子だよ。{nl}よろしくね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.04E0",
+  "at": [
+   1248
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "{last}{first}です。{nl}よろしくね、深見さん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.04F0",
+  "at": [
+   1264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "（あれ………深見？{nl}　さっきの子も、深見だったな。{nl}　そんなに多い名字なのかな？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0508",
+  "at": [
+   1288
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "ボクの事は柊子でいいよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.051C",
+  "at": [
+   1308
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "それよりさ、転校生なんでしょ？{nl}ボクが案内してあげるよ♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0534",
+  "at": [
+   1332
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 0,
+  "jp": "そうですね。{nl}同年代のほうがやりやすいでしょう。{nl}では、お願いしますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0554",
+  "at": [
+   1364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "さぁ、行こう♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.057C",
+  "at": [
+   1404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "ねえ、どうして転校してきたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0588",
+  "at": [
+   1416
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "親が転勤した都合で、{nl}俺も転校したんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.059C",
+  "at": [
+   1436
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "そうなんだ。{nl}前の学校って、どんな所だったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.05AC",
+  "at": [
+   1452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "前の学校か…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.05BC",
+  "at": [
+   1468
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "男",
+  "scene": 0,
+  "jp": "我らがタチバラ高校は、{nl}女人禁制じゃぁ～！！{nl}がははははははははは！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.05D0",
+  "at": [
+   1488
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "男",
+  "scene": 0,
+  "jp": "先輩の命令には絶対服従じゃい！{nl}パン買って来いや～！！！{nl}がははははははははは！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.05E4",
+  "at": [
+   1508
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "男",
+  "scene": 0,
+  "jp": "男は筋肉じゃぁーーー！！{nl}がははははははははは！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.05F8",
+  "at": [
+   1528
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "前の学校は、体育会系の男子校でね。{nl}そりゃあもう、男の匂いが充満した、{nl}無法地帯だったよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0614",
+  "at": [
+   1556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "面白そうじゃない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0620",
+  "at": [
+   1568
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "いや、全然{sigh}{nl}右を向いても左を向いても、{nl}男しかいない。{nl}異常な世界だよ、あれは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0640",
+  "at": [
+   1600
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "ふう～ん。{nl}でも、ここも似たようなものだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0654",
+  "at": [
+   1620
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "基本的には、{nl}女の子しかいないからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0664",
+  "at": [
+   1636
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "男子部から、遊びに来るような人は{nl}いないの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0678",
+  "at": [
+   1656
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "そんな勇者はいないよ{sigh}{nl}基本的には男子校と女子校が、{nl}１つの敷地に在るようなものかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0690",
+  "at": [
+   1680
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "ほとんど、お互いの交流はないの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.069C",
+  "at": [
+   1692
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "（そ、それは嫌だ………{sweat}{nl}　俺は、勇者になろう！！！）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.06B0",
+  "at": [
+   1712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "どうしたの？{nl}何かを決意したような目を{nl}してるけど。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.06C4",
+  "at": [
+   1732
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "いや、なんでもない。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.06D8",
+  "at": [
+   1752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "あれ、柊子？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.06EC",
+  "at": [
+   1772
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 0,
+  "jp": "誰、それ？{nl}従兄弟？{nl}それとも、拾ったの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0704",
+  "at": [
+   1796
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "あ、紹介するよ。　彼は、{nl}転校生の{last}{first}君。{nl}今、学校を案内してるの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.071C",
+  "at": [
+   1820
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "こっちは朱美。{nl}同級生なんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0730",
+  "at": [
+   1840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 0,
+  "jp": "よろしくね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.073C",
+  "at": [
+   1852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "こちらこそよろしく。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.074C",
+  "at": [
+   1868
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 0,
+  "jp": "それじゃ、あたしは用事があるから。{nl}今度、暇なときにでも、{nl}遊びに来てね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0774",
+  "at": [
+   1908
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "それじゃ、次に行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.07A8",
+  "at": [
+   1960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "あっ、先輩です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.07B4",
+  "at": [
+   1972
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "やあ、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.07C8",
+  "at": [
+   1992
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "あれ？{nl}遥を知ってるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.07D8",
+  "at": [
+   2008
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ああ、今日、校門で会ったんだよ。{nl}そういえば、名字が一緒だけど？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.07EC",
+  "at": [
+   2028
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "うん。{nl}遥は、ボクの妹だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.07FC",
+  "at": [
+   2044
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "へえ………{nl}（似てない姉妹だなぁ……）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0814",
+  "at": [
+   2068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "あっ、そろそろ、行かないと{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0820",
+  "at": [
+   2080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "うん、大体わかったから大丈夫。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0830",
+  "at": [
+   2096
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "そお？{nl}ねえ、明日から、普通に登校だよね。{nl}昼とか放課後にでも、遊びに来てよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0844",
+  "at": [
+   2116
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ああ、そうさせてもらうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0858",
+  "at": [
+   2136
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "うん。{nl}それじゃ、明日ね～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0870",
+  "at": [
+   2160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 0,
+  "jp": "それでは、遥も行くですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0884",
+  "at": [
+   2180
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "明日から新しい学園生活か………{nl}よし、がんばろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.08B8",
+  "at": [
+   2232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "う～ん………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.08C8",
+  "at": [
+   2248
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "もう起きる時間か………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.08D8",
+  "at": [
+   2264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "はいはい…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.08EC",
+  "at": [
+   2284
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "…………………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.08F8",
+  "at": [
+   2296
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ここは………何処だ？{nl}そうだ、俺の新しい部屋だよ{sigh}{nl}慌ただしく引越ししたからなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.090C",
+  "at": [
+   2316
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "まぁ、もうしばらくも生活すれば、{nl}次第に慣れていくさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.091C",
+  "at": [
+   2332
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "おっと、いいかげん、{nl}学校に行かないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0948",
+  "at": [
+   2376
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "今日から学校か。{nl}不安と期待でドキドキだな。{nl}自己紹介とか、するんだろうか………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0960",
+  "at": [
+   2400
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "男",
+  "scene": 0,
+  "jp": "我ら、タチバラ高校の自己紹介は、{nl}全員裸で挨拶じゃーい！！{nl}がははははははははは！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0974",
+  "at": [
+   2420
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "男",
+  "scene": 0,
+  "jp": "声がちいさーい！！！！{nl}罰として１０ｋｍ走ってこいや！！{nl}がははははははははは！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.098C",
+  "at": [
+   2444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "………嫌なことを思い出した{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.09A4",
+  "at": [
+   2468
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "おっはよ～。{nl}今日から登校するんだね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.09BC",
+  "at": [
+   2492
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 0,
+  "jp": "ねぇ、緊張してる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.09CC",
+  "at": [
+   2508
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 0,
+  "jp": "緊張しまくり{sigh}",
+  "en": ""
+ },
+ {
+  "id": "s17.09D0",
+  "at": [
+   2512
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 0,
+  "jp": "全然平気",
+  "en": ""
+ },
+ {
+  "id": "s17.09F8",
+  "at": [
+   2552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "やっぱり♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0A0C",
+  "at": [
+   2572
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "でも、そんなに緊張しなくても{nl}大丈夫だよ。{nl}さぁ、早く行こうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0A20",
+  "at": [
+   2592
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ああ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0A3C",
+  "at": [
+   2620
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "ホントに～♪{nl}体、がちがちだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0A4C",
+  "at": [
+   2636
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "そ、そう。{nl}ちょっと、ドキドキしてるかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0A60",
+  "at": [
+   2656
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "緊張しなくても平気だよ。{nl}さぁ、行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0A70",
+  "at": [
+   2672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ああ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0AA0",
+  "at": [
+   2720
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "あら、仲良く登校？{nl}柊子にしては、珍しいわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0AB4",
+  "at": [
+   2740
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "あっ、恵姉さん{sigh}{nl}彼が、きのう話した転校生だよ。{nl}今日から、登校なんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0ACC",
+  "at": [
+   2764
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "ふぅん…………{nl}はじめまして。{nl}柊子の姉の、恵です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0AE0",
+  "at": [
+   2784
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "あ、は、はじめまして。{nl}（奇麗な人だな………）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0AF4",
+  "at": [
+   2804
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 1,
+  "jp": "妹は見ての通りおてんばだけど、{nl}仲良くしてあげてね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0B08",
+  "at": [
+   2824
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "恵姉さん{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0B18",
+  "at": [
+   2840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 1,
+  "jp": "それじゃ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0B38",
+  "at": [
+   2872
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "め、恵姉さんのいうことは、{nl}気にしないでね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0B48",
+  "at": [
+   2888
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "あ、ああ。{nl}それにしても、３人姉妹なんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0B5C",
+  "at": [
+   2908
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "うん、そうだよ。{nl}みんな、エフィカス学園に{nl}通ってるんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0B94",
+  "at": [
+   2964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 1,
+  "jp": "あっ、おはよ～。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0BA0",
+  "at": [
+   2976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "おはよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0BB4",
+  "at": [
+   2996
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "それじゃ、ボク達は向こうだから。{nl}昼休みにでも、遊びに来てね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0BCC",
+  "at": [
+   3020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 1,
+  "jp": "じゃね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0BE0",
+  "at": [
+   3040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "さて、俺はあっちか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C10",
+  "at": [
+   3088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "おや、見なれない顔だね？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C1C",
+  "at": [
+   3100
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "え、え～と………転校生です{sigh}{nl}（だ、誰だ？）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C30",
+  "at": [
+   3120
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "転校生ってことは………{nl}{last}{first}だね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C40",
+  "at": [
+   3136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "よくご存知で{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C54",
+  "at": [
+   3156
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "この学園で、あたしにわからないこと{nl}はないよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C68",
+  "at": [
+   3176
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 1,
+  "jp": "おっとあたしゃ、ここで用務員を{nl}やってる市井悦子ってもんだよ。{nl}よろしく。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C7C",
+  "at": [
+   3196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ああ、用務員のおばさんでしたか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0C98",
+  "at": [
+   3224
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 1,
+  "jp": "あたしゃ、まだ２８だよ！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0CA4",
+  "at": [
+   3236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "は、はい………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0CB8",
+  "at": [
+   3256
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 1,
+  "jp": "まっ、それはそうとして、{nl}転校したばかりじゃ、{nl}知らないことも多いだろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0CD0",
+  "at": [
+   3280
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 1,
+  "jp": "聞きたいことがあったら、{nl}いつでも来なよ。{nl}じゃぁね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0CF0",
+  "at": [
+   3312
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "おっと、急ごう{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0DD0",
+  "at": [
+   3536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "あ、来た来た。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0DE4",
+  "at": [
+   3556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "絶対に、来ると思ってたよ♪",
+  "en": ""
+ },
+ {
+  "id": "s17.0DF0",
+  "at": [
+   3568
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ああ。{nl}それにしても、{nl}この校舎は女の子ばっかりだね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0E0C",
+  "at": [
+   3596
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "でしょ？{nl}でも、気兼ねなく来てよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0E1C",
+  "at": [
+   3612
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ああ、そうするよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0E30",
+  "at": [
+   3632
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 1,
+  "jp": "うん、楽しみにしてるよ。{nl}まったねー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0E58",
+  "at": [
+   3672
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "あ……たしか<name>だよね。{nl}柊子に用事？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0E70",
+  "at": [
+   3696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "いや、朱美さんに会いに来たんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0E84",
+  "at": [
+   3716
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 1,
+  "jp": "あたしに？{nl}悪い気はしないわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0E9C",
+  "at": [
+   3740
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 1,
+  "jp": "ここは女の子ばっかりでしょ。{nl}悪くはないけど、{nl}面白味にかけるのよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0EB4",
+  "at": [
+   3764
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 1,
+  "jp": "ちょっと用があるから、{nl}そろそろ行くけど、{nl}また遊びに来てよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0EC8",
+  "at": [
+   3784
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ああ。",
+  "en": ""
+ },
+ {
+  "id": "s17.0ED8",
+  "at": [
+   3800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 1,
+  "jp": "あっ、それと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0EE8",
+  "at": [
+   3816
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 1,
+  "jp": "同学年なんだしさ、あたしのことは、{nl}朱美って呼んでくれていいよ。{nl}それじゃね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0F14",
+  "at": [
+   3860
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "あれ、ポストに何か入ってら？{nl}………なんだ、ピザ屋のチラシか。{nl}どれどれ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0F28",
+  "at": [
+   3880
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "「臨時アルバイト募集{nl}　３：００～９：００過ぎまで。{nl}　１時間１０００円。{nl}　登録すればその日から働けます。」{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0F40",
+  "at": [
+   3904
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "………バイトねぇ。{nl}小遣いだけじゃ心もとないし、{nl}とりあえず、明日にでも{nl}登録してみようかな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0F94",
+  "at": [
+   3988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ここがチラシにあったピザ屋か。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0FA4",
+  "at": [
+   4004
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "すみませーん。{nl}バイトの募集をみてきたんですが……{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0FB8",
+  "at": [
+   4024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "おお、バイト希望の人かい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0FC4",
+  "at": [
+   4036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "ええ、まあ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0FD0",
+  "at": [
+   4048
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "そいつはありがたい！{nl}今、猫の手も借りたい状態なんだ。{nl}早速はじめてくれ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0FE4",
+  "at": [
+   4068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "えっ！今からですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.0FF0",
+  "at": [
+   4080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "ああ、よろしく頼むよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.1008",
+  "at": [
+   4104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "おつかれさま。{nl}大変だっただろう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.1018",
+  "at": [
+   4120
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "？？？",
+  "scene": 1,
+  "jp": "そうそう、自己紹介がまだだったな。{nl}俺は中村彰義。{nl}一応、チーフをやってる。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.102C",
+  "at": [
+   4140
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 1,
+  "jp": "よろしくな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.1038",
+  "at": [
+   4152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "はい、よろしくお願いします。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.1044",
+  "at": [
+   4164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 1,
+  "jp": "時間は３時から９時過ぎまでだから、{nl}これからもよろしく頼むよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.1054",
+  "at": [
+   4180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "はーい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.1060",
+  "at": [
+   4192
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 1,
+  "jp": "そうだ、休日は１０時から{nl}バイトできるからな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.1070",
+  "at": [
+   4208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "はい、わかりました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s17.10A8",
+  "at": [
+   4264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 2,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s17.10B4",
+  "at": [
+   4276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 2,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s17.10C4",
+  "at": [
+   4292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 3,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s17.10D4",
+  "at": [
+   4308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 3,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s17.10E0",
+  "at": [
+   4320
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 3,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s17.10F0",
+  "at": [
+   4336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 5,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s17.10FC",
+  "at": [
+   4348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 5,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s17.110C",
+  "at": [
+   4364,
+   4416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 5,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s17.1118",
+  "at": [
+   4376
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 5,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s17.1128",
+  "at": [
+   4392
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 6,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s17.1134",
+  "at": [
+   4404
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 6,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s17.1150",
+  "at": [
+   4432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 7,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s17.115C",
+  "at": [
+   4444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 7,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s17.116C",
+  "at": [
+   4460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 8,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s17.1178",
+  "at": [
+   4472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 8,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s17.1184",
+  "at": [
+   4484
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 8,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s17.1190",
+  "at": [
+   4496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 9,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s17.1198",
+  "at": [
+   4504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 9,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ }
+]

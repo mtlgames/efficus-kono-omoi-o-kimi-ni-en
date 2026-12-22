@@ -1,0 +1,2163 @@
+[
+ {
+  "id": "f22.0014",
+  "at": [
+   20
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "ふぁ…………{sweat}{nl}今日はもう、終業式か。{nl}早いなぁ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.003C",
+  "at": [
+   60
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "初めてこの門をくぐってから、{nl}もう３ヶ月も経ったんだな………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.01B8",
+  "at": [
+   440
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "やっ、<name>。{nl}おっはよー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.01D0",
+  "at": [
+   464
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "やあ、柊子。{nl}おはよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.01E4",
+  "at": [
+   484
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "ねえ、何をボーッとしてたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.01F0",
+  "at": [
+   496
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いや、今までの事を、{nl}色々と考えてたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0200",
+  "at": [
+   512
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "ふう～ん。{nl}ホントに、色々あったよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0210",
+  "at": [
+   528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "はは、まったくだ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0220",
+  "at": [
+   544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "また、来年もよろしくね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.022C",
+  "at": [
+   556
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、こちらこそ、よろしく。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.024C",
+  "at": [
+   588
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "それじゃ、ボクは女子部の校舎に{nl}行くね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.025C",
+  "at": [
+   604
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ。{nl}終業式の時に、また会おう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0270",
+  "at": [
+   624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "それじゃね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0280",
+  "at": [
+   640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "さて、俺も男子部に行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0290",
+  "at": [
+   656
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "いい忘れてた{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.02A0",
+  "at": [
+   672
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "来年は、中等部みたいに、{nl}共学になるといいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.02B0",
+  "at": [
+   688
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、ホントに{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.02D0",
+  "at": [
+   720
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "おはよ～、<name>。{nl}………何してるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.02E8",
+  "at": [
+   744
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、朱美。{nl}転校してきた頃の事を、{nl}考えてたんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.02FC",
+  "at": [
+   764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "そうなんだ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.030C",
+  "at": [
+   780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "ねえ………楽しかった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0318",
+  "at": [
+   792
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、ものすごくね。{nl}朱美とも、知り合えたし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.032C",
+  "at": [
+   812
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "もう{sigh}{nl}恥ずかしいじゃない………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.033C",
+  "at": [
+   828
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "はは。{nl}でも、正直な感想だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.034C",
+  "at": [
+   844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "バカ………{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.036C",
+  "at": [
+   876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "それじゃさ、終業式でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0378",
+  "at": [
+   888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、また後で。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0388",
+  "at": [
+   904
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "ねえ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0394",
+  "at": [
+   916
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "どうした？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.03A0",
+  "at": [
+   928
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "一緒のクラスだったら、{nl}良かったのにね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.03B4",
+  "at": [
+   948
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "俺も、そう思うよ………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.03D4",
+  "at": [
+   980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 25,
+  "jp": "あら、こんな所で何をしているの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.03E0",
+  "at": [
+   992
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、智恵か。{nl}ちょっと、昔を思い出してたんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.03F0",
+  "at": [
+   1008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 25,
+  "jp": "もしかして、転校してきた時の事？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.03FC",
+  "at": [
+   1020
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "はは……当たり。{nl}あの頃は、転校したてで、{nl}色々と不安だったけどね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0414",
+  "at": [
+   1044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 25,
+  "jp": "とても、そうは見えなかったわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0420",
+  "at": [
+   1056
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ひどいなぁ………{sweat}{nl}こう見えても、俺は繊細なんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0444",
+  "at": [
+   1092
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 25,
+  "jp": "じゃあ、また後でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0450",
+  "at": [
+   1104
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ。{nl}終業式の時に、またね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0474",
+  "at": [
+   1140
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "<name>っ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0488",
+  "at": [
+   1160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "どうしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0494",
+  "at": [
+   1172
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "やあ、夏樹ちゃん。{nl}そういえば夏樹ちゃんも、{nl}３ヶ月前に転校してきたんだよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.04AC",
+  "at": [
+   1196
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "ええ、そうよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.04BC",
+  "at": [
+   1212
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "もう、３ヶ月たったのよね。{nl}なんだか、すごく懐かしい{nl}気がする………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.04D0",
+  "at": [
+   1232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "それだけ、今の生活に{nl}なじんだって事だよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.04E4",
+  "at": [
+   1252
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "そうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0504",
+  "at": [
+   1284
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "もう少し、ゆっくり話して{nl}いたいけど………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0514",
+  "at": [
+   1300
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "校舎が違うからね{sigh}{nl}仕方ないさ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0524",
+  "at": [
+   1316
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "うん………{nl}私ね、最初は、男子部と女子部が{nl}別々で良かったなって思ったの。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.053C",
+  "at": [
+   1340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "でも、今は……一緒がいいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.054C",
+  "at": [
+   1356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "夏樹ちゃん………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.056C",
+  "at": [
+   1388
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "あっ、<name>です！{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0580",
+  "at": [
+   1408
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "やあ。{nl}おはよう、遥ちゃん。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0590",
+  "at": [
+   1424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "おはようです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.05A0",
+  "at": [
+   1440
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "今、何をしていたですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.05AC",
+  "at": [
+   1452
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "うん、ちょっとね{sigh}{nl}そういえば、初めて会った時の事、{nl}覚えてる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.05C4",
+  "at": [
+   1476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "はい！　覚えてるです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.05D4",
+  "at": [
+   1492
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "<name>は、遠い目をしながら、{nl}校舎を眺めていたですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.05E8",
+  "at": [
+   1512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "あの時、そんなに怪しかったかな{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.05F8",
+  "at": [
+   1528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "それはもう、言わないで欲しいです{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0618",
+  "at": [
+   1560
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "じゃあ、そろそろ終業式の{nl}準備をしないと。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.062C",
+  "at": [
+   1580
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "はいです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.063C",
+  "at": [
+   1596
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "ねえ、<name>。{nl}今日は遥と、遊園地に行きませんか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0654",
+  "at": [
+   1620
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "うん、いいよ。{nl}それじゃあ、終業式の後でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0668",
+  "at": [
+   1640
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "はいです。{nl}それでは、遥は楽しみにしてるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.068C",
+  "at": [
+   1676
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.069C",
+  "at": [
+   1692
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "あっ、絵美ちゃん。{nl}おはよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.06B0",
+  "at": [
+   1712
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "はい、おはようございます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.06C0",
+  "at": [
+   1728
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "あの、そろそろ、{nl}終業式が始まりますよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.06D0",
+  "at": [
+   1744
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そうだね。{nl}それじゃ、行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.06F4",
+  "at": [
+   1780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "では、行ってきますね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0700",
+  "at": [
+   1792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、また後でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0710",
+  "at": [
+   1808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "さて、俺もそろそろ、行かないとな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0730",
+  "at": [
+   1840
+  ],
+  "n": 5,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "おはよう、<name>。{nl}校門で立ち止まって、{nl}どうかしたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.074C",
+  "at": [
+   1868
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いえ、ちょっと考え事を{nl}していたんです。{nl}そろそろ、行きましょうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0760",
+  "at": [
+   1888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "ええ、そうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0780",
+  "at": [
+   1920
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そういえば、恵さん。{nl}大学部は、冬休みに{nl}入ってるんですよね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0794",
+  "at": [
+   1940
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "ええ、そうよ。{nl}私は、調べたい事があったから、{nl}図書室を利用しに来たのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.07A8",
+  "at": [
+   1960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "大変ですね{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.07B8",
+  "at": [
+   1976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "たいしたことじゃないわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.07C8",
+  "at": [
+   1992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "そうだ、今日は、時間あるかしら？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.07D4",
+  "at": [
+   2004
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "たっぷりと{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.07E0",
+  "at": [
+   2016
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "今日、テニスサークルのみんなと{nl}遊びに行くんだけど、{nl}あなたも来る？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.07F4",
+  "at": [
+   2036
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "えっ、いいんですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0804",
+  "at": [
+   2052
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "ええ、歓迎するわよ。{nl}どうするの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0814",
+  "at": [
+   2068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "絶対に行きます！{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0820",
+  "at": [
+   2080
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "ふふ………{nl}じゃあ、後で校門でね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0830",
+  "at": [
+   2096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ええ、それでは。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0850",
+  "at": [
+   2128
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "あら、<name>。{nl}何か、珍しい物でもあるの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0868",
+  "at": [
+   2152
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "あっ、泉さん{sigh}{nl}ちょっと、昔を思い出して{nl}いたんです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.087C",
+  "at": [
+   2172
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "そうね………{nl}どお、楽しかった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.088C",
+  "at": [
+   2188
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ええ。{nl}泉さんとも知り合えましたし。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.08A0",
+  "at": [
+   2208
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "本当に、上手いわね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.08AC",
+  "at": [
+   2220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いや……その………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.08CC",
+  "at": [
+   2252
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そういえば、大学部は、{nl}もう冬休みじゃなかったですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.08E0",
+  "at": [
+   2272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "ええ。{nl}今日は、忘れ物を取りにきたのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.08F0",
+  "at": [
+   2288
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そうだったんですか。{nl}それじゃあ、俺は終業式に行くんで。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0904",
+  "at": [
+   2308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "ええ、それじゃね、{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0924",
+  "at": [
+   2340
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 25,
+  "jp": "あら、<name>。{nl}今日は、終業式ですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.093C",
+  "at": [
+   2364
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "あっ、まりあ先生{sigh}{nl}おはようございます。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0950",
+  "at": [
+   2384
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 25,
+  "jp": "おはよう、<name>。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0968",
+  "at": [
+   2408
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 25,
+  "jp": "そろそろ、教室に行きなさい。{nl}終業式に遅刻なんかしたら、{nl}一生の恥ですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.097C",
+  "at": [
+   2428
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "はーい{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.099C",
+  "at": [
+   2460
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "おや、<name>。{nl}何してるんだい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.09B4",
+  "at": [
+   2484
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "あっ、悦子さん{sigh}{nl}今から、登校ですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.09C8",
+  "at": [
+   2504
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "まさかねぇ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.09D8",
+  "at": [
+   2520
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "あたしゃ、あんたがいたから、{nl}様子を見に来たんだよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.09E8",
+  "at": [
+   2536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "そ、そうだったんですか{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.09F4",
+  "at": [
+   2548
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "ほらほら、いつまでも{nl}ボサッとしてないで、{nl}さっさと終業式にいきなよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0A08",
+  "at": [
+   2568
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "はーい。{nl}それじゃ、また。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0A30",
+  "at": [
+   2608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "長いようで短いような………{nl}でも、充実した日々だったな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0A40",
+  "at": [
+   2624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "さぁ、そろそろ行こう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0A78",
+  "at": [
+   2680
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "こうして………{nl}転校してからの３ヶ月が過ぎた。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0A88",
+  "at": [
+   2696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "慌ただしくも、充実した日々………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0A94",
+  "at": [
+   2708
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "俺は、満足した日々を{nl}送れたんだろうか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0AA4",
+  "at": [
+   2724
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "もうすぐ……クリスマスだ…………{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0AB8",
+  "at": [
+   2744
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "やほー、<name>。{nl}もう、みんな待ってるよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0AD0",
+  "at": [
+   2768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、ゴメン{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0AE0",
+  "at": [
+   2784
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 25,
+  "jp": "終業式も終わったし、{nl}今日はみんなで、{nl}パーっと騒ごうね♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0AF4",
+  "at": [
+   2804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、そうしよう♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B0C",
+  "at": [
+   2828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "もー……遅いぞ{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B18",
+  "at": [
+   2840
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、悪い。{nl}みんなもう、集まってる？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B28",
+  "at": [
+   2856
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "そんなの、とっくよぉ～{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B34",
+  "at": [
+   2868
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "それじゃ、早速みんなで、{nl}カラオケにでも行こうか♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B48",
+  "at": [
+   2888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 25,
+  "jp": "うん、そうしよー♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B60",
+  "at": [
+   2912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 25,
+  "jp": "ねえ、みんなもう、待ってるわよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B6C",
+  "at": [
+   2924
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ああ、悪い{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B7C",
+  "at": [
+   2940
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 25,
+  "jp": "今日で２学期も終わりだし、{nl}久しぶりに、羽を伸ばしましょうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0B8C",
+  "at": [
+   2956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "はは……そうしよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0BA4",
+  "at": [
+   2980
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "ゴメンね、待たせちゃった？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0BB0",
+  "at": [
+   2992
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いや、そんなに待ってないよ。{nl}それじゃあ、そろそろ行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0BC0",
+  "at": [
+   3008
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 25,
+  "jp": "ええ{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0BD8",
+  "at": [
+   3032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "何してるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0BE4",
+  "at": [
+   3044
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いや、ちょっと考え事をね{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0BF4",
+  "at": [
+   3060
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "<name>、変わってないですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C04",
+  "at": [
+   3076
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ははは……確かに{sigh}{nl}それじゃ、行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C18",
+  "at": [
+   3096
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "はいです。{nl}今日は一日中、{nl}<name>と一緒に過ごすです♪{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C40",
+  "at": [
+   3136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "ごめんなさい、お待たせしました{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C50",
+  "at": [
+   3152
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 25,
+  "jp": "遥、遅れちゃったです{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C5C",
+  "at": [
+   3164
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いや、待ってないから大丈夫だよ。{nl}それじゃ、そろそろ行こうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C70",
+  "at": [
+   3184
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 25,
+  "jp": "ええ、行きましょう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C88",
+  "at": [
+   3208
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "恵",
+  "scene": 25,
+  "jp": "お待たせ。{nl}そろそろ、行きましょうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0C98",
+  "at": [
+   3224
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ええ、そうですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0CAC",
+  "at": [
+   3244
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "そこの少年！{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0CBC",
+  "at": [
+   3260
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "何を、考え込んでたのかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0CC8",
+  "at": [
+   3272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いえ、何でもないですよ{sigh}{nl}それじゃあ、行きましょうか。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0CDC",
+  "at": [
+   3292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "そうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0CE8",
+  "at": [
+   3304
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "今日は、テニスサークルの{nl}みんなも来るのよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0CF8",
+  "at": [
+   3320
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "たっぷりと、飲みましょうね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D04",
+  "at": [
+   3332
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 25,
+  "jp": "俺は、未成年ですってば………{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D1C",
+  "at": [
+   3356
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 25,
+  "jp": "<name>。{nl}終業式が終わったのに、{nl}こんな所で何をしているのです？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D34",
+  "at": [
+   3380
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "あっ、まりあ先生{sigh}{nl}ちょっと、考え事です。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D44",
+  "at": [
+   3396
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 25,
+  "jp": "そうですか。{nl}どうです？{nl}３ヶ月間、通った感想は。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D58",
+  "at": [
+   3416
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "いや、まだちょっと{sigh}{nl}でも………いい学園ですね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D6C",
+  "at": [
+   3436
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 25,
+  "jp": "そう言ってもらうと、{nl}私もうれしいですよ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D80",
+  "at": [
+   3456
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 25,
+  "jp": "それでは、暗くならないうちに、{nl}帰りなさいね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0D90",
+  "at": [
+   3472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "はい、わかりました{sigh}{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0DAC",
+  "at": [
+   3500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "あや、あんたも今、帰りかい？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0DB8",
+  "at": [
+   3512
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "あれ、悦子さん。{nl}お出かけですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0DCC",
+  "at": [
+   3532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "ああ、ちょっくら情報収集にね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0DDC",
+  "at": [
+   3548
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 25,
+  "jp": "それじゃ、また来年にね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0DE8",
+  "at": [
+   3560
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 25,
+  "jp": "ええ、それではまた。{nl}",
+  "en": ""
+ },
+ {
+  "id": "f22.0E04",
+  "at": [
+   3588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 25,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "f22.0E10",
+  "at": [
+   3600
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 25,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "f22.0E20",
+  "at": [
+   3616
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "f22.0E30",
+  "at": [
+   3632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "f22.0E3C",
+  "at": [
+   3644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 26,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "f22.0E4C",
+  "at": [
+   3660
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 28,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "f22.0E58",
+  "at": [
+   3672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 28,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "f22.0E68",
+  "at": [
+   3688,
+   3740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 28,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "f22.0E74",
+  "at": [
+   3700
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 28,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "f22.0E84",
+  "at": [
+   3716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 29,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "f22.0E90",
+  "at": [
+   3728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 29,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "f22.0EAC",
+  "at": [
+   3756
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 30,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "f22.0EB8",
+  "at": [
+   3768
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 30,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "f22.0EC8",
+  "at": [
+   3784
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 31,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "f22.0ED4",
+  "at": [
+   3796
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 31,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "f22.0EE0",
+  "at": [
+   3808
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 31,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "f22.0EEC",
+  "at": [
+   3820
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 32,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "f22.0EF4",
+  "at": [
+   3828
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 32,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ }
+]

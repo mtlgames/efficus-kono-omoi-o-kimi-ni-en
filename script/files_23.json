@@ -7,9 +7,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "水族館",
-  "en": "",
+  "en": "Aquarium",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "銀座デパート",
-  "en": "",
+  "en": "Ginza Mall",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "デパート前公園",
-  "en": "",
+  "en": "Mall Park",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "ペットショップ",
-  "en": "",
+  "en": "Pet Shop",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "ゲーセン",
-  "en": "",
+  "en": "Arcade",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "カラオケ",
-  "en": "",
+  "en": "Karaoke",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "映画館",
-  "en": "",
+  "en": "Movie Theater",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,9 +98,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "神社",
-  "en": "",
+  "en": "Shrine",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,9 +111,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "駅前本屋",
-  "en": "",
+  "en": "Station Bookstore",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "ファーストフード",
-  "en": "",
+  "en": "Fast Food",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,9 +137,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "ファミレス",
-  "en": "",
+  "en": "Family Restaurant",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "フラワーショップ",
-  "en": "",
+  "en": "Flower Shop",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,9 +163,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "中華飯店",
-  "en": "",
+  "en": "Chinese Restaurant",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,9 +176,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "イベントホール",
-  "en": "",
+  "en": "Event Hall",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,9 +189,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "スポーツジム",
-  "en": "",
+  "en": "Sports Gym",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "パソコンショップ",
-  "en": "",
+  "en": "Computer Shop",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,9 +215,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "室内プール",
-  "en": "",
+  "en": "Indoor Pool",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,9 +228,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "喫茶店",
-  "en": "",
+  "en": "Coffee Shop",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,9 +241,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "図書館",
-  "en": "",
+  "en": "Library",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,9 +254,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "飲み屋",
-  "en": "",
+  "en": "Pub",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,9 +267,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "運動公園",
-  "en": "",
+  "en": "Sports Park",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,9 +280,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "岩崎書店",
-  "en": "",
+  "en": "Iwasaki Books",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,9 +293,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "遊園地",
-  "en": "",
+  "en": "Amusement Park",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,9 +306,9 @@
   "slot_len": 32,
   "group": "date_location",
   "jp": "ブリッジ前公園",
-  "en": "",
+  "en": "Bridge Park",
   "max": 31,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

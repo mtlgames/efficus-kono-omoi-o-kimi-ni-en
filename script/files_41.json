@@ -7,9 +7,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードのチェック中です。",
-  "en": "",
+  "en": "Checking the memory card.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードを抜かないで下さい。",
-  "en": "",
+  "en": "Do not remove the memory card.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードが異常です。",
-  "en": "",
+  "en": "There is a memory card error.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -46,9 +46,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードがありません。",
-  "en": "",
+  "en": "No memory card found.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "フォーマットされていません。",
-  "en": "",
+  "en": "The card is not formatted.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "データが壊れています。",
-  "en": "",
+  "en": "The data is corrupted.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "このデータは使えません。",
-  "en": "",
+  "en": "This data cannot be used.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,9 +98,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "ロードしました。",
-  "en": "",
+  "en": "Data loaded.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -111,9 +111,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "セーブしました。",
-  "en": "",
+  "en": "Data saved.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "セーブに失敗しました。",
-  "en": "",
+  "en": "Save failed.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,9 +137,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "フォーマットしますか？",
-  "en": "",
+  "en": "Format the card?",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -150,9 +150,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "フォーマットしています。",
-  "en": "",
+  "en": "Formatting.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,9 +163,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードを抜かないで下さい。",
-  "en": "",
+  "en": "Do not remove the memory card.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,9 +176,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "フォーマットしてあるか、",
-  "en": "",
+  "en": "Please try again with",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -189,9 +189,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "フォーマットして良いメモリーカード",
-  "en": "",
+  "en": "a formatted memory card, or one",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "でやり直してください。",
-  "en": "",
+  "en": "that may be formatted.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,9 +215,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "セーブデータの作成に失敗しました。",
-  "en": "",
+  "en": "Could not create the save data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,9 +228,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "セーブデータを作成します。",
-  "en": "",
+  "en": "Creating the save data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -241,9 +241,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードを",
-  "en": "",
+  "en": "Do not remove",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,9 +254,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "抜かないで下さい。",
-  "en": "",
+  "en": "the memory card.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,9 +267,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "空きブロックが足りません。",
-  "en": "",
+  "en": "Not enough free blocks.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -280,9 +280,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "不要なデータを消すか、別の",
-  "en": "",
+  "en": "Erase data you don't need, or",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,9 +293,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードを差して下さい。",
-  "en": "",
+  "en": "insert another memory card.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,9 +306,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "セーブデータの作成に失敗しました。",
-  "en": "",
+  "en": "Could not create the save data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,9 +319,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "データを更新します。",
-  "en": "",
+  "en": "Overwriting the data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,9 +332,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "データをロードします。",
-  "en": "",
+  "en": "Loading the data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -345,9 +345,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "よろしいですか？",
-  "en": "",
+  "en": "Is this OK?",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,9 +358,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "セーブしています。",
-  "en": "",
+  "en": "Saving.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,9 +371,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "ロードしています。",
-  "en": "",
+  "en": "Loading.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,9 +384,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードを抜かないで",
-  "en": "",
+  "en": "Do not remove",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,9 +397,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "下さい。",
-  "en": "",
+  "en": "the memory card.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "メモリーカードがありません。",
-  "en": "",
+  "en": "No memory card found.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -423,9 +423,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "クリアデータをセーブします。",
-  "en": "",
+  "en": "Saving the clear data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,9 +436,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "クリアデータのあるメモリーカード",
-  "en": "",
+  "en": "Please insert the memory card",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,9 +449,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "を差して下さい。",
-  "en": "",
+  "en": "that has the clear data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,9 +462,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "ボタンを押して下さい。",
-  "en": "",
+  "en": "Press the button.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -475,9 +475,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "なにかボタンを押して下さい。",
-  "en": "",
+  "en": "Press any button.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,9 +488,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "別のメモリーカードを差して下さい。",
-  "en": "",
+  "en": "Please insert another memory card.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -501,9 +501,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "クリアデータをセーブしています。",
-  "en": "",
+  "en": "Saving the clear data.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,9 +514,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "クリアデータをセーブしました。",
-  "en": "",
+  "en": "Clear data saved.",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,9 +527,9 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "ＳＥＬＥＣＴボタンでセーブせずに終了",
-  "en": "",
+  "en": "Press SELECT to exit without saving",
   "max": 37,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  }
 ]

@@ -21,7 +21,7 @@ profile_date	px	108	work/qa/shots/box_profile.png	x=196 y=62
 exe_name_full	px	108	work/qa/shots/box_profile.png	x=144 y=24; also the phone list
 exe_name_wide	px	112	work/qa/shots/box_name_wide.png	x=120 y=56..200, extras menu
 exe_name_short	px	64	work/qa/shots/box_omake_label.png	x=48 y=48 plate; also x=144 y=112 on the phone
-exe_name_call	px	80	work/qa/shots/box_yes_no.png	fills %s in talk lines
+exe_name_call	px	88	work/qa/shots/box_yes_no.png	fills %s in talk lines
 calendar_plan	px	216	work/qa/shots/box_calendar_plan.png	x=56 y=56/72
 calendar_event	px	216	work/qa/shots/box_calendar_plan.png	x=56 y=56 (same row as calendar_plan)
 event_name	px	150	work/qa/shots/box_exe_talk.png	fills the %s of slps:01F4C in the dialogue box

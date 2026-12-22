@@ -14,6 +14,7 @@ import struct
 import subprocess
 from pathlib import Path
 
+import dialogue
 import fad
 import font
 
@@ -31,20 +32,43 @@ def load_script() -> dict[str, list[dict]]:
             for p in sorted(SCRIPT.glob("*.json")) if p.stem != "manifest"}
 
 
-def insert_script(blob: bytes, meta: dict, entries: list[dict], text: dict[str, str], extra: bytearray) -> bytes:
-    """Rebuild one bytecode record's strings; what doesn't fit is appended to `extra` (loaded at OVERFLOW)."""
-    raw = {e["id"]: font.encode(text[e["id"]]) + b"\0" if e["id"] in text
-           else blob[e["offset"]:e["offset"] + e["len"]] + b"\0" for e in entries}
-    if not any(e["id"] in text for e in entries):
+def box_words(blob: bytes, box: dict, en: str) -> list[tuple[int, int, bytes]]:
+    """(offset, opcode, string) of each word of a translated box; a 0x52 name call moves to where the English has it."""
+    pieces = dialogue.words(en, box["jp"], box["n"], dialogue.BOX_PX[box["box"]])
+    out = []
+    for at in box["at"]:
+        calls = [blob[o:o + 4] for o in range(at, at + 4 * box["n"], 4) if blob[o + 3] == 0x52]
+        op = 0x47 if box["box"] == "choice" else 0x43
+        for i, p in enumerate(pieces):
+            name = p == dialogue.NAME
+            out.append((at + 4 * i, 0x52 if name else op, calls[0] if name else font.encode(p) + b"\0"))
+    return out
+
+
+def insert_script(blob: bytes, meta: dict, entries: list[dict], text: dict[str, str], extra: bytearray,
+                  boxes: list[dict] = ()) -> bytes:
+    """Rebuild one bytecode record's strings; what doesn't fit is appended to `extra` (loaded at OVERFLOW).
+
+    `text` holds English by string id and by box id; a box wins over the strings it is made of."""
+    if not any(e["id"] in text for e in (*entries, *boxes)):
         return blob
+    word = {}  # offset of a script word: (opcode, string bytes; for 0x52 the word itself)
+    for e in entries:
+        s = font.encode(text[e["id"]]) if e["id"] in text else blob[e["offset"]:e["offset"] + e["len"]]
+        word |= {r: (blob[r + 3], s + b"\0") for r in e["refs"]}
+    for b in boxes:
+        if b["id"] in text:
+            word |= {o: (op, s) for o, op, s in box_words(blob, b, text[b["id"]])}
     out = bytearray(blob)
     lo, hi = meta["code_end"], meta["str_end"]
     out[lo:hi] = bytes(hi - lo)
     pools = [[lo, hi], [len(blob), SCRIPT_END - SCRIPT_BASE],
              [OVERFLOW - SCRIPT_BASE + len(extra), OVERFLOW_END - SCRIPT_BASE]]
     placed: dict[bytes, int] = {}
-    for e in sorted(entries, key=lambda e: -len(raw[e["id"]])):  # longest first, so short ones fill the gaps
-        s = raw[e["id"]]
+    for r, (op, s) in sorted(word.items(), key=lambda w: -len(w[1][1])):  # longest first, so short ones fill the gaps
+        if op == 0x52:
+            out[r:r + 4] = s
+            continue
         off = placed.get(s)
         if off is None:
             pool = next((p for p in pools if p[0] + len(s) <= p[1]), None)
@@ -58,8 +82,7 @@ def insert_script(blob: bytes, meta: dict, entries: list[dict], text: dict[str, 
                 out += s
             else:
                 out[off:off + len(s)] = s
-        for r in e["refs"]:
-            struct.pack_into("<I", out, r, blob[r + 3] << 24 | off & 0xFFFFFF)
+        struct.pack_into("<I", out, r, op << 24 | off & 0xFFFFFF)
     return bytes(out) + bytes(-len(out) % 4)  # the loader copies words
 
 
@@ -68,7 +91,7 @@ def insert_fields(blob: bytearray, entries: list[dict], text: dict[str, str]) ->
     for e in entries:
         if e["id"] not in text:
             continue
-        s = font.encode(text[e["id"]])
+        s = font.encode(text[e["id"]], e["slot_len"])
         if len(s) >= e["slot_len"]:
             raise ValueError(f"{e['id']}: {len(s)} bytes, the field holds {e['slot_len'] - 1}")
         o = e["offset"]
@@ -110,7 +133,7 @@ def assemble(exe: Path) -> None:
 def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
     """Patch the unpacked tree in place; returns the bytes each script had to put in the overflow area."""
     man = json.loads((SCRIPT / "manifest.json").read_text(encoding="utf-8"))
-    script = load_script()
+    script, boxes = load_script(), dialogue.load()
     exe_path = disc / "SLPS_015.49"
     exe = bytearray(exe_path.read_bytes())
     overflow = {}
@@ -121,7 +144,8 @@ def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
     for meta in man["scena_scripts"] + man["files_scripts"]:
         ents = recs[meta["archive"]][meta["record"]].entries
         ent, before = ents[meta["entry"]], len(extra)
-        ent.data = insert_script(ent.data, meta, script[meta["file"][:-5]], text, extra)
+        stem = meta["file"][:-5]
+        ent.data = insert_script(ent.data, meta, script[stem], text, extra, boxes[stem])
         if len(extra) > before:
             overflow[meta["file"]] = len(extra) - before
     grid = recs["FILES.FAD"][19].entries[45]
@@ -155,7 +179,7 @@ def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
 
 
 def translated() -> dict[str, str]:
-    return {e["id"]: e["en"] for es in load_script().values() for e in es if e["en"]}
+    return {e["id"]: e["en"] for es in (*load_script().values(), *dialogue.load().values()) for e in es if e["en"]}
 
 
 # What a heroine calls the player: the strings behind the script's name calls ("<name>" in a joined line).

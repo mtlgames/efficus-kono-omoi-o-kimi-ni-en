@@ -1,0 +1,751 @@
+[
+ {
+  "id": "s15.0014",
+  "at": [
+   20
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "うーん・・{nl}今日は体育祭の日だったな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0030",
+  "at": [
+   48
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "あー、疲れた{sigh}{nl}もう死にそうだ・・・お休み。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0078",
+  "at": [
+   120,
+   196,
+   272
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "はー、疲れた{sweat}{nl}１５００ｍ走はさすがに厳しいなぁ。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0088",
+  "at": [
+   136,
+   212,
+   288
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "アナウンス",
+  "scene": 1,
+  "jp": "只今より、２年女子による{nl}４００ｍリレーを行います。{nl}選手の方は集合してください。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.009C",
+  "at": [
+   156
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "柊子達のクラスも参加しているだろう{nl}から、見に行ってみよう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.00E8",
+  "at": [
+   232
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "あっと！{nl}そろそろ柊子と智恵たちの番だな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0134",
+  "at": [
+   308
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "あっと！{nl}そろそろ智恵たちの番か。{nl}あれ、柊子がアンカーで出てら。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0160",
+  "at": [
+   352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "男の声",
+  "scene": 1,
+  "jp": "よーい！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0174",
+  "at": [
+   372
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "智恵がんばれ～！！！{nl}（あんまり速くはないけど、{nl}　一生懸命に走ってるな。）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0188",
+  "at": [
+   392
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 1,
+  "jp": "よし・・・{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0198",
+  "at": [
+   408
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 1,
+  "jp": "力の限り応援！",
+  "en": ""
+ },
+ {
+  "id": "s15.019C",
+  "at": [
+   412
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 1,
+  "jp": "適当に応援",
+  "en": ""
+ },
+ {
+  "id": "s15.01A0",
+  "at": [
+   416
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 1,
+  "jp": "疲れたから応援しない",
+  "en": ""
+ },
+ {
+  "id": "s15.01CC",
+  "at": [
+   460
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "がんばれー！　智恵ー！！{nl}抜けー！　抜きかえせー！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.01E8",
+  "at": [
+   488
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "３位だ！{nl}がんばったなー。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0218",
+  "at": [
+   536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "それいけー！　智恵ー！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0230",
+  "at": [
+   560
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "５位だ！{nl}うーん、まあまあかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0260",
+  "at": [
+   608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "おやおや、見る間に差がついてくなあ。{nl}こりゃ、だめだわ{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0278",
+  "at": [
+   632
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "ビリか。{nl}やれやれだな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.02B0",
+  "at": [
+   688
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 2,
+  "jp": "最後は柊子か。{nl}それにしても速い・・・{nl}このままいけば、{nl}逆転勝ちもあるかな？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.02CC",
+  "at": [
+   716
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 2,
+  "jp": "大声を出して応援しよう",
+  "en": ""
+ },
+ {
+  "id": "s15.02D0",
+  "at": [
+   720
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 2,
+  "jp": "普通に応援しよう",
+  "en": ""
+ },
+ {
+  "id": "s15.02F4",
+  "at": [
+   756
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "柊子！　がんばれ！{nl}もっとぶっちぎるんだー！！{nl}よーし、随分差が開いたぞ！{nl}このまま行けば・・・{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0314",
+  "at": [
+   788
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "がんばれー！{nl}（速いなぁ・・・{nl}　もしかして、俺でも勝てないかも）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0348",
+  "at": [
+   840
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 3,
+  "jp": "いっちばーん！{nl}やったーーーーー！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0358",
+  "at": [
+   856
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "やった、一着だ！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.038C",
+  "at": [
+   908
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 3,
+  "jp": "やったね、これで総合でも優勝だよ！{nl}<name>、応援ありがとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.03A8",
+  "at": [
+   936
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 3,
+  "jp": "練習したかいがあったね。{nl}私も嬉しいな。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.03BC",
+  "at": [
+   956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 3,
+  "jp": "もしも～し。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.03D0",
+  "at": [
+   976
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 3,
+  "jp": "誰か忘れちゃいませんか？{nl}私だってがんばったんだからね。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.03E4",
+  "at": [
+   996
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 3,
+  "jp": "あ、ごめんなさい。{nl}そういえば、{nl}朱美はどの種目に出場していたの？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0400",
+  "at": [
+   1024
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 3,
+  "jp": "えっへん！{nl}よくぞ聞いてくれました。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0414",
+  "at": [
+   1044
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 3,
+  "jp": "なにを隠そう、パン食い競争に{nl}出場したんだよ。{nl}ちゃんと１番になったんだから。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.042C",
+  "at": [
+   1068
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 3,
+  "jp": "………朱美らしい。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.04C8",
+  "at": [
+   1224
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "ハアッ！ハアッ！ハアッ！{nl}し、死ぬ！いや、まじで・・・{nl}１５００ｍ走の後に、３０００ｍ走に{nl}なんて出るんじゃなかった{sweat}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.04E4",
+  "at": [
+   1252
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "しかし本気を出したおかげで{nl}１位になれたし・・・{nl}遥ちゃんにほだされて、{nl}頑張っちゃったな・・・{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0500",
+  "at": [
+   1280
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "わっっっ！！！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0514",
+  "at": [
+   1300
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "わぁっ{sigh}{nl}な、なんだ？？？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.052C",
+  "at": [
+   1324
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "えへへ～、<name>、{nl}聞いてください{heart}{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0548",
+  "at": [
+   1352
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "じゃぁ～ん、三等賞でーっす！！{nl}遥、すごく頑張ったです！！{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0558",
+  "at": [
+   1368
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "（プッ、遥ちゃん、{nl}　よっぽどうれしかったんだな・・）{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0570",
+  "at": [
+   1392
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "<name>、聞いてるですか？{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0580",
+  "at": [
+   1408
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 4,
+  "jp": "あ、ああ。ゴメン、ゴメン。{nl}おめでとう。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.0598",
+  "at": [
+   1432
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 4,
+  "jp": "はい。{nl}すっごく、うれしいです{heart}{nl}早速、柊子お姉ちゃんにも、{nl}見せてくるです。{nl}",
+  "en": ""
+ },
+ {
+  "id": "s15.05D8",
+  "at": [
+   1496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 4,
+  "jp": "{first}クン",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s15.05E4",
+  "at": [
+   1508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 4,
+  "jp": "{last}クン",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s15.05F4",
+  "at": [
+   1524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 5,
+  "jp": "{first}くん",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s15.0604",
+  "at": [
+   1540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 5,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s15.0610",
+  "at": [
+   1552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 5,
+  "jp": "{first}",
+  "en": "{first}"
+ },
+ {
+  "id": "s15.0620",
+  "at": [
+   1568
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 7,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s15.062C",
+  "at": [
+   1580
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 7,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s15.063C",
+  "at": [
+   1596,
+   1648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 7,
+  "jp": "{first}君",
+  "en": "{first}-kun"
+ },
+ {
+  "id": "s15.0648",
+  "at": [
+   1608
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 7,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s15.0658",
+  "at": [
+   1624
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 8,
+  "jp": "{full}",
+  "en": "{full}"
+ },
+ {
+  "id": "s15.0664",
+  "at": [
+   1636
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 8,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s15.0680",
+  "at": [
+   1664
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 9,
+  "jp": "{first}さん",
+  "en": "{first}-san"
+ },
+ {
+  "id": "s15.068C",
+  "at": [
+   1676
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 9,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s15.069C",
+  "at": [
+   1692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 10,
+  "jp": "お兄ちゃん",
+  "en": "Onii-chan"
+ },
+ {
+  "id": "s15.06A8",
+  "at": [
+   1704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 10,
+  "jp": "{last}さん",
+  "en": "{last}-san"
+ },
+ {
+  "id": "s15.06B4",
+  "at": [
+   1716
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 10,
+  "jp": "先輩",
+  "en": "Senpai"
+ },
+ {
+  "id": "s15.06C0",
+  "at": [
+   1728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 11,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ },
+ {
+  "id": "s15.06C8",
+  "at": [
+   1736
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 11,
+  "jp": "{last}君",
+  "en": "{last}-kun"
+ }
+]

@@ -6,9 +6,60 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
+import pytest
+
+import dialogue
 import fad
 import font
 import insert
+
+
+def test_box_words():
+    """The pieces of a box spell its wrapped English and fill its word count exactly; too many name calls are refused."""
+    en = "Hey, <name>! You remember the {heart} we promised to look at the stars together, don't you?"
+    for n in range(4, 40):
+        pieces = dialogue.words(en, "x{nl}", n, 272)
+        assert len(pieces) == n and pieces.count("<name>") == 1 and all(pieces)
+        assert "".join(pieces) == "{nl}".join(dialogue.wrap(en, 272)) + "{nl}"
+        for p in pieces:
+            font.encode(p.replace("<name>", ""))  # no tag was cut in two
+    assert dialogue.words("Huh?", "x", 4, 272) == ["H", "u", "h", "?"]
+    with pytest.raises(ValueError):
+        dialogue.words(en, "x{nl}", 2, 272)
+
+
+def test_script_boxes_cover_every_line_and_read_back():
+    """Every 0x43/0x47 word with text is in exactly one box, and an inserted box reads back in order."""
+    man = json.loads((insert.SCRIPT / "manifest.json").read_text(encoding="utf-8"))
+    script, boxes = insert.load_script(), dialogue.load()
+    exe = (ROOT / "work/disc/SLPS_015.49").read_bytes()
+    recs = {a: fad.unpack_archive((ROOT / "work/disc" / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
+            for a in ("SCENA.FAD", "FILES.FAD")}
+    extra = bytearray()
+    for meta in man["scena_scripts"] + man["files_scripts"]:
+        stem = meta["file"][:-5]
+        blob = recs[meta["archive"]][meta["record"]].entries[meta["entry"]].data
+        jp = {r: e["jp"] for e in script[stem] for r in e["refs"] if blob[r + 3] in (0x43, 0x47)}
+        at = [o + 4 * i for b in boxes[stem] for o in b["at"] for i in range(b["n"])]
+        assert len(at) == len(set(at)), stem
+        assert not [r for r in jp.keys() - set(at) if jp[r].replace("{nl}", "").strip("\u3000 ")], stem
+        for b in boxes[stem]:  # one name-call target per box: insert.box_words may move the call
+            assert len({blob[o:o + 4] for a in b["at"][:1] for o in range(a, a + 4 * b["n"], 4) if blob[o + 3] == 0x52}) < 2
+        text = {b["id"]: f"{b['id']} filler " + "<name> " * b["jp"].count("<name>") for b in boxes[stem]
+                if b["n"] > 2 * b["jp"].count("<name>")}
+        out = insert.insert_script(blob, meta, script[stem], text, extra, boxes[stem])
+        assert len(out) <= insert.SCRIPT_END - insert.SCRIPT_BASE, stem
+        for b in boxes[stem]:
+            if b["id"] in text:
+                got = b""
+                for r in range(b["at"][-1], b["at"][-1] + 4 * b["n"], 4):
+                    if out[r + 3] == 0x52:
+                        got += b"<name>"
+                        continue
+                    off = struct.unpack_from("<i", out[r:r + 3] + (b"\xff" if out[r + 2] & 0x80 else b"\0"))[0]
+                    src, o = (extra, off - (insert.OVERFLOW - insert.SCRIPT_BASE)) if off < 0 else (out, off)
+                    got += src[o:src.index(0, o)]
+                assert got.replace(b"\n", b" ").split() == text[b["id"]].encode().split(), b["id"]
 
 
 def test_script_strings_read_back():
