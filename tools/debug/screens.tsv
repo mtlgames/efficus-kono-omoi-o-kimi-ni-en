@@ -23,7 +23,7 @@ date_place	event_shuko HEROINE=1 RECORD='18=30' ENTRY=0x98	circle/80 (right/60)*
 credits	credits_shuko	(-/150)*70
 credits_natsuki	credits_shuko HEROINE=4	(-/150)*70
 credits_akemi	credits_shuko HEROINE=3	(-/150)*70
-credits_tomoe	credits_shuko HEROINE=2	(-/150)*70
+credits_tomoe	credits_shuko HEROINE=2	(-/150)*50
 credits_izumi	credits_shuko HEROINE=6	(-/150)*70
 extras	omake_menu	circle/100 circle/160 (right/60)*4 circle/300 circle/120 triangle/100 cross/100
 clear_save	clear_save	-/100 circle/200 circle/200 circle/200 circle/200

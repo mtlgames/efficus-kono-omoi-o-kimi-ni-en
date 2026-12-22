@@ -136,7 +136,10 @@ def compare(white: set[tuple[int, int]], x: int, y: int, text: bytes) -> tuple[i
     lost, area = 0, set()
     for code, name in NAMES.items():
         text = text.replace(bytes([code]), name)
-    for code in text:
+    for code in text.replace(b"\x81\x40", b"\0"):
+        if not code:  # a wide space: nothing may be drawn there
+            x += 16
+            continue
         if code < 0x0A:  # icons: the original's cells, not drawn from our font
             area |= {(x + i, y + j) for i in range(16) for j in range(16)}
             x += 16

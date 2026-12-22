@@ -13,3 +13,5 @@ One line each: the skill reference file it belongs in, then the fact.
 - `pipeline.md` §Checks: a disc's raw diff says little once archives move; `romdiff.check` per decoded record, plus "the set of changed records equals the set the build means to write", catches both a stray write and a skipped table.
 - `SKILL.md` §Phases: `$SKILL` in a `docs/status.json` check is notation, not a variable: write the resolved marketplace path, harnesses run the string as it is.
 - `references/platform-ps1.md`: old saves show their names in two places: the save block (repair on load) and the copy in the save header that the slot list draws; fix both, and test with a save made on the original disc.
+- `assets/release.py`: the xdelta `-C` search had not finished a 670 MB disc after 12 minutes; `-W 33554432 -I 0` takes about 1 minute and passes `patchaudit.py`.
+- `qa_gate.py init`: without `--glob "*.png"` sheets with other names are left out with no warning; compare its sheet count with the folder's.

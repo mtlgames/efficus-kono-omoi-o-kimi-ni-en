@@ -39,6 +39,9 @@ Standing non-bugs, `ok`:
   next letter (its layer and scale were tried: the game draws it behind the window or ignores the scale); both tabs open the
   one letter grid;
 - also read at full size: the "Konan Airport" roof sign, the short name under the portraits of `phone`, "Iwasaki Books";
+  the drawn waves under "BIG CATCH" (`credits_tomoe`); the snow and the faint smear above "cus" of the logo in `opening`;
+- `text_fields` shows the town map's lines in the dialogue box: their second and third lines start 32 px further right there,
+  because the map's own box starts them 32 px too far left (measured; see `docs/bugs.md`, haruka_day 0015);
   the grey vertical sign at the bottom left of `town_4` is one of the smudged ones;
 - calendar days showing an event over a date mark: made by the test (it fills every day);
 - the hero standing on roofs, walls or grass in `town_*`: the test puts him there to show every part of the map;
