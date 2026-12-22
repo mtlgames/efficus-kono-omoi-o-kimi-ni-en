@@ -26,6 +26,8 @@ BOX_PX = {"dialogue": 272, "choice": 240}  # as docs/boxes.tsv
 SPACE_PX = font.width(" ")
 LINES = 3  # a fourth line scrolls the first one away without a key press
 SHARE_FROM = 14  # shorter repeated boxes ("ああ、そうだけど。") stay separate: their English depends on the scene
+# Names a 0x52 call draws inside s00.048C ("それじゃ、柊子{nl}またね。"): the English goes on behind them, so no line break.
+MID_LINE = {f"s00.{o:04X}" for o in range(0x37C, 0x3C4, 8)}
 TOKEN = re.compile(r"<name>|\{[a-z]+\}|\s+|[^\s<{]+|.")
 # {box id: who really speaks}, where the Japanese game shows the wrong name; insert.py corrects the tag
 SPEAKERS = dict(x.split("\t") for x in (SCRIPT / "speakers.tsv").read_text(encoding="utf-8").splitlines() if x[:1] not in ("", "#"))

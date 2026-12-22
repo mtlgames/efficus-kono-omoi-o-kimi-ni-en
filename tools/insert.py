@@ -8,6 +8,7 @@ Fixed fields (tables, EXE) are written in place.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import struct
@@ -18,13 +19,14 @@ import dialogue
 import fad
 import font
 import gfx
+import signs
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
 SCRIPT_BASE = 0x801E8000
 SCRIPT_END = 0x801FCB10  # end of the largest original record; the stack is above
 OVERFLOW, OVERFLOW_END = 0x80105800, 0x80117000  # font cells 1200..1759
-PATCHED = ("SLPS_015.49", "SCENA.FAD", "FILES.FAD")
+PATCHED = ("SLPS_015.49", "SCENA.FAD", "FILES.FAD", *signs.ARCHIVE.values())
 ARMIPS = ROOT / "tools/armips/armips.exe"
 
 
@@ -35,7 +37,8 @@ def load_script() -> dict[str, list[dict]]:
 
 def box_words(blob: bytes, box: dict, en: str) -> list[tuple[int, int, bytes]]:
     """(offset, opcode, string) of each word of a translated box; a 0x52 name call moves to where the English has it."""
-    pieces = dialogue.words(en, box["jp"], box["n"], dialogue.BOX_PX[box["box"]])
+    jp = box["jp"].removesuffix("{nl}") if box["id"] in dialogue.MID_LINE else box["jp"]
+    pieces = dialogue.words(en, jp, box["n"], dialogue.BOX_PX[box["box"]])
     out = []
     for at in box["at"]:
         calls = [blob[o:o + 4] for o in range(at, at + 4 * box["n"], 4) if blob[o + 3] == 0x52]
@@ -180,6 +183,9 @@ def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
 
     insert_fields(exe, script["slps_015_49"], text | NAME_HINT)
     gfx.apply(exe, recs["FILES.FAD"])
+    for a in signs.ARCHIVE.values():
+        recs[a] = fad.unpack_archive((disc / a).read_bytes(), fad.read_table(exe, a))
+        signs.apply(a, recs[a])
     for a, r in recs.items():
         data, table = fad.pack_archive(r)
         (disc / a).write_bytes(data)
@@ -187,6 +193,23 @@ def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
     exe_path.write_bytes(exe)
     assemble(exe_path)
     return overflow
+
+
+CODE = (0x340C, 0x6C424)  # file offsets of the EXE's code
+
+
+def parts(disc: Path) -> dict[str, str]:
+    """Hashes of what a text box on screen depends on: the engine (EXE code, font) and each script's record. tools/tour.py."""
+    man = json.loads((SCRIPT / "manifest.json").read_text(encoding="utf-8"))
+    exe = (disc / "SLPS_015.49").read_bytes()
+    recs = {a: fad.unpack_archive((disc / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
+            for a in ("SCENA.FAD", "FILES.FAD")}
+    charset, cells = (recs["FILES.FAD"][0].entries[i] for i in (1, 3))
+    glyphs = cells.data[:OVERFLOW - cells.dest_addr] + cells.data[OVERFLOW_END - cells.dest_addr:]
+    out = {"engine": hashlib.sha1(exe[CODE[0]:CODE[1]] + charset.data + glyphs).hexdigest()}
+    for meta in man["scena_scripts"] + man["files_scripts"]:
+        out[meta["file"][:-5]] = hashlib.sha1(recs[meta["archive"]][meta["record"]].entries[meta["entry"]].data).hexdigest()
+    return out
 
 
 def translated() -> dict[str, str]:

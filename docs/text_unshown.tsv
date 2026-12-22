@@ -1,0 +1,6 @@
+# Strings tools/tour.py can't read back (textcover.py --waive): id, why, and where they were seen instead
+slps:01990	save title, drawn by the console's own memory-card screen in its full-width font; seen in work/qa/shots/box_save_title.png
+slps:01E34	clear-save title, drawn by the console's own memory-card screen; same code and font as slps:01990, its bytes checked by tests/test_build.py
+slps:86948	default surname, copied to the name-entry slots; read on the name_entry sheet
+slps:86954	default first name, copied to the name-entry slots; read on the name_entry sheet
+slps:86960	default nickname, copied to the name-entry slots; read on the name_entry sheet

@@ -109,6 +109,8 @@ def build(
             overflow = insert.apply(staging / "disc", insert.translated() if text is None else text)
             if overflow:
                 print("strings in the overflow area (bytes):", overflow)
+            target_bin.parent.mkdir(parents=True, exist_ok=True)
+            target_bin.with_suffix(".parts.json").write_text(json.dumps(insert.parts(staging / "disc"), indent=1), encoding="utf-8")
         pack_disc(xml_path, target_bin, target_cue)
 
     got_sha1 = sha1_file(target_bin)

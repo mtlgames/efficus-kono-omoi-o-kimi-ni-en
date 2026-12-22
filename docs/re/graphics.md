@@ -16,6 +16,12 @@ All `FILES.FAD` VRAM sheets and `WALL.FAD` were rendered and visually inspected 
 | G6 | Town map signs | `FILES[4]` e0, e1; `FILES[2]` e2; `FILES[3]` e3 | 4bpp, cut by the EXE's sprite records (`tools/sprites.py`) | `港南亭`, `岩崎書店`, `港南市立図書館`, `運動公園`, `温水プール`, `エフィカス商店街`, `田中商店`, `中村商店`, `パンの店`, `カラオケ`, `大バーゲン`, `広東`, `港南空港`, `エフィカスまんじゅう` | one copy each | redrawn (`tools/gfx.py`) |
 | G7 | Unreadable or decorative signs | `FILES[4]` e1 (two hanging signs of smudges), `FILES[2]`/`[3]` posters, notice boards, shrine plaque, `元` tents | 4bpp | smudged strokes a few pixels high | - | kept Japanese: nothing legible to translate (D11) |
 | G8 | Room names in kana (`おんがく`, `としょ`, ..) | `FILES[5]` e4 = `FILES[6]` e4 | 4bpp tiles | 20 room names | 2 identical | kept Japanese: never drawn (no cell of the school tilemap and no sprite record uses these tiles; the rooms show no sign in the game) (D11) |
+| G9 | Signs in event pictures | `EVENT[30]`, `[69]`, `[102]`, `[113]`, `[116]`, `[117]`, `[140]` | 16bpp `320x240` | `カラオケ`, `ガンバレ!`, `大漁`, `麻雀`, `カラオケパブ`, `ビデオ`, `デートクラブ`, `受付`, `居酒屋 紅番` | one copy each | redrawn (`tools/signs.py`, `gfx/signs.tsv`) |
+| G10 | Signs in backgrounds | `KBG[19]`, `[34]`, `[44]`, `[53]`, `[55]` | 8bpp `320x240` | `港南公園`, `OA-サプライ`, `和平`, `元祖 たこ焼`, `焼ソバ`, `エフィカスまんじゅう` | one copy each | redrawn (`tools/signs.py`, `gfx/signs.tsv`) |
+| G11 | Scenery writing that can't be read or is cut off | `EVENT[5]`, `[46]`, `[47]`, `[101]`, `[102]` (cut signs, `サービス`), `[116]` (letters behind Izumi), `[143]`, `[155]`; `KBG[20]` (night), `[115]`; notices, book spines, shelf labels in 40 others | - | strokes, lanterns behind hair, letters cut by the picture's edge | - | kept Japanese (D13) |
+
+All 161 `EVENT.FAD` pictures and 118 `KBG.FAD` backgrounds were read by the review agent on 2026-12-22 (`work/qa/bg/out_*.md`);
+G9..G11 are what it found.
 
 ## Already English (verified on contact sheet)
 - `FILES[11]` e2 (`960,256,64,256`): `press start` + repeating tile pattern.

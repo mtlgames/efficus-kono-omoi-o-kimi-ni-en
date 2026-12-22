@@ -72,7 +72,7 @@ def labels() -> list[dict]:
 
 def coverage(text: str, size: int, w: int, h: int) -> np.ndarray:
     """0..1 ink per pixel of text, centred on its capitals in w x h."""
-    face = ImageFont.truetype(FONT, size)
+    face = ImageFont.truetype(FONT, size, layout_engine=ImageFont.Layout.BASIC)
     left, _, right, _ = face.getbbox(text, anchor="ls")
     top = -face.getbbox("H", anchor="ls")[1]
     if right - left > w:

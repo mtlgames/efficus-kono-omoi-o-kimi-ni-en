@@ -65,7 +65,7 @@ def encode(text: str, size: int | None = None) -> bytes:
 @cache
 def glyphs() -> tuple[dict[int, bytes], bytes]:
     """({code: 128-byte cell}, width table)."""
-    font = ImageFont.truetype(str(TTF), SIZE)
+    font = ImageFont.truetype(str(TTF), SIZE, layout_engine=ImageFont.Layout.BASIC)  # the same pixels on every machine
     widths = bytearray(CODES)
     cells = {}
     cmap = {c: ch for ch, c in (CHARS | PAIR_CODES).items() if c >= 0x20}

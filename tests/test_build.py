@@ -10,6 +10,7 @@ import tempfile
 from pathlib import Path
 from types import SimpleNamespace
 
+import numpy as np
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,6 +22,7 @@ import font
 import gfx
 import insert
 import romdiff
+import signs
 import sprites
 
 EXE_BASE = 0x8001F800  # RAM address of file offset 0
@@ -46,7 +48,7 @@ def disc():
         for name, folder in (("jp", d.src / "pristine"), ("en", d.new / "disc")):
             exe = (folder / "SLPS_015.49").read_bytes()
             recs = {a: fad.unpack_archive((folder / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
-                    for a in ("SCENA.FAD", "FILES.FAD")}
+                    for a in ("SCENA.FAD", "FILES.FAD", *signs.ARCHIVE.values())}
             setattr(d, name, SimpleNamespace(exe=exe, recs=recs))
         d.man = json.loads((insert.SCRIPT / "manifest.json").read_text(encoding="utf-8"))
         d.script, d.boxes, d.text = insert.load_script(), dialogue.load(), insert.translated()
@@ -94,6 +96,8 @@ def test_exe_changes_only_text_tables_and_hooks(disc):
             record, part = where.split(".")
             at = int(record, 16) + 16 * int(part)
             allowed.append((at, at + sprites.PART.size + (2 if cut else 0)))
+    for a in signs.ARCHIVE.values():  # pictures are redrawn in place: their sectors stay where they were
+        assert fad.read_table(disc.jp.exe, a) == fad.read_table(disc.en.exe, a)
     assert not differences(disc.jp.exe, disc.en.exe, allowed)
     for a, b in disc.hooks:
         assert CODE[0] <= a and b <= CODE[1], f"hook at {a:X} is outside the code"
@@ -151,6 +155,13 @@ def test_records_change_only_text_and_labels(disc):
     x, y, w, h = gfx.TITLE_EN[2]
     allowed["FILES.FAD", 11, 0] = [(8 + (line * 320 + x0) * 2, 8 + (line * 320 + x1) * 2)
                                    for x0, y0, x1, y1 in (*gfx.TITLE_JP, (x, y, x + w, y + h)) for line in range(y0, y1)]
+    for name, rows in signs.signs().items():
+        archive, rec = signs.where(name)
+        entries = disc.jp.recs[archive][rec].entries
+        n = next(i for i, e in enumerate(entries) if e.dest_addr == 0)
+        ys, xs = np.nonzero(np.any([signs.inside(r["area"]) for r in rows], 0))
+        at = (ys * 320 + xs) * 2 if len(entries) == 1 else ys * 512 + np.where(xs < 224, xs, xs + 32)
+        allowed[archive, rec, n] = [(8 + int(o), 8 + int(o) + (2 if len(entries) == 1 else 1)) for o in at]
     seen = set()
     for archive, old in disc.jp.recs.items():
         new = disc.en.recs[archive]

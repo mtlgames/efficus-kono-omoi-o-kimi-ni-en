@@ -39,7 +39,7 @@ BOXES = {
     "memcard": ("clear_save", "-/100", r"x=24 y=216 .*\[F41:"),
     "profile": ("bedroom", PDA + "right/20 circle/200", r"x=196 y=78 .*\[F17:"),
     "name_wide": ("omake_menu", "-/20", r"x=120 y=56 .*\[X:2070"),
-    "calendar_plan": ("bedroom BOOK=2", PDA + "circle/200 circle/120", r"x=56 y=72 .*\[X:201C"),
+    "calendar_plan": ("bedroom BOOK=1", PDA + "circle/200 circle/120", r"x=56 y=72 .*\[X:201C"),
     "name_prompt": ("name_entry", "right/40 circle/60", r"x=48 y=80 .*\[X:2038"),
     "omake_label": ("omake_menu", "circle/100 circle/160", r"y=208 .*\[F26:"),
     "credits": ("credits_shuko", "-/200 -/400", r"y=176 .*\[F37:"),

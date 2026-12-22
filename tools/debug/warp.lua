@@ -13,6 +13,9 @@
 --   SUB=N      override sub-mode (0x800ABC34)
 --   MONTH=N    override month byte (0x800ABC47)
 --   DAY=N      override day byte (0x800ABC16)
+--   LOVE=N     pin every heroine's affection; BOOK=1 fills the calendar's first month
+--   NAMES='Last/First/Nickname'   the player's names (English build)
+--   GRID=5    town map (SUB=2, 3 or 4): put the hero on a new place every 30 frames
 --   STATE=N, RECORD='18=30', POKE='800ABC47=0A ...'   see trigger()
 --
 -- Note: PCSX-Redux Lua bit ops are signed 32-bit; keep masked values small.
@@ -122,7 +125,8 @@ local function trigger(cfg)
     for i = 0, 3 do poke(0x800A20E0 + a * 4 + i, peek(0x800A20E0 + b * 4 + i)) end
   end
   if peek(0x800471F0) == 0x21 then -- English engine (asm/engine.asm): a warp skips name entry, so set the names
-    for a, s in pairs({ [0x800AC538] = "Dota", [0x800B5538] = "Genki", [0x800AC510] = "Genki-kun" }) do
+    local last, first, full = (NAMES or "Dota/Genki/Genki-kun"):match("(.*)/(.*)/(.*)") -- NAMES='Last/First/Nickname'
+    for a, s in pairs({ [0x800AC538] = last, [0x800B5538] = first, [0x800AC510] = full }) do
       for i = 1, #s + 1 do poke(a + i - 1, s:byte(i) or 0) end
     end
   end
@@ -134,25 +138,31 @@ end
 local function cheats()
   if GOD then poke32(MONEY_ADDR, 99999) end
   if FAST then poke(MSG_SPEED, 3) end
+  if LOVE then for h = 0, 9 do poke16(0x800C6448 + 40 * h + 0x26, LOVE) end end -- every heroine's affection
 end
 
 local warped = SCENE == nil or SCENE == "" -- no SCENE: only cheats and flag check (--sav-cases)
 if not warped and not SCENES[SCENE] then error("warp.lua: no scene " .. tostring(SCENE)) end
 local last
-local need_start = false
+local warped_at = 0
 
 L.on_frame(function(n)
   cheats()
   if not warped and is_safe() then
     trigger(SCENES[SCENE])
-    warped = true
+    warped, warped_at = true, n
     L.log("WARP " .. SCENE .. " frame " .. n)
   end
-  if BOOK and n == 1700 then -- BOOK=2: book every day of the first calendar month (heroine 6, place BOOK)
+  if BOOK and warped and n == warped_at + 740 then -- BOOK=1: fill the first calendar month: a date on even cells, event BOOK, BOOK+1 .. on odd ones
     for i = 0, 34 do
-      poke(0x800AC260 + i, 6)
-      poke16(0x800AC2D0 + 2 * i, BOOK)
+      if i % 2 == 0 then poke(0x800AC260 + i, 1 + i / 2 % 9)
+      else poke16(0x800AC2D0 + 2 * i, BOOK + (i - 1) / 2 % 13) end
     end
+  end
+  if GRID and n >= 560 then -- GRID=5: town map: from the first key (tools/screens.py), a new place every 30 frames, 5 to a row
+    local k = math.floor((n - 560) / 30)
+    poke16(0x800AC596, 160 + 300 * (k % GRID))
+    poke16(0x800AC59A, 100 + 200 * math.floor(k / GRID))
   end
   if ENTRY and warped then -- ENTRY=0x98: start the script there instead of at 0
     local p = peek16(0x800ABD2C) + peek16(0x800ABD2E) * 65536
