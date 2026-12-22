@@ -119,6 +119,12 @@ def size_map_plates(blob: bytearray, entries: list[dict], text: dict[str, str]) 
             blob[o] = blob[o] & 0x0F | (font.width(text[e["id"]]) + 15) // 16 << 4
 
 
+def centred(text: str) -> str:
+    """A map label with the spaces before it that put it in the middle of its plate."""
+    w = font.width(text)
+    return " " * round((-w % 16) / 2 / font.width(" ")) + text
+
+
 # The kana index under the name-entry tabs (3 columns of 3 rows; the text runs across the empty columns).
 NAME_HINT = dict(zip((f"slps:{0x869A0 + 20 * i:05X}" for i in range(9)),
                      ("Choose ABC to type,", "or OK when done.", "L2/R2: move cursor", *" " * 6)))
@@ -171,6 +177,8 @@ def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
         insert_fields(blob, script[f"files_{rec:02d}"], text)
         if rec == 40:
             size_map_plates(blob, script["files_40"], text)
+            spots = [e for e in script["files_40"] if e["group"] == "map_spot" and e["id"] in text]
+            insert_fields(blob, spots, {e["id"]: centred(text[e["id"]]) for e in spots})
         e.data = bytes(blob)
     for rec in (17, 18):
         blob = bytearray(recs["FILES.FAD"][rec].raw)
@@ -218,7 +226,7 @@ def translated() -> dict[str, str]:
 
 # What a heroine calls the player: the strings behind the script's name calls ("<name>" in a joined line).
 CALL_NAME = re.compile(r"\{(first|last|full)\}(クン|くん|君|さん|ちゃん|先輩)?|先輩|お兄ちゃん")
-NAME_PX = 96
+NAME_PX = dialogue.NAME_PX
 
 
 def box_limits() -> dict[str, int]:

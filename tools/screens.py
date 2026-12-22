@@ -55,7 +55,8 @@ def keys(route: str) -> list[tuple[str, int, bool]]:
 
 def shoot(cue: Path, start: Path, name: str, out: Path) -> int:
     scene, route = rows()[name]
-    steps, at, shots = [f"{FIRST} -"], FIRST, [FIRST - 2]
+    at = FIRST + 940 * ("SAV=" in scene)  # with a memory card there is no start state: the boot comes first
+    steps, shots = [f"{at} -"], [at - 2]
     for key, wait, keep in keys(route):
         hold = int(key.split()[0])
         steps += [key] * bool(hold) + [f"{wait} -"]

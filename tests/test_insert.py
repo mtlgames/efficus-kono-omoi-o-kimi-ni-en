@@ -1,5 +1,6 @@
 """The marker text (every box filled) must survive insertion: each script string reads back through its own pointers."""
 import json
+import re
 import struct
 import sys
 from pathlib import Path
@@ -12,6 +13,13 @@ import dialogue
 import fad
 import font
 import insert
+
+
+def test_name_limits():
+    """The name entry refuses exactly the names the line lint has no room for."""
+    asm = (ROOT / "asm/names.asm").read_text(encoding="utf-8")
+    assert [int(re.search(rf"^{n} +equ (\d+)", asm, re.M)[1]) for n in ("NAME_PX", "NAME_PX", "NICK_PX")] == list(font.NAME_PX.values())
+    assert font.width("{first}-kun") <= dialogue.NAME_PX and font.width("Yamamoto") <= font.NAME_PX["{last}"]
 
 
 def test_box_words():

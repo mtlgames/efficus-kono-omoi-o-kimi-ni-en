@@ -195,7 +195,8 @@ def test_every_field_holds_its_english(disc):
             if e["id"] not in text:
                 assert e["id"] in KEPT or not JP.search(e["jp"]), f"{e['id']} is still Japanese: {e['jp']}"
                 continue
-            want = font.encode(text[e["id"]], e["slot_len"]) + b"\0"
+            en = insert.centred(text[e["id"]]) if e["group"] == "map_spot" else text[e["id"]]
+            want = font.encode(en, e["slot_len"]) + b"\0"
             assert blob[e["offset"]:e["offset"] + len(want)] == want, e["id"]
             fields += 1
     assert fields > 1000

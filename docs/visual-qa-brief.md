@@ -34,8 +34,8 @@ Standing non-bugs, `ok`:
 - the hero standing on roofs, walls or grass in `town_*`: the test puts him there to show every part of the map;
 - Japanese kept on purpose: smudged strokes on posters, notice boards, the shrine plaque and `元` tents of the town map; writing
   cut off by the picture's edge or too small to read in scenery; the memory-card screen's full-width Latin letters;
-- `stress_*`: names of twelve or eight `W`, the widest a player can type. Lines of dialogue may run past the box there, menus,
-  plates and the save list may not. `stress_short`: one-letter names.
+- `stress_*`: the widest names a player can type (Yamamoto, Thompson, eight `W`) or one-letter ones (O, I, J): odd to read, but
+  they must fit everywhere. `name_wide`: the name entry stops taking letters when a name is too wide.
 
 ## Verdicts
 One line per id: `id<TAB>ok|issue<TAB>what and where` (for an issue: which tile, which text, what is wrong).

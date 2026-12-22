@@ -244,7 +244,13 @@ op43_done:                          ; v1 = script state, s0 = next word: go on o
 .org 0x80039148
     sll     s2, v0, 0x10            ; sll s2, v0, 0x14
 
-; ---- name plate: 0x6C = plate width in 16 px units, measured in pixels and rounded up ----
+; ---- name plate: 0x6C = plate width in 2 px units, measured in pixels (was: characters, 16 px) ----
+.org 0x80049748                     ; middle, a stretched quad: x = 28 + half the width
+    sll     v0, a0, 0x10            ; sll v0, a0, 0x13
+.org 0x80049754
+    nop                             ; sll a0, a0, 3
+.org 0x80049774                     ; right end: x = 36 + width
+    sll     v0, a2, 0x11            ; sll v0, a2, 0x14
 .org 0x8004952C
 .area 0x80049668 - ., 0
 plate_init:
@@ -260,8 +266,8 @@ plate_init:
     sh      zero, 0x70(v1)
     jal     text_px
     sh      zero, 0x74(v1)
-    addiu   v0, v0, 15
-    srl     v0, v0, 4
+    addiu   v0, v0, 1
+    srl     v0, v0, 1
     lw      ra, 0x14(sp)
     sh      v0, 0x6C(v1)
     jr      ra
@@ -332,17 +338,41 @@ text_px:
 .endarea
 
 ; ---- centred text: gallery label, credits, date place ----
+; x = 160 - (half the pixels - 8); was 8 per character
 .org 0x800646E4
-    jal     cells                   ; strlen
+    jal     text_px                 ; strlen
+.org 0x800646F8
+.area 0x80064728 - ., 0
+    srl     v1, v0, 1
+    addiu   v1, v1, -8
+    srl     v0, v0, 4               ; odd or even number of characters
+    andi    v0, v0, 1
+    sh      v0, 0x78(a0)
+    b       0x80064728
+    sh      v1, 0x6C(a0)
+.endarea
 .org 0x80065A0C
-    jal     cells                   ; strlen
+    jal     text_px                 ; strlen
+.org 0x80065A20
+.area 0x80065A58 - ., 0
+    srl     v0, v0, 1
+    addiu   v0, v0, -8
+    b       0x80065A58
+    sh      v0, 0x6A(a0)
+.endarea
 .org 0x8004A5B8                     ; loop that counted two-byte characters into a0
 .area 0x8004A5D8 - ., 0
-    jal     cells
+    jal     text_px
     move    a0, a2
     b       0x8004A5D8
     srl     a0, v0, 1
 .endarea
+.org 0x8004A5F8                     ; a0 is pixels already: three sll v0, v0, 3
+    nop
+.org 0x8004A610
+    nop
+.org 0x8004A61C
+    nop
 
 ; ---- signed 24-bit string offsets: a script's overflow strings live below 0x801E8000 (tools/insert.py) ----
 .org 0x800457A0                     ; 0x42 speaker

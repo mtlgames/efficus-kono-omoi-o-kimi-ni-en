@@ -11,6 +11,8 @@ Sources: `asm/engine.asm` (text), `asm/names.asm` (name entry), `tools/font.py` 
 - Still full-width, two bytes, 16 px: memory-card save titles (the console draws them) and the name-entry grid.
 - Player names are ASCII bytes: `NAME_LAST` `0x800AC538` (8 bytes), `NAME_FIRST` `0x800B5538` (8), `NAME_FULL` `0x800AC510` (12).
   A warp skips name entry, so `warp.lua` fills in the defaults on patched builds.
+- The name entry refuses a letter that makes a last or first name wider than 71 px or a nickname wider than 96 (`font.NAME_PX`):
+  the columns are 72 px apart, the save list's bar ends there, and the line lint counts on it.
 - A string that is only a name tag (the player's speaker plate) is written as its 1-byte code; `text_px` also measures the
   2-byte codes (`8197`, `818F`, `8184`).
 - Saves from the Japanese disc hold names as glyph numbers (block `+0xA`: 4 + 4 + 6 u16) and Shift-JIS (`+1`, for the save

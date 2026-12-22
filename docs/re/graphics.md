@@ -32,9 +32,8 @@ G9..G11 are what it found.
 ## Inspected, nothing to redraw
 - `FILES[17]`, `FILES[18]`: data tables, not graphics; their text (profiles, phone calls) is translated in `script/files_17.json`, `script/files_18.json`.
 - `EFFI37K.STR` (opening FMV, ~125 s): the theme song only, no spoken lines or credits, just the `efficus` logo at both ends (phase 6 review, decoded with ffmpeg).
-
-## Still to inspect in-game (phase 8)
-- `FILES[16]` (non-VRAM raw block, 31 sectors): role unknown.
-- `KBG.FAD` (119 backgrounds), `EVENT.FAD` (161 event CGs), `POSE.FAD` (148 sprites) — check any signage or cards encountered during phase 2/8 warping and tour.
-- `WALL.FAD` (6 tile/floor/cloud/effect textures) — verified no text on rendered sheet.
-- Check mid-game screens via phase-2 debug warp (chapter/date cards, endings, credits, game over, omake/gallery) for any missed graphic text.
+- `KBG.FAD` (119 backgrounds), `EVENT.FAD` (161 event pictures): every picture rendered and read in phase 8; what has writing is G9..G11.
+- `POSE.FAD` (148 characters): every sheet rendered in phase 8, no writing. A record is pointers and part lists up to `0x1000`, then
+  8bpp pages 256 px wide.
+- `WALL.FAD` (6 tile/floor/cloud/effect textures): no writing.
+- `FILES[16]` (31 sectors, raw): a tile map (6-byte cells of palette and texture position), no pixels.

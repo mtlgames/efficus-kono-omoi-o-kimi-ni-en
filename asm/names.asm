@@ -7,6 +7,8 @@ BUF_LAST   equ 0x800A6148
 BUF_FIRST  equ 0x800A6154
 BUF_FULL   equ 0x800A6160
 SLOTS      equ 28
+NAME_PX    equ 71                  ; widest last or first name, and nickname: font.NAME_PX (tests/test_insert.py compares)
+NICK_PX    equ 96
 
 ; both tabs open the letter grid
 .org 0x800611B4
@@ -90,17 +92,7 @@ to_ascii:
     .byte 0x7C, "-", 0x44, ".", 0x49, "!", 0x48, "?", 0x95, "&", 0, " "
     .align 4
 
-; Two parts of engine.asm that don't fit beside text_px.
-; the byte length of a two-byte string as wide as this one: code that centres text halves it and multiplies by 16
-cells:
-    move    t2, ra
-    jal     text_px
-    nop
-    addiu   v0, v0, 8
-    srl     v0, v0, 4
-    jr      t2
-    sll     v0, v0, 1
-plate_names:                        ; for text_px, in the order of codes 0C-0E
+plate_names:                        ; for text_px in engine.asm, in the order of codes 0C-0E
     .word NAME_FIRST, 8, NAME_LAST, 8, NAME_FULL, 12
 .endarea
 
@@ -149,12 +141,31 @@ plate_names:                        ; for text_px, in the order of codes 0C-0E
     b       @@fill
     addiu   a3, a3, 1
 @@put:
+    move    t4, v0                  ; field
     lbu     a0, 0x48C(gp)
     lbu     a1, 0x48D(gp)
     jal     to_ascii
-    nop
-    b       0x80062410
+    subu    t5, v1, a2              ; first letter of the field
+    lbu     t6, 0(v1)
     sb      v0, 0(v1)
+    sltiu   t0, t4, 2
+    bnez    t0, @@sum
+    li      t7, NAME_PX
+    li      t7, NICK_PX
+@@sum:                              ; a name too wide for its places on screen doesn't take the letter
+    lbu     t1, 0(t5)
+    li      t0, WIDTHS
+    beqz    t1, @@fits
+    addu    t1, t1, t0
+    lbu     t1, 0(t1)
+    addiu   t5, t5, 1
+    b       @@sum
+    subu    t7, t7, t1
+@@fits:
+    bgez    t7, 0x80062410
+    nop
+    b       0x80062434              ; past the step to the next slot
+    sb      t6, 0(v1)
 .endarea
 
 ; ---- erase the slot: end of the name, or a space inside it ----
@@ -296,6 +307,8 @@ default_names:                      ; as script/slps_015_49.json has them (tests
     b       0x80052160
     nop
 .endarea
+.org 0x80052160
+    li      a0, 0xCC - 4           ; x: the widest name still ends inside the bar
 
 ; ---- save header: the name is text already, not glyph numbers ----
 .org 0x80051268

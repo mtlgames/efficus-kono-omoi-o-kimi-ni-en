@@ -1,11 +1,11 @@
 # name	scene and warp variables	keys (tools/screens.py)
 title	title	start/200 start/200 down/40 down/40
-options	bedroom	!circle/50 !down/50 !circle/120 !circle/220 !down/20 !right/20 right/20 circle/200 (down/40)*4 circle/100 up/40 circle/100 circle/100 up/40 circle/100 right/40 circle/100 up/40 circle/100 right/40 circle/100
+options	bedroom	!circle/50 !down/50 !circle/120 !circle/220 !down/20 !right/20 right/20 circle/300 (down/60 circle/300 right/60 down/60 right/60 circle/300)*4
 calendar	bedroom BOOK=1	!circle/50 !down/50 !circle/120 !circle/220 circle/200 circle/120 (right/100)*24
 profiles	bedroom POKE='800C63F8=FF 800C63F9=FF 800C63FA=FF 800C63FB=FF 800C63FC=FF 800C63FD=FF 800C63FE=FF 800C63FF=FF 800C6400=FF 800C6401=FF 800C6402=FF 800C6403=FF 800C6404=FF 800C6405=FF 800C6406=FF 800C6407=FF 800C6408=FF 800C6409=FF 800C640A=FF 800C640B=FF'	!circle/50 !down/50 !circle/120 !circle/220 !right/20 circle/200 (right/80)*10
 profiles_unknown	bedroom	!circle/50 !down/50 !circle/120 !circle/220 !right/20 circle/200 right/80
 janitor	bedroom	!circle/50 !down/50 !circle/120 !circle/220 !right/20 right/20 circle/200 (circle/120)*14
-save	bedroom	!circle/50 !down/50 !circle/120 !circle/220 down/20 circle/200 circle/120 circle/200 circle/200 circle/200 circle/300 circle/200
+save	bedroom	!circle/50 !down/50 !circle/120 !circle/220 down/20 circle/300 -/300 circle/300 left/60 circle/400 -/400 circle/300 -/300
 load	bedroom	!circle/50 !down/50 !circle/120 !circle/220 !down/20 right/20 circle/200 circle/120 circle/200 circle/200
 name_entry	name_entry	right/40 circle/60 right/40 circle/60 left/40 left/40 circle/60 down/40 circle/60 circle/60
 job	part_time_job	(circle/60)*16
@@ -15,14 +15,17 @@ town_map	town_map	(right:150/10)*4 (down:120/10)*3 (left:150/10)*2
 town_2	town_map GRID=5	(-/30)*35
 town_3	town_map SUB=3 GRID=5	(-/30)*35
 town_4	town_map SUB=4 GRID=5	(-/30)*35
-school_map2	school_map SUB=2	-/600 (right/90)*4 circle/200 circle/200
-date_place	event_shuko HEROINE=1 RECORD='18=30' ENTRY=0x98	(circle/80)*10
+school_map2	school_map SUB=2	-/600 (right/60)*6 (down/60 left/60 left/60)*3 (up/60 left/60)*5 (up/60 right/60 right/60)*4 (down/60 right/60)*4 circle/200 circle/200
+date_place	event_shuko HEROINE=1 RECORD='18=30' ENTRY=0x98	circle/80 (right/60)*24
 credits	credits_shuko	(-/150)*70
 extras	omake_menu	circle/100 circle/160 (right/60)*4 circle/300 circle/120 triangle/100 cross/100
 clear_save	clear_save	-/100 circle/200 circle/200 circle/200 circle/200
-stress_save	bedroom NAMES='WWWWWWWW/WWWWWWWW/WWWWWWWWWWWW' POKE='800ABC4C=9F 800ABC4D=86 800ABC4E=01'	!circle/50 !down/50 !circle/120 !circle/220 down/20 circle/200 circle/120 circle/200 circle/200 circle/200 circle/300 circle/200
-stress_phone	bedroom NAMES='WWWWWWWW/WWWWWWWW/WWWWWWWWWWWW' POKE='800ABC16=15'	!circle/60 !down/50 !circle/150 !circle/200 !circle/250 right/30 circle/100 circle/300 (circle/220)*6
-stress_talk	prologue NAMES='WWWWWWWW/WWWWWWWW/WWWWWWWWWWWW'	(circle/110)*22
+name_wide	name_entry	!circle/60 (!down/20)*4 !right/20 right/20 (circle/40)*9 (!r2/20)*3 (circle/40)*8 (!r2/20)*4 (circle/40)*12
+load_default	bedroom SAV=work/saves/en/default.mcd	!circle/50 !down/50 !circle/120 !circle/220 !down/20 right/20 circle/300 -/300 circle/300 left/60 circle/400 -/400
+load_stress	bedroom SAV=work/saves/en/stress.mcd	!circle/50 !down/50 !circle/120 !circle/220 !down/20 right/20 circle/300 -/300 circle/300 left/60 circle/400 -/400
+stress_save	bedroom NAMES='Yamamoto/Thompson/WWWWWWWW' POKE='800ABC4C=9F 800ABC4D=86 800ABC4E=01'	!circle/50 !down/50 !circle/120 !circle/220 down/20 circle/300 -/300 circle/300 left/60 circle/400 -/400 circle/300 -/300 circle/300 -/300 circle/300 -/300
+stress_phone	bedroom NAMES='Yamamoto/Thompson/WWWWWWWW' POKE='800ABC16=15'	!circle/60 !down/50 !circle/150 !circle/200 !circle/250 right/30 circle/100 circle/300 (circle/220)*6
+stress_talk	prologue NAMES='Yamamoto/Thompson/WWWWWWWW'	(circle/110)*22
 stress_short	prologue NAMES='O/I/J'	(circle/110)*22
 open_prologue	prologue	(circle/110)*22
 open_morning_walk	morning_walk	(circle/110)*22

@@ -33,6 +33,7 @@ assert max(PAIR_CODES.values()) < CODES
 CHARS = {chr(c): c for c in range(0x20, 0x7F)} | {ch: 0xA0 + i for i, ch in enumerate(EXTRA)} | {"♪": 0x06}
 ICON_PX = 16
 NAME_MAX = {"{first}": 8, "{last}": 8, "{full}": 12}  # characters the game stores
+NAME_PX = {"{first}": 71, "{last}": 71, "{full}": 96}  # the widest the name entry takes (asm/names.asm)
 TOKEN = re.compile(r"\{[a-z]+\}|.", re.S)
 SPRINTF_PX = 88  # widest %s the game fills in: a heroine's name with honorific
 NUMBER = re.compile(r"(?<=[Dd]ay )%s|%s(?=:00| o'clock)")  # a %s that is a date or an hour: two digits
@@ -99,7 +100,7 @@ def width(text: str, names: dict[str, str] | None = None) -> int:
     n =text.count("%s") * SPRINTF_PX
     for tok in TOKEN.findall(text.replace("%s", "")):
         if tok in NAME_MAX:
-            n += sum(w[CHARS[c]] for c in names[tok]) if names else NAME_MAX[tok] * 8
+            n += sum(w[CHARS[c]] for c in names[tok]) if names else NAME_PX[tok]
         elif tok == "{nl}":
             continue
         elif tok in TAGS or tok == "♪" or WIDE.fullmatch(tok):
