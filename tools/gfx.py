@@ -26,6 +26,8 @@ SHEETS = {
     "option": [(12, 5), (13, None)],
     "town0": [(4, 0)],
     "town1": [(4, 1)],
+    "town2": [(2, 2)],
+    "town3": [(3, 3)],
 }
 # palette indices from background to full ink, and the outline index
 STYLES = {
@@ -41,9 +43,18 @@ STYLES = {
     "pool": ([2, 13, 14, 15], None),
     "arch": ([None, 14, 12], 14),
     "shop": ([2, 3, 4, 5, 6, 7, 8], None),
-    "turned": ([2, 3, 4, 5, 6, 7], None),  # a hanging sign, read top to bottom
+    "turned": ([2, 3, 4, 5, 6, 7], None),
+    "neon": ([None, 13, 11, 10], 15),
+    "banner": ([None, 6, 7], None),
+    "gate": ([10, 11, 12, 13, 14, 15], None),
+    "panel": ([9, 5, 3, 1], None),
+    "bun": ([None, 4, 3, 2], None),
 }
-OLD_INK = {"wood": (4, 5, 9, 10, 14, 15), "arch": (0, 5, 10, 11, 12, 13, 14)}  # painted over from the sign's own background
+# painted over from the sign's own background: the nearest clean pixel of the row, or of the column
+OLD_INK = {"wood": (4, 5, 9, 10, 14, 15), "arch": (0, 5, 10, 11, 12, 13, 14), "neon": (0, 10, 11, 12, 13, 14, 15),
+           "banner": (6, 7), "bun": (2, 3, 4, 5)}
+BY_COLUMN = ("arch", "neon")
+TURNED = ("turned", "banner")  # hanging signs, read top to bottom
 PLATE_INK = (12, 13, 14, 15)
 TITLE_JP = ((186, 21, 262, 32), (130, 90, 252, 106))  # x0, y0, x1, y1
 TITLE_EN = ("These feelings, for you...", 13, (122, 89, 156, 20))
@@ -55,7 +66,7 @@ def labels() -> list[dict]:
     head = lines[0].split("\t")
     rows = [dict(zip(head, x.split("\t"), strict=True)) for x in lines[1:]]
     for r in rows:
-        r["rect"] = tuple(map(int, r["rect"].split(",")))
+        r["rect"], *r["below"] = (tuple(map(int, p.split(","))) for p in r["rect"].split(";"))
     return rows
 
 
@@ -73,6 +84,13 @@ def coverage(text: str, size: int, w: int, h: int) -> np.ndarray:
 
 def draw(px: np.ndarray, label: dict) -> None:
     x, y, w, h = label["rect"]
+    if label["below"]:  # one sign cut into halves kept apart on the sheet
+        parts = [px[y:y + h, x:x + w] for x, y, w, h in (label["rect"], *label["below"])]
+        whole = np.vstack(parts)
+        draw(whole, label | {"rect": (0, 0, w, len(whole)), "below": []})
+        for part, new in zip(parts, np.split(whole, np.cumsum([len(p) for p in parts])[:-1])):
+            part[:] = new
+        return
     area, style = px[y:y + h, x:x + w], label["style"]
     if style == "clear":
         area[:] = 0
@@ -89,17 +107,17 @@ def draw(px: np.ndarray, label: dict) -> None:
             for i in np.flatnonzero(np.isin(row, PLATE_INK)):
                 row[i] = row[clean[np.abs(clean - i).argmin()]]
     elif style in OLD_INK:
-        for line in area.T if style == "arch" else area:
+        for line in area.T if style in BY_COLUMN else area:
             old = np.isin(line, OLD_INK[style])
             clean = np.flatnonzero(~old)
             for i in np.flatnonzero(old):
                 line[i] = line[clean[np.abs(clean - i).argmin()]]
     else:
         area[:] = ramp[0] if outline is None else 0
-    if style == "turned":
+    if style in TURNED:
         area = np.rot90(area)
     edge = 0 if outline is None else 1
-    ink = coverage(label["en"], int(label["size"]), area.shape[1] - 2 * edge, area.shape[0] - 2 * edge)
+    ink = coverage(label["en"].removeprefix("-"), int(label["size"]), area.shape[1] - 2 * edge, area.shape[0] - 2 * edge)
     ink = np.pad(ink, edge)
     if outline is not None:
         near = np.pad(ink, 1)

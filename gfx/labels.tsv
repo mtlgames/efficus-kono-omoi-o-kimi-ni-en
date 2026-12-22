@@ -1,6 +1,6 @@
 # Labels drawn on the FILES.FAD sheets (tools/gfx.py). rect = x,y,w,h in 4bpp pixels of the sheet.
 # record = the EXE sprite record (file offset) and part that shows it, moved to rect at at = dx,dy; "cut" ends the record there.
-# "-" = the game's own record already cuts this rect.
+# "-" = the game's own record already cuts this rect. rect;rect = the upper and lower half of one sign.
 sheet	record	at	rect	style	size	jp	en
 hud	-	-	96,0,38,16	plate	12	料金	Price
 hud	-	-	136,0,86,16	plate	13	デートスポット	Date Spot
@@ -55,3 +55,10 @@ town1	-	-	518,216,102,24	arch	14	エフィカス商店街	Efficus Arcade
 town1	-	-	299,69,50,11	shop	10	田中商店	Tanaka's
 town1	-	-	284,150,12,45	turned	9	中村商店	Nakamura
 town1	-	-	309,149,10,45	turned	10	パンの店	Bakery
+town2	-	-	2315,232,74,16;2411,232,74,16	neon	18	カラオケ	Karaoke
+town2	-	-	2389,232,3,16;2485,232,3,3	neon	18	-	-
+town2	-	-	2329,5,14,68	banner	13	大バーゲン	BIG SALE
+town2	-	-	1826,240,28,8;1858,240,28,7	gate	9	広東	Canton
+town3	-	-	279,32,102,26	panel	14	港南空港	Konan Airport
+town3	-	-	642,223,62,12	bun	14	エフィカス	Efficus
+town3	-	-	670,235,60,12	bun	14	まんじゅう	Manju

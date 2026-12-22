@@ -12,7 +12,7 @@ from pathlib import Path
 import batches
 
 ROOT = Path(__file__).resolve().parents[1]
-FINDING = re.compile(r"^\s*[-*]\s+[`*]*((?:[fs]\d\d|files_\d+|slps_015_49|x)[.:]?[0-9A-Za-z_.:@]*)[`*]*\s+-\s+(.*)$")
+FINDING = re.compile(r"^\s*(?:[-*]\s+)?[`*]*((?:[fs]\d\d|files_\d+|slps_015_49|x)[.:]?[0-9A-Za-z_.:@]*)[`*]*\s+(?:\([^)]*\)\s+)?-\s+(.*)$")
 
 
 def findings(report: str) -> list[tuple[str, str, str, str]]:

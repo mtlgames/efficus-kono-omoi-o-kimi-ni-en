@@ -8,12 +8,14 @@ All `FILES.FAD` VRAM sheets and `WALL.FAD` were rendered and visually inspected 
 
 | # | Screen / Asset | Source location(s) | Format / VRAM rect | Japanese elements | Duplicate check | Status |
 |---|---|---|---|---|---|---|
-| G1 | Title screen | `FILES[11]` e0 | 16bpp `320x240` (`384,0`) | `〜エフィカス〜`, `この想いを君に・・・` (keep `efficus` & `© 1998 Genki`) | 1 copy | pending redraw (phase 6) |
-| G2 | Shared HUD / name-entry buttons | `FILES[0]` e2, `FILES[10]` e1, `FILES[20]` e1, `FILES[21]` e1, `FILES[22]` e1 | 4bpp `256x256` (`320,256,64,256`) | `料金`, `デートスポット`, `ひらカナ`, `漢字`, `決定`, `姓`, `名`, `あだな` (verified live on state 25!), small kana icons (`あ`..? check with palette) | **5 identical** (`d54e738578e498b6`) | pending redraw (phase 6) |
-| G3 | Shared HUD variant | `FILES[12]` e0 | 4bpp `256x256` (`320,256,64,256`) | Same as G2 except **39 bytes differ at rows 150-159** (`姓` slot replaced) | 1 copy (`63d7b3f013ada10e`) | pending inspect + redraw (phase 6) |
-| G4 | Mobile / Save / Load / Calendar UI | `FILES[12]` e4, `FILES[14]` | 8bpp `768x256` (`640,0,384,256`) | `セーブ`, `データ`, `ロード` (`SUN..SAT`, `OCTOBER..DECEMBER` already English) | **2 identical** (`e3e1b67faca48b67`) | pending redraw (phase 6) |
-| G5 | Options Menu labels | `FILES[12]` e5, `FILES[13]` | 8bpp `768x256` (`512,256,384,256`) | `デフォルト`(x2), `サウンド`(x2), `メッセージスピード`(x2), `ボイス`(x2), `ステレオ`, `グラフィック`(x2), `アウトプット`(x2), `モノラル`, `速い`, `普通`, `ふつう`, character names `朱美`/`まりあ`/`夏樹`/`悦子`/`泉`/`遥`/`絵美`/`柊子`/`智恵`/`恵` (`SE`/`BGM`/`EXIT`/`OPTION`/`YES`/`NO`/`ON`/`OFF` already English) | **2 identical** (`02b77c2049529ffb`) | pending redraw (phase 6) |
-| G6 | 3D town map building signs | `FILES[4]` e1 | 8bpp `384x256` (`832,256,192,256`) | `田中商店`, `エフィカス商店街`, vertical shop signs (`パンの店`, etc.) | check `F2..F6` | pending decision/redraw (phase 6) |
+| G1 | Title screen | `FILES[11]` e0 | 16bpp `320x240` (`384,0`) | `〜エフィカス〜`, `この想いを君に・・・` (keep `efficus` & `© 1998 Genki`) | 1 copy | redrawn (`tools/gfx.py`) |
+| G2 | Shared HUD / name-entry buttons | `FILES[0]` e2, `FILES[10]` e1, `FILES[20]` e1, `FILES[21]` e1, `FILES[22]` e1 | 4bpp `256x256` (`320,256,64,256`) | `料金`, `デートスポット`, `ひらカナ`, `漢字`, `決定`, `姓`, `名`, `あだな` (verified live on state 25!), small kana icons (`あ`..? check with palette) | **5 identical** (`d54e738578e498b6`) | redrawn (`tools/gfx.py`) |
+| G3 | Shared HUD variant | `FILES[12]` e0 | 4bpp `256x256` (`320,256,64,256`) | Same as G2 except **39 bytes differ at rows 150-159** (`姓` slot replaced) | 1 copy (`63d7b3f013ada10e`) | redrawn (`tools/gfx.py`) |
+| G4 | Mobile / Save / Load / Calendar UI | `FILES[12]` e4, `FILES[14]` | 8bpp `768x256` (`640,0,384,256`) | `セーブ`, `データ`, `ロード` (`SUN..SAT`, `OCTOBER..DECEMBER` already English) | **2 identical** (`e3e1b67faca48b67`) | redrawn (`tools/gfx.py`) |
+| G5 | Options Menu labels | `FILES[12]` e5, `FILES[13]` | 8bpp `768x256` (`512,256,384,256`) | `デフォルト`(x2), `サウンド`(x2), `メッセージスピード`(x2), `ボイス`(x2), `ステレオ`, `グラフィック`(x2), `アウトプット`(x2), `モノラル`, `速い`, `普通`, `ふつう`, character names `朱美`/`まりあ`/`夏樹`/`悦子`/`泉`/`遥`/`絵美`/`柊子`/`智恵`/`恵` (`SE`/`BGM`/`EXIT`/`OPTION`/`YES`/`NO`/`ON`/`OFF` already English) | **2 identical** (`02b77c2049529ffb`) | redrawn (`tools/gfx.py`) |
+| G6 | Town map signs | `FILES[4]` e0, e1; `FILES[2]` e2; `FILES[3]` e3 | 4bpp, cut by the EXE's sprite records (`tools/sprites.py`) | `港南亭`, `岩崎書店`, `港南市立図書館`, `運動公園`, `温水プール`, `エフィカス商店街`, `田中商店`, `中村商店`, `パンの店`, `カラオケ`, `大バーゲン`, `広東`, `港南空港`, `エフィカスまんじゅう` | one copy each | redrawn (`tools/gfx.py`) |
+| G7 | Unreadable or decorative signs | `FILES[4]` e1 (two hanging signs of smudges), `FILES[2]`/`[3]` posters, notice boards, shrine plaque, `元` tents | 4bpp | smudged strokes a few pixels high | - | kept Japanese: nothing legible to translate |
+| G8 | Room names in kana (`おんがく`, `としょ`, ..) | `FILES[5]` e4 = `FILES[6]` e4 | 4bpp tiles | 20 room names | 2 identical | kept Japanese: never drawn (no cell of the school tilemap and no sprite record uses these tiles; the rooms show no sign in the game) |
 
 ## Already English (verified on contact sheet)
 - `FILES[11]` e2 (`960,256,64,256`): `press start` + repeating tile pattern.
@@ -22,7 +24,6 @@ All `FILES.FAD` VRAM sheets and `WALL.FAD` were rendered and visually inspected 
 - `FILES[27..36]`: 10 gallery thumbnail sheets (640x256 8bpp).
 
 ## Still to inspect in-game / phase 2-6
-- `FILES[2..6]` remaining 3D town textures (`F2_e2`, `F2_e3`, `F3_e3`, `F3_e4`, `F4_e0`, `F5_e4`, `F6_e4`) — zoom check for any shop/street signs.
 - `FILES[16..18]` (non-VRAM raw blocks, 31+164+40 sectors) — identify role in phase 2/5.
 - `KBG.FAD` (119 backgrounds), `EVENT.FAD` (161 event CGs), `POSE.FAD` (148 sprites) — check any signage or cards encountered during phase 2/8 warping and tour.
 - `WALL.FAD` (6 tile/floor/cloud/effect textures) — verified no text on rendered sheet.

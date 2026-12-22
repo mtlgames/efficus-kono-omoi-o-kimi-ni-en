@@ -277,7 +277,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "は、はい。{nl}",
-  "en": "Y-Yes."
+  "en": "Y-yes."
  },
  {
   "id": "s10.0A44",
@@ -458,7 +458,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "は、はい。{nl}そうですね。{nl}",
-  "en": "Y-Yes. So it is."
+  "en": "Y-yes, it really is."
  },
  {
   "id": "s10.0BB0",
@@ -578,7 +578,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そ、そうですよね{sigh}{nl}失礼します。{nl}",
-  "en": "R-Right, of course{sigh} Please excuse me."
+  "en": "R-right, of course{sigh} Please excuse me."
  },
  {
   "id": "s10.0CA4",
@@ -638,7 +638,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あ、ああ………がんばるよ。{nl}",
-  "en": "Y-Yeah... I will."
+  "en": "Y-yeah... I will."
  },
  {
   "id": "s10.0D10",
@@ -1241,7 +1241,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、大丈夫だよ。{nl}お土産、楽しみにしててね。{nl}",
-  "en": "Sure, I'll be fine. Look forward to your souvenir."
+  "en": "Sure, I'll be fine. Just wait till you see your souvenir."
  },
  {
   "id": "s10.10E4",
@@ -2273,7 +2273,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "え、ええ………{nl}",
-  "en": "Y-Yes..."
+  "en": "Y-yes..."
  },
  {
   "id": "s10.182C",
@@ -2357,7 +2357,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "こ、こんにちは{sigh}{nl}<name>だったんですね{sigh}{nl}",
-  "en": "H-Hello{sigh} So it was you, <name>{sigh}"
+  "en": "H-hello{sigh} So it was you, <name>{sigh}"
  },
  {
   "id": "s10.18DC",
@@ -2429,7 +2429,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "<name>。{nl}こ、こんにちは{sigh}{nl}あの……<name>は、{nl}成績は優秀なんですよね。{nl}",
-  "en": "<name>. H-Hello{sigh} Um... Your grades are excellent, aren't they?"
+  "en": "<name>. H-hello{sigh} Um... Your grades are excellent, aren't they?"
  },
  {
   "id": "s10.196C",
@@ -2549,7 +2549,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "す、すみません、まりあ先生{sigh}{nl}失礼します{sigh}{nl}",
-  "en": "S-Sorry, Maria-sensei{sigh} Please excuse me{sigh}"
+  "en": "S-sorry, Maria-sensei{sigh} Please excuse me{sigh}"
  },
  {
   "id": "s10.1A38",
@@ -2801,7 +2801,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ま、また今度にします{sigh}{nl}",
-  "en": "M-Maybe some other time{sigh}"
+  "en": "M-maybe some other time{sigh}"
  },
  {
   "id": "s10.1BD4",
@@ -2873,7 +2873,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "い、いや……何でもないよ{sigh}{nl}",
-  "en": "N-No... It's nothing{sigh}"
+  "en": "N-no... It's nothing{sigh}"
  },
  {
   "id": "s10.1C38",
@@ -2897,7 +2897,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "う、うん、またね{sigh}{nl}",
-  "en": "S-Sure, see you{sigh}"
+  "en": "S-sure, see you{sigh}"
  },
  {
   "id": "s10.1C64",
@@ -3341,7 +3341,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "う、うん。またね{sigh}{nl}",
-  "en": "S-Sure. See you{sigh}"
+  "en": "S-sure. See you{sigh}"
  },
  {
   "id": "s10.1F50",
@@ -3557,7 +3557,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "お、おめでとう………{sweat}{nl}",
-  "en": "C-Congratulations...{sweat}"
+  "en": "C-congratulations...{sweat}"
  },
  {
   "id": "s10.20D4",
@@ -4063,7 +4063,7 @@
   "speaker": "{first}",
   "scene": 48,
   "jp": "そ、そうなんだ{sigh}{nl}",
-  "en": "D-Does she, now{sigh}"
+  "en": "D-does she, now{sigh}"
  },
  {
   "id": "s10.24B0",
@@ -4183,7 +4183,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "ほ、本当ですか？{nl}",
-  "en": "R-Really?"
+  "en": "R-really?"
  },
  {
   "id": "s10.2578",
@@ -4231,7 +4231,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "そ、そうですか………{nl}やっぱり………{sweat}{nl}",
-  "en": "O-Oh... I knew it...{sweat}"
+  "en": "O-oh... I knew it...{sweat}"
  },
  {
   "id": "s10.25D8",
@@ -4387,7 +4387,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "う、うん……またね{sigh}{nl}",
-  "en": "S-Sure... See you{sigh}"
+  "en": "S-sure... See you{sigh}"
  },
  {
   "id": "s10.26E0",
@@ -5119,7 +5119,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あ、ああなんとかね。{nl}それよりこの道具は{nl}どうも失敗みたいだね。{nl}",
-  "en": "Y-Yeah, more or less. Anyway, looks like this gadget's a failure."
+  "en": "Y-yeah, more or less. Anyway, looks like this gadget's a failure."
  },
  {
   "id": "s10.2C74",
@@ -5191,7 +5191,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "い、いや{sigh}{nl}何でもないです{sigh}{nl}",
-  "en": "N-No{sigh} It's nothing{sigh}"
+  "en": "N-no{sigh} It's nothing{sigh}"
  },
  {
   "id": "s10.2CFC",
@@ -5251,7 +5251,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "さ、さよならっ{sigh}{nl}",
-  "en": "G-Goodbye!{sigh}"
+  "en": "G-goodbye!{sigh}"
  },
  {
   "id": "s10.2D58",
@@ -5395,7 +5395,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "え、ええ、まあ{sigh}{nl}",
-  "en": "Y-Yeah, kind of{sigh}"
+  "en": "Y-yeah, kind of{sigh}"
  },
  {
   "id": "s10.2E1C",
@@ -5431,7 +5431,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "い、いや、いいです{sigh}{nl}",
-  "en": "N-No, that's okay{sigh}"
+  "en": "N-no, that's okay{sigh}"
  },
  {
   "id": "s10.2E5C",

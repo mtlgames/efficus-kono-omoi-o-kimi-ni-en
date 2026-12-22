@@ -1,0 +1,151 @@
+# Polish list
+
+Minor findings of the story pass (round 2, 2026-12-22), each fixed or waived.
+
+- [x] f20.0830 - "coming to school normally" reads a bit flat/literal compared to her bouncy register - fixed
+- [x] f20.0C68 - "Oh, but where are my manners? ... Pleased to meet you." sounds too posh for her brisk working-class auntie voice - waived: the line breaks, box width or game data rule it out
+- [x] f22.02A0 - slightly blurs the setup in `f20.01A0`-`f20.01B4` where the academy is already partially co-ed and only the middle school is *fully* co-ed - fixed
+- [x] f22.0B0C - "mister" sounds a bit retro/matronly rather than her breezy 90s gal voice - fixed
+- [x] f22.0B7C - "let us ... It has" feels stiff and Maria-like compared to her loosened-up post-ceremony tone (and clashes slightly with her contraction in  - fixed
+- [x] s13.018C - Uses asterisk action text (`*Yawn*`), inconsistent with the spoken yawn at `s01.00D8` (`Yaaawn{sweat}`) - fixed
+- [x] s14.1844 - "Oh, no..." sounds mildly resigned rather than a shy refusal, softening the comedy beat slightly - fixed
+- [x] s14.1C98 - Repeats "Oh, you" from `s14.1C74` two lines earlier, flattening the follow-up beat - waived: the shorter line is the more natural reply
+- [x] s15.052C - Shifts from her earlier `Ehehe` (`s00.0678`, `s00.06AC`) to "Hee hee hee", overlapping with Tomoe's and Natsuki's laugh - waived: laugh spelling follows the voice notes
+- [x] s16.071C - Stray space after the ellipsis in `... GAH!!` compared with `...Mmgh...` in the same box - fixed
+- [x] s17.0C68 - "where are my manners?" and "Pleased to meet you." sound too prim for her brisk working-class auntie voice (`s17.0C54` "nothin'", `s17.0CD0` - fixed
+- [x] s28.03E8 - "Not half bad, huh♪" reads slightly flat between her more buoyant gal lines (`s28.03D4`, `s28.0408`) - fixed
+- [x] s40.002C - comic-book asterisks (`*Yaaawn*...`) are inconsistent with plain sound text elsewhere in the chapter (`s41.001C` `Haah...`, `s41.0150` `Snif - fixed
+- [x] s03.0FE0 - stammer capitalizes after the hyphen, while the second half of the chapter (from s03.2604 onward) uses lowercase - fixed
+- [x] s03.10DC - stammer capitalizes after the hyphen (`S-Sorry`), inconsistent with later lowercase stammers (also repeated at s03.3D90) - fixed
+- [x] s03.11B0 - "I know, right" leans slightly toward Akemi's register compared to Shuko's blunter sporty voice - fixed
+- [x] s03.19F8 - stammer capitalizes after the hyphen (`S-Sure...`), inconsistent with later lowercase stammers - fixed
+- [x] s03.1C94 - "That's about the size of it" reads slightly older than the player's usual relaxed teen register - fixed
+- [x] s03.2378 - stammer capitalizes after the hyphen (`Y-Yeah...`), inconsistent with later lowercase stammers - fixed
+- [x] s03.23E4 - "Now, now..." is listed as Izumi's signature marker in the style reference - fixed
+- [x] s03.2590 - stammer capitalizes after the hyphen (`Y-You`), inconsistent with later lowercase stammers - fixed
+- [x] s03.25D8 - uses `Hiya,` while the rest of the chapter renders `やっ、` as `Hey,` - fixed
+- [x] s03.2604 - uses `--` (`Wha--!?`), the only double hyphen in the chapter; all other cut-offs use `...` - fixed
+- [x] s03.38D8 - uses `Hiya,` while the rest of the chapter renders `やっ、` as `Hey,` - fixed
+- [x] s18.05D0 - "But of course..." slightly muddies the flat punchline beat. - fixed
+- [x] s18.0A94 - Stretched "Sooo" borrows an Akemi marker from the style sheet, slightly blurring Shuko's voice. - fixed
+- [x] s18.16C0 - "Well, goodbye." reads stiff and slightly cold between classmates compared to his usual relaxed register. - fixed
+- [x] s18.1F9C - Dangling `-san` after an ellipsis (`Tomoe... -san`) reads awkwardly on the running honorific-shift gag. - fixed
+- [x] s18.2168 - Same dangling `-san` after an ellipsis as `s18.1F9C`. - fixed
+- [x] s18.3198 - Trailing bare "sister" reads slightly stiff compared to Haruka's crisp phrasing elsewhere. - fixed
+- [x] s18.4F08 - "even juicier ones" hints at something saucier than the innocent `すごい` in a scene about student photos. - fixed
+- [x] s30.0844 - Generic "CHOOOKEHOLD" smooths out the specific wrestling move name, losing a small Shuko flavor beat. - waived: chokehold is the glossary's word
+- [x] s30.0874 - Source speaker tag is `dialogue` rather than `柊子` (script metadata only; the English itself reads as Shuko). - fixed
+- [x] s30.0AB8 - "shall we" sounds slightly stiff for the player's relaxed voice compared with `s30.09CC` ("should we head back?"). - fixed
+- [x] s30.0F2C - "will ya?" leans slightly older/gruffer than Shuko's usual bouncy register. - fixed
+- [x] s30.17E8 - Leaves the dolphin squeak in romaji instead of English onomatopoeia unlike the other SFX (`*thud*`, `*glub glub*`, `*cough*`). - fixed
+- [x] s30.3264 - Uses "kilos" here while `s30.3214` uses "100 kg". - fixed
+- [x] s30.4088 - Same "will ya?" register drift as `s30.0F2C`. - fixed
+- [x] s04.1CD8 - "Where have you gone" sounds slightly stiff for an angry shout, even for Tomoe - fixed
+- [x] s04.2348 - Inconsistent comma compared with the same line at `s04.0E80` (`Oh boy...{sigh}`) - fixed
+- [x] s04.2750 - Reads like a stage direction rather than a spoken/thought line from Tomoe - fixed
+- [x] s04.30C0 - "read it standing up in the bookstore" is a slightly literal calque of `立ち読み` (though it echoes `s04.3134`) - fixed
+- [x] s19.1224 - "either" has no antecedent in `s19.120C` ("Books that are just plain fun to read are the best.") - fixed
+- [x] s19.1518 - matches a quirk of the JP script (no speaker switch before the aside), worth confirming it reads cleanly in-game rather than looking like To - fixed
+- [x] s19.1650 - "That's how it is." is a stiff calque for `そういう事。` that flattens the friendly send-off - fixed
+- [x] s19.2080 - "What a simpleton!" sounds slightly bookish for Akemi's breezy 90s gal voice - waived: Shuko's insult reads better as is
+- [x] s19.3500 - `{nl}` appears three times here and nowhere else in the chapter; verify the renderer treats it as a line break and not literal text (if not, - waived: the line breaks, box width or game data rule it out
+- [x] s31.091C - hyphenated honorific is split awkwardly across an ellipsis ("Tomoe...-san?") - fixed
+- [x] s31.367C - renders "anime" as "A cartoon" while she uses "anime" everywhere else in the chapter (s31.3C04, s31.4238) - fixed
+- [x] s31.48F0 - "that book" assumes an antecedent that may not exist if this library scene triggers standalone - fixed
+- [x] s31.6748 - plural conditional ("they'd suit you") clashes with the single ring she is wearing right now (s31.66FC, s31.6734, s31.674C) - fixed
+- [x] s05.0B88 - "Now, now" leans more Izumi/parental than teenage boy; `s05.2C98` uses "Hey, now..." for the same phrase - fixed
+- [x] s05.1288 - missing `?` on a direct question before `{sigh}` - fixed
+- [x] s05.1958 - "I'm counting on you." reads slightly flat right after her breezier `s05.1938` (`s05.1680` uses "Counting on ya") - fixed
+- [x] s05.19F4 - "Now, now" leans more Izumi/parental than teenage boy; `s05.2C98` uses "Hey, now..." for the same phrase - fixed
+- [x] s05.1A84 - "<name> going to school here, that's what." is slightly clunky and drops "transferred", weakening the lead-in to `s05.1AC0` - waived: the line breaks, box width or game data rule it out
+- [x] s05.2D1C - missing `?` on a direct question before `{sigh}` - fixed
+- [x] s05.3C98 - "She" has no antecedent in the block and `formula` in `s05.3C8C` points away from Maria-sensei's English class - fixed
+- [x] s05.3E74 - "Wait, that was the day!" reads slightly clipped as a transition into `s05.3E84` - fixed
+- [x] s05.3E84 - rhetorical tag question ends with `!` instead of `!?` - fixed
+- [x] s20.09A4 - Style reference specifies `"ma'am"-free` courtesy for the player, and Shuko is his classmate rather than an adult. - fixed
+- [x] s20.1CDC - `Akemi, I like you poor` reads slightly stiff and awkward. - fixed
+- [x] s20.25F8 - While `"my father"` fits the mock-formal toast in `s20.25D4`, keeping `"My father's"` in her casual follow-up drifts slightly stiff compared - fixed
+- [x] s32.0CD4 - speaker field is `dialogue` instead of `朱美` (matching surrounding `s32.0CB0`/`s32.0CEC`), likely blank in the source ROM; confirm nameplate  - fixed
+- [x] s32.4790 - "kid" sounds slightly off-register for a classmate teasing a peer and isn't used elsewhere by Akemi - fixed
+- [x] s32.4814 - plural "were" reads slightly stiff for American English casual speech with singular "couple" - fixed
+- [x] s06.2804 - "that's so true" leans slightly brisk/modern compared with her soft, non-slang voice elsewhere - fixed
+- [x] s06.0B2C - "Hahaha." breaks the spaced laugh spelling used in `s06.1C60`, `s06.2698`, and `s06.2FC8` - fixed
+- [x] s21.022C - redundant "Natsuki-chan, Natsuki Ioroi" sounds clunky in English - waived: the line breaks, box width or game data rule it out
+- [x] s21.06A8 - "Oh, are you?" reads awkwardly right after "No, I'm just out for a walk." - fixed
+- [x] s21.194C - uses "ma'am" to classmate Tomoe, whereas the style reference calls for "ma'am"-free courtesy - fixed
+- [x] s21.19C0 - "They" assumes scenes 20, 24, and 27 all chained together and reads oddly if Tomoe's scene plays alone - fixed
+- [x] s21.1BE8 - "being thoughtful" slightly softens the hint that their friends deliberately gave them privacy - fixed
+- [x] s33.3AF4 - Shifts abruptly at the batch seam from `Hehe` (13 lines, `s33.092C`-`s33.3420`) to `Hee hee` (15 lines, `s33.3AF4`-`s33.6A00`), plus `s33.26 - waived: the line breaks, box width or game data rule it out
+- [x] s33.0E80 - `energized` feels slightly modern/clinical for Natsuki's soft, simple voice - fixed
+- [x] s33.3D30 - `Yay♪` sounds a little too bouncy/Shuko-like compared to her gentle `Mm-hm` everywhere else - fixed
+- [x] s33.4FE0 - `Hey!` reads slightly sharper than her usual gentle `Oh, you` (`s33.1A9C`, `s33.3D58`, `s33.4D1C`) - fixed
+- [x] s33.09E8 - Concatenated line-break ellipsis (`... ...`) instead of a single `...` per style rule - fixed
+- [x] s33.0C50 - Trailing double ellipsis (`... ...`) - fixed
+- [x] s33.25E0 - Triple ellipsis (`... ... ...`) - fixed
+- [x] s33.2690 - Triple ellipsis (`... ... ...`) - fixed
+- [x] s33.3504 - Triple ellipsis (`... ... ...`) - fixed
+- [x] s33.3564 - Triple ellipsis (`... ... ...`) - fixed
+- [x] s33.54C4 - Double ellipsis (`... ...`) - fixed
+- [x] s07.1EC8 - drops `センパイ` ("Senpai") for "a certain guy", slightly softening the parallel cue to Nakamura - waived: senpai is not in the Japanese
+- [x] s07.3200 - "there was a sprained wrist at tennis" is stiff passive phrasing and "grab" is slightly casual for Megumi; keeping the omitted subject lets  - fixed
+- [x] s07.10A4 - "It's just too funny." drifts slightly teenage/casual for Megumi's composed register (and the line runs long at 129 characters) - fixed
+- [x] s22.14B0 - Line is reused in both the Akemi branch and the player branch, so singular `"them"` reads slightly plural when only one person just collapse - fixed
+- [x] s22.1FD4 - `"Grr..."` sounds slightly cartoonish for a cold tycoon losing his temper - fixed
+- [x] s22.2760 - `"I'd rather be spared that"` reads a bit stiff for his relaxed, deadpan voice - fixed
+- [x] s34.3B58 - JP repeats 冗談 from the `s34.3B28` prank branch, so "this sort of joke" clashes between "that kind of talk" (`s34.3ABC`) and "these stories"  - waived: the line breaks, box width or game data rule it out
+- [x] s34.44E0 - "that idea" reads as though the player proposed a plan rather than comparing the pool to a resort - waived: the line breaks, box width or game data rule it out
+- [x] s08.0990 - "men" feels a touch stiff/older for Izumi's breezy register talking about students - fixed
+- [x] s08.0C5C - "Yes, that's right" and "the place we'd agreed on" drift slightly formal for her teasing big-sister voice - fixed
+- [x] s08.0E0C - "I believe" drifts slightly formal/Tomoe-like rather than Izumi's casual register - fixed
+- [x] s08.1848 - "Well, that's how it is" is a slightly flat literal rendering compared to her usual breezy sign-off (cf. `s08.27B4`) - fixed
+- [x] s08.21F4 - "Yes, that's right" sounds slightly stiff right before her playful teasing in `s08.2208` - fixed
+- [x] s08.2408 - "you may be right about that" reads slightly stiffer than her parallel line at `s08.212C` - fixed
+- [x] s23.09D0 - repeats the exact `"that's that"` closing already used for her pub-invite refusal in `s23.0258` - fixed
+- [x] s23.0E60 - `"it's no good if you've got plans"` is a slight calque that stiffens her conversational tone - fixed
+- [x] s23.1BF4 - `"I'm afraid"` leans toward Tomoe's prim register instead of Megumi's softer warmth - fixed
+- [x] s35.3A4C - contains literal `{nl}` tokens not listed in the style reference and not used in `s35.0810` (`... ... ...`) - waived: the line breaks, box width or game data rule it out
+- [x] s35.3C90 - stiff echo `"No, it does not!"` sounds slightly unnatural for Izumi's conversational voice - fixed
+- [x] s35.4544 - speaker field is `dialogue` instead of `泉` (matches the source label; verify in-game name box if unexpected) - fixed
+- [x] s35.53FC - missing `?` after `"you hear"` before `{heart}`, unlike her other `"you hear?"` lines (`s35.0794`, `s35.0958`, `s35.4510`) - fixed
+- [x] s09.1008 - drifts from Haruka's style-reference catchphrase (`はいです` = `Yes, indeed!`), which is used consistently elsewhere in the chapter - fixed
+- [x] s09.10B8 - same drift from `はいです` = `Yes, indeed!` - fixed
+- [x] s09.1DDC - same drift from `はいです` = `Yes, indeed!` - fixed
+- [x] s09.182C - `nothing planned so far` shifts the answer to this year's plans, slightly jarring against the follow-up `What did you do last year?` - fixed
+- [x] s09.1C5C - `You may have a point` sounds slightly stiff for the player's relaxed, contraction-heavy voice - fixed
+- [x] s09.1D5C - `thinks well of` slightly softens `認めてくれる` (earning approval/respect) - fixed
+- [x] s09.2B44 - `think well of her` slightly softens the emotional sting compared to `respect`/`acknowledge`; keep paired with `s09.1D5C` - fixed
+- [x] s24.1348 - "just Haruka and Emi-chan" sounds slightly contradictory right before she invites the player along in `s24.1368` (JP `二人で` only frames it as - fixed
+- [x] s24.1984 - speaker column is tagged `dialogue` instead of `遥` (likely missing in source data; the line itself clearly reads as Haruka leading into `s24 - fixed
+- [x] s24.33E4 - bare "Happy birthday♪" sounds slightly premature before the upcoming date in `s24.33F8` - fixed
+- [x] s24.35E0 - bare "Happy birthday♪" sounds slightly premature a day early - fixed
+- [x] s36.13C4 - Both intentionally toned-down axes reuse `small`/`grown-up`, making the pair read as a contradiction instead of two traits (toning down itse - fixed
+- [x] s36.15BC - Uses `her` for herself instead of staying strictly with `Haruka` (repeating `Haruka's` also keeps the echo with `s36.15D0`). - waived: Haruka's best would read as a third person
+- [x] s36.1EBC - `It really does.` does not agree grammatically with choice `s36.1E84` (`Oh yeah, that happens`). - fixed
+- [x] s36.711C - Uses `she` for herself instead of avoiding third-person pronouns in Haruka's voice. - fixed
+- [x] s36.80D0 - Uses `she` for herself instead of `Haruka`. - fixed
+- [x] s36.883C - Uses `she` for herself instead of `Haruka`. - waived: two Harukas in one sentence read badly
+- [x] s10.0A04 - Stammer casing is inconsistent (`U-um...` here and at `s10.0A58`, `s10.1B9C`, while every other stammer capitalizes after the hyphen such as - waived: no replacement given
+- [x] s10.0B98 - "So it is." sounds slightly stiff and old-fashioned for her shy middle-school register - fixed
+- [x] s10.10D0 - "Look forward to your souvenir." reads slightly literal and clipped for his relaxed voice - fixed
+- [x] s10.2494 - "D-Does she, now{sigh}" sounds slightly archaic/stilted for a casual 1998 high-schooler - waived: keeps the sense of the Japanese
+- [x] s25.1018 - uses abbreviation "P.E." against the glossary's no-abbreviations rule - fixed
+- [x] s25.142C - "hear you praise them" reads slightly stiff and calqued for shy Emi - fixed
+- [x] s25.14A4 - "that I could be together with you" is slightly stiff and wordy for the shy tender beat - fixed
+- [x] s25.1760 - "Cominggg." elongates the consonant instead of the vowel and reads awkwardly - fixed
+- [x] s37.4AB0 - Literal `{nl}` appears three times here and nowhere else in the chapter, and it is not listed among the allowed icons (`{sigh}` `{sweat}` `{ - waived: the line breaks, box width or game data rule it out
+- [x] s37.2D14 - "A man's back" reads slightly old for a middle-schooler speaking about a high-schooler (elsewhere `男の人` is rendered "boy"/"boys", e.g., `s37 - waived: the line is about men, not one guy
+- [x] s11.1D4C - Renders her laugh as `Hm-hm.`, whereas every other `ふふ`/`ふふふ` for Maria in the chapter uses `Hehe`/`Hehehe` (s11.0BA0, s11.17D8, s26.0688, s - waived: laugh spelling follows the voice notes
+- [x] s11.251C - Only contraction (`I'm`) Maria uses across all of scena_11.json; the parallel scene s11.1184 uses uncontracted `I am sorry.` - fixed
+- [x] s26.0150 - `is that so?` reads too stiff/formal for Akemi's breezy gal voice - fixed
+- [x] s26.1604 - `*Sigh*` uses asterisk stage-direction markup instead of natural spoken dialogue - waived: it is a sigh
+- [x] s12.0A94 - "things to see to" leans slightly British/formal compared to her brisk American auntie voice (compare `s27.0160`) - fixed
+- [x] s12.1368 - "street tout" is dated/British for natural spoken American English - fixed
+- [x] s12.1D3C - "You mustn't go frettin'" sounds stiff/British compared to `s12.195C` ("Don't you go frettin' over little things.") - fixed
+- [x] s12.229C - "have a go yourself" leans slightly British amid her folksy American register - fixed
+- [x] files_17:51560 - inconsistent with `files_40:02E0` (`中華料理店`) and `files_23:0240` (`中華飯店`), which both use `Chinese Restaurant` - waived: the line breaks, box width or game data rule it out
+- [x] files_18:1146C - EN is blank while `files_18:11490`-`114FC` are lowercase continuations of it; verify whether `slps:01F64` overrides this at runtime, and if  - waived: the line breaks, box width or game data rule it out
+- [x] files_18:11520 - EN is blank right before `files_18:11544` (`It's a date♪`); verify whether `slps:01F84` overrides this at runtime, and if shown, avoid repea - waived: the line breaks, box width or game data rule it out
+- [x] files_18:1158C - EN is blank; verify whether `slps:01FA0` overrides this at runtime, and if shown, fill to match `slps:01FA0` - waived: the line breaks, box width or game data rule it out
+- [x] files_12:0D82 - drops "training" compared with `files_12:0B94` (`Tennis training camp`); fine if shortened for space - fixed
+- [x] files_26:34AE - uses `&` instead of `and` (fine if width-constrained) - waived: the line breaks, box width or game data rule it out
+- [x] files_26:34C4 - uses `&` instead of `and` (fine if width-constrained) - waived: the line breaks, box width or game data rule it out

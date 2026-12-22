@@ -47,6 +47,8 @@ The default player name is Genki Dota, nickname Genki-kun; in dialogue 元気 is
 | エフィカス | Efficus | | the school and the district | |
 | エフィカス学園 | Efficus Academy | | middle school, high school and university on one campus | |
 | エフィカス銀座 | Efficus Ginza | | the shopping street | |
+| 港南亭 / 港南空港 / 港南市立図書館 | Konan-tei / Konan Airport / Konan City Library | | town map signs | |
+| エフィカス商店街 / 岩崎書店 / 田中商店 | Efficus Arcade / Iwasaki Books / Tanaka's | | town map signs | |
 | 港南駅 | Konan Station | | meeting place for dates | |
 | 男子部 | boys' | | boys' division: the high school's boys' part, its own building | |
 | 女子部 | girls' | | girls' division | |

@@ -1425,7 +1425,7 @@
   "speaker": "遥",
   "scene": 3,
   "jp": "せ、先輩の下の名前って{nl}{first}って言うんですよね。{nl}遥、これからはそう呼びますねっ{sigh}{nl}",
-  "en": "S-Senpai, your first name is {first}, right? From now on, that is what Haruka will call you{sigh}"
+  "en": "S-senpai, your first name is {first}, right? From now on, that is what Haruka will call you{sigh}"
  },
  {
   "id": "s24.0E40",
@@ -2090,7 +2090,7 @@
   "speaker": "遥",
   "scene": 5,
   "jp": "ねえ、<name>。{nl}遥と絵美ちゃんは、今度の日曜日に{nl}二人で遊園地に行くです。{nl}",
-  "en": "Hey, <name>. This Sunday, just Haruka and Emi-chan are going to the amusement park."
+  "en": "Hey, <name>. This Sunday, Haruka and Emi-chan are going to the amusement park together."
  },
  {
   "id": "s24.1368",
@@ -6059,7 +6059,7 @@
   "speaker": "絵美",
   "scene": 14,
   "jp": "私、次の授業のプリントを{nl}運ぶので………{nl}",
-  "en": "I have to carry the handouts for our next class, so..."
+  "en": "I have to carry the handouts for my next class, so..."
  },
  {
   "id": "s24.3088",
@@ -6433,7 +6433,7 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "そうなんだ。{nl}おめでとう♪{nl}",
-  "en": "Oh, yeah? Happy birthday♪"
+  "en": "Oh, yeah? Happy early birthday♪"
  },
  {
   "id": "s24.33F8",
@@ -6638,7 +6638,7 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "そうなんだ。{nl}おめでとう♪{nl}",
-  "en": "Oh, yeah? Happy birthday♪"
+  "en": "Oh, yeah? Happy early birthday♪"
  },
  {
   "id": "s24.35F4",
