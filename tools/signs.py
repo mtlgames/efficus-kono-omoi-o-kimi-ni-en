@@ -22,6 +22,8 @@ ROOT = Path(__file__).resolve().parents[1]
 LIST = ROOT / "gfx/signs.tsv"
 FONT = ROOT / "fonts/FiraSans-Medium.ttf"
 ARCHIVE = {"ev": "EVENT.FAD", "kbg": "KBG.FAD"}
+# redrawn picture -> its 160x120 sepia copy in the credits: FILES[27..36], ten to a sheet (five across, 256 px apart)
+STILLS = {"ev102": 32, "ev069": 45, "ev030": 51, "ev116": 62, "ev117": 67}
 BIG = 6  # the text is drawn this many times larger, then scaled down
 
 
@@ -138,7 +140,9 @@ def store(record: fad.FadRecord, old: np.ndarray, new: np.ndarray) -> None:
     entry.data = entry.data[:8] + px.tobytes() + entry.data[8 + px.nbytes:]
 
 
-def apply(archive: str, records: list[fad.FadRecord]) -> None:
+def apply(archive: str, records: list[fad.FadRecord]) -> dict[str, tuple[np.ndarray, np.ndarray]]:
+    """Redraw the archive's pictures; returns {picture: (old, new)}."""
+    done = {}
     for name, rows in signs().items():
         a, n = where(name)
         if a != archive:
@@ -147,6 +151,30 @@ def apply(archive: str, records: list[fad.FadRecord]) -> None:
         for r in rows:
             new = redraw(new, r)
         store(records[n], old, new)
+        done[name] = old, new
+    return done
+
+
+def still(files: list[fad.FadRecord], n: int) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Pixels (120, 160) of credits still n, the sepia palette, and the pixels' offsets in the raw record."""
+    y, x = np.mgrid[:120, :160]
+    at = 8 + (y + n % 10 // 5 * 128) * 1280 + x + n % 5 * 256
+    palette = rgb_of(words(files[37].entries[1].data[3 * 512:4 * 512]))
+    return np.frombuffer(files[27 + n // 10].raw, np.uint8)[at], palette, at
+
+
+def credits_stills(files: list[fad.FadRecord], pictures: dict[str, tuple[np.ndarray, np.ndarray]]) -> None:
+    """Carry the redrawn signs over to the half-size sepia copies the credits show."""
+    for name, n in STILLS.items():
+        px, palette, at = still(files, n)
+        old, new = (np.c_[p.reshape(120, 2, 160, 2, 3).mean((1, 3)).reshape(-1, 3), np.ones(px.size)] for p in pictures[name])
+        sepia = np.linalg.lstsq(old, palette[px].reshape(-1, 3), rcond=None)[0]  # colour picture -> its sepia copy
+        moved = np.abs(new - old).max(-1) >= 4
+        used = np.unique(px)
+        pick = used[np.abs((new[moved] @ sepia)[:, None] - palette[used][None]).sum(-1).argmin(1)]
+        blob = np.frombuffer(files[27 + n // 10].raw, np.uint8).copy()
+        blob[at.ravel()[moved]] = pick
+        files[27 + n // 10].raw = blob.tobytes()
 
 
 def main(out: Path) -> None:

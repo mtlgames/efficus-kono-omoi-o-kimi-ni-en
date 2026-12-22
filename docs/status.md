@@ -9,4 +9,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Open bugs:** none.
 - **Waiting on the user** (nothing here stops the work):
   - Windows Defender blocks the qa-2 PCSX-Redux fork (`Trojan:Script/Wacatac.C!ml`). It ran headless twice here before the block. The detection is unexplained, neither confirmed nor cleared: please check that release. This repo uses the upstream nightly (D9); if you clear the fork, `fetch_emu.py pcsx --force` brings it back for faster runs.
+  - D17: Etsuko's quiz asked for three high-school girls' added-up bust sizes; the English asks for their heights. Fine for you?
+  - D16: the Extras label 水着なおし on a picture of Akemi is the mild "Day at the Pool♥". Fine for you?
+  - The name tag on Emi's gym shirt (her character drawing, `emi_0B2C` in `docs/bugs.md`) still reads 水木. Redraw it as "Mizuki", or keep it? Default: kept.
+  - The dump's Redump entry is not linked in the README: redump.org did not answer from here. The dump's hashes are given.
   - Keyboard input in the emulator's window is not verified (unattended run); scripted input is.

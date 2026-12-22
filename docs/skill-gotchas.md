@@ -1,5 +1,9 @@
 # Skill gotchas
 
+- `graphics.md` §Survey: look through every movie too (`str2352.py` + ffmpeg, one contact sheet): the logo with its Japanese subtitle sat in the opening FMV and was found only at release, because the tour warps past it.
+- `platform-ps1.md` §FMV: `tools/mdec.py` here is a small numpy MDEC v3 reader and writer that keeps untouched blocks bit for bit; mkpsxiso puts in the EDC/ECC of changed `mixed` (2336-byte) sectors itself (`tools/debug/edc.py` checks it).
+- `emulator-qa.md` §Debug tool: a warp that jumps into a script by writing over its first two words loops forever when the target is word 0 or 1: leave those entries to the game. Jump into scenes only at the script's own jump-table targets, or the background of the scene before it is missing and the screen is garbage.
+
 One line each: the skill reference file it belongs in, then the fact.
 
 - `setup.md`: Windows Defender flagged PCSX-Redux qa-2's `pcsx-redux.exe` (`Trojan:Script/Wacatac.C!ml`) on 2026-12-22 when a PowerShell script started its GUI, after two clean headless runs; same detection in `../next-king-koi-no-sennen-oukoku-en` that morning. `fetch_emu.py` can't pin an upstream nightly on Windows, so build 1047 was unzipped by hand from its distrib.app URL.

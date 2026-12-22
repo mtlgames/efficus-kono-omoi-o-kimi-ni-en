@@ -1,4 +1,4 @@
-"""Independent review of translated batches or story chapters with the review agent (D8), several at a time.
+"""Independent review of translated batches or story chapters with the review agent the harness names (it overrides D8), several at a time.
 
     python -X utf8 tools/review.py b048 b049 ..                 pairs + report in work/review/<batch>.txt / .report.md
     python -X utf8 tools/review.py --story work/qa/story/chapters/05_shuko_events.txt ..   report beside work/review/
@@ -14,7 +14,7 @@ from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/review"
-AGENT = "antigravity:gemini-4-neon-high"
+AGENT = "claude:claude-opus-5-6:high"
 PARALLEL = 8
 
 

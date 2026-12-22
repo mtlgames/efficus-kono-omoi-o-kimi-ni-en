@@ -1,0 +1,88 @@
+# Runs tools/left.py may report and that stay: offset in work/qa/left/disc.bin, then the part and why.
+# Only the FILES[18] lines at 1146C and 11590 are Japanese text: the phone code builds those strings itself with sprintf
+# and never draws these copies (KEPT in tests/test_build.py). The rest is pixels, code or tables that decode as kana.
+00001997	SLPS_015.49	data	奄モ浮刀
+00001E3B	SLPS_015.49	data	奄モ浮刀
+0008B8FB	SLPS_015.49	data	けだはまろ
+0008B90F	SLPS_015.49	data	ェザヅフャヲ
+0008BF0B	SLPS_015.49	data	けだはまろ
+0008BF1F	SLPS_015.49	data	ェザヅフャヲ
+034016B7	FILES.FAD[2] e0	data	梓桑悼と
+03F142FB	FILES.FAD[3] e3	data	宴ラ塔ベ
+05C02E12	FILES.FAD[7] e3	data	ム陳陳陳
+06002E12	FILES.FAD[8] e1	data	ム陳陳陳
+06602E12	FILES.FAD[9] e1	data	ム陳陳陳
+06D0446A	FILES.FAD[11] e0	data	ゥゥゥォォキ
+06D044A0	FILES.FAD[11] e0	data	ォゥゥォォキ
+06D06A86	FILES.FAD[11] e0	data	ゥォキキ
+06D0A3BA	FILES.FAD[11] e0	data	蚪虱ケ覽
+06D0A63A	FILES.FAD[11] e0	data	縣サ躓築
+06D0C18E	FILES.FAD[11] e0	data	キ覘躓ケ
+06D0D682	FILES.FAD[11] e0	data	ゥォォォ
+0751E927	FILES.FAD[12] e5	data	ャブ演奄
+0781E927	FILES.FAD[13] e0	data	ャブ演奄
+07C0BC14	FILES.FAD[17] e0	data	リ悄沺悗
+07C12F06	FILES.FAD[17] e0	data	ニ試社屓
+07C13006	FILES.FAD[17] e0	data	ヌ試社孱
+07C13306	FILES.FAD[17] e0	data	ヮ試糸麻ヌ嗣ャ
+07C13D38	FILES.FAD[17] e0	data	ャ試悚槿
+07C13E15	FILES.FAD[17] e0	data	ユ試試幹
+07C14117	FILES.FAD[17] e0	data	ニ試試榎
+07C14218	FILES.FAD[17] e0	data	ニ試試酢
+07C14417	FILES.FAD[17] e0	data	ャヌ試試誌
+07C14517	FILES.FAD[17] e0	data	ャヌ試試試
+07C19F01	FILES.FAD[17] e0	data	鋳档ャド
+07C1A001	FILES.FAD[17] e0	data	鋳档ャャャャ
+07C1A101	FILES.FAD[17] e0	data	鋳档ャャャャャナ
+07C1A112	FILES.FAD[17] e0	data	ャャャ勣
+07C1A201	FILES.FAD[17] e0	data	鋳档ャャャャャヶ
+07C1B601	FILES.FAD[17] e0	data	鋳档ャャャャ
+07C1B701	FILES.FAD[17] e0	data	鋳档ャャャヌ
+07C1B801	FILES.FAD[17] e0	data	鋳档ャャャ
+07C1B901	FILES.FAD[17] e0	data	鋳档ャャャ
+07C1BA01	FILES.FAD[17] e0	data	鋳档ャャャ
+07C1BB01	FILES.FAD[17] e0	data	鋳档ャャャ勣
+07C1BC01	FILES.FAD[17] e0	data	鋳档ャャヌ
+07C1BD01	FILES.FAD[17] e0	data	鋳档ャャ
+07C1BE01	FILES.FAD[17] e0	data	鋳档ャャ
+07C1BF01	FILES.FAD[17] e0	data	鋳档ャャ
+07C1C001	FILES.FAD[17] e0	data	鋳档ャャ
+07C1C10F	FILES.FAD[17] e0	data	刄ャャャマ
+07D0CE8A	FILES.FAD[18] e0	data	決夙ナ運
+07D1146C	FILES.FAD[18] e0	never drawn	それじゃあ
+07D11590	FILES.FAD[18] e0	never drawn	時に港南駅っと
+0B90664D	FILES.FAD[27] e0	data	ル穫飼粋
+0B91065E	FILES.FAD[27] e0	data	尹囈天ぱ
+0B93566C	FILES.FAD[27] e0	data	悚屁敍ト
+0BA10044	FILES.FAD[28] e0	data	旦い段職
+0BA1FE41	FILES.FAD[28] e0	data	顋硅ャ顋
+0BA2F330	FILES.FAD[28] e0	data	韋韋襍バ
+0BA2FB78	FILES.FAD[28] e0	data	滑括喫ヒ
+0BA2FD82	FILES.FAD[28] e0	data	胞酪ヒ畴
+0BA32F7F	FILES.FAD[28] e0	data	綏啗し到
+0BB0E19E	FILES.FAD[29] e0	data	ッ鏘濠滑
+0BB38F35	FILES.FAD[29] e0	data	ィ書燈占
+0BC1024C	FILES.FAD[30] e0	data	翼っ綜禽
+0BD00985	FILES.FAD[31] e0	data	ヒ随賜咼
+0BE08C41	FILES.FAD[32] e0	data	去疾ャ焔
+0BE0E16F	FILES.FAD[32] e0	data	サ蒼箔膳
+0BE0E43B	FILES.FAD[32] e0	data	ヵ萩雹朽
+0BE1142C	FILES.FAD[32] e0	data	ヲ慣襍郷
+0BE2234F	FILES.FAD[32] e0	data	荘蒼ツ鱆
+0BE3047F	FILES.FAD[32] e0	data	履學ナ冨
+0BE41078	FILES.FAD[32] e0	data	霄囚テ欝
+0BF03846	FILES.FAD[33] e0	data	鐓顋ァ閹
+0BF06082	FILES.FAD[33] e0	data	韋韋顋ヶ
+0BF39444	FILES.FAD[33] e0	data	亠訴農ヶ
+0C006F30	FILES.FAD[34] e0	data	俎ァ姙帋
+0C02B16C	FILES.FAD[34] e0	data	サ礪韋韋
+0C032581	FILES.FAD[34] e0	data	眩ヘ髄盗
+0C135932	FILES.FAD[35] e0	data	ラ給給給
+0C13B27D	FILES.FAD[35] e0	data	閏ゥ鼠轄
+0C142651	FILES.FAD[35] e0	data	竡髢悁ャ
+0C144152	FILES.FAD[35] e0	data	ブ利鱒瑰
+0C201B83	FILES.FAD[36] e0	data	ン撩勿挑
+0BD4291C	FILES.FAD[31] e0	data	粐粐粐ャ
+0C207F52	FILES.FAD[36] e0	data	披隕玖コ
+0C219969	FILES.FAD[36] e0	data	演演下ヒ
+0C21C75C	FILES.FAD[36] e0	data	ヲ舛縛椌

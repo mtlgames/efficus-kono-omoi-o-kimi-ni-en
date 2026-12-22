@@ -15,15 +15,23 @@ town_map	town_map	(right:150/10)*4 (down:120/10)*3 (left:150/10)*2
 town_2	town_map GRID=5	(-/30)*35
 town_3	town_map SUB=3 GRID=5	(-/30)*35
 town_4	town_map SUB=4 GRID=5	(-/30)*35
+pda_map2	pda_menu POKE='800ABC34=2'	-/60 !right/60 !circle/120 (right/60)*3
+pda_map3	pda_menu POKE='800ABC34=3'	-/60 !right/60 !circle/120 (right/60)*3
+pda_map4	pda_menu POKE='800ABC34=4'	-/60 !right/60 !circle/120 (right/60)*3
 school_map2	school_map SUB=2	-/600 (right/60)*6 (down/60 left/60 left/60)*3 (up/60 left/60)*5 (up/60 right/60 right/60)*4 (down/60 right/60)*4 circle/200 circle/200
 date_place	event_shuko HEROINE=1 RECORD='18=30' ENTRY=0x98	circle/80 (right/60)*24
 credits	credits_shuko	(-/150)*70
+credits_natsuki	credits_shuko HEROINE=4	(-/150)*70
+credits_akemi	credits_shuko HEROINE=3	(-/150)*70
+credits_tomoe	credits_shuko HEROINE=2	(-/150)*70
+credits_izumi	credits_shuko HEROINE=6	(-/150)*70
 extras	omake_menu	circle/100 circle/160 (right/60)*4 circle/300 circle/120 triangle/100 cross/100
 clear_save	clear_save	-/100 circle/200 circle/200 circle/200 circle/200
 name_wide	name_entry	!circle/60 (!down/20)*4 !right/20 right/20 (circle/40)*9 (!r2/20)*3 (circle/40)*8 (!r2/20)*4 (circle/40)*12
 load_default	bedroom SAV=work/saves/en/default.mcd	!circle/50 !down/50 !circle/120 !circle/220 !down/20 right/20 circle/300 -/300 circle/300 left/60 circle/400 -/400
 load_stress	bedroom SAV=work/saves/en/stress.mcd	!circle/50 !down/50 !circle/120 !circle/220 !down/20 right/20 circle/300 -/300 circle/300 left/60 circle/400 -/400
 stress_save	bedroom NAMES='Yamamoto/Thompson/WWWWWWWW' POKE='800ABC4C=9F 800ABC4D=86 800ABC4E=01'	!circle/50 !down/50 !circle/120 !circle/220 down/20 circle/300 -/300 circle/300 left/60 circle/400 -/400 circle/300 -/300 circle/300 -/300 circle/300 -/300
+phone_booked	bedroom LOVE=200 POKE='800ABC16=15'	!circle/60 !down/50 !circle/150 !circle/200 !circle/250 !circle/100 !circle/300 (circle/220)*5 !-/300 (!right/40)*21 (circle/220)*4
 stress_phone	bedroom NAMES='Yamamoto/Thompson/WWWWWWWW' POKE='800ABC16=15'	!circle/60 !down/50 !circle/150 !circle/200 !circle/250 right/30 circle/100 circle/300 (circle/220)*6
 stress_talk	prologue NAMES='Yamamoto/Thompson/WWWWWWWW'	(circle/110)*22
 stress_short	prologue NAMES='O/I/J'	(circle/110)*22
@@ -46,3 +54,5 @@ event_izumi	event_shuko HEROINE=7	(circle/80)*22
 event_emi	event_shuko HEROINE=8	(circle/80)*22
 event_maria	event_shuko HEROINE=9	(circle/80)*22
 event_etsuko	event_shuko HEROINE=10	(circle/80)*22
+opening	-	-/775 -/25 -/60 -/60 -/40 -/20 !-/5300 -/40 -/60 -/300 -/400 -/70
+name_full	name_entry	!circle/60 !down/20 (!right/20)*7 right/20 (circle/40)*11 (cross/40)*5 (!r2/20)*3 !-/20 circle/40

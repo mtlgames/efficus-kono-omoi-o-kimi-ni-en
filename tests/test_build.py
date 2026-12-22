@@ -21,6 +21,8 @@ import fad
 import font
 import gfx
 import insert
+import mdec
+import movie
 import romdiff
 import signs
 import sprites
@@ -80,9 +82,33 @@ def test_other_files_are_untouched(disc):
     names = sorted(p.relative_to(disc.src / "disc") for p in (disc.src / "disc").rglob("*") if p.is_file())
     assert names == sorted(p.relative_to(disc.new / "disc") for p in (disc.new / "disc").rglob("*") if p.is_file())
     for n in names:  # the patched files too: what was packed is what a player's console reads
-        assert filecmp.cmp(disc.src / "disc" / n, disc.new / "disc" / n, shallow=False), n
+        if n.name == movie.NAME:  # the disc writer puts in the checksums of the changed sectors
+            a, b = (np.fromfile(d / "disc" / n, np.uint8).reshape(-1, mdec.SECTOR)[:, :mdec.SUB + mdec.HEAD + mdec.DATA]
+                    for d in (disc.src, disc.new))
+            assert (a == b).all(), n
+        else:
+            assert filecmp.cmp(disc.src / "disc" / n, disc.new / "disc" / n, shallow=False), n
     changed = [str(n) for n in names if (disc.src / "pristine" / n).is_file()]
     assert sorted(changed) == sorted(insert.PATCHED)
+
+
+def test_movie_changes_only_the_logo_frames(disc):
+    old, new = ((d / movie.NAME).read_bytes() for d in (disc.src / "pristine", disc.new / "disc"))
+    index = mdec.frames(old)
+    logo = {s for n in (*movie.FIRST, *movie.SECOND) for s in index.get(n, ())}
+    a, b = (np.frombuffer(d, np.uint8).reshape(-1, mdec.SECTOR) for d in (old, new))
+    assert set(np.flatnonzero((a != b).any(1))) <= logo
+    for n in (1, 250, 700, 1700, 1881):  # an unedited frame is written back bit for bit
+        f = mdec.read(old, index[n])
+        raw = b"".join(old[s * mdec.SECTOR + 40:s * mdec.SECTOR + 40 + mdec.DATA] for s in f.sectors)
+        assert mdec.write(f)[0] == raw[:len(mdec.write(f)[0])]
+    for n in (244, 270, 1640, 1800, 1870):  # the edited ones decode, and only near the logo's small print do they differ
+        p, q = (movie.planes(mdec.read(d, index[n]))[0] for d in (old, new))
+        ys, xs = np.nonzero(abs(p - q) > 1)
+        inside = np.zeros(len(ys), bool)
+        for x0, y0, x1, y1 in movie.boxes(n):
+            inside |= (xs >= x0 - 48) & (xs < x1 + 48) & (ys >= y0 - 16) & (ys < y1 + 16)
+        assert len(ys) and inside.all(), n
 
 
 def test_exe_changes_only_text_tables_and_hooks(disc):
@@ -145,9 +171,12 @@ def test_records_change_only_text_and_labels(disc):
         allowed["FILES.FAD", meta["record"], meta["entry"]] = slots(disc.script[name[:-5]]) if name != "files_19.json" else \
             [(o + r * 12, o + r * 12 + 12) for o in (0xB7, 0x19B, 0x27F) for r in range(19)]
     allowed["FILES.FAD", 40, 0] += [(0x100, 0x100 + 2 * man["files_tables"]["files_40.json"]["count"])]
-    allowed["FILES.FAD", 0, 1] = [(font.CHARSET_CUT * 2, font.WIDTHS_OFF + font.CODES)]
+    stop = struct.unpack(f"<{font.CHARSET_CUT}H", disc.jp.recs["FILES.FAD"][0].entries[1].data[:font.CHARSET_CUT * 2]).index(
+        struct.unpack("<H", "。".encode("cp932"))[0])
+    allowed["FILES.FAD", 0, 1] = [(stop * 2, stop * 2 + 2), (font.CHARSET_CUT * 2, font.WIDTHS_OFF + font.CODES)]
     cells = disc.jp.recs["FILES.FAD"][0].entries[3].dest_addr
-    allowed["FILES.FAD", 0, 3] = [(insert.OVERFLOW - cells, insert.OVERFLOW_END - cells),
+    allowed["FILES.FAD", 0, 3] = [(stop * font.CELL, (stop + 1) * font.CELL),
+                                  (insert.OVERFLOW - cells, insert.OVERFLOW_END - cells),
                                   ((font.GLYPH_K + 0x20) * font.CELL, (font.GLYPH_K + font.CODES) * font.CELL)]
     rows = gfx.labels()
     for sheet, copies in gfx.SHEETS.items():
@@ -167,6 +196,10 @@ def test_records_change_only_text_and_labels(disc):
         ys, xs = np.nonzero(np.any([signs.inside(r["area"]) for r in rows], 0))
         at = (ys * 320 + xs) * 2 if len(entries) == 1 else ys * 512 + np.where(xs < 224, xs, xs + 32)
         allowed[archive, rec, n] = [(8 + int(o), 8 + int(o) + (2 if len(entries) == 1 else 1)) for o in at]
+        if name in signs.STILLS:
+            still = signs.STILLS[name]
+            at = np.unique(signs.still(disc.jp.recs["FILES.FAD"], still)[2][ys // 2, xs // 2])
+            allowed.setdefault(("FILES.FAD", 27 + still // 10, None), []).extend((int(o), int(o) + 1) for o in at)
     seen = set()
     for archive, old in disc.jp.recs.items():
         new = disc.en.recs[archive]
@@ -208,6 +241,38 @@ def test_every_field_holds_its_english(disc):
     names = [text[e["id"]].encode() for e in disc.script["slps_015_49"] if e["group"] == "exe_default_name"]
     block = b"".join(n.ljust(size, b"\0") for n, size in zip(names, font.NAME_MAX.values(), strict=True))
     assert block in disc.en.exe, "asm/names.asm: default_names differs from the script"
+
+
+def test_every_letter_of_the_name_grid_shows(disc):
+    charset, bitmap = (disc.en.recs["FILES.FAD"][0].entries[i].data for i in (1, 3))
+    known = [charset[i:i + 2] for i in range(0, font.CHARSET_CUT * 2, 2)]
+    grid = disc.en.recs["FILES.FAD"][19].entries[45].data
+    letters = {grid[o + r * 12 + i:o + r * 12 + i + 2] for o in (0xB7, 0x19B, 0x27F) for r in range(7) for i in range(0, 10, 2)}
+    letters.discard("\u3000".encode("cp932"))
+    assert len(letters) == 26 * 2 + 10 + 5
+    for c in letters:
+        cell = known.index(c)
+        assert any(bitmap[cell * font.CELL:(cell + 1) * font.CELL]), c.decode("cp932")
+
+
+def test_day_ordinal(disc):
+    """The booking lines' hook turns the day's one or two Shift-JIS digits into 1st .. 31st, then goes on to sprintf."""
+    uc = pytest.importorskip("unicorn")
+    from unicorn import mips_const as reg
+    hooks = {struct.unpack_from("<I", disc.en.exe, a - EXE_BASE)[0] for a in (0x800579C8, 0x80057D74)}
+    assert len(hooks) == 1
+    start, buf = 0x80000000 | (hooks.pop() & 0x3FFFFFF) << 2, 0x80180000
+    for day in range(1, 32):
+        cpu = uc.Uc(uc.UC_ARCH_MIPS, uc.UC_MODE_MIPS32 | uc.UC_MODE_LITTLE_ENDIAN)
+        cpu.mem_map(0, 0x200000)
+        cpu.mem_write(EXE_BASE & 0x1FFFFFFF, disc.en.exe)
+        cpu.mem_write(buf & 0x1FFFFFFF, b"".join(bytes((0x82, 0x4F + int(c))) for c in str(day)) + b"\0")
+        cpu.reg_write(reg.UC_MIPS_REG_A2, buf)
+        cpu.emu_start(start, 0x8006FB20, count=100)
+        assert cpu.reg_read(reg.UC_MIPS_REG_PC) & 0xFFFFFFFF == 0x8006FB20
+        end = "th" if 10 < day < 20 else {1: "st", 2: "nd", 3: "rd"}.get(day % 10, "th")
+        got = bytes(cpu.mem_read(buf & 0x1FFFFFFF, 8)).split(b"\0")[0]
+        assert got.decode("cp932") == str(day).translate({48 + i: 0xFF10 + i for i in range(10)}) + end
 
 
 def test_scripts_draw_no_japanese(disc):

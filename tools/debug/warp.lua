@@ -13,7 +13,7 @@
 --   SUB=N      override sub-mode (0x800ABC34)
 --   MONTH=N    override month byte (0x800ABC47)
 --   DAY=N      override day byte (0x800ABC16)
---   LOVE=N     pin every heroine's affection; BOOK=1 fills the calendar's first month
+--   LOVE=N     pin every heroine's affection (ONLY=0..9: just this one's); BOOK=1 fills the calendar's first month
 --   NAMES='Last/First/Nickname'   the player's names (English build)
 --   GRID=5    town map (SUB=2, 3 or 4): put the hero on a new place every 30 frames
 --   STATE=N, RECORD='18=30', POKE='800ABC47=0A ...'   see trigger()
@@ -138,7 +138,7 @@ end
 local function cheats()
   if GOD then poke32(MONEY_ADDR, 99999) end
   if FAST then poke(MSG_SPEED, 3) end
-  if LOVE then for h = 0, 9 do poke16(0x800C6448 + 40 * h + 0x26, LOVE) end end -- every heroine's affection
+  if LOVE then for h = ONLY or 0, ONLY or 9 do poke16(0x800C6448 + 40 * h + 0x26, LOVE) end end -- every heroine's affection
 end
 
 local warped = SCENE == nil or SCENE == "" -- no SCENE: only cheats and flag check (--sav-cases)

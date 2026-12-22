@@ -13,13 +13,18 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue / story (all ten routes, dates, school events, phone calls) | Translated |
+| Menus, options, calendar, profiles, gallery, save screens | Translated |
+| Title screen, buttons, map signs, readable signs in pictures | Translated |
+| Name entry | English letters, up to what fits on screen |
+| Credits | Translated |
+| Songs and voice clips | Left in Japanese (the text of voiced lines is translated) |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: a few shop signs and posters in the background art stay as they are, because the original's are cut off or too
+small to read; the name tag on Emi's gym shirt still reads 水木 (Mizuki); on the name-entry screen the cursor frame is wider than an English letter. Others: [Issues](../../issues).
+
+Tested in PCSX-Redux, not on a real console. Start from a cold boot or a memory-card save, not from a savestate made on
+another version.
 
 ## What's here
 

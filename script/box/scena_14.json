@@ -1281,7 +1281,7 @@
   "speaker": "朱美",
   "scene": 58,
   "jp": "あたし。{nl}<name>と一緒に{nl}買い物した記念に、{nl}あたしへのお土産。{nl}",
-  "en": "Me! It's a souvenir from me to me, to remember the time I went shopping with <name>."
+  "en": "Me! It's a souvenir from me to me, to remember the time I went shopping with you, <name>."
  },
  {
   "id": "s14.0EA0",
@@ -1425,7 +1425,7 @@
   "speaker": "{first}",
   "scene": 62,
   "jp": "朱美と一緒に買い物した、{nl}俺へのお土産。{nl}",
-  "en": "It's a souvenir from me to me, to remember the time I went shopping with Akemi."
+  "en": "It's a souvenir from me to me, to remember the time I went shopping with you, Akemi."
  },
  {
   "id": "s14.0FB0",
@@ -1511,7 +1511,7 @@
   "speaker": "朱美",
   "scene": 62,
   "jp": "うん。{nl}キーホルダー、大切にするね。{nl}",
-  "en": "Yeah. I'll take good care of my keychain, 'kay?"
+  "en": "Yeah. I'll take really good care of this keychain."
  },
  {
   "id": "s14.1038",
@@ -1883,7 +1883,7 @@
   "speaker": "{first}",
   "scene": 63,
   "jp": "うん、そうだね。{nl}",
-  "en": "Yeah, that's right."
+  "en": "Yeah, they really do."
  },
  {
   "id": "s14.1320",

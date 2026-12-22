@@ -16,9 +16,10 @@ All `FILES.FAD` VRAM sheets and `WALL.FAD` were rendered and visually inspected 
 | G6 | Town map signs | `FILES[4]` e0, e1; `FILES[2]` e2; `FILES[3]` e3 | 4bpp, cut by the EXE's sprite records (`tools/sprites.py`) | `港南亭`, `岩崎書店`, `港南市立図書館`, `運動公園`, `温水プール`, `エフィカス商店街`, `田中商店`, `中村商店`, `パンの店`, `カラオケ`, `大バーゲン`, `広東`, `港南空港`, `エフィカスまんじゅう` | one copy each | redrawn (`tools/gfx.py`) |
 | G7 | Unreadable or decorative signs | `FILES[4]` e1 (two hanging signs of smudges), `FILES[2]`/`[3]` posters, notice boards, shrine plaque, `元` tents | 4bpp | smudged strokes a few pixels high | - | kept Japanese: nothing legible to translate (D11) |
 | G8 | Room names in kana (`おんがく`, `としょ`, ..) | `FILES[5]` e4 = `FILES[6]` e4 | 4bpp tiles | 20 room names | 2 identical | kept Japanese: never drawn (no cell of the school tilemap and no sprite record uses these tiles; the rooms show no sign in the game) (D11) |
-| G9 | Signs in event pictures | `EVENT[30]`, `[69]`, `[102]`, `[113]`, `[116]`, `[117]`, `[140]` | 16bpp `320x240` | `カラオケ`, `ガンバレ!`, `大漁`, `麻雀`, `カラオケパブ`, `ビデオ`, `デートクラブ`, `受付`, `居酒屋 紅番` | one copy each | redrawn (`tools/signs.py`, `gfx/signs.tsv`) |
+| G9 | Signs in event pictures | `EVENT[30]`, `[69]`, `[102]`, `[113]`, `[116]`, `[117]`, `[140]` | 16bpp `320x240` | `カラオケ`, `ガンバレ!`, `大漁`, `麻雀`, `カラオケパブ`, `ビデオ`, `デートクラブ`, `受付`, `居酒屋 紅番` | `[30]`, `[69]`, `[102]`, `[116]`, `[117]` again as sepia stills in the credits: `FILES[27..36]`, raw, 100 stills of 160x120 at 8bpp (ten a sheet, five across, 256 px apart), palette 3 of `FILES[37]` e1 | redrawn (`tools/signs.py`, `gfx/signs.tsv`; the stills are derived from the redrawn pictures) |
 | G10 | Signs in backgrounds | `KBG[19]`, `[34]`, `[44]`, `[53]`, `[55]` | 8bpp `320x240` | `港南公園`, `OA-サプライ`, `和平`, `元祖 たこ焼`, `焼ソバ`, `エフィカスまんじゅう` | one copy each | redrawn (`tools/signs.py`, `gfx/signs.tsv`) |
 | G11 | Scenery writing that can't be read or is cut off | `EVENT[5]`, `[46]`, `[47]`, `[101]`, `[102]` (cut signs, `サービス`), `[116]` (letters behind Izumi), `[143]`, `[155]`; `KBG[20]` (night), `[115]`; notices, book spines, shelf labels in 40 others | - | strokes, lanterns behind hair, letters cut by the picture's edge | - | kept Japanese (D13) |
+| G12 | Logo in the opening movie | `EFFI37K.STR` frames 236..307 (shrinking, snow in front) and 1629..1881 (still) | MDEC v3, 15 fps | the same two lines as G1: `〜エフィカス〜`, `この想いを君に・・・` | shown twice | redrawn (`tools/movie.py`, `tools/mdec.py`: only the changed 8x8 blocks are encoded again); the rest of the movie has no Japanese writing |
 
 To see any of them in the running game, load `tools/debug/picture.lua` after `warp.lua` (`EV=30 KBG=19`); all 12 redrawn ones
 were seen that way on 2026-12-22 (`work/qa/shots/signs/sheet.png`).
@@ -29,7 +30,6 @@ G9..G11 are what it found.
 - `FILES[11]` e2 (`960,256,64,256`): `press start` + repeating tile pattern.
 - `FILES[25]` e0 (`512,256,256,256`): Genki logo.
 - `FILES[37]` e0 (`768,256,64,256`): credits `efficus` logo.
-- `FILES[27..36]`: 10 gallery thumbnail sheets (640x256 8bpp).
 
 ## Inspected, nothing to redraw
 - `FILES[17]`, `FILES[18]`: data tables, not graphics; their text (profiles, phone calls) is translated in `script/files_17.json`, `script/files_18.json`.

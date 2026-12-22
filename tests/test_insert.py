@@ -22,6 +22,24 @@ def test_name_limits():
     assert font.width("{first}-kun") <= dialogue.NAME_PX and font.width("Yamamoto") <= font.NAME_PX["{last}"]
 
 
+def test_map_box_lines_are_indented():
+    """The map's box starts every line after the first 32 px too far left; the text itself makes up for it."""
+    for e in json.loads((ROOT / "script/slps_015_49.json").read_text(encoding="utf-8")):
+        if e["group"] == "exe_talk" and "{nl}\u3000\u3000" in e["jp"]:
+            assert all(x.startswith("\u3000\u3000") for x in e["en"].split("{nl}")[1:] if x), e["id"]
+
+
+def test_map_area_names_fit_their_plates():
+    """Fixed plates (112, 64, 80 px) around x = 160; asm/engine.asm places each text for its width."""
+    script = json.loads((ROOT / "script/slps_015_49.json").read_text(encoding="utf-8"))
+    names = [e["en"] for e in script if e["group"] == "map_area"]
+    starts = re.findall(r"^    li      a0, (0x\w+) +; 0x\w+, \"(.+)\"", (ROOT / "asm/engine.asm").read_text(encoding="utf-8"), re.M)
+    assert [n for _, n in starts] == [names[0], names[2], names[1]]
+    for (a0, name), plate in zip(starts, (112, 80, 64), strict=True):
+        w = font.width(name)
+        assert w <= plate - 6 and abs(int(a0, 16) - 8 + w / 2 - 160) <= 1, name
+
+
 def test_box_words():
     """The pieces of a box spell its wrapped English and fill its word count exactly; too many name calls are refused."""
     en = "Hey, <name>! You remember the {heart} we promised to look at the stars together, don't you?"

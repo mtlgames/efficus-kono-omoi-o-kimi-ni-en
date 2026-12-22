@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import struct
 import subprocess
@@ -19,6 +20,8 @@ import dialogue
 import fad
 import font
 import gfx
+import mdec
+import movie
 import signs
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,7 +29,7 @@ SCRIPT = ROOT / "script"
 SCRIPT_BASE = 0x801E8000
 SCRIPT_END = 0x801FCB10  # end of the largest original record; the stack is above
 OVERFLOW, OVERFLOW_END = 0x80105800, 0x80117000  # font cells 1200..1759
-PATCHED = ("SLPS_015.49", "SCENA.FAD", "FILES.FAD", *signs.ARCHIVE.values())
+PATCHED = ("SLPS_015.49", "SCENA.FAD", "FILES.FAD", *signs.ARCHIVE.values(), movie.NAME)
 ARMIPS = ROOT / "tools/armips/armips.exe"
 
 
@@ -193,14 +196,33 @@ def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
     gfx.apply(exe, recs["FILES.FAD"])
     for a in signs.ARCHIVE.values():
         recs[a] = fad.unpack_archive((disc / a).read_bytes(), fad.read_table(exe, a))
-        signs.apply(a, recs[a])
+        pictures = signs.apply(a, recs[a])
+        if a == "EVENT.FAD":
+            signs.credits_stills(recs["FILES.FAD"], pictures)
     for a, r in recs.items():
         data, table = fad.pack_archive(r)
         (disc / a).write_bytes(data)
         fad.write_table(exe, a, table)
     exe_path.write_bytes(exe)
     assemble(exe_path)
+    (disc / movie.NAME).write_bytes(opening((disc / movie.NAME).read_bytes()))
     return overflow
+
+
+def opening(original: bytes) -> bytes:
+    """movie.translate(), kept in work/movie/ until its code or font changes: encoding takes half a minute."""
+    key = hashlib.sha1(original)
+    for p in (movie.__file__, mdec.__file__, movie.FONT):
+        key.update(Path(p).read_bytes())
+    cache = ROOT / "work/movie" / f"{key.hexdigest()}.str"
+    if not cache.is_file():
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        for old in cache.parent.glob("*.str"):
+            old.unlink()
+        part = cache.with_suffix(f".{os.getpid()}")
+        part.write_bytes(movie.translate(original))
+        part.replace(cache)
+    return cache.read_bytes()
 
 
 CODE = (0x340C, 0x6C424)  # file offsets of the EXE's code

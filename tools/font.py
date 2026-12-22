@@ -114,6 +114,10 @@ def patch_font(charset: bytes, bitmap: bytes) -> tuple[bytes, bytes]:
     """New (FILES[0] entry 1, entry 3) payloads, same sizes."""
     cells, widths = glyphs()
     cs, bm = bytearray(charset), bytearray(bitmap)
+    # The letter grid's full stop is one of the cut characters: it takes the cell of the Japanese one, which nothing draws.
+    dot, spare = (next(i for i in range(0, len(cs), 2) if cs[i:i + 2] == c.encode("cp932")) for c in "．。")
+    cs[spare:spare + 2] = cs[dot:dot + 2]
+    bm[spare // 2 * CELL:(spare // 2 + 1) * CELL] = bitmap[dot // 2 * CELL:(dot // 2 + 1) * CELL]
     struct.pack_into("<HH", cs, CHARSET_CUT * 2, 0xFFFF, 0xFFFF)
     end = WIDTHS_OFF + len(widths)
     if end > len(cs):

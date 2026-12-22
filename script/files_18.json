@@ -7,7 +7,7 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "こんばんは。{last}ですけど。",
-  "en": "Good evening, {last} speaking.",
+  "en": "Good evening. This is {last}.",
   "max": 35,
   "status": "done",
   "notes": ""

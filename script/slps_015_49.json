@@ -46,7 +46,7 @@
   "slot_len": 44,
   "group": "exe_talk",
   "jp": "しまった！{nl}　　校門を閉められちゃう！",
-  "en": "Oh no!{nl}They're closing the school gate!",
+  "en": "Oh no!{nl}　　They're closing the school gate!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -59,7 +59,7 @@
   "slot_len": 36,
   "group": "exe_talk",
   "jp": "危なかった・・・{nl}　　間一髪！",
-  "en": "That was close...{nl}Just made it!",
+  "en": "That was close...{nl}　　Just made it!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -85,7 +85,7 @@
   "slot_len": 43,
   "group": "exe_talk",
   "jp": "昼休みだし・・・{nl}　　外に出るのはやめよう",
-  "en": "It's lunch break...{nl}Better not go out.",
+  "en": "It's lunch break...{nl}　　Better not go out.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1138,7 +1138,7 @@
   "slot_len": 32,
   "group": "exe_talk",
   "jp": "それじゃあ、%s日の%s時に、",
-  "en": "So, on day %s at %s o'clock,",
+  "en": "So, on the %s at %s o'clock,",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1151,7 +1151,7 @@
   "slot_len": 28,
   "group": "exe_talk",
   "jp": "よし、%s日は%sとデートだ",
-  "en": "Day %s: a date with %s!",
+  "en": "OK, the %s with %s!",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1385,7 +1385,7 @@
   "slot_len": 9,
   "group": "pause_menu",
   "jp": "イベント",
-  "en": "Event",
+  "en": "Events",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1398,7 +1398,7 @@
   "slot_len": 52,
   "group": "exe_talk",
   "jp": "そろそろバイトの時間だ・・・{nl}　　どうしようかな",
-  "en": "Almost time for work...{nl}What should I do?",
+  "en": "Almost time for work...{nl}　　What should I do?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1619,7 +1619,7 @@
   "slot_len": 50,
   "group": "exe_talk",
   "jp": "（おや？{nl}　　　あれは誰だろう………）{nl}",
-  "en": "(Hm?{nl}I wonder who that is...){nl}",
+  "en": "(Hm?{nl}　　I wonder who that is...){nl}",
   "max": 49,
   "status": "done",
   "notes": ""
@@ -1684,7 +1684,7 @@
   "slot_len": 73,
   "group": "exe_talk",
   "jp": "そうだ。{nl}　　今日は、ピザ屋のバイトに{nl}　　登録しようと思ってたんだ。{nl}",
-  "en": "Oh, right. I meant to{nl}sign up for that job at{nl}the pizza shop today.{nl}",
+  "en": "Oh, right. I meant to{nl}　　sign up for that{nl}　　pizza shop job today.{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1723,7 +1723,7 @@
   "slot_len": 73,
   "group": "exe_talk",
   "jp": "フッフッフ、{nl}　　これからは大人の時間だ。{nl}　　何をして過ごそうかな。{nl}",
-  "en": "Heh heh heh... Now it's{nl}grown-up time.{nl}How shall I spend it?{nl}",
+  "en": "Heh heh heh... Now it's{nl}　　grown-up time.{nl}　　How shall I spend it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1905,7 +1905,7 @@
   "slot_len": 8,
   "group": "map_area",
   "jp": "郊外",
-  "en": "Outskirts",
+  "en": "Suburbs",
   "max": null,
   "status": "done",
   "notes": ""

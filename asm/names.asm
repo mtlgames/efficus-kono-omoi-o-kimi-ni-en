@@ -129,9 +129,12 @@ plate_names:                        ; for text_px in engine.asm, in the order of
     sh      a0, 0x70(a1)
     lw      v1, 0x10(s1)
     lui     a0, hi(TASK)
-    sh      v0, 0x70(v1)
-    lw      a0, lo(TASK)(a0)
+    lhu     t0, 0x6A(v1)            ; a name is being redrawn: its field must stay until that is done, or the letter
+    lw      a0, lo(TASK)(a0)        ; that fills a name erases it and draws the next name twice
+    bnez    t0, @@redrawing
     sll     a1, a1, 16
+    sh      v0, 0x70(v1)
+@@redrawing:
     lui     v1, 0x30
     addu    a1, a1, v1
     b       0x800620D4
@@ -256,6 +259,37 @@ plate_names:                        ; for text_px in engine.asm, in the order of
     sh      v0, 0x6A(v1)
 name_fields:
     .word BUF_LAST, NAME_LAST, 8, BUF_FIRST, NAME_FIRST, 8, BUF_FULL, NAME_FULL, 12
+
+; sprintf(a0, a1, day, a3) with st, nd, rd or th behind the day: one or two Shift-JIS digits (82 4F+n) in the work buffer
+; at 0x80180000, which only this line uses
+day_ordinal:
+    lbu     t0, 2(a2)               ; second digit?
+    lbu     t1, 1(a2)
+    move    t2, a2
+    beqz    t0, @@units
+    li      t3, 6                   ; "th"
+    addiu   t2, a2, 2
+    li      t0, 0x50
+    beq     t1, t0, @@suffix        ; 10th..19th
+    lbu     t1, 3(a2)
+    nop
+@@units:
+    addiu   t1, t1, -0x50           ; 1, 2, 3 -> 0, 1, 2
+    sltiu   t0, t1, 3
+    beqz    t0, @@suffix
+    nop
+    sll     t3, t1, 1
+@@suffix:
+    li      t0, ordinals
+    addu    t0, t0, t3
+    lbu     t1, 0(t0)
+    lbu     t3, 1(t0)
+    sb      t1, 2(t2)
+    sb      t3, 3(t2)
+    j       0x8006FB20              ; sprintf
+    sb      zero, 4(t2)
+ordinals:
+    .ascii "stndrdth"
 .endarea
 
 ; ---- load a save: s1 = save block, names at +0xA (28 bytes in a row, as in name_fields) ----

@@ -400,6 +400,20 @@ text_px:
 .org 0x800649C8
     jal     pose_name               ; 0x8003AC90
 
+; the PDA map's area names: fixed plates around x = 160, so each text starts at 160 - half its width (a0 is 8 px more)
+.org 0x80068ADC
+    li      a0, 0x7F                ; 0x70, "Efficus Ginza"
+.org 0x80068AF0
+    li      a0, 0x83                ; 0x90, "Residential"
+.org 0x80068B0C
+    li      a0, 0x8E                ; 0x98, "Suburbs"
+
+; the day of a date: "the 2nd", not "day 2" (day_ordinal, in names.asm, ends in sprintf)
+.org 0x800579C8
+    jal     day_ordinal             ; 0x8006FB20
+.org 0x80057D74
+    jal     day_ordinal             ; 0x8006FB20
+
 ; ---- signed 24-bit string offsets: a script's overflow strings live below 0x801E8000 (tools/insert.py) ----
 .org 0x800457A0                     ; 0x42 speaker
     sll     a0, a1, 8
