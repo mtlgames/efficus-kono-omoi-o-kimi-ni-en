@@ -1,21 +1,32 @@
-# Glossary - <Game title>
+# Glossary - Efficus: Kono Omoi o Kimi ni...
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
-## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+## Rulings (options and reasons in docs/decisions.md)
+- Honorifics: kept, hyphenated (Maria-san). Name order: Western (given name first).
+- Romanisation source: official English where it exists, else an earlier fan patch, else Hepburn without macrons.
+- Credits: English.
+- Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?.
 
 ## Characters
+Kanji from Japanese Wikipedia (search summary, 2026-12-22). Readings are not checked yet: take them from the game or
+the manual in phase 1 before filling EN.
+
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 深見柊子 | | | heroine, middle Fukami sister, class 2-C | |
+| 深見恵 | | | heroine, eldest sister, university | |
+| 深見遥 | | | heroine, youngest sister | |
+| 青木朱美 | | | | |
+| 岡田智恵 | | | | |
+| 五百蔵夏樹 | | | | |
+| 酒井泉 | | | | |
+| 水木絵美 | | | | |
+| 倉田まりあ | | | English teacher, homeroom of 2-C | |
+| 市井悦子 | | | school janitor | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -26,4 +37,3 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 
 ## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
