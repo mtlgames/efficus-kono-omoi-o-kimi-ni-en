@@ -14,15 +14,8 @@ sys.path.append(str(ROOT / "tools"))
 import fad
 from tbl import Table
 
-DISC = ROOT / "work" / "disc"
 SCRIPT = ROOT / "script"
 TBL = ROOT / "tbl" / "jp.tbl"
-
-
-def _require_disc() -> None:
-    for name in ("SLPS_015.49", "SCENA.FAD", "FILES.FAD"):
-        if not (DISC / name).is_file():
-            pytest.skip(f"missing {DISC / name}; run tools/build.py --work work first")
 
 
 @pytest.fixture(scope="module")
@@ -36,11 +29,11 @@ def manifest() -> dict:
 
 
 @pytest.fixture(scope="module")
-def disc_data() -> tuple[bytes, list[fad.FadRecord], list[fad.FadRecord]]:
-    _require_disc()
-    exe = (DISC / "SLPS_015.49").read_bytes()
-    scena = fad.unpack_archive((DISC / "SCENA.FAD").read_bytes(), fad.read_table(exe, "SCENA.FAD"))
-    files = fad.unpack_archive((DISC / "FILES.FAD").read_bytes(), fad.read_table(exe, "FILES.FAD"), allow_raw=True)
+def disc_data(unpacked_disc) -> tuple[bytes, list[fad.FadRecord], list[fad.FadRecord]]:
+    tree = unpacked_disc[1]
+    exe = (tree / "SLPS_015.49").read_bytes()
+    scena = fad.unpack_archive((tree / "SCENA.FAD").read_bytes(), fad.read_table(exe, "SCENA.FAD"))
+    files = fad.unpack_archive((tree / "FILES.FAD").read_bytes(), fad.read_table(exe, "FILES.FAD"), allow_raw=True)
     return exe, scena, files
 
 
@@ -65,11 +58,11 @@ def test_table_no_duplicate_values_and_special_tokens(table: Table) -> None:
     assert table.encode(dec_a) == ascii_sample
 
 
-def test_source_hashes_match_manifest(manifest: dict, disc_data: tuple[bytes, list[fad.FadRecord], list[fad.FadRecord]]) -> None:
+def test_source_hashes_match_manifest(manifest: dict, unpacked_disc) -> None:
     import hashlib
 
     for name, meta in manifest["sources"].items():
-        raw = (DISC / name).read_bytes()
+        raw = (unpacked_disc[1] / name).read_bytes()
         assert len(raw) == meta["size"], f"{name}: size mismatch"
         assert hashlib.sha1(raw).hexdigest() == meta["sha1"], f"{name}: sha1 mismatch"
 
@@ -218,7 +211,7 @@ def test_exe_roundtrip_and_coverage(
     font_le = struct.unpack_from(f"<{len(f0_tbl_bytes) // 2}H", f0_tbl_bytes)
     font_be_set = {((c & 0xFF) << 8) | (c >> 8) for c in font_le if c != 0xFFFF}
 
-    for start_reg, end_reg in ((0x00800, 0x08000), (0x79000, len(exe))):
+    for start_reg, end_reg in ((0x00800, 0x0340C), (0x6C424, len(exe))):
         i = start_reg
         while i < end_reg:
             if covered[i]:

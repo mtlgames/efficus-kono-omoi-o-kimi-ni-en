@@ -24,7 +24,7 @@ import romdiff
 import sprites
 
 EXE_BASE = 0x8001F800  # RAM address of file offset 0
-CODE = (0x8000, 0x79000)  # file offsets of the EXE's code; before and after it is data
+CODE = (0x340C, 0x6C424)  # file offsets of the EXE's code; before and after it is data
 JP = re.compile("[\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fff]")
 # Japanese strings that stay in the build because the game never draws them.
 KEPT = {
@@ -188,6 +188,9 @@ def test_every_field_holds_its_english(disc):
             assert blob[e["offset"]:e["offset"] + len(want)] == want, e["id"]
             fields += 1
     assert fields > 1000
+    names = [text[e["id"]].encode() for e in disc.script["slps_015_49"] if e["group"] == "exe_default_name"]
+    block = b"".join(n.ljust(size, b"\0") for n, size in zip(names, font.NAME_MAX.values(), strict=True))
+    assert block in disc.en.exe, "asm/names.asm: default_names differs from the script"
 
 
 def test_scripts_draw_no_japanese(disc):
@@ -215,6 +218,7 @@ def test_scripts_draw_no_japanese(disc):
                 if 0x81 <= s[i] < 0xA0 or s[i] >= 0xE0:
                     pair = s[i:i + 2]
                     assert not JP.search(pair.decode("cp932")), f"{where}: {s.hex(' ')}"
+                    assert pair not in (b"\x81\x97", b"\x81\x8f", b"\x81\x84"), f"{where}: two-byte player name"
                     assert glyph[pair] < lost, f"{where}: the glyph of {pair.decode('cp932')} is overwritten"
                     i += 2
                 else:

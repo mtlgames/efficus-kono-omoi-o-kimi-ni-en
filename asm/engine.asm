@@ -267,16 +267,6 @@ plate_init:
     jr      ra
     addiu   sp, sp, 0x18
 
-; the byte length of a two-byte string as wide as this one: code that centres text halves it and multiplies by 16
-cells:
-    move    t2, ra
-    jal     text_px
-    nop
-    addiu   v0, v0, 8
-    srl     v0, v0, 4
-    jr      t2
-    sll     v0, v0, 1
-
 ; v0 = pixels of the string at a0; keeps v1, a2, a3, t2
 text_px:
     move    t0, a0
@@ -302,7 +292,19 @@ text_px:
     b       @@next
     addu    t4, t4, v0
 @@wide:
+    lbu     a1, 0(t0)
+    sll     a0, a0, 8
     addiu   t0, t0, 1
+    or      a1, a1, a0
+    li      a0, 0x8197              ; two-byte name codes, as draw_char expands them
+    beq     a1, a0, @@name
+    li      v0, 0
+    li      a0, 0x818F
+    beq     a1, a0, @@name
+    li      v0, 1
+    li      a0, 0x8184
+    beq     a1, a0, @@name
+    li      v0, 2
 @@icon:
     b       @@next
     addiu   t4, t4, 16
@@ -310,25 +312,23 @@ text_px:
     sll     v0, v0, 3
     li      a1, plate_names
     addu    a1, a1, v0
-    lw      a2, 0(a1)
-    lw      a3, 4(a1)
+    lw      t5, 0(a1)
+    lw      t6, 4(a1)
 @@name_next:
-    lbu     v0, 0(a2)
-    addiu   a2, a2, 1
+    lbu     v0, 0(t5)
+    addiu   t5, t5, 1
     beqz    v0, @@next
-    addiu   a3, a3, -1
+    addiu   t6, t6, -1
     beq     v0, t3, @@next
     addu    v0, t1, v0
     lbu     v0, 0(v0)
-    bnez    a3, @@name_next
+    bnez    t6, @@name_next
     addu    t4, t4, v0
     b       @@next
     nop
 @@done:
     jr      ra
     move    v0, t4
-plate_names:
-    .word NAME_FIRST, 8, NAME_LAST, 8, NAME_FULL, 12
 .endarea
 
 ; ---- centred text: gallery label, credits, date place ----

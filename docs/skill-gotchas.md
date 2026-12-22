@@ -8,3 +8,4 @@ One line each: the skill reference file it belongs in, then the fact.
 - `platform-ps1.md`: give every armips `.area` a fill (`.area END - ., 0`): without it the replaced routine's tail stays behind as dead code, and a "does anything jump into the hook" test reports its branches.
 - `pipeline.md` §Checks: a disc's raw diff says little once archives move; `romdiff.check` per decoded record, plus "the set of changed records equals the set the build means to write", catches both a stray write and a skipped table.
 - `SKILL.md` §Phases: `$SKILL` in a `docs/status.json` check is notation, not a variable: write the resolved marketplace path, harnesses run the string as it is.
+- `references/platform-ps1.md`: old saves show their names in two places: the save block (repair on load) and the copy in the save header that the slot list draws; fix both, and test with a save made on the original disc.

@@ -55,7 +55,8 @@ def insert_script(blob: bytes, meta: dict, entries: list[dict], text: dict[str, 
         return blob
     word = {}  # offset of a script word: (opcode, string bytes; for 0x52 the word itself)
     for e in entries:
-        s = font.encode(text[e["id"]]) if e["id"] in text else blob[e["offset"]:e["offset"] + e["len"]]
+        en = text.get(e["id"]) or (e["jp"] if e["jp"] in font.NAME_MAX else None)  # a bare name has no English of its own
+        s = font.encode(en) if en else blob[e["offset"]:e["offset"] + e["len"]]
         word |= {r: (blob[r + 3], s + b"\0") for r in e["refs"]}
     for b in boxes:
         if b["id"] in text:

@@ -89,6 +89,19 @@ to_ascii:
 @@symbols:
     .byte 0x7C, "-", 0x44, ".", 0x49, "!", 0x48, "?", 0x95, "&", 0, " "
     .align 4
+
+; Two parts of engine.asm that don't fit beside text_px.
+; the byte length of a two-byte string as wide as this one: code that centres text halves it and multiplies by 16
+cells:
+    move    t2, ra
+    jal     text_px
+    nop
+    addiu   v0, v0, 8
+    srl     v0, v0, 4
+    jr      t2
+    sll     v0, v0, 1
+plate_names:                        ; for text_px, in the order of codes 0C-0E
+    .word NAME_FIRST, 8, NAME_LAST, 8, NAME_FULL, 12
 .endarea
 
 ; ---- cursor position ----
@@ -212,6 +225,76 @@ to_ascii:
     sh      v0, 0x6A(v1)
 name_fields:
     .word BUF_LAST, NAME_LAST, 8, BUF_FIRST, NAME_FIRST, 8, BUF_FULL, NAME_FULL, 12
+.endarea
+
+; ---- load a save: s1 = save block, names at +0xA (28 bytes in a row, as in name_fields) ----
+; A save made on the Japanese disc holds glyph numbers, which ASCII can't stand for: any name that isn't printable text
+; up to its zero padding puts the default names in all three fields.
+.org 0x8004BB14
+.area 0x8004BBC4 - ., 0
+load_names:
+    sw      ra, 0x18(sp)
+    sw      s0, 0x10(sp)
+    addiu   t0, s1, 0xA
+@@all:
+    li      t1, name_fields
+@@field:
+    lw      t2, 4(t1)               ; stored name
+    lw      t3, 8(t1)               ; length
+    lbu     v0, 0(t0)
+    li      v1, 1                   ; byte before this one
+    beqz    v0, @@japanese          ; never empty
+    addiu   t1, t1, 12
+@@byte:
+    lbu     v0, 0(t0)
+    addiu   t0, t0, 1
+    beqz    v0, @@store
+    addiu   a0, v0, -0x20
+    beqz    v1, @@japanese          ; text after the end
+    sltiu   a0, a0, 0x5F
+    beqz    a0, @@japanese
+    nop
+@@store:
+    sb      v0, 0(t2)
+    move    v1, v0
+    addiu   t3, t3, -1
+    bnez    t3, @@byte
+    addiu   t2, t2, 1
+    li      a0, -1
+    li      v0, name_fields + 36
+    bne     t1, v0, @@field
+    sh      a0, 0(t2)               ; the original's end mark
+    b       0x8004BBC4
+    nop
+@@japanese:
+    li      t0, default_names
+    b       @@all
+    nop
+default_names:                      ; as script/slps_015_49.json has them (tests/test_build.py compares)
+    .ascii  "Dota", 0, 0, 0, 0, "Genki", 0, 0, 0, "Genki-kun", 0, 0, 0
+.endarea
+
+; ---- save list: the slot's name, 8 bytes at +1 of the save header ----
+; The Japanese disc wrote Shift-JIS there, and the glyphs of many kanji are gone: show the name load_names will give.
+.org 0x8005210C
+.area 0x80052160 - ., 0
+    lw      a1, 0x4BC(gp)           ; save header
+    li      s0, 0x800D4DC8          ; label text
+    lbu     v0, 1(a1)
+    addiu   a1, a1, 1
+    sltiu   v0, v0, 0x80
+    bnez    v0, @@copy
+    nop
+    li      a1, default_names
+@@copy:
+    sw      zero, 0(s0)
+    sw      zero, 4(s0)
+    sh      zero, 8(s0)
+    move    a0, s0
+    jal     0x8006F0A0              ; strncpy
+    li      a2, 8
+    b       0x80052160
+    nop
 .endarea
 
 ; ---- save header: the name is text already, not glyph numbers ----

@@ -28,20 +28,25 @@ def test_box_words():
         dialogue.words(en, "x{nl}", 2, 272)
 
 
+@pytest.fixture(scope="module")
+def recs(unpacked_disc):
+    tree = unpacked_disc[1]
+    exe = (tree / "SLPS_015.49").read_bytes()
+    return {a: fad.unpack_archive((tree / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
+            for a in ("SCENA.FAD", "FILES.FAD")}
+
+
 def _name(out: bytes, extra: bytes, r: int) -> str:
     off = struct.unpack_from("<i", out[r:r + 3] + (b"\xff" if out[r + 2] & 0x80 else b"\0"))[0]
     src, o = (extra, off - (insert.OVERFLOW - insert.SCRIPT_BASE)) if off < 0 else (out, off)
     s = src[o:src.index(0, o)]
-    return "{first}" if s == b"\x81\x97" else s.decode("cp932")
+    return "{first}" if s in (b"\x81\x97", b"\x0c") else s.decode("cp932")
 
 
-def test_script_boxes_cover_every_line_and_read_back():
+def test_script_boxes_cover_every_line_and_read_back(recs):
     """Every 0x43/0x47 word with text is in exactly one box, and an inserted box reads back in order."""
     man = json.loads((insert.SCRIPT / "manifest.json").read_text(encoding="utf-8"))
     script, boxes = insert.load_script(), dialogue.load()
-    exe = (ROOT / "work/disc/SLPS_015.49").read_bytes()
-    recs = {a: fad.unpack_archive((ROOT / "work/disc" / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
-            for a in ("SCENA.FAD", "FILES.FAD")}
     extra = bytearray()
     for meta in man["scena_scripts"] + man["files_scripts"]:
         stem = meta["file"][:-5]
@@ -73,12 +78,9 @@ def test_script_boxes_cover_every_line_and_read_back():
                 assert got.replace(b"\n", b" ").split() == text[b["id"]].encode().split(), b["id"]
 
 
-def test_script_strings_read_back():
+def test_script_strings_read_back(recs):
     man = json.loads((insert.SCRIPT / "manifest.json").read_text(encoding="utf-8"))
     script, text = insert.load_script(), insert.marker()
-    exe = (ROOT / "work/disc/SLPS_015.49").read_bytes()
-    recs = {a: fad.unpack_archive((ROOT / "work/disc" / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
-            for a in ("SCENA.FAD", "FILES.FAD")}
     extra = bytearray()
     checked = 0
     for meta in man["scena_scripts"] + man["files_scripts"]:

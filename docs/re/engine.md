@@ -11,6 +11,10 @@ Sources: `asm/engine.asm` (text), `asm/names.asm` (name entry), `tools/font.py` 
 - Still full-width, two bytes, 16 px: memory-card save titles (the console draws them) and the name-entry grid.
 - Player names are ASCII bytes: `NAME_LAST` `0x800AC538` (8 bytes), `NAME_FIRST` `0x800B5538` (8), `NAME_FULL` `0x800AC510` (12).
   A warp skips name entry, so `warp.lua` fills in the defaults on patched builds.
+- A string that is only a name tag (the player's speaker plate) is written as its 1-byte code; `text_px` also measures the
+  2-byte codes (`8197`, `818F`, `8184`).
+- Saves from the Japanese disc hold names as glyph numbers (block `+0xA`: 4 + 4 + 6 u16) and Shift-JIS (`+1`, for the save
+  list). `load_names` (`0x8004BB14`) and the save list (`0x8005210C`) put Dota / Genki / Genki-kun there instead.
 
 ## Memory map
 | RAM | Holds | Limit |
