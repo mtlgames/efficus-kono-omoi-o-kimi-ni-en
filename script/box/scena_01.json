@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "はあ………{sweat}{nl}朝っぱらから男に囲まれて………{nl}やだなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Haah...{sweat} Surrounded by guys first thing in the morning... This sucks{sigh}"
  },
  {
   "id": "s01.00A0",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "さて、授業が始まるな。{nl}",
-  "en": ""
+  "en": "Well, class is about to start."
  },
  {
   "id": "s01.00BC",
@@ -33,7 +33,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "ふぅ、今日も１日の始まりだ。{nl}",
-  "en": ""
+  "en": "Phew. Another day begins."
  },
  {
   "id": "s01.00D8",
@@ -45,7 +45,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "ふわぁ～あ{sweat}{nl}眠い…………{nl}",
-  "en": ""
+  "en": "Yaaawn{sweat} So sleepy..."
  },
  {
   "id": "s01.00E8",
@@ -57,7 +57,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "もう授業時間か。{nl}今日は、寝てようかな………{nl}",
-  "en": ""
+  "en": "Time for class already? Maybe I'll just sleep today..."
  },
  {
   "id": "s01.0108",
@@ -69,7 +69,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "早く昼休みにならないかな………{nl}",
-  "en": ""
+  "en": "I wish lunch break would get here already..."
  },
  {
   "id": "s01.0124",
@@ -81,7 +81,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "今日１日は、何をしようかな。{nl}",
-  "en": ""
+  "en": "What should I do with myself today?"
  },
  {
   "id": "s01.0130",
@@ -93,7 +93,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "そうだな、{nl}昼になってから考えよう。{nl}",
-  "en": ""
+  "en": "Yeah, I'll think about it once it's lunchtime."
  },
  {
   "id": "s01.0150",
@@ -105,7 +105,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "さて、残りの時間もがんばろう。{nl}",
-  "en": ""
+  "en": "All right, let's get through the rest of the day."
  },
  {
   "id": "s01.016C",
@@ -117,7 +117,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "なんだか、腹が減ってしまった。{nl}ちゃんと昼は食べたんだけどなぁ{sigh}{nl}",
-  "en": ""
+  "en": "I'm kind of hungry. And I did eat lunch, too{sigh}"
  },
  {
   "id": "s01.018C",
@@ -129,7 +129,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "授業が終わったら何しようかな。{nl}",
-  "en": ""
+  "en": "What should I do when class is over?"
  },
  {
   "id": "s01.01A8",
@@ -141,7 +141,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "早く終わらないかな………{sweat}{nl}",
-  "en": ""
+  "en": "I wish this would hurry up and end...{sweat}"
  },
  {
   "id": "s01.01C4",
@@ -153,7 +153,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "退屈な時間が過ぎ去ってゆく……{nl}",
-  "en": ""
+  "en": "The boring hours drift on by..."
  },
  {
   "id": "s01.0220",
@@ -165,7 +165,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "よし、終わった終わった♪{nl}早速、遊びに行こう。{nl}",
-  "en": ""
+  "en": "All right, done, all done♪ Time to go have some fun."
  },
  {
   "id": "s01.0238",
@@ -177,7 +177,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "ふーーーーーー{sigh}{nl}今日は、なんだか疲れたな{sweat}{nl}",
-  "en": ""
+  "en": "Pheeeeew{sigh} I'm kind of worn out today{sweat}"
  },
  {
   "id": "s01.0250",
@@ -189,7 +189,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "やっと昼休みか。{nl}早く、この男だけの世界から{nl}抜け出そう。{nl}",
-  "en": ""
+  "en": "Lunch break at last. Time to escape this all-male world, and fast."
  },
  {
   "id": "s01.026C",
@@ -201,7 +201,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "やっと開放されたよ。{nl}さて、何処に行こうかな♪{nl}",
-  "en": ""
+  "en": "Free at last. Now, where should I go♪"
  },
  {
   "id": "s01.0284",
@@ -213,7 +213,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "よし、これで自由だ。{nl}今日は、何をしようかな。{nl}",
-  "en": ""
+  "en": "All right, I'm a free man. What should I do today?"
  },
  {
   "id": "s01.029C",
@@ -225,6 +225,6 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "待ちに待った放課後だ♪{nl}",
-  "en": ""
+  "en": "After school, the moment I've been waiting for♪"
  }
 ]

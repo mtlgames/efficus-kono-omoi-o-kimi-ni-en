@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "さて、どこでデートしようかな？{nl}",
-  "en": ""
+  "en": "So, where should we go for our date?"
  },
  {
   "id": "s31.00B0",
@@ -21,7 +21,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "では、行きましょう。{nl}",
-  "en": ""
+  "en": "Well then, shall we go?"
  },
  {
   "id": "s31.0714",
@@ -33,7 +33,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "<name>。{nl}何故こなかったんですか。{nl}私、ずっと待っていたんですよ{nl}",
-  "en": ""
+  "en": "<name>, why didn't you come? I was waiting for you the whole time."
  },
  {
   "id": "s31.072C",
@@ -45,7 +45,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "ご、ごめん。実は………。{nl}",
-  "en": ""
+  "en": "S-sorry. The thing is..."
  },
  {
   "id": "s31.0748",
@@ -57,7 +57,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "………わかりました。{nl}これからは気を付けてくださいね。{nl}",
-  "en": ""
+  "en": "...I understand. Please be more careful from now on."
  },
  {
   "id": "s31.077C",
@@ -69,7 +69,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "………前にもこんなことが{nl}ありましたよね。{nl}",
-  "en": ""
+  "en": "...This has happened before, hasn't it?"
  },
  {
   "id": "s31.0790",
@@ -81,7 +81,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "どういう考えになれば{nl}こんなことができるんですか？{nl}",
-  "en": ""
+  "en": "What sort of thinking leads a person to do something like this?"
  },
  {
   "id": "s31.07A0",
@@ -93,7 +93,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "ご、ごめん。{nl}本当に悪かったと思ってる。{nl}",
-  "en": ""
+  "en": "S-sorry. I really do feel terrible about it."
  },
  {
   "id": "s31.07B4",
@@ -105,7 +105,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "もう、こういうのはこれから{nl}ないようにしてくださいよ。{nl}",
-  "en": ""
+  "en": "Honestly! Please see to it that this never happens again."
  },
  {
   "id": "s31.07DC",
@@ -117,21 +117,19 @@
   "speaker": "主人公",
   "scene": 46,
   "jp": "それじゃあ、帰ろうか。{nl}",
-  "en": ""
+  "en": "Well, shall we head home?"
  },
  {
   "id": "s31.07E8",
   "at": [
-   2024,
-   11440,
-   23740
+   2024
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "智恵",
   "scene": 46,
   "jp": "そうですね。{nl}",
-  "en": ""
+  "en": "Yes, let's."
  },
  {
   "id": "s31.0804",
@@ -143,7 +141,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "<name>、{nl}今日はとても楽しかったですね。{nl}それでは帰りましょう。{nl}",
-  "en": ""
+  "en": "<name>, today was a great deal of fun, wasn't it? Well then, let's go home."
  },
  {
   "id": "s31.082C",
@@ -155,7 +153,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "<name>、{nl}今日はとても楽しかったですね。{nl}",
-  "en": ""
+  "en": "<name>, today was a great deal of fun, wasn't it?"
  },
  {
   "id": "s31.0840",
@@ -167,7 +165,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "あ、あの、{nl}また誘っていただけますか？{nl}",
-  "en": ""
+  "en": "U-um, would you ask me out again sometime?"
  },
  {
   "id": "s31.0850",
@@ -179,7 +177,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "もちろん！{nl}",
-  "en": ""
+  "en": "Of course!"
  },
  {
   "id": "s31.0860",
@@ -191,7 +189,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "はい。　嬉しいです。{nl}",
-  "en": ""
+  "en": "Yes. That makes me happy."
  },
  {
   "id": "s31.087C",
@@ -203,20 +201,19 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "よかった、{nl}時間どうりですね。{nl}",
-  "en": ""
+  "en": "Oh, good. You're right on time."
  },
  {
   "id": "s31.0898",
   "at": [
-   2200,
-   2264
+   2200
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "智恵",
   "scene": 46,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Ah, <name>."
  },
  {
   "id": "s31.08AC",
@@ -228,7 +225,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "ごめん。{nl}またせちゃったかな？{nl}",
-  "en": ""
+  "en": "Sorry. Did I keep you waiting?"
  },
  {
   "id": "s31.08C0",
@@ -241,7 +238,19 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "いえ、私も今来たばかりですから。{nl}",
-  "en": ""
+  "en": "No, I only just got here myself."
+ },
+ {
+  "id": "s31.08D8",
+  "at": [
+   2264
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 46,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s31.08EC",
@@ -253,7 +262,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "ごめん、またせた？{nl}",
-  "en": ""
+  "en": "Sorry, were you waiting long?"
  },
  {
   "id": "s31.0910",
@@ -265,7 +274,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "………。{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s31.091C",
@@ -277,7 +286,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "あ、あの、智恵………さん？{nl}",
-  "en": ""
+  "en": "U-um, Tomoe...-san?"
  },
  {
   "id": "s31.0928",
@@ -289,7 +298,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "<name>、{nl}どのくらい時間が過ぎたか{nl}わかりますか？{nl}",
-  "en": ""
+  "en": "<name>, do you have any idea how much time has gone by?"
  },
  {
   "id": "s31.0940",
@@ -301,7 +310,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "す、すみませんでした。{nl}今後、このようなことは{sigh}{sigh}{sigh}{nl}",
-  "en": ""
+  "en": "I-I'm very sorry. I'll make sure nothing like this--{sigh}{sigh}{sigh}"
  },
  {
   "id": "s31.0950",
@@ -313,7 +322,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "もう！{nl}これからは、{nl}ちゃんと時間通り来てください！{nl}そうでないと困ります！{nl}",
-  "en": ""
+  "en": "Honestly! From now on, please arrive on time! I must insist!"
  },
  {
   "id": "s31.0974",
@@ -325,7 +334,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "<name>、今日は本当に{nl}ありがとうございました。{nl}",
-  "en": ""
+  "en": "<name>, thank you so very much for today."
  },
  {
   "id": "s31.098C",
@@ -337,7 +346,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "あ、あの、{nl}良かったらまた誘って下さいね？{nl}",
-  "en": ""
+  "en": "U-um, if you'd like to, please ask me out again, all right?"
  },
  {
   "id": "s31.099C",
@@ -349,7 +358,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "うん、その時は電話する。{nl}じゃあ、そろそろ帰ろっか？{nl}家まで送ってくよ。{nl}",
-  "en": ""
+  "en": "Sure, I'll give you a call. Well, should we head back? I'll walk you home."
  },
  {
   "id": "s31.09B4",
@@ -361,7 +370,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "はい♪{nl}",
-  "en": ""
+  "en": "Yes, please♪"
  },
  {
   "id": "s31.09D4",
@@ -373,7 +382,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "送ってくれてありがとう。{nl}それじゃ、おやすみなさい{heart}{nl}",
-  "en": ""
+  "en": "Thank you for walking me home. Well then, good night{heart}"
  },
  {
   "id": "s31.09E8",
@@ -385,7 +394,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "さて、俺も帰るかな。{nl}",
-  "en": ""
+  "en": "Well, guess I'll head home too."
  },
  {
   "id": "s31.0A08",
@@ -397,7 +406,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "あはは、今日は楽しかったですね♪{nl}",
-  "en": ""
+  "en": "Ahaha, today was fun, wasn't it♪"
  },
  {
   "id": "s31.0A18",
@@ -409,7 +418,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "そうだ、今日の事を小説のネタに{nl}使っちゃおうかな♪{nl}",
-  "en": ""
+  "en": "I know! Perhaps I'll use what happened today as material for my novel♪"
  },
  {
   "id": "s31.0A28",
@@ -421,7 +430,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "あはは、{nl}なんだか、ちょっと恥ずかしいね{sigh}{nl}",
-  "en": ""
+  "en": "Ahaha, that's kind of embarrassing{sigh}"
  },
  {
   "id": "s31.0A3C",
@@ -433,7 +442,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "え？！　やだ………{nl}そ、そのままじゃないですよ{heart}{nl}",
-  "en": ""
+  "en": "What?! Oh, no... I-I wouldn't use it exactly as it happened{heart}"
  },
  {
   "id": "s31.0A60",
@@ -445,7 +454,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "<name>、{nl}今日は本当にありがとう。{nl}",
-  "en": ""
+  "en": "<name>, thank you so much for today."
  },
  {
   "id": "s31.0A74",
@@ -457,7 +466,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "あのさ………{nl}",
-  "en": ""
+  "en": "Say..."
  },
  {
   "id": "s31.0A84",
@@ -469,7 +478,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "え、何？{nl}",
-  "en": ""
+  "en": "Hm? What is it?"
  },
  {
   "id": "s31.0A90",
@@ -481,7 +490,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "今度、またデートに誘っても{nl}いいかな？{nl}",
-  "en": ""
+  "en": "Would it be okay if I asked you out on another date?"
  },
  {
   "id": "s31.0AA4",
@@ -493,7 +502,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "え？{sigh}{nl}………あ、あの、{nl}こちらこそお願いします{sweat}{sweat}{nl}",
-  "en": ""
+  "en": "What?{sigh} ...U-um, I'd be very glad if you did{sweat}{sweat}"
  },
  {
   "id": "s31.0ABC",
@@ -505,7 +514,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "じゃあ、お休みなさい{heart}{nl}",
-  "en": ""
+  "en": "Well, good night{heart}"
  },
  {
   "id": "s31.0ACC",
@@ -517,20 +526,19 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "う～ん、渋く決まってたかな？{nl}さて、俺も帰ろう。{nl}",
-  "en": ""
+  "en": "Hmm, did I come off as cool and suave there? Well, time for me to go home too."
  },
  {
   "id": "s31.0AF0",
   "at": [
-   2800,
-   13384
+   2800
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "智恵",
   "scene": 46,
   "jp": "………………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s31.0AFC",
@@ -542,7 +550,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "あれ、どうしたの？{nl}",
-  "en": ""
+  "en": "Huh? What's the matter?"
  },
  {
   "id": "s31.0B0C",
@@ -554,7 +562,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "なんか………………{nl}不思議な感じですね{sweat}{nl}自分が小説の登場人物に{nl}なったみたい………{heart}{nl}",
-  "en": ""
+  "en": "It's a rather... curious feeling{sweat} It's as if I've become a character in a novel...{heart}"
  },
  {
   "id": "s31.0B24",
@@ -566,7 +574,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "あはは、{nl}では、そろそろ参りましょうか？{nl}智恵姫♪{nl}",
-  "en": ""
+  "en": "Ahaha. Well then, shall we be off, Princess Tomoe♪"
  },
  {
   "id": "s31.0B3C",
@@ -578,7 +586,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "も、もう、{nl}からかわないで{sweat}{nl}",
-  "en": ""
+  "en": "H-honestly, don't tease me{sweat}"
  },
  {
   "id": "s31.0B60",
@@ -590,7 +598,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "今日はありがとうございました。{nl}",
-  "en": ""
+  "en": "Thank you very much for today."
  },
  {
   "id": "s31.0B6C",
@@ -602,7 +610,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "姫、ご機嫌うるわしゅう、{nl}また会う日まで♪{nl}",
-  "en": ""
+  "en": "Fare thee well, Princess, until we meet again♪"
  },
  {
   "id": "s31.0B80",
@@ -614,7 +622,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "ふふふ、くるしゅうない、{nl}下がってよろしい♪{nl}",
-  "en": ""
+  "en": "Hee hee. You have pleased us. You may withdraw♪"
  },
  {
   "id": "s31.0BC0",
@@ -626,7 +634,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "さあ、今日こそまともに２５ｍを{nl}泳がないと。{nl}",
-  "en": ""
+  "en": "All right. Today I'm going to swim a proper 25 meters if it's the last thing I do."
  },
  {
   "id": "s31.0BD0",
@@ -638,7 +646,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "あれ、智恵は泳げないんだっけ？{nl}",
-  "en": ""
+  "en": "Huh? You can't swim, Tomoe?"
  },
  {
   "id": "s31.0BE4",
@@ -650,7 +658,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "ううん{sigh}{nl}一応は泳げるんだけど、{nl}",
-  "en": ""
+  "en": "No, it's not that{sigh} I can swim, after a fashion."
  },
  {
   "id": "s31.0BF8",
@@ -662,7 +670,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "私の泳ぎって、{nl}他の人と少し違うらしいの。{nl}",
-  "en": ""
+  "en": "It's just that the way I swim is apparently a little different from other people's."
  },
  {
   "id": "s31.0C10",
@@ -674,7 +682,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "だから、来年の夏までに{nl}練習しないと。{nl}",
-  "en": ""
+  "en": "So I have to practice before next summer comes."
  },
  {
   "id": "s31.0C20",
@@ -686,7 +694,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "（………どう違うんだろう？）{nl}それじゃ、俺が見ててあげるよ。{nl}",
-  "en": ""
+  "en": "(...Different how?) Okay, I'll watch you and see."
  },
  {
   "id": "s31.0C38",
@@ -698,7 +706,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "うん。{nl}よろしくね。{nl}",
-  "en": ""
+  "en": "All right. I'm counting on you."
  },
  {
   "id": "s31.0C58",
@@ -710,7 +718,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "とはいったものの…………{nl}",
-  "en": ""
+  "en": "Well, I did say I'd watch, but..."
  },
  {
   "id": "s31.0C68",
@@ -722,7 +730,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "あれは何と表現したらいいんだろう？{nl}",
-  "en": ""
+  "en": "How am I supposed to describe that?"
  },
  {
   "id": "s31.0C84",
@@ -734,7 +742,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "いぬかきというわけでもないし………{nl}",
-  "en": ""
+  "en": "It's not exactly a dog paddle..."
  },
  {
   "id": "s31.0C94",
@@ -746,7 +754,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "おぼれてるわけでもないし………{nl}",
-  "en": ""
+  "en": "And she's not exactly drowning..."
  },
  {
   "id": "s31.0CB0",
@@ -758,7 +766,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "５分経つのに、{nl}１０ｍしか進んでない………{nl}",
-  "en": ""
+  "en": "It's been five minutes and she's only gone 10 meters..."
  },
  {
   "id": "s31.0CC4",
@@ -770,7 +778,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "よくスタミナがもつなぁ………{nl}",
-  "en": ""
+  "en": "I'm amazed her stamina's holding out..."
  },
  {
   "id": "s31.0CF4",
@@ -782,7 +790,7 @@
   "speaker": "智恵",
   "scene": 46,
   "jp": "ねえ、私の泳ぎ、どうだった？{nl}",
-  "en": ""
+  "en": "So, how was my swimming?"
  },
  {
   "id": "s31.0D00",
@@ -794,7 +802,7 @@
   "speaker": "{first}",
   "scene": 46,
   "jp": "どうだったといわれましても………{nl}",
-  "en": ""
+  "en": "How was it? Well, how do I put this...?"
  },
  {
   "id": "s31.0D10",
@@ -806,7 +814,7 @@
   "speaker": "",
   "scene": 46,
   "jp": "泳ぐのはあきらめたら？",
-  "en": ""
+  "en": "Maybe give up on swimming?"
  },
  {
   "id": "s31.0D14",
@@ -818,7 +826,7 @@
   "speaker": "",
   "scene": 46,
   "jp": "上手だったよ",
-  "en": ""
+  "en": "You were good."
  },
  {
   "id": "s31.0D18",
@@ -830,7 +838,7 @@
   "speaker": "",
   "scene": 46,
   "jp": "あれは泳ぎじゃない",
-  "en": ""
+  "en": "That's not swimming."
  },
  {
   "id": "s31.0D4C",
@@ -842,7 +850,7 @@
   "speaker": "智恵",
   "scene": 47,
   "jp": "もう、それが出来ないから、{nl}こうして見てもらったんじゃないの！{nl}",
-  "en": ""
+  "en": "Honestly! I had you watch me precisely because I can't do that!"
  },
  {
   "id": "s31.0D5C",
@@ -854,7 +862,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "とはいえ、もはや人類の英知では{nl}どうしようもないレベルかと………{nl}",
-  "en": ""
+  "en": "Be that as it may, I'm afraid this is now beyond the reach of human wisdom..."
  },
  {
   "id": "s31.0D70",
@@ -866,7 +874,7 @@
   "speaker": "智恵",
   "scene": 47,
   "jp": "そうですか！{nl}なら、もういいです！！{nl}",
-  "en": ""
+  "en": "Is that so! Then never mind!!"
  },
  {
   "id": "s31.0D98",
@@ -878,7 +886,7 @@
   "speaker": "智恵",
   "scene": 47,
   "jp": "お世辞はいいです。{nl}下手なのはわかってますから。{nl}",
-  "en": ""
+  "en": "I don't need flattery. I know perfectly well that I'm bad at it."
  },
  {
   "id": "s31.0DB0",
@@ -890,7 +898,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "あ、待ってよ！{nl}",
-  "en": ""
+  "en": "Ah, wait up!"
  },
  {
   "id": "s31.0DD0",
@@ -902,7 +910,7 @@
   "speaker": "智恵",
   "scene": 47,
   "jp": "泳ぎじゃない？{nl}",
-  "en": ""
+  "en": "It's not swimming?"
  },
  {
   "id": "s31.0DDC",
@@ -914,7 +922,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "あれは、手足を動かしてたら、{nl}とりあえず前に進みましたって{nl}だけだろ？{nl}",
-  "en": ""
+  "en": "You were just moving your arms and legs, and you happened to go forward. Right?"
  },
  {
   "id": "s31.0DF4",
@@ -926,7 +934,7 @@
   "speaker": "智恵",
   "scene": 47,
   "jp": "う、うん…………{nl}",
-  "en": ""
+  "en": "Y-yes..."
  },
  {
   "id": "s31.0E00",
@@ -938,7 +946,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "ちゃんと、体を前に進めるように{nl}動かないと。{nl}",
-  "en": ""
+  "en": "You've got to move so that your body actually gets pushed forward."
  },
  {
   "id": "s31.0E14",
@@ -950,7 +958,7 @@
   "speaker": "智恵",
   "scene": 47,
   "jp": "どうすればいいの？{nl}",
-  "en": ""
+  "en": "How do I do that?"
  },
  {
   "id": "s31.0E20",
@@ -962,7 +970,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "うーむ………{nl}口で説明するのは難しいから、{nl}プールの中で教えるよ。{nl}",
-  "en": ""
+  "en": "Hmm... It's hard to put into words, so I'll show you in the pool."
  },
  {
   "id": "s31.0E3C",
@@ -974,7 +982,7 @@
   "speaker": "智恵",
   "scene": 47,
   "jp": "うん……お願いね。{nl}",
-  "en": ""
+  "en": "All right... Please do."
  },
  {
   "id": "s31.0E70",
@@ -986,7 +994,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "おや、誰か来たぞ。{nl}",
-  "en": ""
+  "en": "Huh, somebody's at the door."
  },
  {
   "id": "s31.0E7C",
@@ -998,7 +1006,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "ハッ！！　忘れてたっ{sweat}{sweat}{sweat}{nl}",
-  "en": ""
+  "en": "Oh no!! I forgot{sweat}{sweat}{sweat}"
  },
  {
   "id": "s31.0EE0",
@@ -1010,7 +1018,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "やあ、智恵。{nl}今日は、１１時に港南駅だよね。{nl}",
-  "en": ""
+  "en": "Hey, Tomoe. It's 11:00 at Konan Station today, right?"
  },
  {
   "id": "s31.0EF4",
@@ -1022,7 +1030,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "やあ、智恵。{nl}今日は、４時に港南駅だよね。{nl}",
-  "en": ""
+  "en": "Hey, Tomoe. It's 4:00 at Konan Station today, right?"
  },
  {
   "id": "s31.0F30",
@@ -1034,7 +1042,7 @@
   "speaker": "智恵",
   "scene": 51,
   "jp": "ええ、待ってるから。{nl}遅れないでね。{nl}",
-  "en": ""
+  "en": "Yes, I'll be waiting. Don't be late."
  },
  {
   "id": "s31.0F40",
@@ -1046,7 +1054,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "はは、大丈夫だよ。{nl}",
-  "en": ""
+  "en": "Haha, don't worry."
  },
  {
   "id": "s31.0F60",
@@ -1058,7 +1066,7 @@
   "speaker": "智恵",
   "scene": 51,
   "jp": "あら、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s31.0FA4",
@@ -1070,7 +1078,7 @@
   "speaker": "智恵",
   "scene": 53,
   "jp": "今日は、１１時に待ち合わせよね。{nl}",
-  "en": ""
+  "en": "We're meeting at 11:00 today, aren't we?"
  },
  {
   "id": "s31.0FB4",
@@ -1082,7 +1090,7 @@
   "speaker": "智恵",
   "scene": 53,
   "jp": "今日は、４時に待ち合わせよね。{nl}",
-  "en": ""
+  "en": "We're meeting at 4:00 today, aren't we?"
  },
  {
   "id": "s31.0FC4",
@@ -1094,7 +1102,7 @@
   "speaker": "{first}",
   "scene": 53,
   "jp": "そうだよ。{nl}大丈夫だよね？{nl}",
-  "en": ""
+  "en": "That's right. You can make it, can't you?"
  },
  {
   "id": "s31.0FF0",
@@ -1106,7 +1114,7 @@
   "speaker": "智恵",
   "scene": 54,
   "jp": "ええ、ちゃんと行くから。{nl}<name>も、遅れないできてね。{nl}",
-  "en": ""
+  "en": "Yes, I'll be there without fail. Please don't be late yourself, <name>."
  },
  {
   "id": "s31.1004",
@@ -1118,7 +1126,7 @@
   "speaker": "{first}",
   "scene": 54,
   "jp": "ああ、まかしといて。{nl}",
-  "en": ""
+  "en": "Yeah, leave it to me."
  },
  {
   "id": "s31.1050",
@@ -1130,7 +1138,7 @@
   "speaker": "智恵",
   "scene": 56,
   "jp": "ねえ、<name>。{nl}今日は確か、１１時だったよね。{nl}",
-  "en": ""
+  "en": "Say, <name>. It was 11:00 today, wasn't it?"
  },
  {
   "id": "s31.106C",
@@ -1142,7 +1150,7 @@
   "speaker": "智恵",
   "scene": 56,
   "jp": "ねえ、<name>。{nl}今日は確か、４時だったよね。{nl}",
-  "en": ""
+  "en": "Say, <name>. It was 4:00 today, wasn't it?"
  },
  {
   "id": "s31.1088",
@@ -1154,7 +1162,7 @@
   "speaker": "{first}",
   "scene": 56,
   "jp": "ああ、そうだよ。{nl}",
-  "en": ""
+  "en": "Yeah, that's right."
  },
  {
   "id": "s31.1098",
@@ -1166,7 +1174,7 @@
   "speaker": "智恵",
   "scene": 56,
   "jp": "じゃあ、また会いましょう。{nl}",
-  "en": ""
+  "en": "Well then, I'll see you later."
  },
  {
   "id": "s31.10A4",
@@ -1178,7 +1186,7 @@
   "speaker": "{first}",
   "scene": 56,
   "jp": "ああ、それじゃぁ。{nl}",
-  "en": ""
+  "en": "Yeah, see you."
  },
  {
   "id": "s31.10BC",
@@ -1267,8 +1275,7 @@
  {
   "id": "s31.1120",
   "at": [
-   4384,
-   4436
+   4384
   ],
   "n": 1,
   "box": "dialogue",
@@ -1312,6 +1319,18 @@
   "scene": 60,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s31.1154",
+  "at": [
+   4436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 60,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s31.1164",
@@ -1407,7 +1426,7 @@
   "speaker": "智恵",
   "scene": 63,
   "jp": "ごめんなさい、後で本屋さんに{nl}付き合ってもらえますか？{nl}",
-  "en": ""
+  "en": "I'm sorry, but would you come to the bookstore with me afterward?"
  },
  {
   "id": "s31.11DC",
@@ -1419,7 +1438,7 @@
   "speaker": "智恵",
   "scene": 63,
   "jp": "星占いをモチーフにした{nl}カレンダーを買おうかと思うんです。{nl}",
-  "en": ""
+  "en": "I'm thinking of buying a calendar with an astrology theme."
  },
  {
   "id": "s31.11F0",
@@ -1431,7 +1450,7 @@
   "speaker": "",
   "scene": 63,
   "jp": "そっか、もうすぐ来年なんだね。",
-  "en": ""
+  "en": "Right, it's almost next year."
  },
  {
   "id": "s31.11F4",
@@ -1443,7 +1462,7 @@
   "speaker": "",
   "scene": 63,
   "jp": "俺もカレンダー買わなきゃな。",
-  "en": ""
+  "en": "I need a calendar too."
  },
  {
   "id": "s31.11F8",
@@ -1455,7 +1474,7 @@
   "speaker": "",
   "scene": 63,
   "jp": "星占いっていいね。",
-  "en": ""
+  "en": "An astrology theme sounds nice."
  },
  {
   "id": "s31.1228",
@@ -1467,7 +1486,7 @@
   "speaker": "智恵",
   "scene": 64,
   "jp": "そうですね。{nl}来年なんかすぐにきちゃいますから。{nl}",
-  "en": ""
+  "en": "That's true. Next year will be here before we know it."
  },
  {
   "id": "s31.1250",
@@ -1479,7 +1498,7 @@
   "speaker": "智恵",
   "scene": 64,
   "jp": "じゃあ、{nl}一緒に買いに行きませんか。{nl}いいカレンダーがあるんですよ。{nl}",
-  "en": ""
+  "en": "Then why don't we go and buy them together? I know of a good one."
  },
  {
   "id": "s31.1280",
@@ -1491,7 +1510,7 @@
   "speaker": "智恵",
   "scene": 64,
   "jp": "はい。{nl}",
-  "en": ""
+  "en": "Yes."
  },
  {
   "id": "s31.1290",
@@ -1503,7 +1522,7 @@
   "speaker": "智恵",
   "scene": 64,
   "jp": "占いとか好きですし、{nl}それにとってもキレイな{nl}カレンダーなんですよ。{nl}",
-  "en": ""
+  "en": "I'm fond of fortune-telling and the like, and besides, it's a truly beautiful calendar."
  },
  {
   "id": "s31.12C4",
@@ -1515,7 +1534,7 @@
   "speaker": "智恵",
   "scene": 64,
   "jp": "<name>は{nl}進学はどうするのですか？{nl}",
-  "en": ""
+  "en": "<name>, what do you intend to do about university?"
  },
  {
   "id": "s31.12DC",
@@ -1527,7 +1546,7 @@
   "speaker": "",
   "scene": 64,
   "jp": "大学にいくつもりだよ。",
-  "en": ""
+  "en": "I'm planning to go."
  },
  {
   "id": "s31.12E0",
@@ -1539,7 +1558,7 @@
   "speaker": "",
   "scene": 64,
   "jp": "なーんも考えてないなぁ。",
-  "en": ""
+  "en": "I haven't thought about it at all."
  },
  {
   "id": "s31.12E4",
@@ -1551,7 +1570,7 @@
   "speaker": "",
   "scene": 64,
   "jp": "職人になるつもりさ。",
-  "en": ""
+  "en": "I'm planning to be a craftsman."
  },
  {
   "id": "s31.1318",
@@ -1563,7 +1582,7 @@
   "speaker": "智恵",
   "scene": 65,
   "jp": "やっぱりそうなんですか。{nl}私と同じなんですね。{nl}おたがい勉強がんばりましょうね。{nl}",
-  "en": ""
+  "en": "I thought as much. Then you're the same as me. Let's both do our best with our studies."
  },
  {
   "id": "s31.1344",
@@ -1575,7 +1594,7 @@
   "speaker": "智恵",
   "scene": 65,
   "jp": "そうなんですか？　{nl}でも、そろそろ真面目に{nl}考えた方がいいと思いますよ。{nl}",
-  "en": ""
+  "en": "Is that so? But I do think it's about time you gave it some serious thought."
  },
  {
   "id": "s31.1370",
@@ -1587,7 +1606,7 @@
   "speaker": "智恵",
   "scene": 65,
   "jp": "えっ？職人さんですか？{nl}なんの職人さんなんですか？{nl}",
-  "en": ""
+  "en": "Oh? A craftsman? What sort of craftsman?"
  },
  {
   "id": "s31.1380",
@@ -1599,7 +1618,7 @@
   "speaker": "{first}",
   "scene": 65,
   "jp": "（うーん、{nl}冗談のつもりだったんだけど）{nl}",
-  "en": ""
+  "en": "(Hmm, I was only joking...)"
  },
  {
   "id": "s31.13B0",
@@ -1611,7 +1630,7 @@
   "speaker": "智恵",
   "scene": 65,
   "jp": "<name>はどんな曲を聞きます？{nl}どんな音楽が好きなのか、{nl}興味があるんです。{nl}",
-  "en": ""
+  "en": "<name>, what do you listen to? I'm curious to know what kind of music you like."
  },
  {
   "id": "s31.13CC",
@@ -1623,7 +1642,7 @@
   "speaker": "",
   "scene": 65,
   "jp": "クラシックとかかな？",
-  "en": ""
+  "en": "Classical, I guess?"
  },
  {
   "id": "s31.13D0",
@@ -1635,7 +1654,7 @@
   "speaker": "",
   "scene": 65,
   "jp": "こう見えても、ジャズが好きなんだ。",
-  "en": ""
+  "en": "Believe it or not, I'm into jazz."
  },
  {
   "id": "s31.13D4",
@@ -1647,7 +1666,7 @@
   "speaker": "",
   "scene": 65,
   "jp": "デスメタルコレクションがあるんだ。",
-  "en": ""
+  "en": "I've got a death metal collection."
  },
  {
   "id": "s31.1408",
@@ -1659,7 +1678,7 @@
   "speaker": "智恵",
   "scene": 66,
   "jp": "私も好きなんです。{nl}クラシックって{nl}聞いてて落ち着きますよね。{nl}",
-  "en": ""
+  "en": "I like it too. Classical music is so calming to listen to, isn't it?"
  },
  {
   "id": "s31.1434",
@@ -1671,7 +1690,7 @@
   "speaker": "智恵",
   "scene": 66,
   "jp": "そうなんですか。{nl}あまり聞かないですけど、{nl}私もいいと思います。{nl}",
-  "en": ""
+  "en": "Oh, really? I don't listen to it very often, but I think it's nice too."
  },
  {
   "id": "s31.1464",
@@ -1683,7 +1702,7 @@
   "speaker": "智恵",
   "scene": 66,
   "jp": "それって、{nl}すごく怖いロック系じゃないですか？　{nl}私、ちょっと苦手なんです。{nl}",
-  "en": ""
+  "en": "Isn't that the terribly scary sort of rock? I'm afraid it's not quite my thing."
  },
  {
   "id": "s31.1498",
@@ -1695,7 +1714,7 @@
   "speaker": "智恵",
   "scene": 66,
   "jp": "少し変なこと聞いてもいいですか？{nl}夢を見た後にホッペつねって{nl}「夢じゃない！」ってやりますよね。{nl}",
-  "en": ""
+  "en": "May I ask something a little odd? You know how people pinch their cheek after a dream and say, \"It's real!\"?"
  },
  {
   "id": "s31.14B0",
@@ -1707,7 +1726,7 @@
   "speaker": "智恵",
   "scene": 66,
   "jp": "でも私の場合、夢の中でも{nl}痛みを感じる時があるんです。{nl}これって、どう思いますか。{nl}",
-  "en": ""
+  "en": "But in my case, I sometimes feel pain even inside the dream. What do you make of that?"
  },
  {
   "id": "s31.14C8",
@@ -1719,7 +1738,7 @@
   "speaker": "",
   "scene": 66,
   "jp": "俺も感じたことがあるかな。",
-  "en": ""
+  "en": "I think I've felt that too."
  },
  {
   "id": "s31.14CC",
@@ -1731,7 +1750,7 @@
   "speaker": "",
   "scene": 66,
   "jp": "はいはい。",
-  "en": ""
+  "en": "Sure, sure."
  },
  {
   "id": "s31.14D0",
@@ -1743,7 +1762,7 @@
   "speaker": "",
   "scene": 66,
   "jp": "夢ってあまり見ないからなあ。",
-  "en": ""
+  "en": "I don't really dream much..."
  },
  {
   "id": "s31.1504",
@@ -1755,7 +1774,7 @@
   "speaker": "智恵",
   "scene": 67,
   "jp": "<name>もですか。{nl}でも、眼がさめたら{nl}ホントに傷になってた………{nl}",
-  "en": ""
+  "en": "You too, <name>? But suppose you woke up and found there really was a wound..."
  },
  {
   "id": "s31.1520",
@@ -1767,7 +1786,7 @@
   "speaker": "智恵",
   "scene": 67,
   "jp": "なんてコトにでもなったら、{nl}なんかホラー映画みたいですよね♪{nl}",
-  "en": ""
+  "en": "If it ever came to that, it would be just like a horror movie, wouldn't it♪"
  },
  {
   "id": "s31.154C",
@@ -1779,7 +1798,7 @@
   "speaker": "智恵",
   "scene": 67,
   "jp": "まじめに聞いてください！　{nl}私は真剣なんですから………。{nl}",
-  "en": ""
+  "en": "Please take me seriously! I am being perfectly earnest here..."
  },
  {
   "id": "s31.1574",
@@ -1791,7 +1810,7 @@
   "speaker": "智恵",
   "scene": 67,
   "jp": "あ、そうですよね{sigh}{nl}普通はこんなことってないですよね{sweat}{nl}",
-  "en": ""
+  "en": "Oh, of course{sigh} That sort of thing doesn't normally happen, does it{sweat}"
  },
  {
   "id": "s31.15A4",
@@ -1803,7 +1822,7 @@
   "speaker": "智恵",
   "scene": 67,
   "jp": "うふふ。{nl}",
-  "en": ""
+  "en": "Hee hee."
  },
  {
   "id": "s31.15B0",
@@ -1815,7 +1834,7 @@
   "speaker": "{first}",
   "scene": 67,
   "jp": "どうしたの？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s31.15C4",
@@ -1827,7 +1846,7 @@
   "speaker": "智恵",
   "scene": 67,
   "jp": "あ、いえ。楽しいなと思って。{nl}私、こういうのって{nl}あまり経験がないですから。{nl}",
-  "en": ""
+  "en": "Oh, it's nothing. I was just thinking how fun this is. I haven't had much experience with this sort of thing."
  },
  {
   "id": "s31.15E0",
@@ -1839,7 +1858,7 @@
   "speaker": "智恵",
   "scene": 67,
   "jp": "………よければ、また、{nl}誘ってくださいね………{sigh}{nl}",
-  "en": ""
+  "en": "...If you'd like to, please ask me out again...{sigh}"
  },
  {
   "id": "s31.15F4",
@@ -1851,7 +1870,7 @@
   "speaker": "",
   "scene": 67,
   "jp": "もちろんだよ。",
-  "en": ""
+  "en": "Of course."
  },
  {
   "id": "s31.15F8",
@@ -1863,7 +1882,7 @@
   "speaker": "",
   "scene": 67,
   "jp": "また、一緒にこようね。",
-  "en": ""
+  "en": "Let's come here together again."
  },
  {
   "id": "s31.15FC",
@@ -1875,7 +1894,7 @@
   "speaker": "",
   "scene": 67,
   "jp": "はい、はい。",
-  "en": ""
+  "en": "Sure, sure."
  },
  {
   "id": "s31.162C",
@@ -1887,7 +1906,7 @@
   "speaker": "智恵",
   "scene": 68,
   "jp": "はい。{nl}お願いしますね{heart}{nl}",
-  "en": ""
+  "en": "Yes. I'll be looking forward to it{heart}"
  },
  {
   "id": "s31.1658",
@@ -1899,7 +1918,7 @@
   "speaker": "智恵",
   "scene": 68,
   "jp": "ふふ。{nl}そうですね。{nl}",
-  "en": ""
+  "en": "Hee hee. Yes, let's."
  },
  {
   "id": "s31.1684",
@@ -1911,7 +1930,7 @@
   "speaker": "智恵",
   "scene": 68,
   "jp": "………真面目に聞いているのに。{nl}もう、いいです！{nl}",
-  "en": ""
+  "en": "...And here I was asking in earnest. Honestly, just forget it!"
  },
  {
   "id": "s31.16B4",
@@ -1923,7 +1942,7 @@
   "speaker": "智恵",
   "scene": 68,
   "jp": "水族館ってとっても幻想的ですね。{nl}色々なイメージが膨らみますね{heart}{nl}",
-  "en": ""
+  "en": "Aquariums are so dreamlike, aren't they? They really spark my imagination{heart}"
  },
  {
   "id": "s31.16C8",
@@ -1935,7 +1954,7 @@
   "speaker": "",
   "scene": 68,
   "jp": "本当、幻想的だね。",
-  "en": ""
+  "en": "Yeah, it really is dreamlike."
  },
  {
   "id": "s31.16CC",
@@ -1947,7 +1966,7 @@
   "speaker": "",
   "scene": 68,
   "jp": "本当、泳いでみたいよね。",
-  "en": ""
+  "en": "Yeah, it makes me want to swim."
  },
  {
   "id": "s31.16D0",
@@ -1959,7 +1978,7 @@
   "speaker": "",
   "scene": 68,
   "jp": "本当、まぐろは美味しいよね。",
-  "en": ""
+  "en": "Yeah, tuna sure is delicious."
  },
  {
   "id": "s31.1700",
@@ -1971,7 +1990,7 @@
   "speaker": "智恵",
   "scene": 69,
   "jp": "本当………、{nl}子供の頃に読んだ「人魚姫」の{nl}世界みたいですね。{nl}",
-  "en": ""
+  "en": "It truly is... It's like the world of \"The Little Mermaid\" I read as a child."
  },
  {
   "id": "s31.1730",
@@ -1983,7 +2002,7 @@
   "speaker": "智恵",
   "scene": 69,
   "jp": "ウフッ{nl}私は遠慮しときます。{nl}",
-  "en": ""
+  "en": "Hee hee. I believe I'll pass."
  },
  {
   "id": "s31.175C",
@@ -1995,7 +2014,7 @@
   "speaker": "智恵",
   "scene": 69,
   "jp": "<name>は、{nl}花より団子なんですね{sweat}{nl}",
-  "en": ""
+  "en": "With you, it's food before beauty, isn't it, <name>{sweat}"
  },
  {
   "id": "s31.1790",
@@ -2007,7 +2026,7 @@
   "speaker": "智恵",
   "scene": 69,
   "jp": "あ、あの魚、{nl}私、本で見た事あります♪{nl}",
-  "en": ""
+  "en": "Oh, that fish! I've seen it in a book♪"
  },
  {
   "id": "s31.17A4",
@@ -2019,7 +2038,7 @@
   "speaker": "",
   "scene": 69,
   "jp": "ミノカサゴだね。",
-  "en": ""
+  "en": "That's a lionfish."
  },
  {
   "id": "s31.17A8",
@@ -2031,7 +2050,7 @@
   "speaker": "",
   "scene": 69,
   "jp": "エンゼルフィッシュだね。",
-  "en": ""
+  "en": "That's an angelfish."
  },
  {
   "id": "s31.17AC",
@@ -2043,7 +2062,7 @@
   "speaker": "",
   "scene": 69,
   "jp": "タラバガニだね。",
-  "en": ""
+  "en": "That's a king crab."
  },
  {
   "id": "s31.17DC",
@@ -2055,7 +2074,7 @@
   "speaker": "智恵",
   "scene": 70,
   "jp": "このミノカサゴの{nl}奇麗なヒレには毒があるんですよ。{nl}知ってますか？{nl}",
-  "en": ""
+  "en": "The lionfish's beautiful fins are venomous, you see. Did you know that?"
  },
  {
   "id": "s31.17F0",
@@ -2067,7 +2086,7 @@
   "speaker": "{first}",
   "scene": 70,
   "jp": "（知らなかったなぁ………）{nl}",
-  "en": ""
+  "en": "(I had no idea...)"
  },
  {
   "id": "s31.1818",
@@ -2079,7 +2098,7 @@
   "speaker": "智恵",
   "scene": 70,
   "jp": "私もこんなキレイな魚だったら、{nl}飼ってみたいかな♪{nl}きっとステキですよね。{nl}",
-  "en": ""
+  "en": "If it were a fish as pretty as this, I might like to keep one myself♪ I'm sure it would be lovely."
  },
  {
   "id": "s31.1844",
@@ -2091,7 +2110,7 @@
   "speaker": "智恵",
   "scene": 70,
   "jp": "………いえ。{nl}カニさんじゃなくてですね………{sweat}{nl}",
-  "en": ""
+  "en": "...No. I didn't mean the crab, I'm afraid...{sweat}"
  },
  {
   "id": "s31.1874",
@@ -2103,7 +2122,7 @@
   "speaker": "智恵",
   "scene": 70,
   "jp": "この水族館の売店にはとても可愛い{nl}イルカのオリジナルグッズが{nl}売っているんですよ。{nl}",
-  "en": ""
+  "en": "The gift shop at this aquarium sells the most adorable exclusive dolphin merchandise."
  },
  {
   "id": "s31.188C",
@@ -2115,7 +2134,7 @@
   "speaker": "智恵",
   "scene": 70,
   "jp": "後で行ってみませんか？{nl}",
-  "en": ""
+  "en": "Would you like to go and see them later?"
  },
  {
   "id": "s31.189C",
@@ -2127,7 +2146,7 @@
   "speaker": "",
   "scene": 70,
   "jp": "行ってみよう。",
-  "en": ""
+  "en": "Let's go see."
  },
  {
   "id": "s31.18A0",
@@ -2139,7 +2158,7 @@
   "speaker": "",
   "scene": 70,
   "jp": "イルカグッズか。",
-  "en": ""
+  "en": "Dolphin goods, huh?"
  },
  {
   "id": "s31.18A4",
@@ -2151,7 +2170,7 @@
   "speaker": "",
   "scene": 70,
   "jp": "いきたくないなあ。",
-  "en": ""
+  "en": "I don't really want to go."
  },
  {
   "id": "s31.18D8",
@@ -2163,7 +2182,7 @@
   "speaker": "智恵",
   "scene": 71,
   "jp": "ええ、後で行ってみましょう。{nl}きっと楽しいですよ。{nl}",
-  "en": ""
+  "en": "Yes, let's go later on. I'm sure it will be fun."
  },
  {
   "id": "s31.1900",
@@ -2175,7 +2194,7 @@
   "speaker": "智恵",
   "scene": 71,
   "jp": "はい。{nl}",
-  "en": ""
+  "en": "Yes."
  },
  {
   "id": "s31.1910",
@@ -2187,7 +2206,7 @@
   "speaker": "智恵",
   "scene": 71,
   "jp": "色々なグッズがあって{nl}見ているだけでも楽しいと{nl}思いますよ。{nl}",
-  "en": ""
+  "en": "They have all sorts of things. I think you'd enjoy it even if you only looked."
  },
  {
   "id": "s31.1940",
@@ -2199,7 +2218,7 @@
   "speaker": "智恵",
   "scene": 71,
   "jp": "そうですね。{nl}どうしてもって訳じゃないですし。{nl}ほかの所にしましょうか。{nl}",
-  "en": ""
+  "en": "All right. It's not as if I had my heart set on it. Shall we go somewhere else instead?"
  },
  {
   "id": "s31.1974",
@@ -2211,7 +2230,7 @@
   "speaker": "智恵",
   "scene": 71,
   "jp": "キレイですね。{nl}",
-  "en": ""
+  "en": "It's beautiful, isn't it?"
  },
  {
   "id": "s31.1984",
@@ -2223,7 +2242,7 @@
   "speaker": "智恵",
   "scene": 71,
   "jp": "ここはどの角度から眺めても{nl}お魚が見えるような{nl}レイアウトになっているんですよ。{nl}",
-  "en": ""
+  "en": "This place is laid out so that you can see the fish from whatever angle you look."
  },
  {
   "id": "s31.199C",
@@ -2235,7 +2254,7 @@
   "speaker": "",
   "scene": 71,
   "jp": "本当、キレイだね。",
-  "en": ""
+  "en": "Yeah, it really is beautiful."
  },
  {
   "id": "s31.19A0",
@@ -2247,7 +2266,7 @@
   "speaker": "",
   "scene": 71,
   "jp": "目が回りそうだ。",
-  "en": ""
+  "en": "It's making my head spin."
  },
  {
   "id": "s31.19A4",
@@ -2259,7 +2278,7 @@
   "speaker": "",
   "scene": 71,
   "jp": "海の中にいるみたいだ。",
-  "en": ""
+  "en": "It's like being in the ocean."
  },
  {
   "id": "s31.19D8",
@@ -2271,7 +2290,7 @@
   "speaker": "智恵",
   "scene": 72,
   "jp": "そうですよね。{nl}私もそう思います。{nl}本当にキレイです。{nl}",
-  "en": ""
+  "en": "It is, isn't it? I think so too. It's truly beautiful."
  },
  {
   "id": "s31.1A08",
@@ -2283,7 +2302,7 @@
   "speaker": "智恵",
   "scene": 72,
   "jp": "同じお魚を{nl}追って見ているから………{sweat}{nl}普通に見た方が良いですよ。{nl}",
-  "en": ""
+  "en": "That's because you keep following the same fish around...{sweat} You'd do better to look at them normally."
  },
  {
   "id": "s31.1A38",
@@ -2295,7 +2314,7 @@
   "speaker": "智恵",
   "scene": 72,
   "jp": "ロマンチックですよね。{nl}本当に海の中で見てみると、{nl}もっとキレイに見えるんでしょね。{nl}",
-  "en": ""
+  "en": "How romantic. I imagine they'd look even more beautiful if we saw them in the real ocean."
  },
  {
   "id": "s31.1A6C",
@@ -2307,7 +2326,7 @@
   "speaker": "智恵",
   "scene": 72,
   "jp": "ここは古代の海の資料が{nl}飾ってあるみたいですね。{nl}",
-  "en": ""
+  "en": "This seems to be an exhibit on the ancient seas."
  },
  {
   "id": "s31.1A80",
@@ -2319,7 +2338,7 @@
   "speaker": "智恵",
   "scene": 72,
   "jp": "このエビみたいな化石は{nl}どんな生き物だったんでしょうね？{nl}",
-  "en": ""
+  "en": "I wonder what sort of creature this shrimp-like fossil was."
  },
  {
   "id": "s31.1A94",
@@ -2331,7 +2350,7 @@
   "speaker": "",
   "scene": 72,
   "jp": "これはアノマロカリスっていうんだ。",
-  "en": ""
+  "en": "It's called an anomalocaris."
  },
  {
   "id": "s31.1A98",
@@ -2343,7 +2362,7 @@
   "speaker": "",
   "scene": 72,
   "jp": "三葉虫かな。",
-  "en": ""
+  "en": "It's a trilobite, maybe?"
  },
  {
   "id": "s31.1A9C",
@@ -2355,7 +2374,7 @@
   "speaker": "",
   "scene": 72,
   "jp": "エビに決まってるよ。",
-  "en": ""
+  "en": "It's a shrimp, obviously."
  },
  {
   "id": "s31.1AD4",
@@ -2367,7 +2386,7 @@
   "speaker": "智恵",
   "scene": 73,
   "jp": "、詳しいんですね。{nl}私にはさっぱりわからなかったです。{nl}どのような生き物なんですか？{nl}",
-  "en": ""
+  "en": "My, you're well informed. I hadn't the faintest idea. What sort of creature is it?"
  },
  {
   "id": "s31.1AE8",
@@ -2379,7 +2398,7 @@
   "speaker": "{first}",
   "scene": 73,
   "jp": "エビとウミウシとクラゲを{nl}足して割ったような生き物かな。{nl}",
-  "en": ""
+  "en": "Take a shrimp, a sea slug, and a jellyfish, and average them out. Something like that."
  },
  {
   "id": "s31.1B00",
@@ -2391,7 +2410,7 @@
   "speaker": "智恵",
   "scene": 73,
   "jp": "？？？。{nl}なんだかよくわからない{nl}生き物だったんですね。{nl}",
-  "en": ""
+  "en": "??? Well, it seems to have been a creature I can't quite make sense of."
  },
  {
   "id": "s31.1B28",
@@ -2403,7 +2422,7 @@
   "speaker": "智恵",
   "scene": 73,
   "jp": "あ、説明プレートがありますね。{nl}アノマロカリスって{nl}名前みたいですね。{nl}",
-  "en": ""
+  "en": "Oh, there's an information plaque. Apparently it's called an anomalocaris."
  },
  {
   "id": "s31.1B3C",
@@ -2415,7 +2434,7 @@
   "speaker": "{first}",
   "scene": 73,
   "jp": "（うーむ、間違えたか）{nl}",
-  "en": ""
+  "en": "(Hmm, so I got it wrong.)"
  },
  {
   "id": "s31.1B60",
@@ -2427,7 +2446,7 @@
   "speaker": "智恵",
   "scene": 73,
   "jp": "そうですよね。{nl}この形はきっとエビですよね。{nl}昔も今とあまり変わらないんですね。{nl}",
-  "en": ""
+  "en": "Of course. With this shape, it has to be a shrimp. They haven't changed much since ancient times, have they?"
  },
  {
   "id": "s31.1B94",
@@ -2439,7 +2458,7 @@
   "speaker": "智恵",
   "scene": 73,
   "jp": "あ、入浴剤シリーズだ。　{nl}どれか買っていこうかな。{nl}",
-  "en": ""
+  "en": "Oh, it's that series of bath salts. Perhaps I'll buy one to take home."
  },
  {
   "id": "s31.1BA8",
@@ -2451,7 +2470,7 @@
   "speaker": "",
   "scene": 73,
   "jp": "選んであげるよ。",
-  "en": ""
+  "en": "I'll pick one out for you."
  },
  {
   "id": "s31.1BAC",
@@ -2463,7 +2482,7 @@
   "speaker": "",
   "scene": 73,
   "jp": "こんなの効果あるのかな？",
-  "en": ""
+  "en": "Does this stuff even work?"
  },
  {
   "id": "s31.1BB0",
@@ -2475,7 +2494,7 @@
   "speaker": "",
   "scene": 73,
   "jp": "「医薬部外品」て書いてあるけど。",
-  "en": ""
+  "en": "It says \"quasi-drug,\" though..."
  },
  {
   "id": "s31.1BE0",
@@ -2487,7 +2506,7 @@
   "speaker": "智恵",
   "scene": 74,
   "jp": "どういうのがいいかな♪{nl}こういうのって選んでいる時が{nl}一番楽しいですね{heart}{nl}",
-  "en": ""
+  "en": "Which one would be good, I wonder♪ With things like this, choosing is the best part{heart}"
  },
  {
   "id": "s31.1C10",
@@ -2499,7 +2518,7 @@
   "speaker": "智恵",
   "scene": 74,
   "jp": "そうですね、{nl}とても気持ちが安らぎますよ。{nl}",
-  "en": ""
+  "en": "Oh, yes. It's wonderfully soothing."
  },
  {
   "id": "s31.1C38",
@@ -2511,7 +2530,7 @@
   "speaker": "智恵",
   "scene": 74,
   "jp": "こういったモノは{nl}その時の気分ですから{sweat}{nl}",
-  "en": ""
+  "en": "With this sort of thing, it's all about the mood you're in{sweat}"
  },
  {
   "id": "s31.1C64",
@@ -2523,7 +2542,7 @@
   "speaker": "{first}",
   "scene": 74,
   "jp": "（あ、あれ？智恵が居なくなっ{nl}　ちゃったぞ。）{nl}（どこに行ったんだろう………）{nl}　…………、{nl}（あ………見つけた）{nl}",
-  "en": ""
+  "en": "(H-huh? Tomoe's disappeared.) (Where could she have gone...? ... Ah... Found her.)"
  },
  {
   "id": "s31.1C88",
@@ -2535,7 +2554,7 @@
   "speaker": "智恵",
   "scene": 74,
   "jp": "<name>、私にも{nl}大人っぽい服とかって{nl}似合うと思いますか？{nl}",
-  "en": ""
+  "en": "<name>, do you think grown-up clothes would look good on me, too?"
  },
  {
   "id": "s31.1CA4",
@@ -2547,20 +2566,19 @@
   "speaker": "",
   "scene": 74,
   "jp": "そのままで可愛いよ。",
-  "en": ""
+  "en": "You're cute just as you are."
  },
  {
   "id": "s31.1CA8",
   "at": [
-   7336,
-   26440
+   7336
   ],
   "n": 1,
   "box": "choice",
   "speaker": "",
   "scene": 74,
   "jp": "似合うと思うよ。",
-  "en": ""
+  "en": "That'd suit you."
  },
  {
   "id": "s31.1CAC",
@@ -2572,7 +2590,7 @@
   "speaker": "",
   "scene": 74,
   "jp": "なんでも一緒じゃない？",
-  "en": ""
+  "en": "Aren't they all the same?"
  },
  {
   "id": "s31.1CE0",
@@ -2584,7 +2602,7 @@
   "speaker": "智恵",
   "scene": 75,
   "jp": "も、もう{sigh}{nl}からかわないでください{sigh}{nl}",
-  "en": ""
+  "en": "H-honestly{sigh} Please don't tease me{sigh}"
  },
  {
   "id": "s31.1D0C",
@@ -2596,7 +2614,7 @@
   "speaker": "智恵",
   "scene": 75,
   "jp": "ありがとうございます。{nl}お世辞でもうれしいです{heart}{nl}",
-  "en": ""
+  "en": "Thank you very much. I'm happy to hear it, even if you're only being polite{heart}"
  },
  {
   "id": "s31.1D38",
@@ -2608,7 +2626,7 @@
   "speaker": "智恵",
   "scene": 75,
   "jp": "そんな返答って、{nl}それってひどいと思いませんか！{nl}",
-  "en": ""
+  "en": "What kind of answer is that? Don't you think that's a dreadful thing to say?!"
  },
  {
   "id": "s31.1D68",
@@ -2620,7 +2638,7 @@
   "speaker": "智恵",
   "scene": 75,
   "jp": "<name>、あ、あのですね、{nl}お願いがあるんですけど………{sigh}{nl}",
-  "en": ""
+  "en": "<name>, u-um, you see, I have a favor to ask...{sigh}"
  },
  {
   "id": "s31.1D7C",
@@ -2632,7 +2650,7 @@
   "speaker": "{first}",
   "scene": 75,
   "jp": "（なんだろう？）{nl}",
-  "en": ""
+  "en": "(What's this about?)"
  },
  {
   "id": "s31.1D90",
@@ -2644,7 +2662,7 @@
   "speaker": "智恵",
   "scene": 75,
   "jp": "この服を買おうと思ったんですけど{nl}その、ペアルックみたいで{sigh}{nl}もしよければ………。{nl}",
-  "en": ""
+  "en": "I was thinking of buying these clothes, but, well, we'd be a matching pair{sigh} So if you wouldn't mind..."
  },
  {
   "id": "s31.1DA8",
@@ -2656,7 +2674,7 @@
   "speaker": "",
   "scene": 75,
   "jp": "当然、ペアルックだ！",
-  "en": ""
+  "en": "Matching outfits, of course!"
  },
  {
   "id": "s31.1DAC",
@@ -2668,7 +2686,7 @@
   "speaker": "",
   "scene": 75,
   "jp": "買ってもペアルックはちょっと{sweat}",
-  "en": ""
+  "en": "Buying's fine, but matching...?{sweat}"
  },
  {
   "id": "s31.1DB0",
@@ -2680,7 +2698,7 @@
   "speaker": "",
   "scene": 75,
   "jp": "それは勘弁して。",
-  "en": ""
+  "en": "Anything but that, please."
  },
  {
   "id": "s31.1DE4",
@@ -2692,7 +2710,7 @@
   "speaker": "智恵",
   "scene": 76,
   "jp": "あ、やっぱり恥ずかしいですよね。{nl}やめておきます{sigh}{nl}",
-  "en": ""
+  "en": "Oh, it would be embarrassing after all, wouldn't it? I'll pass{sigh}"
  },
  {
   "id": "s31.1DFC",
@@ -2704,7 +2722,7 @@
   "speaker": "智恵",
   "scene": 76,
   "jp": "でも、嬉しいです。{nl}",
-  "en": ""
+  "en": "But it makes me happy that you said so."
  },
  {
   "id": "s31.1E08",
@@ -2716,7 +2734,7 @@
   "speaker": "{first}",
   "scene": 76,
   "jp": "（むう、残念だ）{nl}",
-  "en": ""
+  "en": "(Rats, too bad.)"
  },
  {
   "id": "s31.1E2C",
@@ -2728,7 +2746,7 @@
   "speaker": "智恵",
   "scene": 76,
   "jp": "フッフフ{sweat}{nl}やっぱり恥ずかしいですよね{sweat}{nl}",
-  "en": ""
+  "en": "Hee hee{sweat} It would be embarrassing after all, wouldn't it{sweat}"
  },
  {
   "id": "s31.1E44",
@@ -2740,7 +2758,7 @@
   "speaker": "智恵",
   "scene": 76,
   "jp": "別の服にしますね。{nl}",
-  "en": ""
+  "en": "I'll choose something else."
  },
  {
   "id": "s31.1E68",
@@ -2752,7 +2770,7 @@
   "speaker": "智恵",
   "scene": 76,
   "jp": "そうですよね。{nl}やっぱり恥ずかしいですよね{sweat}{nl}ごめんなさい{sigh}{nl}",
-  "en": ""
+  "en": "Of course. It would be embarrassing after all, wouldn't it{sweat} I'm sorry{sigh}"
  },
  {
   "id": "s31.1E9C",
@@ -2764,7 +2782,7 @@
   "speaker": "智恵",
   "scene": 76,
   "jp": "あまりここには来ないんですが、{nl}ここはいつ来ても{nl}にぎやかな所ですね。{nl}",
-  "en": ""
+  "en": "I don't come here very often, but it's always such a lively place whenever I do."
  },
  {
   "id": "s31.1EB4",
@@ -2776,20 +2794,19 @@
   "speaker": "",
   "scene": 76,
   "jp": "本当、にぎやかだね。",
-  "en": ""
+  "en": "Yeah, it really is lively."
  },
  {
   "id": "s31.1EB8",
   "at": [
-   7864,
-   22872
+   7864
   ],
   "n": 1,
   "box": "choice",
   "speaker": "",
   "scene": 76,
   "jp": "うるさいだけだ。",
-  "en": ""
+  "en": "Just noisy."
  },
  {
   "id": "s31.1EBC",
@@ -2801,7 +2818,7 @@
   "speaker": "",
   "scene": 76,
   "jp": "こういう所は嫌い？",
-  "en": ""
+  "en": "Do you hate places like this?"
  },
  {
   "id": "s31.1EF0",
@@ -2813,7 +2830,7 @@
   "speaker": "智恵",
   "scene": 77,
   "jp": "活気があって良いですよね。{nl}自然にウキウキした{nl}気分になりますよね。{nl}",
-  "en": ""
+  "en": "All this energy is nice, isn't it? It just naturally puts you in a cheerful mood."
  },
  {
   "id": "s31.1F18",
@@ -2825,7 +2842,7 @@
   "speaker": "智恵",
   "scene": 77,
   "jp": "うるさいですか？{nl}私は活気があって{nl}良いと思うのですが。{nl}",
-  "en": ""
+  "en": "Do you find it noisy? I rather like how full of energy it is."
  },
  {
   "id": "s31.1F44",
@@ -2837,7 +2854,7 @@
   "speaker": "智恵",
   "scene": 77,
   "jp": "いえ、好きですよ。{nl}",
-  "en": ""
+  "en": "No, I like them."
  },
  {
   "id": "s31.1F58",
@@ -2849,7 +2866,7 @@
   "speaker": "智恵",
   "scene": 77,
   "jp": "もっとも、うるさすぎるも{nl}どうかと思いますが。{nl}",
-  "en": ""
+  "en": "Although I do have my doubts when it gets too noisy."
  },
  {
   "id": "s31.1F88",
@@ -2861,20 +2878,19 @@
   "speaker": "智恵",
   "scene": 77,
   "jp": "このマグカップ可愛いですね。{nl}お茶の時に使う{nl}カップにしようかな。{nl}",
-  "en": ""
+  "en": "Isn't this mug cute? Perhaps I'll make it my cup for teatime."
  },
  {
   "id": "s31.1FA0",
   "at": [
-   8096,
-   9604
+   8096
   ],
   "n": 1,
   "box": "choice",
   "speaker": "",
   "scene": 77,
   "jp": "買ってあげるよ。",
-  "en": ""
+  "en": "I'll buy it for you."
  },
  {
   "id": "s31.1FA4",
@@ -2886,7 +2902,7 @@
   "speaker": "",
   "scene": 77,
   "jp": "俺も同じものを買うよ。",
-  "en": ""
+  "en": "I'll buy the same one."
  },
  {
   "id": "s31.1FA8",
@@ -2898,7 +2914,7 @@
   "speaker": "",
   "scene": 77,
   "jp": "興味ないなあ。",
-  "en": ""
+  "en": "I'm not interested."
  },
  {
   "id": "s31.1FD8",
@@ -2910,7 +2926,7 @@
   "speaker": "智恵",
   "scene": 78,
   "jp": "そんなに気を使わないでください。{nl}",
-  "en": ""
+  "en": "Please, you needn't go to such trouble for me."
  },
  {
   "id": "s31.1FEC",
@@ -2922,7 +2938,7 @@
   "speaker": "智恵",
   "scene": 78,
   "jp": "でも、嬉しいです。{nl}ありがとうございます。{nl}",
-  "en": ""
+  "en": "But I'm very happy. Thank you so much."
  },
  {
   "id": "s31.201C",
@@ -2934,7 +2950,7 @@
   "speaker": "智恵",
   "scene": 78,
   "jp": "おそろいになりますね。{nl}なんだか少し恥ずかしいです。{nl}",
-  "en": ""
+  "en": "Then we'll have a matching set. That's a little embarrassing, somehow."
  },
  {
   "id": "s31.2044",
@@ -2946,7 +2962,7 @@
   "speaker": "智恵",
   "scene": 78,
   "jp": "男の人には確かに{nl}興味ないかもしれないですね。{nl}じゃあ、別の場所に行きましょうか？{nl}",
-  "en": ""
+  "en": "I suppose this sort of thing wouldn't interest a boy. Well, shall we go somewhere else?"
  },
  {
   "id": "s31.2078",
@@ -2958,7 +2974,7 @@
   "speaker": "智恵",
   "scene": 78,
   "jp": "とてもいい天気ですね。{nl}秋と冬の空って、{nl}カラッとして好きなんです。{nl}",
-  "en": ""
+  "en": "What lovely weather. I like the autumn and winter skies. They're so crisp and clear."
  },
  {
   "id": "s31.2090",
@@ -2970,7 +2986,7 @@
   "speaker": "",
   "scene": 78,
   "jp": "ジトジトしてた方が………。",
-  "en": ""
+  "en": "I'd rather have it damp..."
  },
  {
   "id": "s31.2094",
@@ -2982,7 +2998,7 @@
   "speaker": "",
   "scene": 78,
   "jp": "寒くなければいいや。",
-  "en": ""
+  "en": "I'm fine if it's not cold."
  },
  {
   "id": "s31.2098",
@@ -2994,7 +3010,7 @@
   "speaker": "",
   "scene": 78,
   "jp": "俺も好きだな。",
-  "en": ""
+  "en": "I like them too."
  },
  {
   "id": "s31.20CC",
@@ -3006,7 +3022,7 @@
   "speaker": "智恵",
   "scene": 79,
   "jp": "変な人。{nl}なんだか、{nl}ナメクジとかカエルみたいですね{sweat}{nl}",
-  "en": ""
+  "en": "You're strange. You sound like a slug, or a frog{sweat}"
  },
  {
   "id": "s31.20E0",
@@ -3018,7 +3034,7 @@
   "speaker": "{first}",
   "scene": 79,
   "jp": "（素直に梅雨が好きって{nl}　言うべきだったかな{sweat}）{nl}",
-  "en": ""
+  "en": "(Maybe I should've just said I like the rainy season{sweat})"
  },
  {
   "id": "s31.2104",
@@ -3030,7 +3046,7 @@
   "speaker": "智恵",
   "scene": 79,
   "jp": "猫型人間なんですか？{nl}じゃあ、{nl}こたつとか好きなんですね。{nl}",
-  "en": ""
+  "en": "Are you part cat? Then you must be fond of curling up under a kotatsu."
  },
  {
   "id": "s31.2134",
@@ -3042,7 +3058,7 @@
   "speaker": "智恵",
   "scene": 79,
   "jp": "<name>もですか。{nl}こうゆう日は小説のアイディアが{nl}色々と浮かんでくるんです。{nl}",
-  "en": ""
+  "en": "You too, <name>? On days like this, all sorts of ideas for novels come to me."
  },
  {
   "id": "s31.216C",
@@ -3054,7 +3070,7 @@
   "speaker": "智恵",
   "scene": 79,
   "jp": "いい天気ですね。{nl}すごく気持ちがいいです♪{nl}",
-  "en": ""
+  "en": "Isn't the weather nice? It feels absolutely wonderful♪"
  },
  {
   "id": "s31.2180",
@@ -3066,7 +3082,7 @@
   "speaker": "智恵",
   "scene": 79,
   "jp": "<name>は、{nl}どんな天気の時が好きですか？{nl}",
-  "en": ""
+  "en": "<name>, what kind of weather do you like?"
  },
  {
   "id": "s31.2198",
@@ -3078,7 +3094,7 @@
   "speaker": "",
   "scene": 79,
   "jp": "雲一つなく晴れた時。",
-  "en": ""
+  "en": "When there's not a cloud in sight."
  },
  {
   "id": "s31.219C",
@@ -3090,7 +3106,7 @@
   "speaker": "",
   "scene": 79,
   "jp": "どんより曇ってる時。",
-  "en": ""
+  "en": "When it's gray and overcast."
  },
  {
   "id": "s31.21A0",
@@ -3102,7 +3118,7 @@
   "speaker": "",
   "scene": 79,
   "jp": "雪がふっている時。",
-  "en": ""
+  "en": "When it's snowing."
  },
  {
   "id": "s31.21D4",
@@ -3114,7 +3130,7 @@
   "speaker": "智恵",
   "scene": 80,
   "jp": "やっぱり、{nl}晴れてるのが一番ですね。{nl}",
-  "en": ""
+  "en": "Clear skies really are the best, aren't they?"
  },
  {
   "id": "s31.21FC",
@@ -3126,7 +3142,7 @@
   "speaker": "智恵",
   "scene": 80,
   "jp": "曇っているのが好きなんて、{nl}珍しいですね。{nl}",
-  "en": ""
+  "en": "It's unusual to meet someone who likes cloudy days."
  },
  {
   "id": "s31.2228",
@@ -3138,7 +3154,7 @@
   "speaker": "智恵",
   "scene": 80,
   "jp": "雪ですか、ロマンチックですね。{nl}私も好きです。{nl}クリスマスにふるとなおさらですね。{nl}",
-  "en": ""
+  "en": "Snow? How romantic. I like it too. All the more so when it falls at Christmas."
  },
  {
   "id": "s31.225C",
@@ -3150,7 +3166,7 @@
   "speaker": "智恵",
   "scene": 80,
   "jp": "この公園には寒くなっても{nl}アイスクリーム屋さんが開いていて、{nl}それがとっても美味しいんですよ♪{nl}",
-  "en": ""
+  "en": "There's an ice cream shop in this park that stays open in the cold, and the ice cream is delicious♪"
  },
  {
   "id": "s31.2274",
@@ -3162,7 +3178,7 @@
   "speaker": "",
   "scene": 80,
   "jp": "２人で食べよう。",
-  "en": ""
+  "en": "Let's have some together."
  },
  {
   "id": "s31.2278",
@@ -3174,7 +3190,7 @@
   "speaker": "",
   "scene": 80,
   "jp": "寒いからヤダ。",
-  "en": ""
+  "en": "No way, it's too cold."
  },
  {
   "id": "s31.227C",
@@ -3186,7 +3202,7 @@
   "speaker": "",
   "scene": 80,
   "jp": "お金が無いぞ。",
-  "en": ""
+  "en": "I don't have any money."
  },
  {
   "id": "s31.22C4",
@@ -3198,7 +3214,7 @@
   "speaker": "智恵",
   "scene": 82,
   "jp": "あ………、{nl}す、すみません。{nl}",
-  "en": ""
+  "en": "Oh... Th-thank you. You shouldn't have."
  },
  {
   "id": "s31.22DC",
@@ -3210,7 +3226,7 @@
   "speaker": "智恵",
   "scene": 82,
   "jp": "少し、恥ずかしいですね。{nl}でも………うれしい{heart}{nl}",
-  "en": ""
+  "en": "It's a little embarrassing. But... I'm happy{heart}"
  },
  {
   "id": "s31.2308",
@@ -3222,7 +3238,7 @@
   "speaker": "智恵",
   "scene": 82,
   "jp": "あ………、{nl}ご、ごめんなさい{sigh}{nl}普通はそうですよね{sweat}{nl}",
-  "en": ""
+  "en": "Oh... I-I'm sorry{sigh} Anyone would feel that way, wouldn't they{sweat}"
  },
  {
   "id": "s31.2334",
@@ -3234,7 +3250,7 @@
   "speaker": "智恵",
   "scene": 82,
   "jp": "無理しないでください。{nl}どうしてもって訳じゃ{nl}ないですから{sweat}{nl}",
-  "en": ""
+  "en": "Please don't put yourself out. It's not as if I simply must have some{sweat}"
  },
  {
   "id": "s31.2368",
@@ -3246,7 +3262,7 @@
   "speaker": "智恵",
   "scene": 82,
   "jp": "ここには春になるとよく来るんです。{nl}暖かい中でベンチに座って小説を{nl}読むのは最高に気分が良いですよ。{nl}",
-  "en": ""
+  "en": "I often come here in spring. Sitting on a bench in the warm air with a novel is the finest feeling there is."
  },
  {
   "id": "s31.2380",
@@ -3258,7 +3274,7 @@
   "speaker": "",
   "scene": 82,
   "jp": "そうなんだ。",
-  "en": ""
+  "en": "Is that right?"
  },
  {
   "id": "s31.2384",
@@ -3270,7 +3286,7 @@
   "speaker": "",
   "scene": 82,
   "jp": "春にまた来ようよ。",
-  "en": ""
+  "en": "Let's come again in spring."
  },
  {
   "id": "s31.2388",
@@ -3282,7 +3298,7 @@
   "speaker": "",
   "scene": 82,
   "jp": "居眠りしそうだな。",
-  "en": ""
+  "en": "I'd probably doze off."
  },
  {
   "id": "s31.23BC",
@@ -3294,7 +3310,7 @@
   "speaker": "智恵",
   "scene": 83,
   "jp": "ええ。その時期になると{nl}桜も咲いていて{nl}とてもキレイなんですよ。{nl}",
-  "en": ""
+  "en": "Yes. At that time of year the cherry trees are in bloom as well, and it's truly beautiful."
  },
  {
   "id": "s31.23EC",
@@ -3306,7 +3322,7 @@
   "speaker": "智恵",
   "scene": 83,
   "jp": "そうですね。{nl}そういってもらえると嬉しいです。{nl}きっと、約束ですよ{heart}{nl}",
-  "en": ""
+  "en": "Yes, let's. I'm so happy to hear you say that. It's a promise, all right{heart}"
  },
  {
   "id": "s31.2418",
@@ -3318,7 +3334,7 @@
   "speaker": "智恵",
   "scene": 83,
   "jp": "うふっふふ………{sweat}{nl}同じこと柊子に話した時も{nl}やっぱりそういってましたよ。{nl}",
-  "en": ""
+  "en": "Hee hee hee...{sweat} When I told Shuko the same thing, that's exactly what she said, too."
  },
  {
   "id": "s31.244C",
@@ -3330,7 +3346,7 @@
   "speaker": "智恵",
   "scene": 83,
   "jp": "少し疲れましたね。{nl}噴水広場のベンチで休みませんか？{nl}",
-  "en": ""
+  "en": "I'm a little tired. Shall we rest on a bench in the fountain plaza?"
  },
  {
   "id": "s31.2460",
@@ -3342,7 +3358,7 @@
   "speaker": "",
   "scene": 83,
   "jp": "全然平気だよ。",
-  "en": ""
+  "en": "I'm not tired at all."
  },
  {
   "id": "s31.2464",
@@ -3354,7 +3370,7 @@
   "speaker": "",
   "scene": 83,
   "jp": "そうだね、休もうか。",
-  "en": ""
+  "en": "Yeah, let's take a rest."
  },
  {
   "id": "s31.2468",
@@ -3366,7 +3382,7 @@
   "speaker": "",
   "scene": 83,
   "jp": "芝生のある所で休まない？",
-  "en": ""
+  "en": "How about resting on the grass?"
  },
  {
   "id": "s31.249C",
@@ -3378,7 +3394,7 @@
   "speaker": "智恵",
   "scene": 84,
   "jp": "そうですか{sweat}{nl}じゃあ、もう少しだけなら。{nl}",
-  "en": ""
+  "en": "Is that so{sweat} Then, just a little longer."
  },
  {
   "id": "s31.24B0",
@@ -3390,7 +3406,7 @@
   "speaker": "智恵",
   "scene": 84,
   "jp": "でも、その後には{nl}休ませてくださいね。{nl}",
-  "en": ""
+  "en": "But after that, please do let me rest."
  },
  {
   "id": "s31.24DC",
@@ -3402,7 +3418,7 @@
   "speaker": "智恵",
   "scene": 84,
   "jp": "ええ。{nl}",
-  "en": ""
+  "en": "Yes."
  },
  {
   "id": "s31.24EC",
@@ -3414,7 +3430,7 @@
   "speaker": "智恵",
   "scene": 84,
   "jp": "私がよく使うベンチがあるんです。{nl}そこだと良い感じで{nl}景色が見えるんですよ。{nl}",
-  "en": ""
+  "en": "There's a bench I often use. You get a rather nice view of the scenery from it."
  },
  {
   "id": "s31.251C",
@@ -3426,7 +3442,7 @@
   "speaker": "智恵",
   "scene": 84,
   "jp": "それも良いですね。{nl}この公園の芝生は入って良い場所も{nl}ありますし。そうしましょう。{nl}",
-  "en": ""
+  "en": "That sounds nice, too. There are parts of the lawn here you're allowed to walk on. Let's do that."
  },
  {
   "id": "s31.254C",
@@ -3438,7 +3454,7 @@
   "speaker": "智恵",
   "scene": 84,
   "jp": "（じぃぃぃ～）{nl}",
-  "en": ""
+  "en": "(Staaare...)"
  },
  {
   "id": "s31.2558",
@@ -3450,7 +3466,7 @@
   "speaker": "{first}",
   "scene": 84,
   "jp": "（あれ？智恵が何かをジッと{nl}　見つめてどうしたんだろう？）{nl}",
-  "en": ""
+  "en": "(Huh? Tomoe's staring hard at something. What's up?)"
  },
  {
   "id": "s31.256C",
@@ -3462,7 +3478,19 @@
   "speaker": "智恵",
   "scene": 84,
   "jp": "新刊が出てるんだ………。{nl}でも、今月のお小遣い、{nl}もう余裕ないし………。{nl}",
-  "en": ""
+  "en": "So the new volume is out... But I haven't enough left of this month's allowance..."
+ },
+ {
+  "id": "s31.2584",
+  "at": [
+   9604
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 84,
+  "jp": "買ってあげるよ。",
+  "en": "I'll buy it for you."
  },
  {
   "id": "s31.2588",
@@ -3474,7 +3502,7 @@
   "speaker": "",
   "scene": 84,
   "jp": "それは残念だね。",
-  "en": ""
+  "en": "That's too bad."
  },
  {
   "id": "s31.258C",
@@ -3486,7 +3514,7 @@
   "speaker": "",
   "scene": 84,
   "jp": "買ってあげたいがお金が無いのだ{sweat}",
-  "en": ""
+  "en": "I'd buy it, but I'm broke{sweat}"
  },
  {
   "id": "s31.25D4",
@@ -3498,7 +3526,7 @@
   "speaker": "智恵",
   "scene": 86,
   "jp": "あ、あの、ごめんなさい{sigh}{nl}私、そんなつもりじゃなかったのに。{nl}",
-  "en": ""
+  "en": "U-um, I'm sorry{sigh} I didn't say it to make you do that."
  },
  {
   "id": "s31.25EC",
@@ -3510,7 +3538,7 @@
   "speaker": "智恵",
   "scene": 86,
   "jp": "………でも、{nl}今日は甘えちゃおうかな………{heart}{nl}ありがとうございます。{nl}",
-  "en": ""
+  "en": "...But perhaps, just for today, I'll let you spoil me...{heart} Thank you very much."
  },
  {
   "id": "s31.2614",
@@ -3522,7 +3550,7 @@
   "speaker": "智恵",
   "scene": 86,
   "jp": "そうですね………、{nl}今回はあきらめます………。{nl}",
-  "en": ""
+  "en": "You're right... I'll give up on it this time..."
  },
  {
   "id": "s31.2640",
@@ -3534,7 +3562,7 @@
   "speaker": "智恵",
   "scene": 86,
   "jp": "すみません。{nl}気を使わせたみたいで………{sigh}{nl}",
-  "en": ""
+  "en": "I'm sorry. I seem to have made you worry about me...{sigh}"
  },
  {
   "id": "s31.2658",
@@ -3546,7 +3574,7 @@
   "speaker": "智恵",
   "scene": 86,
   "jp": "今回はあきらめます。{nl}それに、自分のお金で買った方が{nl}読んだ時に感動しますよね{heart}{nl}",
-  "en": ""
+  "en": "I'll give up on it this time. Besides, a book moves you more when you've bought it with your own money{heart}"
  },
  {
   "id": "s31.268C",
@@ -3558,7 +3586,7 @@
   "speaker": "智恵",
   "scene": 86,
   "jp": "私、本屋さんに来ると嬉しくって{nl}ドキドキしちゃうんです♪{nl}",
-  "en": ""
+  "en": "Whenever I come to a bookstore, I get so happy that my heart starts to pound♪"
  },
  {
   "id": "s31.26A0",
@@ -3570,7 +3598,7 @@
   "speaker": "智恵",
   "scene": 86,
   "jp": "<name>は{nl}そういうことってありませんか？{nl}",
-  "en": ""
+  "en": "<name>, does that ever happen to you?"
  },
  {
   "id": "s31.26B8",
@@ -3582,7 +3610,7 @@
   "speaker": "",
   "scene": 86,
   "jp": "うん、よくある。",
-  "en": ""
+  "en": "Yeah, all the time."
  },
  {
   "id": "s31.26BC",
@@ -3594,7 +3622,7 @@
   "speaker": "",
   "scene": 86,
   "jp": "そうでもないかな。",
-  "en": ""
+  "en": "Not really, no."
  },
  {
   "id": "s31.26C0",
@@ -3606,7 +3634,7 @@
   "speaker": "",
   "scene": 86,
   "jp": "あるコーナーだと………",
-  "en": ""
+  "en": "Only in a certain section..."
  },
  {
   "id": "s31.26F0",
@@ -3618,7 +3646,7 @@
   "speaker": "智恵",
   "scene": 87,
   "jp": "そうですよね。{nl}それに買い物は気の会う人とする方が{nl}楽しいですし{heart}{nl}",
-  "en": ""
+  "en": "That's right. And shopping is more fun with someone you get along with{heart}"
  },
  {
   "id": "s31.271C",
@@ -3630,7 +3658,7 @@
   "speaker": "智恵",
   "scene": 87,
   "jp": "そうなんですか。{nl}ちょっと残念です。{nl}",
-  "en": ""
+  "en": "Oh, I see. That's a little disappointing."
  },
  {
   "id": "s31.2748",
@@ -3642,7 +3670,7 @@
   "speaker": "智恵",
   "scene": 87,
   "jp": "もう、男の人ってエッチなんだから！{nl}女の子の前で{nl}そんなこと言わないでください！{nl}",
-  "en": ""
+  "en": "Honestly, boys have such dirty minds! Please don't say such things in front of a girl!"
  },
  {
   "id": "s31.277C",
@@ -3654,7 +3682,7 @@
   "speaker": "智恵",
   "scene": 87,
   "jp": "<name>はどんなジャンルの{nl}本に興味があるます？{nl}",
-  "en": ""
+  "en": "<name>, what genre of books are you interested in?"
  },
  {
   "id": "s31.2794",
@@ -3666,7 +3694,7 @@
   "speaker": "",
   "scene": 87,
   "jp": "推理小説なんか好きかな。",
-  "en": ""
+  "en": "I like mystery novels."
  },
  {
   "id": "s31.2798",
@@ -3678,7 +3706,7 @@
   "speaker": "",
   "scene": 87,
   "jp": "恋愛小説なんか好きかな。",
-  "en": ""
+  "en": "I like romance novels."
  },
  {
   "id": "s31.279C",
@@ -3690,7 +3718,7 @@
   "speaker": "",
   "scene": 87,
   "jp": "時刻表は毎月チェックしてる。",
-  "en": ""
+  "en": "I check timetables every month."
  },
  {
   "id": "s31.27D0",
@@ -3702,7 +3730,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "推理小説が好きなんですか？{nl}私も好きなんです{heart}{nl}",
-  "en": ""
+  "en": "You like mysteries? So do I{heart}"
  },
  {
   "id": "s31.27E8",
@@ -3714,7 +3742,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "つい夢中になって夜更かし{nl}しちゃうのが悩みの種でも{nl}あるんですけど{sweat}{nl}",
-  "en": ""
+  "en": "My one trouble is that I get so absorbed, I end up staying awake far too late{sweat}"
  },
  {
   "id": "s31.2814",
@@ -3726,7 +3754,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "え！？{nl}そ、そうなんですか？{nl}ちょっと意外かも………。{nl}",
-  "en": ""
+  "en": "What!? I-is that so? That's a little unexpected..."
  },
  {
   "id": "s31.282C",
@@ -3738,7 +3766,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "あ、すみません。{nl}こんな言い方、失礼ですよね{sigh}{nl}",
-  "en": ""
+  "en": "Oh, I'm sorry. That was a rude way to put it, wasn't it{sigh}"
  },
  {
   "id": "s31.2854",
@@ -3750,7 +3778,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "………え～っと………{nl}",
-  "en": ""
+  "en": "...Umm..."
  },
  {
   "id": "s31.2868",
@@ -3762,7 +3790,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "ご、ごめんなさい{sigh}{nl}あれって何が面白いのか、{nl}私にはちょっとわからないんです{sweat}{nl}",
-  "en": ""
+  "en": "I-I'm sorry{sigh} I'm afraid I don't quite understand what's interesting about those{sweat}"
  },
  {
   "id": "s31.289C",
@@ -3774,7 +3802,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "<name>、どうしたんですか？{nl}",
-  "en": ""
+  "en": "<name>, what's the matter?"
  },
  {
   "id": "s31.28AC",
@@ -3786,7 +3814,7 @@
   "speaker": "{first}",
   "scene": 88,
   "jp": "いや、珍しく漫画を{nl}見ているんだなと思って。{nl}",
-  "en": ""
+  "en": "Nothing, I just thought it was unusual to see you looking at manga."
  },
  {
   "id": "s31.28C0",
@@ -3798,7 +3826,7 @@
   "speaker": "智恵",
   "scene": 88,
   "jp": "そうですか？{nl}私も漫画は読みますよ。{nl}",
-  "en": ""
+  "en": "Is it? I do read manga, you know."
  },
  {
   "id": "s31.28D4",
@@ -3810,7 +3838,7 @@
   "speaker": "",
   "scene": 88,
   "jp": "小説だけかと思った。",
-  "en": ""
+  "en": "I thought you only read novels."
  },
  {
   "id": "s31.28D8",
@@ -3822,7 +3850,7 @@
   "speaker": "",
   "scene": 88,
   "jp": "少女雑誌かな？",
-  "en": ""
+  "en": "Is that a girls' magazine?"
  },
  {
   "id": "s31.28DC",
@@ -3834,7 +3862,7 @@
   "speaker": "",
   "scene": 88,
   "jp": "漫画なんてくだらない。",
-  "en": ""
+  "en": "Manga's just junk."
  },
  {
   "id": "s31.2910",
@@ -3846,7 +3874,7 @@
   "speaker": "智恵",
   "scene": 89,
   "jp": "ウフフ、そうですね。{nl}普段は小説しか読んでいませんし。{nl}でも、たまには漫画も良いですよ。{nl}",
-  "en": ""
+  "en": "Hee hee, that's fair. I usually read nothing but novels. But manga is nice too, once in a while."
  },
  {
   "id": "s31.293C",
@@ -3858,7 +3886,7 @@
   "speaker": "智恵",
   "scene": 89,
   "jp": "そうなんです。{nl}私の好きな漫画が{nl}掲載されているんですよ。{nl}",
-  "en": ""
+  "en": "Yes, it is. It runs a manga that I like."
  },
  {
   "id": "s31.296C",
@@ -3870,7 +3898,7 @@
   "speaker": "智恵",
   "scene": 89,
   "jp": "漫画だからってバカにするような{nl}言い方は止めてください。{nl}漫画にも良い所があるんですから！{nl}",
-  "en": ""
+  "en": "Please don't look down on it simply because it's manga. Manga has its good points, too!"
  },
  {
   "id": "s31.29A0",
@@ -3882,7 +3910,7 @@
   "speaker": "智恵",
   "scene": 89,
   "jp": "そういえば、<name>は{nl}本を買った時にブックカバーは{nl}付けてもらわないんですか？{nl}",
-  "en": ""
+  "en": "Come to think of it, <name>, when you buy a book, don't you have them put a cover on it?"
  },
  {
   "id": "s31.29C0",
@@ -3894,7 +3922,7 @@
   "speaker": "",
   "scene": 89,
   "jp": "付けてもらうよ。",
-  "en": ""
+  "en": "I have them put one on."
  },
  {
   "id": "s31.29C4",
@@ -3906,7 +3934,7 @@
   "speaker": "",
   "scene": 89,
   "jp": "あんなのいらない。",
-  "en": ""
+  "en": "I don't need one of those."
  },
  {
   "id": "s31.29C8",
@@ -3918,7 +3946,7 @@
   "speaker": "",
   "scene": 89,
   "jp": "考えたこともなかった。",
-  "en": ""
+  "en": "I never even thought about it."
  },
  {
   "id": "s31.29FC",
@@ -3930,7 +3958,7 @@
   "speaker": "智恵",
   "scene": 90,
   "jp": "そうですよね。{nl}やっぱり本が汚れるのは{nl}悲しいですものね。{nl}",
-  "en": ""
+  "en": "Of course you do. It's sad when a book gets dirty, after all."
  },
  {
   "id": "s31.2A28",
@@ -3942,7 +3970,7 @@
   "speaker": "智恵",
   "scene": 90,
   "jp": "<name>は{nl}付けない人なんですね{sweat}{nl}",
-  "en": ""
+  "en": "So you're the sort who goes without, <name>{sweat}"
  },
  {
   "id": "s31.2A40",
@@ -3954,7 +3982,7 @@
   "speaker": "智恵",
   "scene": 90,
   "jp": "でも、ブックカバーはした方が{nl}良いと思うんですけど。{nl}",
-  "en": ""
+  "en": "But I do think it's better to have a cover on."
  },
  {
   "id": "s31.2A68",
@@ -3966,7 +3994,7 @@
   "speaker": "智恵",
   "scene": 90,
   "jp": "付けてもらった方が良いですよ。{nl}やっぱり本が汚れるのは{nl}悲しいですから。{nl}",
-  "en": ""
+  "en": "You'd do well to ask for one. It's sad when a book gets dirty, after all."
  },
  {
   "id": "s31.2AA0",
@@ -3978,7 +4006,7 @@
   "speaker": "智恵",
   "scene": 90,
   "jp": "、{nl}少し質問していいですか？{nl}",
-  "en": ""
+  "en": "May I ask you a little question?"
  },
  {
   "id": "s31.2AB4",
@@ -3990,7 +4018,7 @@
   "speaker": "智恵",
   "scene": 90,
   "jp": "男の人って、女の子のどこに{nl}ひかれるのかしら………。{nl}",
-  "en": ""
+  "en": "I wonder what it is about a girl that attracts a boy..."
  },
  {
   "id": "s31.2AC8",
@@ -4002,7 +4030,7 @@
   "speaker": "智恵",
   "scene": 90,
   "jp": "小説を書くときの{nl}参考にしたいんです。{nl}",
-  "en": ""
+  "en": "I'd like to use it as reference when I write my novel."
  },
  {
   "id": "s31.2ADC",
@@ -4014,7 +4042,7 @@
   "speaker": "",
   "scene": 90,
   "jp": "やっぱり顔かな。",
-  "en": ""
+  "en": "Her face, I guess."
  },
  {
   "id": "s31.2AE0",
@@ -4026,7 +4054,7 @@
   "speaker": "",
   "scene": 90,
   "jp": "脚が好き！",
-  "en": ""
+  "en": "Her legs!"
  },
  {
   "id": "s31.2AE4",
@@ -4038,7 +4066,7 @@
   "speaker": "",
   "scene": 90,
   "jp": "好きになるのに理由はない",
-  "en": ""
+  "en": "Love doesn't need a reason."
  },
  {
   "id": "s31.2B18",
@@ -4050,7 +4078,7 @@
   "speaker": "智恵",
   "scene": 91,
   "jp": "そうよね、{nl}やっぱり可愛い子がいいわよね。{nl}",
-  "en": ""
+  "en": "I suppose so. It's the cute girls you like best, after all."
  },
  {
   "id": "s31.2B2C",
@@ -4063,7 +4091,7 @@
   "speaker": "智恵",
   "scene": 91,
   "jp": "ありがとうございます。{nl}参考になりました。{nl}",
-  "en": ""
+  "en": "Thank you very much. That was most helpful."
  },
  {
   "id": "s31.2B58",
@@ -4075,7 +4103,7 @@
   "speaker": "智恵",
   "scene": 91,
   "jp": "あ、脚ですか？！{nl}",
-  "en": ""
+  "en": "Oh, h-her legs?!"
  },
  {
   "id": "s31.2B68",
@@ -4087,7 +4115,7 @@
   "speaker": "智恵",
   "scene": 91,
   "jp": "う～ん、ごめんなさい。{nl}小説のプロットと外れちゃう………{nl}あ、いや、なんでもないです。{nl}",
-  "en": ""
+  "en": "Hmm, I'm sorry. That strays from the plot of my novel... Oh, n-no, it's nothing."
  },
  {
   "id": "s31.2B94",
@@ -4099,7 +4127,7 @@
   "speaker": "智恵",
   "scene": 91,
   "jp": "………………………{nl}そうね、好きになる相手って、{nl}理由はよく解らないものかも。{nl}",
-  "en": ""
+  "en": "... You're right. Perhaps we never really know the reason we fall for someone."
  },
  {
   "id": "s31.2BDC",
@@ -4111,7 +4139,7 @@
   "speaker": "智恵",
   "scene": 91,
   "jp": "<name>は{nl}外国に行ってみたいですか？{nl}",
-  "en": ""
+  "en": "<name>, would you like to visit a foreign country?"
  },
  {
   "id": "s31.2BF4",
@@ -4123,7 +4151,7 @@
   "speaker": "智恵",
   "scene": 91,
   "jp": "私、外国に行って他の文化を{nl}体験したりするのって、{nl}凄く経験になると思うんです。{nl}",
-  "en": ""
+  "en": "I think going abroad and experiencing other cultures would be tremendously enriching."
  },
  {
   "id": "s31.2C0C",
@@ -4135,7 +4163,7 @@
   "speaker": "",
   "scene": 91,
   "jp": "やっぱりアメリカ！",
-  "en": ""
+  "en": "America, of course!"
  },
  {
   "id": "s31.2C10",
@@ -4147,7 +4175,7 @@
   "speaker": "",
   "scene": 91,
   "jp": "エキゾチックにエジプト！",
-  "en": ""
+  "en": "Somewhere exotic, like Egypt!"
  },
  {
   "id": "s31.2C14",
@@ -4159,7 +4187,7 @@
   "speaker": "",
   "scene": 91,
   "jp": "日本が一番！",
-  "en": ""
+  "en": "Japan's the best!"
  },
  {
   "id": "s31.2C48",
@@ -4171,7 +4199,7 @@
   "speaker": "智恵",
   "scene": 92,
   "jp": "アメリカって憧れちゃいますね。{nl}私も一度行ってみたいです。{nl}",
-  "en": ""
+  "en": "One can't help dreaming of America. I'd like to go there someday myself."
  },
  {
   "id": "s31.2C74",
@@ -4183,7 +4211,7 @@
   "speaker": "智恵",
   "scene": 92,
   "jp": "エジプトみたいに遺跡とかある所って{nl}よく、外国に来たって気がするって{nl}言いますよね。{nl}",
-  "en": ""
+  "en": "They do say that places with ancient ruins, like Egypt, really make you feel you've come to a foreign land."
  },
  {
   "id": "s31.2C8C",
@@ -4195,7 +4223,19 @@
   "speaker": "智恵",
   "scene": 92,
   "jp": "行ってみたいですよね。{nl}",
-  "en": ""
+  "en": "I'd love to go."
+ },
+ {
+  "id": "s31.2CB0",
+  "at": [
+   11440
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 92,
+  "jp": "そうですね。{nl}",
+  "en": "Yes, that's true."
  },
  {
   "id": "s31.2CC0",
@@ -4207,7 +4247,7 @@
   "speaker": "智恵",
   "scene": 92,
   "jp": "日本の中だって{nl}行ったことのない所なんて{nl}一杯ありますよね。{nl}",
-  "en": ""
+  "en": "Even within Japan, there are so many places we've never been."
  },
  {
   "id": "s31.2CD8",
@@ -4219,7 +4259,7 @@
   "speaker": "智恵",
   "scene": 92,
   "jp": "それを経験しなければ、{nl}そんなこと言えないですよね。{nl}",
-  "en": ""
+  "en": "You can't really say that until you've experienced them, can you?"
  },
  {
   "id": "s31.2D04",
@@ -4231,7 +4271,7 @@
   "speaker": "{first}",
   "scene": 92,
   "jp": "（おっ！ハンバーガーが８０円だっ！{nl}　ラッキー♪）{nl}",
-  "en": ""
+  "en": "(Whoa! Hamburgers for 80 yen! Lucky me♪)"
  },
  {
   "id": "s31.2D1C",
@@ -4243,7 +4283,7 @@
   "speaker": "智恵",
   "scene": 92,
   "jp": "本当ですね。{nl}こういうのって、{nl}なんだか得をした気分になりますね。{nl}",
-  "en": ""
+  "en": "Oh, you're right. Something like this makes you feel you've come out ahead, doesn't it?"
  },
  {
   "id": "s31.2D34",
@@ -4255,7 +4295,7 @@
   "speaker": "",
   "scene": 92,
   "jp": "１個買う",
-  "en": ""
+  "en": "Buy 1"
  },
  {
   "id": "s31.2D38",
@@ -4267,7 +4307,7 @@
   "speaker": "",
   "scene": 92,
   "jp": "１０個買う",
-  "en": ""
+  "en": "Buy 10"
  },
  {
   "id": "s31.2D3C",
@@ -4279,7 +4319,7 @@
   "speaker": "",
   "scene": 92,
   "jp": "１００個買う",
-  "en": ""
+  "en": "Buy 100"
  },
  {
   "id": "s31.2DA0",
@@ -4291,7 +4331,7 @@
   "speaker": "智恵",
   "scene": 96,
   "jp": "私も同じ物頼んじゃおうっと{heart}{nl}",
-  "en": ""
+  "en": "I believe I'll order the same thing{heart}"
  },
  {
   "id": "s31.2DCC",
@@ -4303,7 +4343,7 @@
   "speaker": "智恵",
   "scene": 96,
   "jp": "<name>{sigh}{nl}そ、そんなに食べて大丈夫ですか？{nl}",
-  "en": ""
+  "en": "<name>{sigh} A-are you sure you can eat that many?"
  },
  {
   "id": "s31.2DE0",
@@ -4315,7 +4355,7 @@
   "speaker": "{first}",
   "scene": 96,
   "jp": "（ちょっと調子に乗っちゃったかな）{nl}",
-  "en": ""
+  "en": "(Maybe I got a little carried away.)"
  },
  {
   "id": "s31.2E0C",
@@ -4327,7 +4367,7 @@
   "speaker": "智恵",
   "scene": 96,
   "jp": "うふっふふ、<name>、{nl}す、すごいですね………{sweat}{nl}",
-  "en": ""
+  "en": "Hee hee hee, <name>, th-that's quite something...{sweat}"
  },
  {
   "id": "s31.2E34",
@@ -4339,7 +4379,7 @@
   "speaker": "{first}",
   "scene": 96,
   "jp": "（アッ！お金が足りないぞっ！！）{nl}",
-  "en": ""
+  "en": "(Ack! I don't have enough money!!)"
  },
  {
   "id": "s31.2E44",
@@ -4351,7 +4391,7 @@
   "speaker": "智恵",
   "scene": 96,
   "jp": "フフフ、{nl}じゃあ、今日は私のおごりですね{heart}{nl}",
-  "en": ""
+  "en": "Hee hee. Then it's my treat today{heart}"
  },
  {
   "id": "s31.2E54",
@@ -4364,7 +4404,7 @@
   "speaker": "{first}",
   "scene": 96,
   "jp": "智恵ちゃん、ありがと～{sweat}{nl}",
-  "en": ""
+  "en": "Thaaanks, Tomoe-chan{sweat}"
  },
  {
   "id": "s31.2E74",
@@ -4376,7 +4416,7 @@
   "speaker": "智恵",
   "scene": 96,
   "jp": "フフフ、{nl}じゃあ、今日は私のおごりですね{heart}{nl}でも、そんなには買えないですよ。{nl}",
-  "en": ""
+  "en": "Hee hee. Then it's my treat today{heart} I can't afford quite that many, though."
  },
  {
   "id": "s31.2EB4",
@@ -4388,7 +4428,7 @@
   "speaker": "智恵",
   "scene": 96,
   "jp": "<name>は、{nl}どんな料理が好きなんですか？{nl}",
-  "en": ""
+  "en": "<name>, what kind of food do you like?"
  },
  {
   "id": "s31.2ECC",
@@ -4400,7 +4440,7 @@
   "speaker": "智恵",
   "scene": 96,
   "jp": "やっぱりファーストフードとか{nl}なんでしょうか？{nl}",
-  "en": ""
+  "en": "Would it be fast food, by any chance?"
  },
  {
   "id": "s31.2EE0",
@@ -4412,7 +4452,7 @@
   "speaker": "",
   "scene": 96,
   "jp": "なんでも食べるよ。",
-  "en": ""
+  "en": "I'll eat anything."
  },
  {
   "id": "s31.2EE4",
@@ -4424,7 +4464,7 @@
   "speaker": "",
   "scene": 96,
   "jp": "ファーストフード大好き！",
-  "en": ""
+  "en": "I love fast food!"
  },
  {
   "id": "s31.2EE8",
@@ -4436,7 +4476,7 @@
   "speaker": "",
   "scene": 96,
   "jp": "家庭の味が一番だよ。",
-  "en": ""
+  "en": "I like home cooking best."
  },
  {
   "id": "s31.2F18",
@@ -4448,7 +4488,7 @@
   "speaker": "智恵",
   "scene": 97,
   "jp": "そうなんですか。{nl}でも、好き嫌いがないのは{nl}良いことですよね。{nl}",
-  "en": ""
+  "en": "Is that so? Well, it's a good thing not to be a picky eater."
  },
  {
   "id": "s31.2F44",
@@ -4460,7 +4500,7 @@
   "speaker": "智恵",
   "scene": 97,
   "jp": "そうなんですか{sweat}{nl}でも、あまり食べ過ぎると{nl}身体にに悪いですよ。{nl}",
-  "en": ""
+  "en": "Is that so{sweat} But it's bad for your health to eat too much of it."
  },
  {
   "id": "s31.2F74",
@@ -4472,7 +4512,7 @@
   "speaker": "智恵",
   "scene": 97,
   "jp": "そうですよね。{nl}私も家庭料理が一番だと思います。{nl}",
-  "en": ""
+  "en": "I agree. I think home cooking is the best, too."
  },
  {
   "id": "s31.2FA4",
@@ -4484,7 +4524,7 @@
   "speaker": "智恵",
   "scene": 97,
   "jp": "<name>、{nl}スクラッチカードをもらったんですが{nl}やってみませんか？{nl}",
-  "en": ""
+  "en": "<name>, they gave me a scratch card. Would you like to try it?"
  },
  {
   "id": "s31.2FC0",
@@ -4496,7 +4536,7 @@
   "speaker": "智恵",
   "scene": 97,
   "jp": "一等賞だと{nl}５千円がもらえるみたいですよ。{nl}",
-  "en": ""
+  "en": "It seems first prize is 5,000 yen."
  },
  {
   "id": "s31.2FD4",
@@ -4508,7 +4548,7 @@
   "speaker": "",
   "scene": 97,
   "jp": "右を削る。",
-  "en": ""
+  "en": "Scratch the right."
  },
  {
   "id": "s31.2FD8",
@@ -4520,7 +4560,7 @@
   "speaker": "",
   "scene": 97,
   "jp": "男はド真ん中だ！",
-  "en": ""
+  "en": "A real man goes dead center!"
  },
  {
   "id": "s31.2FDC",
@@ -4532,7 +4572,7 @@
   "speaker": "",
   "scene": 97,
   "jp": "左にしてみよう。",
-  "en": ""
+  "en": "Try the left."
  },
  {
   "id": "s31.300C",
@@ -4544,7 +4584,7 @@
   "speaker": "{first}",
   "scene": 98,
   "jp": "やったぜ！大当たりだ！{nl}",
-  "en": ""
+  "en": "All right! Jackpot!"
  },
  {
   "id": "s31.3020",
@@ -4556,7 +4596,7 @@
   "speaker": "智恵",
   "scene": 98,
   "jp": "すごいですね、一等賞ですよ！{nl}私、初めて見ました。{nl}本当に当たるんですね♪{nl}",
-  "en": ""
+  "en": "That's amazing, it's first prize! I've never seen one before. People really do win♪"
  },
  {
   "id": "s31.3034",
@@ -4568,7 +4608,7 @@
   "speaker": "{first}",
   "scene": 98,
   "jp": "これは智恵がもらってきたカード{nl}だから智恵にまかせるよ。{nl}",
-  "en": ""
+  "en": "You're the one who got the card, Tomoe, so I'll leave the prize to you."
  },
  {
   "id": "s31.3048",
@@ -4580,7 +4620,7 @@
   "speaker": "智恵",
   "scene": 98,
   "jp": "<name>が当てたんですよ。{nl}そうですね、半分に分けましょう♪{nl}",
-  "en": ""
+  "en": "But you're the one who won it, <name>. I know, let's split it in half♪"
  },
  {
   "id": "s31.3070",
@@ -4592,7 +4632,7 @@
   "speaker": "{first}",
   "scene": 98,
   "jp": "三等賞か。{nl}",
-  "en": ""
+  "en": "Third prize, huh?"
  },
  {
   "id": "s31.3084",
@@ -4604,7 +4644,7 @@
   "speaker": "智恵",
   "scene": 98,
   "jp": "でも、ハンバーガーが２個サービス{nl}されるみたいですよ。{nl}良かったじゃないですか。{nl}",
-  "en": ""
+  "en": "But it says we get two free hamburgers. Isn't that nice?"
  },
  {
   "id": "s31.30A8",
@@ -4616,7 +4656,7 @@
   "speaker": "{first}",
   "scene": 98,
   "jp": "………ハズレ{sweat}{nl}",
-  "en": ""
+  "en": "...No luck{sweat}"
  },
  {
   "id": "s31.30BC",
@@ -4628,7 +4668,7 @@
   "speaker": "智恵",
   "scene": 98,
   "jp": "しょうがないですね。{nl}もともと当たりにくいものですし。{nl}",
-  "en": ""
+  "en": "Oh, well. The odds of winning are low to begin with."
  },
  {
   "id": "s31.30EC",
@@ -4640,7 +4680,7 @@
   "speaker": "智恵",
   "scene": 98,
   "jp": "あそこの席が空いてますね。{nl}早く座りましょう。{nl}もうすぐ始まりますよ。{nl}",
-  "en": ""
+  "en": "Those seats over there are free. Let's hurry and sit down. It's about to start."
  },
  {
   "id": "s31.310C",
@@ -4652,7 +4692,7 @@
   "speaker": "{first}",
   "scene": 98,
   "jp": "（ふう、終ったぞ）{nl}",
-  "en": ""
+  "en": "(Phew, it's over.)"
  },
  {
   "id": "s31.3124",
@@ -4664,7 +4704,7 @@
   "speaker": "智恵",
   "scene": 98,
   "jp": "おもしろかったぁ！{nl}あの主役の俳優さん、とっても{nl}カッコ良かったですね。{nl}",
-  "en": ""
+  "en": "That was so good! The actor in the leading role was terribly cool, wasn't he?"
  },
  {
   "id": "s31.313C",
@@ -4676,7 +4716,7 @@
   "speaker": "",
   "scene": 98,
   "jp": "男の生き様ってやつだね。",
-  "en": ""
+  "en": "That's how a real man lives."
  },
  {
   "id": "s31.3140",
@@ -4688,7 +4728,7 @@
   "speaker": "",
   "scene": 98,
   "jp": "究極の愛の形だね。",
-  "en": ""
+  "en": "That's the ultimate form of love."
  },
  {
   "id": "s31.3144",
@@ -4700,7 +4740,7 @@
   "speaker": "",
   "scene": 98,
   "jp": "女優の人がセクシーだよね。",
-  "en": ""
+  "en": "That's one sexy actress."
  },
  {
   "id": "s31.3174",
@@ -4712,7 +4752,7 @@
   "speaker": "智恵",
   "scene": 99,
   "jp": "そう！そう！あのシーン！{nl}",
-  "en": ""
+  "en": "Yes! Yes! That scene!"
  },
  {
   "id": "s31.3188",
@@ -4724,7 +4764,7 @@
   "speaker": "智恵",
   "scene": 99,
   "jp": "「男ならば負けるとわかっていても{nl}　戦わなければならない時がある！」{nl}",
-  "en": ""
+  "en": "\"There are times when a man must fight, even when he knows he will lose!\""
  },
  {
   "id": "s31.31A0",
@@ -4736,7 +4776,7 @@
   "speaker": "智恵",
   "scene": 99,
   "jp": "………な～んて、{nl}とってもカッコいいですよね。{nl}",
-  "en": ""
+  "en": "...Or something like that. Isn't that just the coolest thing?"
  },
  {
   "id": "s31.31CC",
@@ -4748,7 +4788,7 @@
   "speaker": "智恵",
   "scene": 99,
   "jp": "そうですよね、あんなに人を好きに{nl}なる事が出来るなんて………、{nl}",
-  "en": ""
+  "en": "It truly is. To be able to love someone that much..."
  },
  {
   "id": "s31.31E4",
@@ -4760,7 +4800,7 @@
   "speaker": "智恵",
   "scene": 99,
   "jp": "素敵ですよね………、{nl}ああいうのって憧れちゃいますね。{nl}",
-  "en": ""
+  "en": "It's wonderful... I can't help longing for something like that."
  },
  {
   "id": "s31.3210",
@@ -4772,7 +4812,7 @@
   "speaker": "智恵",
   "scene": 99,
   "jp": "ウフッフフフ、{nl}すごい胸でしたものね{sweat}{nl}",
-  "en": ""
+  "en": "Hee hee hee. She did have quite the figure{sweat}"
  },
  {
   "id": "s31.3238",
@@ -4784,7 +4824,7 @@
   "speaker": "{first}",
   "scene": 99,
   "jp": "（………………{nl}　か、感動ぉ～………、{nl}　思わず泣けちゃったよ{sigh}）{nl}（あれ、智恵？）{nl}",
-  "en": ""
+  "en": "(... Th-that was so moving... I actually cried{sigh}) (Huh? Tomoe?)"
  },
  {
   "id": "s31.3258",
@@ -4796,7 +4836,7 @@
   "speaker": "智恵",
   "scene": 99,
   "jp": "ふう。{nl}あ、すみません。{nl}今、感動をかみしめてたんです。{nl}",
-  "en": ""
+  "en": "Phew. Oh, I'm sorry. I was just savoring the emotion."
  },
  {
   "id": "s31.3270",
@@ -4808,7 +4848,7 @@
   "speaker": "",
   "scene": 99,
   "jp": "ねえねえ、あのシーンでさ………。",
-  "en": ""
+  "en": "Hey, hey, you know that scene...?"
  },
  {
   "id": "s31.3274",
@@ -4820,7 +4860,7 @@
   "speaker": "",
   "scene": 99,
   "jp": "俺も感動をかみしめよう。",
-  "en": ""
+  "en": "I'll savor the emotion too."
  },
  {
   "id": "s31.3278",
@@ -4832,7 +4872,7 @@
   "speaker": "",
   "scene": 99,
   "jp": "は、腹へった………。",
-  "en": ""
+  "en": "I-I'm starving..."
  },
  {
   "id": "s31.32AC",
@@ -4844,7 +4884,7 @@
   "speaker": "智恵",
   "scene": 100,
   "jp": "そうですよね。{nl}私もあのシーンで感動しました。{nl}いい映画ですよね。{nl}",
-  "en": ""
+  "en": "Yes, exactly. That scene moved me, too. It's a good movie, isn't it?"
  },
  {
   "id": "s31.32D8",
@@ -4856,7 +4896,7 @@
   "speaker": "智恵",
   "scene": 100,
   "jp": "………すばらしいわ。{nl}",
-  "en": ""
+  "en": "...Magnificent."
  },
  {
   "id": "s31.32E8",
@@ -4868,7 +4908,7 @@
   "speaker": "智恵",
   "scene": 100,
   "jp": "こういう映画はきっと何回みても{nl}飽きないと思います。{nl}とても参考になりますね。{nl}",
-  "en": ""
+  "en": "I'm sure I could see a movie like this any number of times and never tire of it. It's most instructive."
  },
  {
   "id": "s31.3318",
@@ -4880,7 +4920,7 @@
   "speaker": "智恵",
   "scene": 100,
   "jp": "ヘッヘヘ{sweat}{nl}何か食べに行きましょうか？{nl}",
-  "en": ""
+  "en": "Heh heh{sweat} Shall we go and get something to eat?"
  },
  {
   "id": "s31.3340",
@@ -4892,7 +4932,7 @@
   "speaker": "{first}",
   "scene": 100,
   "jp": "（う～ん………、{nl}　良く解んない映画だったぞ？）{nl}",
-  "en": ""
+  "en": "(Hmm... I couldn't make heads or tails of that movie.)"
  },
  {
   "id": "s31.3358",
@@ -4904,7 +4944,7 @@
   "speaker": "智恵",
   "scene": 100,
   "jp": "面白かったぁ！{nl}感動しちゃいましたね？{nl}",
-  "en": ""
+  "en": "That was so good! Wasn't it moving?"
  },
  {
   "id": "s31.3368",
@@ -4916,7 +4956,7 @@
   "speaker": "{first}",
   "scene": 100,
   "jp": "（え、えぇっ………！{nl}　どこで一体？）{nl}",
-  "en": ""
+  "en": "(Wh-what...?! Which part?)"
  },
  {
   "id": "s31.3380",
@@ -4928,7 +4968,7 @@
   "speaker": "智恵",
   "scene": 100,
   "jp": "特にあのシーン、監督の主張が{nl}良く表現されてて………、{nl}勉強になっちゃった♪{nl}",
-  "en": ""
+  "en": "That one scene in particular expressed the director's message so well... I learned a great deal♪"
  },
  {
   "id": "s31.3398",
@@ -4940,7 +4980,7 @@
   "speaker": "",
   "scene": 100,
   "jp": "主人公が立ち上がるシーンかな？",
-  "en": ""
+  "en": "When the hero stands up?"
  },
  {
   "id": "s31.339C",
@@ -4952,7 +4992,7 @@
   "speaker": "",
   "scene": 100,
   "jp": "女の子が泣き出すシーンだね？",
-  "en": ""
+  "en": "When the girl bursts into tears?"
  },
  {
   "id": "s31.33A0",
@@ -4964,7 +5004,7 @@
   "speaker": "",
   "scene": 100,
   "jp": "サルが逃げ出すシーンだね。",
-  "en": ""
+  "en": "When the monkey runs away."
  },
  {
   "id": "s31.33D0",
@@ -4976,7 +5016,7 @@
   "speaker": "智恵",
   "scene": 101,
   "jp": "そう、そう！{nl}溜め込んでいた、{nl}主人公の気持ちが爆発する時が……{nl}",
-  "en": ""
+  "en": "Yes, yes! When all the feelings the hero had bottled up finally explode..."
  },
  {
   "id": "s31.33E4",
@@ -4988,7 +5028,7 @@
   "speaker": "{first}",
   "scene": 101,
   "jp": "（なるほど、{nl}　そういう見方もあるか）{nl}",
-  "en": ""
+  "en": "(Huh, so that's one way to look at it.)"
  },
  {
   "id": "s31.3410",
@@ -5000,7 +5040,7 @@
   "speaker": "智恵",
   "scene": 101,
   "jp": "そう………、{nl}女の子、可哀相で………、{nl}私、泣けちゃった………。{nl}",
-  "en": ""
+  "en": "Yes... I felt so sorry for that girl... I couldn't help crying..."
  },
  {
   "id": "s31.3424",
@@ -5012,7 +5052,19 @@
   "speaker": "{first}",
   "scene": 101,
   "jp": "（そこだけという気もするが）{nl}",
-  "en": ""
+  "en": "(I get the feeling that's the only part that got to her.)"
+ },
+ {
+  "id": "s31.3448",
+  "at": [
+   13384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 101,
+  "jp": "………………………{nl}",
+  "en": "..."
  },
  {
   "id": "s31.3454",
@@ -5024,7 +5076,7 @@
   "speaker": "{first}",
   "scene": 101,
   "jp": "（………………………）{nl}",
-  "en": ""
+  "en": "(...)"
  },
  {
   "id": "s31.3464",
@@ -5036,7 +5088,7 @@
   "speaker": "智恵",
   "scene": 101,
   "jp": "サルなんて出て来ましたっけ？{nl}",
-  "en": ""
+  "en": "Was there a monkey in it?"
  },
  {
   "id": "s31.3470",
@@ -5048,7 +5100,7 @@
   "speaker": "{first}",
   "scene": 101,
   "jp": "（し、しまったぁぁ！！！）{nl}ご、ごめんなさい{sweat}{nl}",
-  "en": ""
+  "en": "(C-crap, I blew it!!!) S-sorry{sweat}"
  },
  {
   "id": "s31.3488",
@@ -5060,7 +5112,7 @@
   "speaker": "智恵",
   "scene": 101,
   "jp": "もう、ちゃんとみてたんですか！{nl}",
-  "en": ""
+  "en": "Honestly, were you even watching?!"
  },
  {
   "id": "s31.34B4",
@@ -5072,7 +5124,7 @@
   "speaker": "智恵",
   "scene": 101,
   "jp": "<name>、{nl}少し待っていただけますか。{nl}パンフレットを買ってきます。{nl}",
-  "en": ""
+  "en": "<name>, would you wait just a moment? I'm going to buy a program."
  },
  {
   "id": "s31.34D0",
@@ -5084,7 +5136,7 @@
   "speaker": "",
   "scene": 101,
   "jp": "一緒に行くよ。",
-  "en": ""
+  "en": "I'll go with you."
  },
  {
   "id": "s31.34D4",
@@ -5096,7 +5148,7 @@
   "speaker": "",
   "scene": 101,
   "jp": "俺、トイレにいってくる。",
-  "en": ""
+  "en": "I'll go use the restroom."
  },
  {
   "id": "s31.34D8",
@@ -5108,7 +5160,7 @@
   "speaker": "",
   "scene": 101,
   "jp": "ここで待っているね。",
-  "en": ""
+  "en": "I'll wait here."
  },
  {
   "id": "s31.350C",
@@ -5120,7 +5172,7 @@
   "speaker": "智恵",
   "scene": 102,
   "jp": "そうですね、一緒に行きましょう。{nl}",
-  "en": ""
+  "en": "All right, let's go together."
  },
  {
   "id": "s31.351C",
@@ -5132,7 +5184,7 @@
   "speaker": "智恵",
   "scene": 102,
   "jp": "パンフレットの他にも{nl}いろんなグッズが{nl}売っているみたいですよ。{nl}",
-  "en": ""
+  "en": "It looks as though they sell all sorts of merchandise besides the programs."
  },
  {
   "id": "s31.3548",
@@ -5144,7 +5196,7 @@
   "speaker": "智恵",
   "scene": 102,
   "jp": "え、ええ。{nl}じゃあ、ここで{nl}待ち合わせにしましょう。{nl}",
-  "en": ""
+  "en": "Oh, y-yes. Then let's meet back here."
  },
  {
   "id": "s31.3574",
@@ -5156,7 +5208,7 @@
   "speaker": "智恵",
   "scene": 102,
   "jp": "すみません。{nl}少しだけここで{nl}待っていてくださいね。{nl}",
-  "en": ""
+  "en": "I'm sorry. Please wait here for just a little while."
  },
  {
   "id": "s31.35A8",
@@ -5168,7 +5220,7 @@
   "speaker": "智恵",
   "scene": 102,
   "jp": "映画はいつ見に来てもいいですよね。{nl}<name>、{nl}どの映画にしますか？{nl}",
-  "en": ""
+  "en": "It's always nice to come and see a movie. <name>, which one shall we watch?"
  },
  {
   "id": "s31.35C4",
@@ -5180,7 +5232,7 @@
   "speaker": "",
   "scene": 102,
   "jp": "「嵐と共に去りぬ」にしよう。",
-  "en": ""
+  "en": "Let's see \"Gone with the Storm.\""
  },
  {
   "id": "s31.35C8",
@@ -5192,7 +5244,7 @@
   "speaker": "",
   "scene": 102,
   "jp": "「エイドーリアン４」がいいな。",
-  "en": ""
+  "en": "Let's see \"Adrialien 4.\""
  },
  {
   "id": "s31.35CC",
@@ -5204,7 +5256,7 @@
   "speaker": "",
   "scene": 102,
   "jp": "「それ行け！ガンダーロボ」かな。",
-  "en": ""
+  "en": "Let's see \"Go, Gunder Robo!\""
  },
  {
   "id": "s31.3600",
@@ -5216,7 +5268,7 @@
   "speaker": "智恵",
   "scene": 103,
   "jp": "あ、私この映画の{nl}原作を読みましたがとても感動できる{nl}ラブロマンスなんですよ。{nl}",
-  "en": ""
+  "en": "Oh, I've read the novel this movie is based on. It's a very moving love story."
  },
  {
   "id": "s31.3618",
@@ -5229,7 +5281,7 @@
   "speaker": "智恵",
   "scene": 103,
   "jp": "そうですね、この映画にしましょう。{nl}",
-  "en": ""
+  "en": "Yes, let's see this one."
  },
  {
   "id": "s31.3640",
@@ -5241,7 +5293,7 @@
   "speaker": "智恵",
   "scene": 103,
   "jp": "未知の宇宙生命体とバトルを繰り返す{nl}ＳＦアクション超大作ですね。{nl}今話題の映画ですよね。{nl}",
-  "en": ""
+  "en": "It's the sci-fi action epic with battle after battle against alien life-forms. Everyone's talking about it."
  },
  {
   "id": "s31.367C",
@@ -5253,7 +5305,7 @@
   "speaker": "智恵",
   "scene": 103,
   "jp": "アニメですか{sweat}{nl}嫌いじゃないんですが、{nl}ちょっと恥ずかしいですね{sweat}{nl}",
-  "en": ""
+  "en": "A cartoon{sweat} I don't dislike them, but it's a little embarrassing{sweat}"
  },
  {
   "id": "s31.3694",
@@ -5265,7 +5317,7 @@
   "speaker": "智恵",
   "scene": 103,
   "jp": "できれば他の作品にしませんか？{nl}",
-  "en": ""
+  "en": "If possible, could we choose something else?"
  },
  {
   "id": "s31.36C0",
@@ -5277,7 +5329,7 @@
   "speaker": "智恵",
   "scene": 103,
   "jp": "すみません。{nl}私、曲を選択するのに{nl}時間がかかりますから………、{nl}",
-  "en": ""
+  "en": "I'm sorry. It takes me some time to choose a song, so..."
  },
  {
   "id": "s31.36D8",
@@ -5289,7 +5341,7 @@
   "speaker": "智恵",
   "scene": 103,
   "jp": "先にお願いします。{nl}",
-  "en": ""
+  "en": "Please go ahead of me."
  },
  {
   "id": "s31.36E4",
@@ -5301,7 +5353,7 @@
   "speaker": "{first}",
   "scene": 103,
   "jp": "それじゃあ………、{nl}",
-  "en": ""
+  "en": "All right, then..."
  },
  {
   "id": "s31.36F4",
@@ -5313,7 +5365,7 @@
   "speaker": "",
   "scene": 103,
   "jp": "アフロ奈見江で。",
-  "en": ""
+  "en": "I'll do some Afro Namie."
  },
  {
   "id": "s31.36F8",
@@ -5325,7 +5377,7 @@
   "speaker": "",
   "scene": 103,
   "jp": "シャ団９で。",
-  "en": ""
+  "en": "I'll do some Sharan 9."
  },
  {
   "id": "s31.36FC",
@@ -5337,7 +5389,7 @@
   "speaker": "",
   "scene": 103,
   "jp": "虹色男のテーマだ。",
-  "en": ""
+  "en": "I'll do the Rainbow Dude theme."
  },
  {
   "id": "s31.3730",
@@ -5349,7 +5401,7 @@
   "speaker": "智恵",
   "scene": 104,
   "jp": "<name>、すごぉ～いっ！{nl}朱美が同じ曲を良く歌うんだけど、{nl}同じキーで歌えるなんて。{nl}",
-  "en": ""
+  "en": "<name>, that was amaaazing! Akemi often sings that song, but to think you can sing it in the same key!"
  },
  {
   "id": "s31.3764",
@@ -5361,7 +5413,7 @@
   "speaker": "智恵",
   "scene": 104,
   "jp": "シャ団９って………、{nl}………誰だっけ？{nl}",
-  "en": ""
+  "en": "Sharan 9... ...Who are they again?"
  },
  {
   "id": "s31.3774",
@@ -5373,7 +5425,7 @@
   "speaker": "{first}",
   "scene": 104,
   "jp": "（う、マイナーだったかな{sweat}）{nl}",
-  "en": ""
+  "en": "(Ugh, was that too obscure{sweat})"
  },
  {
   "id": "s31.3790",
@@ -5385,7 +5437,7 @@
   "speaker": "{first}",
   "scene": 104,
   "jp": "パキスタンの山奥でっ♪{nl}修行してっ♪………{nl}",
-  "en": ""
+  "en": "Deep in the hills of Pakistan♪ He trained and he trained♪..."
  },
  {
   "id": "s31.37A8",
@@ -5397,7 +5449,7 @@
   "speaker": "智恵",
   "scene": 104,
   "jp": "………<name>って、{nl}面白い歌、知ってるんですね{sweat}{nl}",
-  "en": ""
+  "en": "...You know some very amusing songs, <name>{sweat}"
  },
  {
   "id": "s31.37E0",
@@ -5409,7 +5461,7 @@
   "speaker": "朱美",
   "scene": 104,
   "jp": "ぶぅ～ん、だだだだだだっ！{nl}",
-  "en": ""
+  "en": "Vrooooom, rat-a-tat-tat-tat!"
  },
  {
   "id": "s31.37EC",
@@ -5421,7 +5473,7 @@
   "speaker": "{first}",
   "scene": 104,
   "jp": "な、なんだ！？{nl}",
-  "en": ""
+  "en": "Wh-what the heck?!"
  },
  {
   "id": "s31.3800",
@@ -5433,7 +5485,7 @@
   "speaker": "朱美",
   "scene": 104,
   "jp": "お元気娘１号、参上っ！！{nl}",
-  "en": ""
+  "en": "Peppy Girl Number One, on the scene!!"
  },
  {
   "id": "s31.3814",
@@ -5445,7 +5497,7 @@
   "speaker": "柊子",
   "scene": 104,
   "jp": "同じく２号、参上っ！！{nl}",
-  "en": ""
+  "en": "And Peppy Girl Number Two, on the scene!!"
  },
  {
   "id": "s31.3828",
@@ -5457,7 +5509,7 @@
   "speaker": "柊子",
   "scene": 104,
   "jp": "おや、おや？こんな所で{nl}密会している男女がおりますぞ。{nl}どないしましょ？{nl}",
-  "en": ""
+  "en": "Well, well, well! What've we got here? A couple sneaking off for a secret rendezvous! What'll we do?"
  },
  {
   "id": "s31.3844",
@@ -5469,7 +5521,7 @@
   "speaker": "朱美",
   "scene": 104,
   "jp": "やめときなはれ、{nl}「どちゃどちゃグツグツ」{nl}のカップルやないですか。{nl}",
-  "en": ""
+  "en": "Aw, leave 'em be! Can't ya see they're a couple, all stewy-gooey for each other?"
  },
  {
   "id": "s31.3860",
@@ -5481,7 +5533,7 @@
   "speaker": "柊子",
   "scene": 104,
   "jp": "そりゃ、{nl}「イチャイチャあつあつ」{nl}でんがな………。{nl}",
-  "en": ""
+  "en": "I think ya mean \"lovey-dovey,\" ya big lug..."
  },
  {
   "id": "s31.387C",
@@ -5493,7 +5545,7 @@
   "speaker": "朱美",
   "scene": 104,
   "jp": "おっと、おじゃまでしたか？{nl}",
-  "en": ""
+  "en": "Whoopsie, are we, like, interrupting?"
  },
  {
   "id": "s31.3890",
@@ -5505,7 +5557,7 @@
   "speaker": "柊子",
   "scene": 104,
   "jp": "こりゃまた失礼しました～。{nl}それじゃあね、お二人さん♪{nl}",
-  "en": ""
+  "en": "Well, pardon us, folks! See ya, you two♪"
  },
  {
   "id": "s31.38AC",
@@ -5517,7 +5569,7 @@
   "speaker": "",
   "scene": 104,
   "jp": "柊子と朱美もきてたんだ。",
-  "en": ""
+  "en": "So Shuko and Akemi are here too."
  },
  {
   "id": "s31.38B0",
@@ -5529,7 +5581,7 @@
   "speaker": "",
   "scene": 104,
   "jp": "び、びっくりした。",
-  "en": ""
+  "en": "Th-that scared me."
  },
  {
   "id": "s31.38B4",
@@ -5541,7 +5593,7 @@
   "speaker": "",
   "scene": 104,
   "jp": "さて、歌いますか。",
-  "en": ""
+  "en": "Well, let's sing."
  },
  {
   "id": "s31.38E8",
@@ -5553,7 +5605,7 @@
   "speaker": "智恵",
   "scene": 105,
   "jp": "アハハ{sigh}{nl}もう、柊子と朱美ったら{sweat}{nl}",
-  "en": ""
+  "en": "Ahaha{sigh} Honestly, those two! Shuko and Akemi will be the end of me{sweat}"
  },
  {
   "id": "s31.3914",
@@ -5565,7 +5617,7 @@
   "speaker": "智恵",
   "scene": 105,
   "jp": "本当、びっくりしました。{nl}まさか、{nl}柊子と朱美も来ていたなんて{sigh}{nl}",
-  "en": ""
+  "en": "It truly was a surprise. To think Shuko and Akemi were here, too{sigh}"
  },
  {
   "id": "s31.3940",
@@ -5577,7 +5629,7 @@
   "speaker": "智恵",
   "scene": 105,
   "jp": "<name>って、{nl}物事に動じないんですね{sweat}{nl}",
-  "en": ""
+  "en": "Nothing ever fazes you, does it, <name>{sweat}"
  },
  {
   "id": "s31.3978",
@@ -5589,7 +5641,7 @@
   "speaker": "智恵",
   "scene": 105,
   "jp": "ふう、少し難しい歌でしたね。{nl}結構間違えちゃいました。{nl}",
-  "en": ""
+  "en": "Phew, that song was a little difficult. I made quite a few mistakes."
  },
  {
   "id": "s31.398C",
@@ -5601,7 +5653,7 @@
   "speaker": "",
   "scene": 105,
   "jp": "結構、上手いじゃない。",
-  "en": ""
+  "en": "You're pretty good at it."
  },
  {
   "id": "s31.3990",
@@ -5613,7 +5665,7 @@
   "speaker": "",
   "scene": 105,
   "jp": "練習あるのみだね。",
-  "en": ""
+  "en": "You just need to practice."
  },
  {
   "id": "s31.3994",
@@ -5625,20 +5677,19 @@
   "speaker": "",
   "scene": 105,
   "jp": "ちょっとダメかな。",
-  "en": ""
+  "en": "That wasn't so great."
  },
  {
   "id": "s31.39C8",
   "at": [
-   14792,
-   26524
+   14792
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "智恵",
   "scene": 106,
   "jp": "ありがとうございます。{nl}",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "s31.39D8",
@@ -5650,7 +5701,7 @@
   "speaker": "智恵",
   "scene": 106,
   "jp": "レパートリーを増やそうと思って、{nl}初めての曲だったんですけど。{nl}お世辞でも嬉しいです。{nl}",
-  "en": ""
+  "en": "I wanted to expand my repertoire, so it was my first time singing it. I'm glad, even if you're being polite."
  },
  {
   "id": "s31.3A04",
@@ -5662,7 +5713,7 @@
   "speaker": "智恵",
   "scene": 106,
   "jp": "そうですよね。練習しないと{nl}上手く歌えないですよね。{nl}",
-  "en": ""
+  "en": "You're right. One can't sing well without practice."
  },
  {
   "id": "s31.3A18",
@@ -5674,7 +5725,7 @@
   "speaker": "智恵",
   "scene": 106,
   "jp": "もう少し上手く歌えるように{nl}頑張ってみますね。{nl}",
-  "en": ""
+  "en": "I'll work hard so that I can sing it a little better."
  },
  {
   "id": "s31.3A48",
@@ -5686,7 +5737,7 @@
   "speaker": "智恵",
   "scene": 106,
   "jp": "曲のレパートリーを{nl}増やそうと思ったんですけど、{nl}難しいですね。{nl}",
-  "en": ""
+  "en": "I was hoping to expand my repertoire, but it isn't easy."
  },
  {
   "id": "s31.3A60",
@@ -5698,7 +5749,7 @@
   "speaker": "智恵",
   "scene": 106,
   "jp": "やっぱり知っている曲の方が{nl}良かったですね{sweat}{nl}",
-  "en": ""
+  "en": "I should have stayed with a song I know, after all{sweat}"
  },
  {
   "id": "s31.3A90",
@@ -5710,7 +5761,7 @@
   "speaker": "智恵",
   "scene": 106,
   "jp": "少し喉がかわいてきましたね。{nl}なにか飲み物を注文しませんか？{nl}",
-  "en": ""
+  "en": "I'm getting a little thirsty. Shall we order something to drink?"
  },
  {
   "id": "s31.3AA4",
@@ -5722,7 +5773,7 @@
   "speaker": "",
   "scene": 106,
   "jp": "ジンジャーエールにしよう。",
-  "en": ""
+  "en": "I'll have a ginger ale."
  },
  {
   "id": "s31.3AA8",
@@ -5734,7 +5785,7 @@
   "speaker": "",
   "scene": 106,
   "jp": "ビールがいいな。",
-  "en": ""
+  "en": "I'll have a beer."
  },
  {
   "id": "s31.3AAC",
@@ -5746,7 +5797,7 @@
   "speaker": "",
   "scene": 106,
   "jp": "どれにしようかな。",
-  "en": ""
+  "en": "What'll I have...?"
  },
  {
   "id": "s31.3ADC",
@@ -5758,7 +5809,7 @@
   "speaker": "智恵",
   "scene": 107,
   "jp": "そうですね。{nl}私も同じものを注文しますね。{nl}",
-  "en": ""
+  "en": "Good idea. I'll order the same thing."
  },
  {
   "id": "s31.3B08",
@@ -5770,7 +5821,7 @@
   "speaker": "智恵",
   "scene": 107,
   "jp": "<name>！{nl}私達はまだ高校生ですよ。{nl}アルコールは禁止です！{nl}",
-  "en": ""
+  "en": "<name>! We are still in high school. Alcohol is forbidden!"
  },
  {
   "id": "s31.3B38",
@@ -5782,7 +5833,7 @@
   "speaker": "智恵",
   "scene": 107,
   "jp": "オレンジジュースなんてどうですか？{nl}",
-  "en": ""
+  "en": "How about some orange juice?"
  },
  {
   "id": "s31.3B44",
@@ -5794,7 +5845,7 @@
   "speaker": "{first}",
   "scene": 107,
   "jp": "そうだね、それにしようか。{nl}",
-  "en": ""
+  "en": "Yeah, let's go with that."
  },
  {
   "id": "s31.3B58",
@@ -5806,7 +5857,7 @@
   "speaker": "智恵",
   "scene": 107,
   "jp": "はい、オレンジジュースですね。{nl}じゃあ、私も同じものにしますね。{nl}",
-  "en": ""
+  "en": "All right, orange juice it is. Then I'll have the same."
  },
  {
   "id": "s31.3B88",
@@ -5818,7 +5869,7 @@
   "speaker": "智恵",
   "scene": 107,
   "jp": "あ、新曲が入ったみたいですね。{nl}私に歌える曲があれば嬉しいな。{nl}",
-  "en": ""
+  "en": "Oh, it looks as though they have some new songs in. I hope there's one I can sing."
  },
  {
   "id": "s31.3B9C",
@@ -5830,7 +5881,7 @@
   "speaker": "",
   "scene": 107,
   "jp": "知っている曲がないなあ。",
-  "en": ""
+  "en": "I don't know any of these."
  },
  {
   "id": "s31.3BA0",
@@ -5842,7 +5893,7 @@
   "speaker": "",
   "scene": 107,
   "jp": "「ガンダーロボ」の新曲があるぞ！",
-  "en": ""
+  "en": "There's a new \"Gunder Robo\" song!"
  },
  {
   "id": "s31.3BA4",
@@ -5854,7 +5905,7 @@
   "speaker": "",
   "scene": 107,
   "jp": "「Ｓｏｍｅｄａｙ」があるよ。",
-  "en": ""
+  "en": "They've got \"Someday.\""
  },
  {
   "id": "s31.3BD4",
@@ -5866,7 +5917,7 @@
   "speaker": "智恵",
   "scene": 108,
   "jp": "私も知っている曲が{nl}みあたらないですね。{nl}今回はあきらめましょう。{nl}",
-  "en": ""
+  "en": "I can't find any I know, either. Let's give up on it this time."
  },
  {
   "id": "s31.3C04",
@@ -5878,7 +5929,7 @@
   "speaker": "智恵",
   "scene": 108,
   "jp": "アニメの曲ですね。{nl}私は歌えないんですが、{nl}面白そうですね。{nl}",
-  "en": ""
+  "en": "That's an anime song, isn't it? I can't sing it myself, but it sounds like fun."
  },
  {
   "id": "s31.3C30",
@@ -5890,7 +5941,7 @@
   "speaker": "智恵",
   "scene": 108,
   "jp": "あ、この曲なら知っています。{nl}朱美から教えてもらいましたから。{nl}ちょっとチャレンジしてみますね♪{nl}",
-  "en": ""
+  "en": "Oh, I know this song. Akemi taught it to me. I think I'll give it a try♪"
  },
  {
   "id": "s31.3C64",
@@ -5902,7 +5953,7 @@
   "speaker": "智恵",
   "scene": 108,
   "jp": "この季節になると学園の花壇に{nl}球根を植えている{nl}女の子がいるんです。{nl}",
-  "en": ""
+  "en": "Around this time of year, there's a girl who plants bulbs in the academy's flower beds."
  },
  {
   "id": "s31.3C80",
@@ -5914,7 +5965,7 @@
   "speaker": "智恵",
   "scene": 108,
   "jp": "私も、今年は何か{nl}お花を育ててみようかな？{nl}",
-  "en": ""
+  "en": "Perhaps I should try growing some flowers this year, too."
  },
  {
   "id": "s31.3C94",
@@ -5926,7 +5977,7 @@
   "speaker": "",
   "scene": 108,
   "jp": "ヒアシンスなんかいいね。",
-  "en": ""
+  "en": "Hyacinths would be nice."
  },
  {
   "id": "s31.3C98",
@@ -5938,7 +5989,7 @@
   "speaker": "",
   "scene": 108,
   "jp": "ユリなんかいいね。",
-  "en": ""
+  "en": "Lilies would be nice."
  },
  {
   "id": "s31.3C9C",
@@ -5950,7 +6001,7 @@
   "speaker": "",
   "scene": 108,
   "jp": "ラフレシアなんかいいね。",
-  "en": ""
+  "en": "Rafflesias would be nice."
  },
  {
   "id": "s31.3CCC",
@@ -5962,7 +6013,7 @@
   "speaker": "智恵",
   "scene": 109,
   "jp": "そうねですね、{nl}ヒアシンスって可憐で{nl}可愛いですから。{nl}",
-  "en": ""
+  "en": "Yes, you're right. Hyacinths are so dainty and cute."
  },
  {
   "id": "s31.3CFC",
@@ -5974,7 +6025,7 @@
   "speaker": "智恵",
   "scene": 109,
   "jp": "でも、ユリって育てるのが{nl}大変なんですよ？{nl}",
-  "en": ""
+  "en": "But lilies are hard to grow, you know."
  },
  {
   "id": "s31.3D14",
@@ -5986,7 +6037,7 @@
   "speaker": "智恵",
   "scene": 109,
   "jp": "枯らしちゃうと悲しいから、{nl}もう少し簡単に育てられる{nl}花がいいですね。{nl}",
-  "en": ""
+  "en": "It would be sad if they withered, so I'd prefer a flower that's a little easier to grow."
  },
  {
   "id": "s31.3D44",
@@ -5998,7 +6049,7 @@
   "speaker": "智恵",
   "scene": 109,
   "jp": "え～と{sweat}{nl}ラフレシアはお店じゃ{nl}売ってないんじゃないかしら？{nl}",
-  "en": ""
+  "en": "Umm{sweat} I don't believe shops sell rafflesias, do they?"
  },
  {
   "id": "s31.3D58",
@@ -6010,7 +6061,7 @@
   "speaker": "{first}",
   "scene": 109,
   "jp": "（うう、ボケたのに真面目に{nl}　答えられてしまった{sweat}）{nl}",
-  "en": ""
+  "en": "(Ugh, I make a joke and she gives me a serious answer{sweat})"
  },
  {
   "id": "s31.3D80",
@@ -6022,7 +6073,7 @@
   "speaker": "",
   "scene": 109,
   "jp": "（智恵はどんな花をあげたら{nl}　喜ぶかな………）{nl}",
-  "en": ""
+  "en": "(I wonder what kind of flowers would make Tomoe happy...)"
  },
  {
   "id": "s31.3D98",
@@ -6034,7 +6085,7 @@
   "speaker": "智恵",
   "scene": 109,
   "jp": "<name>、{nl}どうしたんですか？{nl}",
-  "en": ""
+  "en": "<name>, is something the matter?"
  },
  {
   "id": "s31.3DB0",
@@ -6046,7 +6097,7 @@
   "speaker": "",
   "scene": 109,
   "jp": "花束をプレゼントしようかなと。",
-  "en": ""
+  "en": "I'm thinking of giving you a bouquet."
  },
  {
   "id": "s31.3DB4",
@@ -6058,7 +6109,7 @@
   "speaker": "",
   "scene": 109,
   "jp": "ラフレシア栽培セットを………。",
-  "en": ""
+  "en": "I'm after a rafflesia grow kit..."
  },
  {
   "id": "s31.3DB8",
@@ -6070,7 +6121,7 @@
   "speaker": "",
   "scene": 109,
   "jp": "お金がないなあと思って。",
-  "en": ""
+  "en": "I'm thinking about how broke I am."
  },
  {
   "id": "s31.3DFC",
@@ -6082,7 +6133,7 @@
   "speaker": "智恵",
   "scene": 111,
   "jp": "え、私に………{nl}",
-  "en": ""
+  "en": "What, for me...?"
  },
  {
   "id": "s31.3E10",
@@ -6094,7 +6145,7 @@
   "speaker": "智恵",
   "scene": 111,
   "jp": "………、{nl}男の人に花束貰うのって、{nl}す、すごくうれしいです{heart}{nl}",
-  "en": ""
+  "en": "... I'm s-so very happy to be given a bouquet by a boy{heart}"
  },
  {
   "id": "s31.3E40",
@@ -6106,7 +6157,7 @@
   "speaker": "智恵",
   "scene": 111,
   "jp": "そんなお花、売っていませんよ。{nl}",
-  "en": ""
+  "en": "They don't sell flowers like that."
  },
  {
   "id": "s31.3E4C",
@@ -6118,7 +6169,7 @@
   "speaker": "{first}",
   "scene": 111,
   "jp": "（うう、ボケただけなのに………）{nl}",
-  "en": ""
+  "en": "(Ugh, it was only a joke...)"
  },
  {
   "id": "s31.3E70",
@@ -6130,7 +6181,7 @@
   "speaker": "智恵",
   "scene": 111,
   "jp": "私、こうやって花を{nl}見ているだけでも楽しいですよ。{nl}",
-  "en": ""
+  "en": "I enjoy myself even just looking at the flowers like this."
  },
  {
   "id": "s31.3EA0",
@@ -6142,7 +6193,7 @@
   "speaker": "智恵",
   "scene": 111,
   "jp": "問題ですっ♪{nl}秋の七草は「はぎ、すすき、くず、{nl}なでしこ、おみなえし、ふじばかま」{nl}",
-  "en": ""
+  "en": "Quiz time♪ The seven flowers of autumn are bush clover, pampas grass, kudzu, pinks, patrinia, boneset..."
  },
  {
   "id": "s31.3EB8",
@@ -6154,7 +6205,7 @@
   "speaker": "智恵",
   "scene": 111,
   "jp": "さて最後の一つは何でしょう？{nl}",
-  "en": ""
+  "en": "Now, what is the seventh and last?"
  },
  {
   "id": "s31.3EC8",
@@ -6166,7 +6217,7 @@
   "speaker": "",
   "scene": 111,
   "jp": "あさがお",
-  "en": ""
+  "en": "Morning glory"
  },
  {
   "id": "s31.3ECC",
@@ -6178,7 +6229,7 @@
   "speaker": "",
   "scene": 111,
   "jp": "ききょう",
-  "en": ""
+  "en": "Bellflower"
  },
  {
   "id": "s31.3ED0",
@@ -6190,7 +6241,7 @@
   "speaker": "",
   "scene": 111,
   "jp": "ラフレシア",
-  "en": ""
+  "en": "Rafflesia"
  },
  {
   "id": "s31.3F04",
@@ -6202,7 +6253,7 @@
   "speaker": "智恵",
   "scene": 112,
   "jp": "ふふふ、{nl}秋の七草で言う「あさがお」は{nl}本当はききょうの事なんですよ。{nl}",
-  "en": ""
+  "en": "Hee hee. The \"morning glory\" in the old list of seven was actually the bellflower, you see."
  },
  {
   "id": "s31.3F30",
@@ -6214,7 +6265,7 @@
   "speaker": "智恵",
   "scene": 112,
   "jp": "ピンポ～ンッ！正解です。{nl}",
-  "en": ""
+  "en": "Ding-dong! That's correct."
  },
  {
   "id": "s31.3F40",
@@ -6226,7 +6277,7 @@
   "speaker": "智恵",
   "scene": 112,
   "jp": "<name>、{nl}それを知ってるのは{nl}結構、凄いですよ。{nl}",
-  "en": ""
+  "en": "<name>, it's rather impressive that you knew that."
  },
  {
   "id": "s31.3F74",
@@ -6238,7 +6289,7 @@
   "speaker": "智恵",
   "scene": 112,
   "jp": "ラフレシアはジャングルに咲く{nl}花ですから、{nl}秋とかに限定できないと思いますよ{sweat}{nl}",
-  "en": ""
+  "en": "Rafflesias bloom in the jungle, so I don't think you can pin them down to autumn{sweat}"
  },
  {
   "id": "s31.3F88",
@@ -6250,7 +6301,7 @@
   "speaker": "{first}",
   "scene": 112,
   "jp": "（ボケたのに………）{nl}",
-  "en": ""
+  "en": "(But I was joking...)"
  },
  {
   "id": "s31.3FB4",
@@ -6262,7 +6313,7 @@
   "speaker": "智恵",
   "scene": 112,
   "jp": "<name>はお花は好きですか？{nl}私はお花を見ていると心が{nl}和むので好きなんです。。{nl}",
-  "en": ""
+  "en": "<name>, do you like flowers? I'm fond of them because looking at them soothes my heart."
  },
  {
   "id": "s31.3FD0",
@@ -6274,7 +6325,7 @@
   "speaker": "",
   "scene": 112,
   "jp": "俺も心が和むから好きだよ。",
-  "en": ""
+  "en": "I like them. They soothe me too."
  },
  {
   "id": "s31.3FD4",
@@ -6286,7 +6337,7 @@
   "speaker": "",
   "scene": 112,
   "jp": "あまり好きじゃないな。",
-  "en": ""
+  "en": "I don't like them that much."
  },
  {
   "id": "s31.3FD8",
@@ -6298,7 +6349,7 @@
   "speaker": "",
   "scene": 112,
   "jp": "興味はある。",
-  "en": ""
+  "en": "I'm kind of interested."
  },
  {
   "id": "s31.400C",
@@ -6310,7 +6361,7 @@
   "speaker": "智恵",
   "scene": 113,
   "jp": "私と同じなんですね。{nl}私の部屋にも{nl}お花が飾ってあるんですよ。{nl}",
-  "en": ""
+  "en": "Then you're the same as me. I keep flowers in my room, too."
  },
  {
   "id": "s31.4038",
@@ -6322,7 +6373,7 @@
   "speaker": "智恵",
   "scene": 113,
   "jp": "そうですか。{nl}やっぱり男の人はあまり{nl}お花には興味が無いみたいですね。{nl}",
-  "en": ""
+  "en": "I see. I suppose boys really don't have much interest in flowers."
  },
  {
   "id": "s31.4064",
@@ -6334,7 +6385,7 @@
   "speaker": "智恵",
   "scene": 113,
   "jp": "部屋とかに飾ると良いですよ。{nl}それだけで雰囲気が変わりますから。{nl}一度試してみてはどうですか？{nl}",
-  "en": ""
+  "en": "You should put some in your room. That alone changes the whole atmosphere. Why not give it a try?"
  },
  {
   "id": "s31.4098",
@@ -6346,7 +6397,7 @@
   "speaker": "智恵",
   "scene": 113,
   "jp": "ここには盆栽もおいてあるんだ。{nl}なんか面白いですね。{nl}",
-  "en": ""
+  "en": "Oh, they have bonsai here, too. How interesting."
  },
  {
   "id": "s31.40AC",
@@ -6358,7 +6409,7 @@
   "speaker": "",
   "scene": 113,
   "jp": "ここの枝がいかん。",
-  "en": ""
+  "en": "This branch here is all wrong."
  },
  {
   "id": "s31.40B0",
@@ -6370,7 +6421,7 @@
   "speaker": "",
   "scene": 113,
   "jp": "なんでだろうね。",
-  "en": ""
+  "en": "I wonder why."
  },
  {
   "id": "s31.40B4",
@@ -6382,7 +6433,7 @@
   "speaker": "",
   "scene": 113,
   "jp": "よくわかんないな。",
-  "en": ""
+  "en": "I don't really get it."
  },
  {
   "id": "s31.40E8",
@@ -6394,7 +6445,7 @@
   "speaker": "智恵",
   "scene": 114,
   "jp": "<name>、{nl}盆栽のことがわかるんですか？{nl}",
-  "en": ""
+  "en": "<name>, do you know about bonsai?"
  },
  {
   "id": "s31.4100",
@@ -6406,7 +6457,7 @@
   "speaker": "智恵",
   "scene": 114,
   "jp": "なんだかシブイですね。{nl}少し感心しました。{nl}",
-  "en": ""
+  "en": "How very refined. I'm a little impressed."
  },
  {
   "id": "s31.4128",
@@ -6418,7 +6469,7 @@
   "speaker": "智恵",
   "scene": 114,
   "jp": "多分、お店の店長さんの{nl}趣味じゃないかと思うんですが。{nl}本当、どうしてでしょうね。{nl}",
-  "en": ""
+  "en": "I imagine it's the shop manager's hobby. But really, I wonder why, too."
  },
  {
   "id": "s31.4150",
@@ -6430,7 +6481,7 @@
   "speaker": "智恵",
   "scene": 114,
   "jp": "そうですよね。{nl}私もわからないです。{nl}",
-  "en": ""
+  "en": "You're right. I don't understand them, either."
  },
  {
   "id": "s31.4164",
@@ -6442,7 +6493,7 @@
   "speaker": "智恵",
   "scene": 114,
   "jp": "でも、こういうのも{nl}悪くないかもしれないですね。{nl}",
-  "en": ""
+  "en": "But perhaps this sort of thing isn't so bad."
  },
  {
   "id": "s31.4194",
@@ -6454,7 +6505,7 @@
   "speaker": "智恵",
   "scene": 114,
   "jp": "<name>は、{nl}どんな映画をよく見るのですか？{nl}",
-  "en": ""
+  "en": "<name>, what kind of movies do you usually watch?"
  },
  {
   "id": "s31.41AC",
@@ -6466,7 +6517,7 @@
   "speaker": "",
   "scene": 114,
   "jp": "アクションだね。",
-  "en": ""
+  "en": "Action movies."
  },
  {
   "id": "s31.41B0",
@@ -6478,7 +6529,7 @@
   "speaker": "",
   "scene": 114,
   "jp": "けっこう恋愛映画が多いよ。",
-  "en": ""
+  "en": "Romance movies, a lot of the time."
  },
  {
   "id": "s31.41B4",
@@ -6490,7 +6541,7 @@
   "speaker": "",
   "scene": 114,
   "jp": "アニメかなあ。",
-  "en": ""
+  "en": "Anime, I guess."
  },
  {
   "id": "s31.41E4",
@@ -6502,7 +6553,7 @@
   "speaker": "智恵",
   "scene": 115,
   "jp": "私はあまり見ないんですが、{nl}ああいうのもカッコ良いですよね。{nl}",
-  "en": ""
+  "en": "I don't watch them very often, but they're rather cool too, aren't they?"
  },
  {
   "id": "s31.4210",
@@ -6514,7 +6565,7 @@
   "speaker": "智恵",
   "scene": 115,
   "jp": "私もです。{nl}恋愛映画はよく見るんです。{nl}後、ホラー映画とかも好きですよ。{nl}",
-  "en": ""
+  "en": "Me too. I watch romance movies quite a bit. I'm fond of horror movies as well."
  },
  {
   "id": "s31.4238",
@@ -6526,7 +6577,7 @@
   "speaker": "智恵",
   "scene": 115,
   "jp": "アニメってどんなのですか？　{nl}いろいろありますけど。{nl}でも私はあまり見ないですね。{nl}",
-  "en": ""
+  "en": "What sort of anime? There are so many kinds. I don't watch it very much, though."
  },
  {
   "id": "s31.426C",
@@ -6538,7 +6589,7 @@
   "speaker": "智恵",
   "scene": 115,
   "jp": "最近、目が疲れやすいみたい。{nl}最近、遅くまで勉強しているから。{nl}",
-  "en": ""
+  "en": "My eyes seem to tire easily these days. I've been studying late into the night lately."
  },
  {
   "id": "s31.4280",
@@ -6550,7 +6601,7 @@
   "speaker": "",
   "scene": 115,
   "jp": "もっとがんばろう！",
-  "en": ""
+  "en": "Let's keep working even harder!"
  },
  {
   "id": "s31.4284",
@@ -6562,7 +6613,7 @@
   "speaker": "",
   "scene": 115,
   "jp": "たまには、遊びに行こうよ。",
-  "en": ""
+  "en": "Let's go out and have fun sometime."
  },
  {
   "id": "s31.4288",
@@ -6574,7 +6625,7 @@
   "speaker": "",
   "scene": 115,
   "jp": "勉強なんて止めようよ。",
-  "en": ""
+  "en": "Quit studying already."
  },
  {
   "id": "s31.42B8",
@@ -6586,7 +6637,7 @@
   "speaker": "智恵",
   "scene": 116,
   "jp": "ええ、そうですよね。{nl}やっぱり努力は必要ですよね。{nl}",
-  "en": ""
+  "en": "Yes, you're right. One does have to make an effort."
  },
  {
   "id": "s31.42E4",
@@ -6598,7 +6649,7 @@
   "speaker": "智恵",
   "scene": 116,
   "jp": "たしかに息抜きも{nl}必要かもしれないですね。{nl}よければ今度、誘ってくださいね。{nl}",
-  "en": ""
+  "en": "Perhaps I do need a breather now and then. If you'd like to, please ask me out sometime."
  },
  {
   "id": "s31.4310",
@@ -6610,7 +6661,7 @@
   "speaker": "智恵",
   "scene": 116,
   "jp": "もう！{nl}柊子や朱美みたいなこと{nl}言わないでください。{nl}",
-  "en": ""
+  "en": "Honestly! Please don't talk like Shuko and Akemi."
  },
  {
   "id": "s31.432C",
@@ -6622,7 +6673,7 @@
   "speaker": "智恵",
   "scene": 116,
   "jp": "でも、たしかにやりすぎは{nl}良くないですよね。{nl}",
-  "en": ""
+  "en": "But it's true that overdoing it isn't good."
  },
  {
   "id": "s31.435C",
@@ -6634,7 +6685,7 @@
   "speaker": "智恵",
   "scene": 116,
   "jp": "<name>は、{nl}日記とかつけてますか？　{nl}",
-  "en": ""
+  "en": "<name>, do you keep a diary?"
  },
  {
   "id": "s31.4374",
@@ -6646,7 +6697,7 @@
   "speaker": "智恵",
   "scene": 116,
   "jp": "私、小学生の頃から{nl}ずっと日記つけてて、{nl}１日も欠かしたことないんです。{nl}",
-  "en": ""
+  "en": "I've kept one ever since grade school, and I've never missed a single day."
  },
  {
   "id": "s31.438C",
@@ -6658,7 +6709,7 @@
   "speaker": "智恵",
   "scene": 116,
   "jp": "でも、昔の日記とか今読み返すと{nl}なんか恥ずかしいんですよね。{nl}",
-  "en": ""
+  "en": "But when I read my old diaries now, I find them rather embarrassing."
  },
  {
   "id": "s31.43A0",
@@ -6670,7 +6721,7 @@
   "speaker": "",
   "scene": 116,
   "jp": "俺は三日坊主だったな。",
-  "en": ""
+  "en": "I gave up on mine after three days."
  },
  {
   "id": "s31.43A4",
@@ -6682,7 +6733,7 @@
   "speaker": "",
   "scene": 116,
   "jp": "今度、読ませてもらいたいな。",
-  "en": ""
+  "en": "I'd like to read yours sometime."
  },
  {
   "id": "s31.43A8",
@@ -6694,7 +6745,7 @@
   "speaker": "",
   "scene": 116,
   "jp": "日記って面白い？",
-  "en": ""
+  "en": "Is keeping a diary fun?"
  },
  {
   "id": "s31.43DC",
@@ -6706,7 +6757,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "なれないと、{nl}結構キツイみたいですからね{sweat}{nl}でも、三日坊主は良くないですよ。{nl}",
-  "en": ""
+  "en": "It does seem to be quite hard until you're used to it{sweat} But giving up after three days is no good."
  },
  {
   "id": "s31.440C",
@@ -6718,7 +6769,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "え？、ダ、ダメですよ{sigh}{nl}まだ誰にも見せたことないですし、{nl}これは私だけの秘密なんですから{sigh}{nl}",
-  "en": ""
+  "en": "What? N-no, you can't{sigh} I've never shown it to anyone, and it's my own private secret{sigh}"
  },
  {
   "id": "s31.4438",
@@ -6730,7 +6781,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "そうですね。{nl}面白いとかじゃないですね。{nl}",
-  "en": ""
+  "en": "Let me see. It isn't really a matter of fun."
  },
  {
   "id": "s31.444C",
@@ -6742,7 +6793,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "私の場合はその日になにが{nl}起こったかを記録しておきたかったと{nl}いうのがありましたし。{nl}",
-  "en": ""
+  "en": "In my case, part of it was that I wanted to keep a record of what happened each day."
  },
  {
   "id": "s31.4464",
@@ -6754,7 +6805,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "それに「継続は力なり」って{nl}言うじゃないですか。{nl}",
-  "en": ""
+  "en": "And they do say that perseverance pays off, don't they?"
  },
  {
   "id": "s31.4478",
@@ -6766,7 +6817,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "これからも続けていこうと{nl}思っていますよ。{nl}",
-  "en": ""
+  "en": "I intend to keep it up from now on, too."
  },
  {
   "id": "s31.44A8",
@@ -6778,7 +6829,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "この間、部屋を片付けていたら{nl}おままごとのセットが出てきて、{nl}思わず懐かしくなりました。{nl}",
-  "en": ""
+  "en": "The other day I was tidying my room and out came my old playhouse set. It brought back such memories."
  },
  {
   "id": "s31.44C0",
@@ -6790,7 +6841,7 @@
   "speaker": "智恵",
   "scene": 117,
   "jp": "私、小さい頃{nl}ままごとが好きだったんです。{nl}",
-  "en": ""
+  "en": "I loved playing house when I was little."
  },
  {
   "id": "s31.44D4",
@@ -6802,7 +6853,7 @@
   "speaker": "",
   "scene": 117,
   "jp": "女の子らしいよね。",
-  "en": ""
+  "en": "That's pretty girly."
  },
  {
   "id": "s31.44D8",
@@ -6814,7 +6865,7 @@
   "speaker": "",
   "scene": 117,
   "jp": "俺もやらされた記憶があるなあ。",
-  "en": ""
+  "en": "I remember being made to play too."
  },
  {
   "id": "s31.44DC",
@@ -6826,7 +6877,7 @@
   "speaker": "",
   "scene": 117,
   "jp": "まったくわからん。",
-  "en": ""
+  "en": "I don't get it at all."
  },
  {
   "id": "s31.450C",
@@ -6838,7 +6889,7 @@
   "speaker": "智恵",
   "scene": 118,
   "jp": "そうですね。{nl}女の子ならきっと一度はおままごとを{nl}したことがあると思いますよ。{nl}",
-  "en": ""
+  "en": "I suppose so. I'm sure every girl has played house at least once."
  },
  {
   "id": "s31.453C",
@@ -6850,7 +6901,7 @@
   "speaker": "智恵",
   "scene": 118,
   "jp": "うふふ、多分お父さん役ですね。{nl}私も友達の男の子にやってもらった{nl}記憶がありますよ。{nl}",
-  "en": ""
+  "en": "Hee hee, you were the father, I expect. I remember having a boy I was friends with play that part, too."
  },
  {
   "id": "s31.4568",
@@ -6862,7 +6913,7 @@
   "speaker": "智恵",
   "scene": 118,
   "jp": "そうですよね。{nl}こんな話しをしても男の人には{nl}きっとわかんないですよね。{nl}",
-  "en": ""
+  "en": "Of course. A boy surely wouldn't understand, even if I told him about such things."
  },
  {
   "id": "s31.459C",
@@ -6874,7 +6925,7 @@
   "speaker": "智恵",
   "scene": 118,
   "jp": "最近、マナーの悪い人が{nl}多くないですか？{nl}",
-  "en": ""
+  "en": "Don't you think there are a lot of people with bad manners lately?"
  },
  {
   "id": "s31.45B0",
@@ -6886,7 +6937,7 @@
   "speaker": "智恵",
   "scene": 118,
   "jp": "さっきもタバコの投げ捨てとか{nl}する人がいたんですよ。{nl}ああいう人はサイテーだと思います。{nl}",
-  "en": ""
+  "en": "Just now, someone tossed a cigarette butt on the ground. I think people like that are the absolute worst."
  },
  {
   "id": "s31.45C8",
@@ -6898,7 +6949,7 @@
   "speaker": "",
   "scene": 118,
   "jp": "俺もそう思う。",
-  "en": ""
+  "en": "I think so too."
  },
  {
   "id": "s31.45CC",
@@ -6910,7 +6961,7 @@
   "speaker": "",
   "scene": 118,
   "jp": "しかたないんじゃない。",
-  "en": ""
+  "en": "I think that's just how it is."
  },
  {
   "id": "s31.45D0",
@@ -6922,7 +6973,7 @@
   "speaker": "",
   "scene": 118,
   "jp": "タバコ自体嫌いだ！",
-  "en": ""
+  "en": "I hate cigarettes, period!"
  },
  {
   "id": "s31.4604",
@@ -6934,7 +6985,7 @@
   "speaker": "智恵",
   "scene": 119,
   "jp": "そうですよね。{nl}やっぱり社会のマナーは{nl}守るべきですよね。{nl}",
-  "en": ""
+  "en": "Exactly. People ought to observe good manners in public."
  },
  {
   "id": "s31.4630",
@@ -6946,7 +6997,7 @@
   "speaker": "智恵",
   "scene": 119,
   "jp": "<name>！{nl}あなたまで{nl}そんなことを言うんですか。{nl}",
-  "en": ""
+  "en": "<name>! Don't tell me you think that way, too!"
  },
  {
   "id": "s31.464C",
@@ -6958,20 +7009,19 @@
   "speaker": "智恵",
   "scene": 119,
   "jp": "そんな考えだからマナーを{nl}守らない人が多いんですよ。{nl}",
-  "en": ""
+  "en": "It's because of that attitude that so many people have no manners."
  },
  {
   "id": "s31.4678",
   "at": [
-   18040,
-   23020
+   18040
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "智恵",
   "scene": 119,
   "jp": "そうですよね。{nl}",
-  "en": ""
+  "en": "Yes, I agree."
  },
  {
   "id": "s31.4688",
@@ -6983,7 +7033,7 @@
   "speaker": "智恵",
   "scene": 119,
   "jp": "タバコなんて吸わない人からすると、{nl}ただ煙たいだけで迷惑ですから。{nl}そう言ってもらえると嬉しいです。{nl}",
-  "en": ""
+  "en": "To those of us who don't smoke, it's nothing but a smelly nuisance. I'm glad to hear you say that."
  },
  {
   "id": "s31.46BC",
@@ -6995,7 +7045,7 @@
   "speaker": "智恵",
   "scene": 119,
   "jp": "あ、<name>！{nl}このへんに本のしおりが{nl}落ちてませんか？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Have you seen a bookmark lying around here?"
  },
  {
   "id": "s31.46DC",
@@ -7007,7 +7057,7 @@
   "speaker": "",
   "scene": 119,
   "jp": "見てないけど。",
-  "en": ""
+  "en": "No, I haven't seen one."
  },
  {
   "id": "s31.46E0",
@@ -7019,7 +7069,7 @@
   "speaker": "",
   "scene": 119,
   "jp": "一緒にさがすよ。",
-  "en": ""
+  "en": "I'll help you look for it."
  },
  {
   "id": "s31.470C",
@@ -7031,7 +7081,7 @@
   "speaker": "智恵",
   "scene": 120,
   "jp": "そうですか………。{nl}",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "s31.471C",
@@ -7043,7 +7093,7 @@
   "speaker": "智恵",
   "scene": 120,
   "jp": "木の葉みたいな{nl}革のしおりなんですけど………。{nl}もし見つけたら、教えてくださいね。{nl}",
-  "en": ""
+  "en": "It's a leather bookmark that looks like a tree leaf... If you find it, please let me know."
  },
  {
   "id": "s31.4748",
@@ -7055,7 +7105,7 @@
   "speaker": "智恵",
   "scene": 120,
   "jp": "ありがとう、助かります。{nl}革製で、{nl}木の葉の形をしているんです。{nl}………。{nl}………。{nl}………。{nl}",
-  "en": ""
+  "en": "Thank you, that's a great help. It's made of leather, in the shape of a tree leaf. ... ... ..."
  },
  {
   "id": "s31.4770",
@@ -7067,7 +7117,7 @@
   "speaker": "智恵",
   "scene": 120,
   "jp": "あ、あった！　よかった。{nl}このしおり、小学生の頃から{nl}使っていて愛着があるんです。{nl}",
-  "en": ""
+  "en": "Oh, here it is! Thank goodness. I've used this bookmark since grade school, so I'm attached to it."
  },
  {
   "id": "s31.4788",
@@ -7079,7 +7129,7 @@
   "speaker": "智恵",
   "scene": 120,
   "jp": "手伝ってくれて{nl}本当にありがとうございます。{nl}",
-  "en": ""
+  "en": "Thank you so very much for helping me."
  },
  {
   "id": "s31.4798",
@@ -7091,7 +7141,7 @@
   "speaker": "{first}",
   "scene": 120,
   "jp": "よかった、よかった。{nl}",
-  "en": ""
+  "en": "Great, all's well that ends well."
  },
  {
   "id": "s31.47C4",
@@ -7103,7 +7153,7 @@
   "speaker": "智恵",
   "scene": 120,
   "jp": "<name>。{nl}どんな本を探しているんですか？{nl}",
-  "en": ""
+  "en": "<name>, what sort of book are you looking for?"
  },
  {
   "id": "s31.47DC",
@@ -7115,7 +7165,7 @@
   "speaker": "",
   "scene": 120,
   "jp": "宿題の資料。",
-  "en": ""
+  "en": "Something for my homework."
  },
  {
   "id": "s31.47E0",
@@ -7127,7 +7177,7 @@
   "speaker": "",
   "scene": 120,
   "jp": "いや、誰かきてないかなって。",
-  "en": ""
+  "en": "Nah, just seeing who's here."
  },
  {
   "id": "s31.47E4",
@@ -7139,7 +7189,7 @@
   "speaker": "",
   "scene": 120,
   "jp": "小説でも読もうと思って。",
-  "en": ""
+  "en": "A novel to read, maybe."
  },
  {
   "id": "s31.4814",
@@ -7151,7 +7201,7 @@
   "speaker": "智恵",
   "scene": 121,
   "jp": "世界史かなにかですか？{nl}そういったのは一番奥にありますよ。{nl}一緒に探しましょう。{nl}",
-  "en": ""
+  "en": "World history, or something like that? Those are all the way in the back. Let's look together."
  },
  {
   "id": "s31.483C",
@@ -7163,7 +7213,7 @@
   "speaker": "智恵",
   "scene": 121,
   "jp": "今日は、{nl}あまり人がきてないみたいですね。{nl}",
-  "en": ""
+  "en": "There don't seem to be many people here today."
  },
  {
   "id": "s31.4850",
@@ -7175,7 +7225,7 @@
   "speaker": "智恵",
   "scene": 121,
   "jp": "他にいるのは、{nl}絵本のコーナーにいる親子連れ{nl}くらいじゃないですか？。{nl}",
-  "en": ""
+  "en": "The only others are that parent and child in the picture book corner, aren't they?"
  },
  {
   "id": "s31.4880",
@@ -7187,7 +7237,7 @@
   "speaker": "智恵",
   "scene": 121,
   "jp": "そうですね、{nl}シェイクスピアあたりが分かりやすし{nl}良いんじゃないかと思います。{nl}",
-  "en": ""
+  "en": "Let me see. I think something like Shakespeare would be good. He's easy to follow."
  },
  {
   "id": "s31.4898",
@@ -7199,7 +7249,7 @@
   "speaker": "智恵",
   "scene": 121,
   "jp": "もし他に読みたい小説があれば{nl}言ってください。{nl}面白い本を探してきますよ。{nl}",
-  "en": ""
+  "en": "If there's any other novel you'd like to read, please tell me. I'll go and find you an interesting one."
  },
  {
   "id": "s31.48CC",
@@ -7211,7 +7261,7 @@
   "speaker": "智恵",
   "scene": 121,
   "jp": "<name>、{nl}静かにしてくださいね。{nl}大きな音をたてると怒られますから。{nl}",
-  "en": ""
+  "en": "<name>, please be quiet. We'll be scolded if we make a lot of noise."
  },
  {
   "id": "s31.48E8",
@@ -7223,7 +7273,7 @@
   "speaker": "",
   "scene": 121,
   "jp": "そうだね。",
-  "en": ""
+  "en": "Yeah, okay."
  },
  {
   "id": "s31.48EC",
@@ -7235,7 +7285,7 @@
   "speaker": "",
   "scene": 121,
   "jp": "ほかの所にいかない。",
-  "en": ""
+  "en": "Let's go somewhere else."
  },
  {
   "id": "s31.48F0",
@@ -7247,7 +7297,7 @@
   "speaker": "",
   "scene": 121,
   "jp": "早く本を探しに行こう。",
-  "en": ""
+  "en": "Let's hurry and find that book."
  },
  {
   "id": "s31.4924",
@@ -7259,7 +7309,7 @@
   "speaker": "智恵",
   "scene": 122,
   "jp": "はい。{nl}そうしていただけると{nl}私も嬉しいです。{nl}",
-  "en": ""
+  "en": "Good. I'd be very glad if you would."
  },
  {
   "id": "s31.4950",
@@ -7271,7 +7321,7 @@
   "speaker": "智恵",
   "scene": 122,
   "jp": "あまり、静かなのはダメですか？{nl}しょうがないですね。{nl}",
-  "en": ""
+  "en": "Is it too quiet for you here? Oh, very well, then."
  },
  {
   "id": "s31.497C",
@@ -7283,7 +7333,7 @@
   "speaker": "智恵",
   "scene": 122,
   "jp": "ええ。そうですね。{nl}それでは{nl}なるべく静かに行きましょう。{nl}",
-  "en": ""
+  "en": "Yes, let's. Then let's go as quietly as we can."
  },
  {
   "id": "s31.49B0",
@@ -7295,7 +7345,7 @@
   "speaker": "智恵",
   "scene": 122,
   "jp": "ここはいろんな資料が{nl}そろっているので勉強しに来た時に{nl}すごく便利なんですよ。{nl}",
-  "en": ""
+  "en": "They have all sorts of reference materials here, so it's terribly convenient when I come to study."
  },
  {
   "id": "s31.49C8",
@@ -7307,7 +7357,7 @@
   "speaker": "",
   "scene": 122,
   "jp": "ＭＨＫの資料室並みだね。",
-  "en": ""
+  "en": "It rivals the MHK archives."
  },
  {
   "id": "s31.49CC",
@@ -7319,7 +7369,7 @@
   "speaker": "",
   "scene": 122,
   "jp": "本当、役に立つよ。",
-  "en": ""
+  "en": "It really is useful."
  },
  {
   "id": "s31.49D0",
@@ -7331,7 +7381,7 @@
   "speaker": "",
   "scene": 122,
   "jp": "多すぎてなにがなんだか。",
-  "en": ""
+  "en": "There's so much, I'm totally lost."
  },
  {
   "id": "s31.4A04",
@@ -7343,7 +7393,7 @@
   "speaker": "智恵",
   "scene": 123,
   "jp": "私も噂で聞いたことがあります。{nl}普段では見られないような本が{nl}いっぱいあるんですよね。{nl}",
-  "en": ""
+  "en": "I've heard rumors about those, too. They say they're full of books you'd never normally get to see."
  },
  {
   "id": "s31.4A1C",
@@ -7355,7 +7405,7 @@
   "speaker": "智恵",
   "scene": 123,
   "jp": "関係者しか入れないみたいですが、{nl}私も一度でいいから{nl}行ってみたいです。{nl}",
-  "en": ""
+  "en": "It seems only staff are allowed in, but I'd love to go there, even just once."
  },
  {
   "id": "s31.4A48",
@@ -7367,7 +7417,7 @@
   "speaker": "智恵",
   "scene": 123,
   "jp": "そうですよね。{nl}私もこの図書館には{nl}いつもお世話になっていますから。{nl}",
-  "en": ""
+  "en": "Isn't it? I'm always relying on this library, too."
  },
  {
   "id": "s31.4A74",
@@ -7379,7 +7429,7 @@
   "speaker": "智恵",
   "scene": 123,
   "jp": "しょうがないですよね。{nl}スゴイ量の本があるんですから。{nl}",
-  "en": ""
+  "en": "I don't blame you. There's an enormous number of books here."
  },
  {
   "id": "s31.4A8C",
@@ -7391,7 +7441,7 @@
   "speaker": "智恵",
   "scene": 123,
   "jp": "その内慣れてきますよ。{nl}それまでは私が欲しい本を{nl}探してきますから。{nl}",
-  "en": ""
+  "en": "You'll get used to it before long. Until then, I'll go and find the books you want for you."
  },
  {
   "id": "s31.4AC0",
@@ -7403,7 +7453,7 @@
   "speaker": "智恵",
   "scene": 123,
   "jp": "ちょっと、調子に乗りすぎて{nl}また本をいっぱい借りちゃいました{sweat}{nl}私の悪い癖だとは思うんですけど{sweat}{nl}",
-  "en": ""
+  "en": "I got a bit carried away and borrowed a pile of books again{sweat} It's a bad habit of mine, I know{sweat}"
  },
  {
   "id": "s31.4AD8",
@@ -7415,7 +7465,7 @@
   "speaker": "",
   "scene": 123,
   "jp": "俺がもってあげるよ。",
-  "en": ""
+  "en": "I'll carry them for you."
  },
  {
   "id": "s31.4ADC",
@@ -7427,7 +7477,7 @@
   "speaker": "",
   "scene": 123,
   "jp": "半分返してきた方が良いね。",
-  "en": ""
+  "en": "You'd better return half of them."
  },
  {
   "id": "s31.4AE0",
@@ -7439,7 +7489,7 @@
   "speaker": "",
   "scene": 123,
   "jp": "大変だねえ。",
-  "en": ""
+  "en": "You've got it rough, huh?"
  },
  {
   "id": "s31.4B14",
@@ -7451,7 +7501,7 @@
   "speaker": "智恵",
   "scene": 124,
   "jp": "あ、そんなの悪いですよ。{nl}私が持ちますから{sigh}{nl}",
-  "en": ""
+  "en": "Oh, I couldn't possibly let you. I'll carry them myself{sigh}"
  },
  {
   "id": "s31.4B24",
@@ -7463,7 +7513,7 @@
   "speaker": "{first}",
   "scene": 124,
   "jp": "いいから、いいから。{nl}",
-  "en": ""
+  "en": "It's fine, it's fine."
  },
  {
   "id": "s31.4B38",
@@ -7475,7 +7525,7 @@
   "speaker": "智恵",
   "scene": 124,
   "jp": "そう、ですか。{nl}すみません、迷惑かけちゃって。{nl}これからは気を付けますね。{nl}",
-  "en": ""
+  "en": "Are you... sure? I'm sorry to be such a bother. I'll be more careful from now on."
  },
  {
   "id": "s31.4B68",
@@ -7487,7 +7537,7 @@
   "speaker": "智恵",
   "scene": 124,
   "jp": "そうですよね。{nl}こんなに借りても後で{nl}大変になるのはわかっていますから。{nl}",
-  "en": ""
+  "en": "You're right. I know perfectly well I'll have a hard time later if I borrow this many."
  },
  {
   "id": "s31.4B90",
@@ -7499,7 +7549,7 @@
   "speaker": "智恵",
   "scene": 124,
   "jp": "はい{sweat}{nl}いつも持って帰るのに{nl}苦労するんです。{nl}",
-  "en": ""
+  "en": "Yes{sweat} It's always a struggle to get them all home."
  },
  {
   "id": "s31.4BA8",
@@ -7511,7 +7561,7 @@
   "speaker": "智恵",
   "scene": 124,
   "jp": "その後、もうこんなに借りるのは{nl}止めようって思うんですが………{sweat}{nl}",
-  "en": ""
+  "en": "And afterward I always tell myself I'll never borrow this many again, but...{sweat}"
  },
  {
   "id": "s31.4BDC",
@@ -7523,7 +7573,7 @@
   "speaker": "智恵",
   "scene": 124,
   "jp": "<name>{sigh}{sigh}{sigh}{nl}あ、あまり見ないでください。{nl}恥かしいんですからっ{sigh}{nl}",
-  "en": ""
+  "en": "<name>{sigh}{sigh}{sigh} P-please don't look at me so much. It's embarrassing{sigh}"
  },
  {
   "id": "s31.4BF8",
@@ -7535,7 +7585,7 @@
   "speaker": "",
   "scene": 124,
   "jp": "いや、可愛いなと思って。",
-  "en": ""
+  "en": "I was just thinking you look cute."
  },
  {
   "id": "s31.4BFC",
@@ -7547,7 +7597,7 @@
   "speaker": "",
   "scene": 124,
   "jp": "その水着似合うね。",
-  "en": ""
+  "en": "That swimsuit looks great on you."
  },
  {
   "id": "s31.4C00",
@@ -7559,7 +7609,7 @@
   "speaker": "",
   "scene": 124,
   "jp": "ご、ごめん。",
-  "en": ""
+  "en": "S-sorry."
  },
  {
   "id": "s31.4C30",
@@ -7571,7 +7621,7 @@
   "speaker": "智恵",
   "scene": 125,
   "jp": "も、もう、{nl}ばかぁ………{sigh}{nl}",
-  "en": ""
+  "en": "H-honestly, you dummy...{sigh}"
  },
  {
   "id": "s31.4C60",
@@ -7583,7 +7633,7 @@
   "speaker": "智恵",
   "scene": 125,
   "jp": "そ、そうですか。{nl}そうならいいんですが。{nl}",
-  "en": ""
+  "en": "I-is that so? Well, I do hope you're right."
  },
  {
   "id": "s31.4C8C",
@@ -7595,7 +7645,7 @@
   "speaker": "智恵",
   "scene": 125,
   "jp": "<name>、{nl}目がケダモノになってますよ{sweat}{nl}",
-  "en": ""
+  "en": "<name>, it isn't polite to stare{sweat}"
  },
  {
   "id": "s31.4CC8",
@@ -7607,7 +7657,7 @@
   "speaker": "智恵",
   "scene": 125,
   "jp": "水の中に入ると{nl}物が良く見えるって本当ですか？{nl}",
-  "en": ""
+  "en": "Is it true that you can see things clearly when you're underwater?"
  },
  {
   "id": "s31.4CE0",
@@ -7619,7 +7669,7 @@
   "speaker": "智恵",
   "scene": 125,
   "jp": "私、水中でうまく目を{nl}開けられなくて{sweat}{nl}",
-  "en": ""
+  "en": "I can't manage to keep my eyes open in the water{sweat}"
  },
  {
   "id": "s31.4CF4",
@@ -7631,7 +7681,7 @@
   "speaker": "",
   "scene": 125,
   "jp": "魚は目がいいのかな？",
-  "en": ""
+  "en": "Maybe fish have good eyesight?"
  },
  {
   "id": "s31.4CF8",
@@ -7643,20 +7693,19 @@
   "speaker": "",
   "scene": 125,
   "jp": "お風呂で練習だ。",
-  "en": ""
+  "en": "Practice in the bathtub."
  },
  {
   "id": "s31.4CFC",
   "at": [
-   19708,
-   25100
+   19708
   ],
   "n": 1,
   "box": "choice",
   "speaker": "",
   "scene": 125,
   "jp": "そうでもないな。",
-  "en": ""
+  "en": "Not really, no."
  },
  {
   "id": "s31.4D30",
@@ -7668,7 +7717,7 @@
   "speaker": "智恵",
   "scene": 126,
   "jp": "フフッ、{nl}そうかもしれないですね。{nl}",
-  "en": ""
+  "en": "Hee hee, perhaps they do."
  },
  {
   "id": "s31.4D58",
@@ -7680,7 +7729,7 @@
   "speaker": "智恵",
   "scene": 126,
   "jp": "あ、それやってみました。{nl}でもなんかうまくいかなくて{sweat}{nl}",
-  "en": ""
+  "en": "Oh, I did try that. But somehow it didn't go very well{sweat}"
  },
  {
   "id": "s31.4D88",
@@ -7692,7 +7741,7 @@
   "speaker": "智恵",
   "scene": 126,
   "jp": "ふーん、そうなんですか？{nl}じゃあ、メガネを外した時みたいに{nl}ぼやけて見えるんですか？{nl}",
-  "en": ""
+  "en": "Hmm, is that so? Then does everything look blurry, like when I take off my glasses?"
  },
  {
   "id": "s31.4DC4",
@@ -7704,7 +7753,7 @@
   "speaker": "智恵",
   "scene": 126,
   "jp": "プールに連れて来てもらったけど、{nl}私、あまり泳ぎが得意じゃないから{sweat}{nl}",
-  "en": ""
+  "en": "You were kind enough to bring me to the pool, but I'm not a very good swimmer{sweat}"
  },
  {
   "id": "s31.4DD8",
@@ -7716,7 +7765,7 @@
   "speaker": "",
   "scene": 126,
   "jp": "コーチしてあげよう。",
-  "en": ""
+  "en": "I'll be your coach."
  },
  {
   "id": "s31.4DDC",
@@ -7728,7 +7777,7 @@
   "speaker": "",
   "scene": 126,
   "jp": "泳げなくても良いんじゃない。",
-  "en": ""
+  "en": "It's fine if you can't swim."
  },
  {
   "id": "s31.4DE0",
@@ -7740,7 +7789,7 @@
   "speaker": "",
   "scene": 126,
   "jp": "アッハハ。",
-  "en": ""
+  "en": "Ahaha!"
  },
  {
   "id": "s31.4E14",
@@ -7752,7 +7801,7 @@
   "speaker": "智恵",
   "scene": 127,
   "jp": "………でも。{nl}",
-  "en": ""
+  "en": "...But..."
  },
  {
   "id": "s31.4E24",
@@ -7764,7 +7813,7 @@
   "speaker": "智恵",
   "scene": 127,
   "jp": "私、こういったことって{nl}覚えるの遅いんですよ。{nl}………それでも良いですか？{nl}",
-  "en": ""
+  "en": "I'm slow to learn this sort of thing. ...Is that still all right?"
  },
  {
   "id": "s31.4E38",
@@ -7776,7 +7825,7 @@
   "speaker": "{first}",
   "scene": 127,
   "jp": "まかせなさい！{nl}",
-  "en": ""
+  "en": "Leave it to me!"
  },
  {
   "id": "s31.4E4C",
@@ -7788,7 +7837,7 @@
   "speaker": "智恵",
   "scene": 127,
   "jp": "じゃあ………{nl}お願いしますね、コーチ{heart}{nl}",
-  "en": ""
+  "en": "Well then... I'm in your hands, Coach{heart}"
  },
  {
   "id": "s31.4E7C",
@@ -7800,7 +7849,7 @@
   "speaker": "智恵",
   "scene": 127,
   "jp": "そうですよね。{nl}それにまったく泳げないわけでも{nl}ないですから。{nl}",
-  "en": ""
+  "en": "I suppose you're right. Besides, it's not as if I can't swim at all."
  },
  {
   "id": "s31.4EB0",
@@ -7812,7 +7861,7 @@
   "speaker": "智恵",
   "scene": 127,
   "jp": "<name>、笑いましたね。{nl}人が気にしているのに………。{nl}",
-  "en": ""
+  "en": "<name>, you laughed, didn't you? Even though I'm self-conscious about it..."
  },
  {
   "id": "s31.4EEC",
@@ -7824,7 +7873,7 @@
   "speaker": "智恵",
   "scene": 127,
   "jp": "私、プールサイドの方で{nl}少し休んでいますね。{nl}",
-  "en": ""
+  "en": "I'm going to rest for a little while at the poolside."
  },
  {
   "id": "s31.4F00",
@@ -7836,7 +7885,7 @@
   "speaker": "",
   "scene": 127,
   "jp": "俺も一緒に休むよ。",
-  "en": ""
+  "en": "I'll rest with you."
  },
  {
   "id": "s31.4F04",
@@ -7848,7 +7897,7 @@
   "speaker": "",
   "scene": 127,
   "jp": "もうひと泳ぎしてくるよ。",
-  "en": ""
+  "en": "I'll go for one more swim."
  },
  {
   "id": "s31.4F08",
@@ -7860,7 +7909,7 @@
   "speaker": "",
   "scene": 127,
   "jp": "まだそんなに泳いでないよ。",
-  "en": ""
+  "en": "You've hardly swum at all yet."
  },
  {
   "id": "s31.4F3C",
@@ -7872,7 +7921,7 @@
   "speaker": "智恵",
   "scene": 128,
   "jp": "じゃあ、むこうに行きましょう。{nl}あそこなら空いていますよ。{nl}",
-  "en": ""
+  "en": "Then let's go over there. There's some free space."
  },
  {
   "id": "s31.4F68",
@@ -7884,7 +7933,7 @@
   "speaker": "智恵",
   "scene": 128,
   "jp": "ええ、わかりました。{nl}私はむこうで休んでいますね。{nl}",
-  "en": ""
+  "en": "All right. I'll be resting over there."
  },
  {
   "id": "s31.4F94",
@@ -7896,7 +7945,7 @@
   "speaker": "智恵",
   "scene": 128,
   "jp": "私、泳ぎも得意じゃないし、{nl}運動ができるわけでもないので{nl}少し泳ぐとすぐに疲れちゃうんです{sigh}{nl}",
-  "en": ""
+  "en": "I'm not a good swimmer, and I'm hardly athletic, so even a short swim wears me right out{sigh}"
  },
  {
   "id": "s31.4FAC",
@@ -7908,7 +7957,7 @@
   "speaker": "智恵",
   "scene": 128,
   "jp": "ごめんなさい。{nl}",
-  "en": ""
+  "en": "I'm sorry."
  },
  {
   "id": "s31.4FE0",
@@ -7920,7 +7969,7 @@
   "speaker": "智恵",
   "scene": 128,
   "jp": "<name>、{nl}それはいったいなんですか？{nl}",
-  "en": ""
+  "en": "<name>, what in the world is that?"
  },
  {
   "id": "s31.4FF8",
@@ -7932,7 +7981,7 @@
   "speaker": "智恵",
   "scene": 128,
   "jp": "あ、いえ。{nl}ちょっと興味があったもので。{nl}",
-  "en": ""
+  "en": "Oh, it's nothing. I was just a little curious."
  },
  {
   "id": "s31.500C",
@@ -7944,7 +7993,7 @@
   "speaker": "",
   "scene": 128,
   "jp": "ああ、耳栓だよ。",
-  "en": ""
+  "en": "Oh, these are earplugs."
  },
  {
   "id": "s31.5010",
@@ -7956,7 +8005,7 @@
   "speaker": "",
   "scene": 128,
   "jp": "これは鼻栓なんだ。",
-  "en": ""
+  "en": "This is a nose plug."
  },
  {
   "id": "s31.5014",
@@ -7968,7 +8017,7 @@
   "speaker": "",
   "scene": 128,
   "jp": "水中用コンタクトレンズなのだ。",
-  "en": ""
+  "en": "Underwater contact lenses!"
  },
  {
   "id": "s31.5044",
@@ -7980,7 +8029,7 @@
   "speaker": "智恵",
   "scene": 129,
   "jp": "あ、耳栓だったんですか。{nl}そうですね、これがあると{nl}耳に水が入らないから便利ですよね。{nl}",
-  "en": ""
+  "en": "Oh, they're earplugs? Yes, those must be handy for keeping the water out of your ears."
  },
  {
   "id": "s31.5078",
@@ -7992,7 +8041,7 @@
   "speaker": "智恵",
   "scene": 129,
   "jp": "へえ～、私初めて見ました。{nl}これって結構、{nl}面白い形をしているんですね。{nl}",
-  "en": ""
+  "en": "Really? I've never seen one before. It's rather a funny shape, isn't it?"
  },
  {
   "id": "s31.50A8",
@@ -8004,7 +8053,7 @@
   "speaker": "智恵",
   "scene": 129,
   "jp": "そんな便利なものがあるんですか？{nl}私にも売っている所を{nl}教えていただけますか？{nl}",
-  "en": ""
+  "en": "They make something that convenient? Could you tell me where they're sold, please?"
  },
  {
   "id": "s31.50BC",
@@ -8016,7 +8065,7 @@
   "speaker": "{first}",
   "scene": 129,
   "jp": "あ、ごめん{sigh}{nl}冗談だよ{sigh}{nl}",
-  "en": ""
+  "en": "Ah, sorry{sigh} I was kidding{sigh}"
  },
  {
   "id": "s31.50D4",
@@ -8028,7 +8077,7 @@
   "speaker": "智恵",
   "scene": 129,
   "jp": "なんだ、そうなんですか{sweat}{nl}",
-  "en": ""
+  "en": "Oh. So that's all it was{sweat}"
  },
  {
   "id": "s31.50E4",
@@ -8040,7 +8089,7 @@
   "speaker": "智恵",
   "scene": 129,
   "jp": "そうですよね、よくよく考えたら{nl}水中用のコンタクトレンズってもし{nl}あっても危険ですよね。{nl}",
-  "en": ""
+  "en": "Of course. Come to think of it, even if underwater contact lenses did exist, they'd be dangerous."
  },
  {
   "id": "s31.50FC",
@@ -8052,7 +8101,7 @@
   "speaker": "智恵",
   "scene": 129,
   "jp": "なくしたら{nl}見つかりそうもないですし{sweat}{nl}",
-  "en": ""
+  "en": "And if you lost one, you'd never find it again{sweat}"
  },
  {
   "id": "s31.5130",
@@ -8064,7 +8113,7 @@
   "speaker": "智恵",
   "scene": 129,
   "jp": "ねえ、<name>はコーヒー派？{nl}それとも紅茶派ですか？{nl}",
-  "en": ""
+  "en": "Tell me, <name>, do you prefer coffee? Or are you a tea person?"
  },
  {
   "id": "s31.514C",
@@ -8076,7 +8125,7 @@
   "speaker": "",
   "scene": 129,
   "jp": "コーヒーだ。",
-  "en": ""
+  "en": "Coffee."
  },
  {
   "id": "s31.5150",
@@ -8088,7 +8137,7 @@
   "speaker": "",
   "scene": 129,
   "jp": "紅茶だ。",
-  "en": ""
+  "en": "Tea."
  },
  {
   "id": "s31.5154",
@@ -8100,7 +8149,7 @@
   "speaker": "",
   "scene": 129,
   "jp": "やっぱりウーロン茶。",
-  "en": ""
+  "en": "Oolong, of course."
  },
  {
   "id": "s31.5184",
@@ -8112,7 +8161,7 @@
   "speaker": "智恵",
   "scene": 130,
   "jp": "そうなんですか。{nl}わたしはどちかかというと、{nl}紅茶のほうが好きなんです。{nl}",
-  "en": ""
+  "en": "Is that so? If I had to choose, I'd say I like tea better."
  },
  {
   "id": "s31.51B4",
@@ -8124,7 +8173,7 @@
   "speaker": "智恵",
   "scene": 130,
   "jp": "本当ですか？{nl}私も紅茶が好きなんです。{nl}",
-  "en": ""
+  "en": "Really? I love tea too."
  },
  {
   "id": "s31.51CC",
@@ -8136,7 +8185,7 @@
   "speaker": "智恵",
   "scene": 130,
   "jp": "でも、よく飲むのはパックの紅茶{nl}だったりするんですよ{sweat}{nl}",
-  "en": ""
+  "en": "Although what I usually drink is the kind that comes in a carton{sweat}"
  },
  {
   "id": "s31.51F4",
@@ -8148,7 +8197,7 @@
   "speaker": "智恵",
   "scene": 130,
   "jp": "アハハ、{nl}ウーロン茶は体にいいですから{sweat}{nl}",
-  "en": ""
+  "en": "Ahaha, well, oolong tea is good for you{sweat}"
  },
  {
   "id": "s31.5204",
@@ -8160,7 +8209,7 @@
   "speaker": "{first}",
   "scene": 130,
   "jp": "日本茶も好きだよ。{nl}",
-  "en": ""
+  "en": "I like green tea too."
  },
  {
   "id": "s31.5218",
@@ -8172,7 +8221,7 @@
   "speaker": "智恵",
   "scene": 130,
   "jp": "そ、そうですか………。{nl}",
-  "en": ""
+  "en": "D-do you..."
  },
  {
   "id": "s31.5244",
@@ -8184,7 +8233,7 @@
   "speaker": "智恵",
   "scene": 130,
   "jp": "あのー、<name>は{nl}ここの喫茶店にはよく来るんですか？{nl}",
-  "en": ""
+  "en": "Um, <name>, do you come to this cafe often?"
  },
  {
   "id": "s31.5260",
@@ -8196,7 +8245,7 @@
   "speaker": "",
   "scene": 130,
   "jp": "よく来る。",
-  "en": ""
+  "en": "All the time."
  },
  {
   "id": "s31.5264",
@@ -8208,7 +8257,7 @@
   "speaker": "",
   "scene": 130,
   "jp": "あまり来ないね。",
-  "en": ""
+  "en": "Not very often."
  },
  {
   "id": "s31.5268",
@@ -8220,7 +8269,7 @@
   "speaker": "",
   "scene": 130,
   "jp": "引越してきたばかりだから。",
-  "en": ""
+  "en": "I only just moved here."
  },
  {
   "id": "s31.5298",
@@ -8232,7 +8281,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "本当？じゃあ、常連さんなんですか？{nl}",
-  "en": ""
+  "en": "Really? Then you're one of the regulars?"
  },
  {
   "id": "s31.52AC",
@@ -8244,7 +8293,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "そういうのって{nl}少しカッコイイですね。{nl}",
-  "en": ""
+  "en": "There's something rather cool about that."
  },
  {
   "id": "s31.52D4",
@@ -8256,7 +8305,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "そうなんですか。{nl}私もあまりこの喫茶店は{nl}来たことなかったんです。{nl}",
-  "en": ""
+  "en": "I see. I haven't been to this cafe very often myself."
  },
  {
   "id": "s31.52EC",
@@ -8268,7 +8317,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "でも結構、雰囲気の良い所ですね。{nl}",
-  "en": ""
+  "en": "But it has quite a nice atmosphere, doesn't it?"
  },
  {
   "id": "s31.5310",
@@ -8280,7 +8329,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "あ、そうですよね。{nl}ごめんなさい。{nl}すっかり忘れていました。{nl}",
-  "en": ""
+  "en": "Oh, that's right. I'm sorry. It completely slipped my mind."
  },
  {
   "id": "s31.532C",
@@ -8292,7 +8341,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "でもなんだか、{nl}そういった感じがしなくて。{nl}",
-  "en": ""
+  "en": "Somehow, it just doesn't feel as if you're new here."
  },
  {
   "id": "s31.535C",
@@ -8304,7 +8353,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "前に柊子と朱美とでこのお店に入った{nl}時に、アンドレ・パフェって言うのを{nl}頼んだんだけど………{nl}",
-  "en": ""
+  "en": "When I came here with Shuko and Akemi a while ago, we ordered something called the Andre Parfait..."
  },
  {
   "id": "s31.5378",
@@ -8316,7 +8365,7 @@
   "speaker": "智恵",
   "scene": 131,
   "jp": "３人でも食べきれないくらいの{nl}ボリュームなの{sigh}{nl}大変だったんだから。{nl}",
-  "en": ""
+  "en": "It was so enormous that even the three of us couldn't finish it{sigh} It was quite an ordeal!"
  },
  {
   "id": "s31.5390",
@@ -8328,7 +8377,7 @@
   "speaker": "",
   "scene": 131,
   "jp": "そのパフェをたのもう！",
-  "en": ""
+  "en": "I'm ordering that parfait!"
  },
  {
   "id": "s31.5394",
@@ -8340,7 +8389,7 @@
   "speaker": "",
   "scene": 131,
   "jp": "俺、いちごパフェね。",
-  "en": ""
+  "en": "Strawberry parfait for me."
  },
  {
   "id": "s31.5398",
@@ -8352,7 +8401,7 @@
   "speaker": "",
   "scene": 131,
   "jp": "今度二人で食べようか？",
-  "en": ""
+  "en": "Want to share one sometime?"
  },
  {
   "id": "s31.53C8",
@@ -8364,7 +8413,7 @@
   "speaker": "智恵",
   "scene": 132,
   "jp": "あ、あの止めたほうが{sweat}{nl}",
-  "en": ""
+  "en": "Um, I really wouldn't, if I were you{sweat}"
  },
  {
   "id": "s31.53D4",
@@ -8376,7 +8425,7 @@
   "speaker": "{first}",
   "scene": 132,
   "jp": "いや、興味あるしね。{nl}",
-  "en": ""
+  "en": "Nah, now I'm curious."
  },
  {
   "id": "s31.53E8",
@@ -8388,7 +8437,7 @@
   "speaker": "ウエイトレス",
   "scene": 132,
   "jp": "（おまたせしました）{nl}",
-  "en": ""
+  "en": "(Thank you for waiting.)"
  },
  {
   "id": "s31.53F4",
@@ -8400,7 +8449,7 @@
   "speaker": "{first}",
   "scene": 132,
   "jp": "う、うお！{nl}こ、これは………。{nl}",
-  "en": ""
+  "en": "Wh-whoa! Th-this thing is..."
  },
  {
   "id": "s31.5408",
@@ -8412,7 +8461,7 @@
   "speaker": "智恵",
   "scene": 132,
   "jp": "あ、あはは、頑張ってくださいね。{nl}",
-  "en": ""
+  "en": "A-ahaha... Do your best, all right?"
  },
  {
   "id": "s31.5414",
@@ -8424,7 +8473,7 @@
   "speaker": "{first}",
   "scene": 132,
   "jp": "………。{nl}………。{nl}………。{nl}（………………………{nl}………………ゲ、ゲプッ{sigh}）{nl}",
-  "en": ""
+  "en": "...{nl}...{nl}...{nl}(... ...B-buuurp{sigh})"
  },
  {
   "id": "s31.5434",
@@ -8436,7 +8485,7 @@
   "speaker": "智恵",
   "scene": 132,
   "jp": "<name>、大丈夫ですか？{nl}すごいですね、{nl}全部食べちゃうなんて{sweat}{nl}",
-  "en": ""
+  "en": "<name>, are you all right? That's amazing. You actually ate the whole thing{sweat}"
  },
  {
   "id": "s31.544C",
@@ -8448,7 +8497,7 @@
   "speaker": "{first}",
   "scene": 132,
   "jp": "く、苦しくて、う、動けん{sigh}{nl}",
-  "en": ""
+  "en": "S-so full... C-can't move{sigh}"
  },
  {
   "id": "s31.5474",
@@ -8460,7 +8509,7 @@
   "speaker": "智恵",
   "scene": 132,
   "jp": "ウフフッ、<name>も{nl}けっこう甘いもの好きなんですね。{nl}私も同じ物を頼みますね{heart}{nl}",
-  "en": ""
+  "en": "Hee hee, you have quite a sweet tooth too, <name>. I'll order the same thing{heart}"
  },
  {
   "id": "s31.54A4",
@@ -8472,7 +8521,7 @@
   "speaker": "智恵",
   "scene": 132,
   "jp": "え、遠慮しておきます。{nl}あの後、お腹をこわしちゃって{sweat}{nl}しばらく食べる気がしないんです。{nl}",
-  "en": ""
+  "en": "I-I'll pass, thank you. It upset my stomach last time{sweat} I won't feel like eating one for quite a while."
  },
  {
   "id": "s31.54D8",
@@ -8484,7 +8533,7 @@
   "speaker": "智恵",
   "scene": 132,
   "jp": "最近、ハーブティーが{nl}お気に入りなんです。{nl}あの香りがなんともいえなくて。{nl}",
-  "en": ""
+  "en": "Lately I've become fond of herbal tea. I can't even describe how lovely it smells."
  },
  {
   "id": "s31.54F0",
@@ -8496,7 +8545,7 @@
   "speaker": "",
   "scene": 132,
   "jp": "へえ、どういうのが好きなの？",
-  "en": ""
+  "en": "Oh yeah? What kind do you like?"
  },
  {
   "id": "s31.54F4",
@@ -8508,7 +8557,7 @@
   "speaker": "",
   "scene": 132,
   "jp": "俺はアップルティーが好きだな。",
-  "en": ""
+  "en": "I like apple tea, myself."
  },
  {
   "id": "s31.54F8",
@@ -8520,7 +8569,7 @@
   "speaker": "",
   "scene": 132,
   "jp": "コーヒーが良い！",
-  "en": ""
+  "en": "Coffee's better!"
  },
  {
   "id": "s31.552C",
@@ -8532,7 +8581,7 @@
   "speaker": "智恵",
   "scene": 133,
   "jp": "今はペパーミントティーですね。{nl}あの透き通るような香りが{nl}たまらないです。{nl}",
-  "en": ""
+  "en": "Right now, it's peppermint tea. That crisp, clear scent is simply irresistible."
  },
  {
   "id": "s31.5558",
@@ -8544,7 +8593,7 @@
   "speaker": "智恵",
   "scene": 133,
   "jp": "アップルティーですか。{nl}私も好きですよ。{nl}",
-  "en": ""
+  "en": "Apple tea? I like that too."
  },
  {
   "id": "s31.556C",
@@ -8556,7 +8605,7 @@
   "speaker": "智恵",
   "scene": 133,
   "jp": "<name>も紅茶が{nl}好きみたいですね。{nl}",
-  "en": ""
+  "en": "It seems you're fond of tea as well, <name>."
  },
  {
   "id": "s31.5598",
@@ -8568,7 +8617,7 @@
   "speaker": "智恵",
   "scene": 133,
   "jp": "<name>は{nl}コーヒー党なんですね。{nl}私も嫌いではないんですが{sweat}{nl}",
-  "en": ""
+  "en": "So you're firmly on the side of coffee, <name>. Not that I dislike it myself{sweat}"
  },
  {
   "id": "s31.55D0",
@@ -8580,7 +8629,7 @@
   "speaker": "智恵",
   "scene": 133,
   "jp": "<name>、聞いてもらえますか。{nl}",
-  "en": ""
+  "en": "<name>, would you listen to this?"
  },
  {
   "id": "s31.55E4",
@@ -8592,7 +8641,7 @@
   "speaker": "智恵",
   "scene": 133,
   "jp": "この前に朱美と来た時なんですけど、{nl}朱美ったら紅茶にお砂糖を{nl}大さじで三杯も入れるんですよ{sweat}{nl}",
-  "en": ""
+  "en": "It's about the last time I came here with Akemi. She put three whole tablespoons of sugar in her tea{sweat}"
  },
  {
   "id": "s31.5600",
@@ -8604,7 +8653,7 @@
   "speaker": "智恵",
   "scene": 133,
   "jp": "私は美味しくないと思うんですけど。{nl}",
-  "en": ""
+  "en": "I can't imagine that tastes good."
  },
  {
   "id": "s31.5610",
@@ -8616,7 +8665,7 @@
   "speaker": "",
   "scene": 133,
   "jp": "それじゃあ砂糖水だね。",
-  "en": ""
+  "en": "That's just sugar water."
  },
  {
   "id": "s31.5614",
@@ -8628,7 +8677,7 @@
   "speaker": "",
   "scene": 133,
   "jp": "俺も美味しいと思うけど。",
-  "en": ""
+  "en": "Sounds tasty to me, though."
  },
  {
   "id": "s31.5618",
@@ -8640,7 +8689,7 @@
   "speaker": "",
   "scene": 133,
   "jp": "砂糖は入れないほうが良いよ。",
-  "en": ""
+  "en": "Tea's better without sugar."
  },
  {
   "id": "s31.5648",
@@ -8652,7 +8701,7 @@
   "speaker": "智恵",
   "scene": 134,
   "jp": "私もそう思います。{nl}そんなにお砂糖をいれると、{nl}もう紅茶ではないですよね。{nl}",
-  "en": ""
+  "en": "I think so too. With that much sugar in it, you can hardly call it tea anymore."
  },
  {
   "id": "s31.5670",
@@ -8664,7 +8713,7 @@
   "speaker": "智恵",
   "scene": 134,
   "jp": "<name>もそうなんですか？{nl}お砂糖の味しかしないと思いますが{sweat}{nl}私には信じられないですね{sweat}{nl}",
-  "en": ""
+  "en": "You too, <name>? But surely all you'd taste is the sugar{sweat} I find that hard to believe{sweat}"
  },
  {
   "id": "s31.56A4",
@@ -8676,7 +8725,7 @@
   "speaker": "智恵",
   "scene": 134,
   "jp": "そうですよね。{nl}お砂糖を入れない方が{nl}紅茶の味がよくわかりますよね。{nl}",
-  "en": ""
+  "en": "Exactly. You can appreciate the flavor of the tea so much better without sugar."
  },
  {
   "id": "s31.56D8",
@@ -8688,7 +8737,7 @@
   "speaker": "智恵",
   "scene": 134,
   "jp": "あ、あのね、<name>、{nl}いつもいろいろと{nl}相談に乗ってもらってるから、{nl}",
-  "en": ""
+  "en": "Um, you know, <name>, you're always letting me come to you for advice, so..."
  },
  {
   "id": "s31.56F8",
@@ -8700,7 +8749,7 @@
   "speaker": "智恵",
   "scene": 134,
   "jp": "………お礼に本をお貸ししよう{nl}と思って………迷惑かしら………{sigh}{nl}",
-  "en": ""
+  "en": "...I thought I'd lend you a book, as a thank-you... Or would that be a bother...{sigh}"
  },
  {
   "id": "s31.570C",
@@ -8712,7 +8761,7 @@
   "speaker": "",
   "scene": 134,
   "jp": "ぜひとも読みたい。",
-  "en": ""
+  "en": "I'd love to read it."
  },
  {
   "id": "s31.5710",
@@ -8724,7 +8773,7 @@
   "speaker": "",
   "scene": 134,
   "jp": "いやだね。",
-  "en": ""
+  "en": "No thanks."
  },
  {
   "id": "s31.573C",
@@ -8736,7 +8785,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "本当ですか。良かった。{nl}",
-  "en": ""
+  "en": "Really? I'm so glad."
  },
  {
   "id": "s31.574C",
@@ -8748,7 +8797,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "私、他にも色々考えたんだけど、{nl}男の人って何を喜んでくれるか{nl}解らなくって………。{nl}",
-  "en": ""
+  "en": "I thought about all sorts of other things too, but I just don't know what boys like to receive..."
  },
  {
   "id": "s31.5764",
@@ -8760,7 +8809,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "その本ね、この間読み終わって、{nl}凄く面白かったんです。{nl}",
-  "en": ""
+  "en": "I finished that book just the other day, and it was tremendously good."
  },
  {
   "id": "s31.5778",
@@ -8772,7 +8821,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "あなたにも{nl}読んでもらいたいなと思って。{nl}",
-  "en": ""
+  "en": "So I thought I'd like you to read it too."
  },
  {
   "id": "s31.57A4",
@@ -8784,7 +8833,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "あ、ごめんなさい。{nl}私、男の人って何を喜んでくれるか{nl}わからなくって………。{nl}",
-  "en": ""
+  "en": "Oh, I'm sorry. I just don't know what boys like to receive..."
  },
  {
   "id": "s31.57BC",
@@ -8796,7 +8845,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "そうね、迷惑よね。{nl}ごめんなさい。{nl}",
-  "en": ""
+  "en": "Of course. It would be a bother. I'm sorry."
  },
  {
   "id": "s31.57E8",
@@ -8808,7 +8857,7 @@
   "speaker": "{first}",
   "scene": 135,
   "jp": "（智恵ちゃんが何かをメモしてる{nl}　みたいだ）{nl}",
-  "en": ""
+  "en": "(Looks like Tomoe-chan's jotting something down.)"
  },
  {
   "id": "s31.5800",
@@ -8820,7 +8869,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "<name>、聞いてください。{nl}小説のアイディアが浮かんだんです！{nl}ミステリーでね………{nl}",
-  "en": ""
+  "en": "<name>, listen! I've just had an idea for a novel! It's a mystery, and..."
  },
  {
   "id": "s31.5818",
@@ -8832,7 +8881,7 @@
   "speaker": "{first}",
   "scene": 135,
   "jp": "ふむふむ。{nl}（智恵ちゃんが熱心に説明してくれ{nl}　ている………）{nl}",
-  "en": ""
+  "en": "Uh-huh, uh-huh. (Tomoe-chan's really getting into explaining it...)"
  },
  {
   "id": "s31.5830",
@@ -8844,7 +8893,7 @@
   "speaker": "智恵",
   "scene": 135,
   "jp": "………なんです。{nl}出来上がったら、<name>に{nl}一番最初に見てくださいね。{nl}",
-  "en": ""
+  "en": "...And that's the story. When it's finished, <name>, I want you to be the very first to see it."
  },
  {
   "id": "s31.5850",
@@ -8856,7 +8905,7 @@
   "speaker": "",
   "scene": 135,
   "jp": "ぜひ読ませてほしい。",
-  "en": ""
+  "en": "I'd love to read it."
  },
  {
   "id": "s31.5854",
@@ -8868,7 +8917,7 @@
   "speaker": "",
   "scene": 135,
   "jp": "いつごろできるの？",
-  "en": ""
+  "en": "When will it be done?"
  },
  {
   "id": "s31.5858",
@@ -8880,7 +8929,7 @@
   "speaker": "",
   "scene": 135,
   "jp": "いつでもいいや。",
-  "en": ""
+  "en": "Whenever's fine."
  },
  {
   "id": "s31.5888",
@@ -8892,7 +8941,7 @@
   "speaker": "智恵",
   "scene": 136,
   "jp": "はい。{nl}出来上がったら、{nl}真先に持ってきますね。{nl}",
-  "en": ""
+  "en": "I will. The moment it's finished, I'll bring it straight to you."
  },
  {
   "id": "s31.58B8",
@@ -8904,7 +8953,7 @@
   "speaker": "智恵",
   "scene": 136,
   "jp": "そうですね、{nl}今書いている小説の後ですから、{nl}来年の春くらいだと思います。{nl}",
-  "en": ""
+  "en": "Let me see. It has to wait until I finish the novel I'm writing now, so around next spring, I think."
  },
  {
   "id": "s31.58E4",
@@ -8916,7 +8965,7 @@
   "speaker": "智恵",
   "scene": 136,
   "jp": "あまり興味ないですか？{nl}いいアイディアだと{nl}思ったんですが{sweat}{nl}",
-  "en": ""
+  "en": "You're not very interested? And I thought it was such a good idea{sweat}"
  },
  {
   "id": "s31.5918",
@@ -8928,7 +8977,7 @@
   "speaker": "智恵",
   "scene": 136,
   "jp": "柊子の妹さんで遥ちゃんって{nl}会った事ありますか？{nl}遥ちゃん、とっても礼儀正しくって、{nl}",
-  "en": ""
+  "en": "Have you ever met Shuko's little sister, Haruka-chan? She's such a well-mannered girl."
  },
  {
   "id": "s31.5930",
@@ -8940,7 +8989,7 @@
   "speaker": "智恵",
   "scene": 136,
   "jp": "この前、{nl}「うちの姉がいつも迷惑掛けてます」{nl}って言われちゃったんです。{nl}",
-  "en": ""
+  "en": "The other day, she actually apologized to me for all the trouble her big sister causes!"
  },
  {
   "id": "s31.5948",
@@ -8952,7 +9001,19 @@
   "speaker": "智恵",
   "scene": 136,
   "jp": "あんな可愛い妹、欲しかったな。{nl}",
-  "en": ""
+  "en": "I wish I'd had a cute little sister like that."
+ },
+ {
+  "id": "s31.5958",
+  "at": [
+   22872
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 136,
+  "jp": "うるさいだけだ。",
+  "en": "It's just noisy."
  },
  {
   "id": "s31.595C",
@@ -8964,7 +9025,7 @@
   "speaker": "",
   "scene": 136,
   "jp": "姉妹しないの？",
-  "en": ""
+  "en": "Don't you have any sisters?"
  },
  {
   "id": "s31.5960",
@@ -8976,7 +9037,7 @@
   "speaker": "",
   "scene": 136,
   "jp": "俺もそう思うよ。",
-  "en": ""
+  "en": "Yeah, I wish I had one too."
  },
  {
   "id": "s31.5994",
@@ -8988,7 +9049,7 @@
   "speaker": "智恵",
   "scene": 137,
   "jp": "そんなことないと思います。{nl}きっと楽しくなりますよ！{nl}",
-  "en": ""
+  "en": "I don't think that's true at all. I'm sure it would be fun!"
  },
  {
   "id": "s31.59BC",
@@ -9000,7 +9061,19 @@
   "speaker": "智恵",
   "scene": 137,
   "jp": "ええ。{nl}私、一人っ子なものですから。{nl}姉妹ってなんか憧れがあるんです。{nl}",
-  "en": ""
+  "en": "No, I'm an only child. I suppose that's why I've always longed for a sister."
+ },
+ {
+  "id": "s31.59EC",
+  "at": [
+   23020
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 137,
+  "jp": "そうですよね。{nl}",
+  "en": "Yes, that's true."
  },
  {
   "id": "s31.59FC",
@@ -9012,7 +9085,7 @@
   "speaker": "智恵",
   "scene": 137,
   "jp": "やっぱり妹とかって良いですよね。{nl}お姉さんでも良いかな？{nl}きっとにぎやかで楽しいですよ。{nl}",
-  "en": ""
+  "en": "A little sister really would be nice. Or perhaps a big sister? It would be so lively and fun."
  },
  {
   "id": "s31.5A30",
@@ -9024,7 +9097,7 @@
   "speaker": "智恵",
   "scene": 137,
   "jp": "今いろいろとこの辺りも建物が建設{nl}されて便利になってきてますね。{nl}",
-  "en": ""
+  "en": "With all the new buildings going up, this area is becoming quite convenient, isn't it?"
  },
  {
   "id": "s31.5A44",
@@ -9036,7 +9109,7 @@
   "speaker": "智恵",
   "scene": 137,
   "jp": "できれば大きな書店ができてくれれば{nl}私としては嬉しいんですけど。{nl}",
-  "en": ""
+  "en": "Personally, I'd be delighted if they built a large bookstore."
  },
  {
   "id": "s31.5A58",
@@ -9048,7 +9121,7 @@
   "speaker": "",
   "scene": 137,
   "jp": "あると便利になるよね。",
-  "en": ""
+  "en": "Yeah, that'd be handy."
  },
  {
   "id": "s31.5A5C",
@@ -9060,7 +9133,7 @@
   "speaker": "",
   "scene": 137,
   "jp": "俺はいらないなあ。",
-  "en": ""
+  "en": "I don't really need one."
  },
  {
   "id": "s31.5A60",
@@ -9072,7 +9145,7 @@
   "speaker": "",
   "scene": 137,
   "jp": "それよりゲーセンがほしい。",
-  "en": ""
+  "en": "I'd rather have an arcade."
  },
  {
   "id": "s31.5A94",
@@ -9084,7 +9157,7 @@
   "speaker": "智恵",
   "scene": 138,
   "jp": "そうですよね。{nl}そうすれば、参考書とか小説とか{nl}学園帰りに買いやすくなりますよね。{nl}",
-  "en": ""
+  "en": "Wouldn't it? It would be so much easier to pick up study guides and novels on the way home from school."
  },
  {
   "id": "s31.5AC0",
@@ -9096,7 +9169,7 @@
   "speaker": "智恵",
   "scene": 138,
   "jp": "私は便利になると思いますよ。{nl}今だと途中の駅で{nl}降りないといけないですし。{nl}",
-  "en": ""
+  "en": "I do think it would be convenient. As it is, I have to get off the train partway home."
  },
  {
   "id": "s31.5AF0",
@@ -9108,7 +9181,7 @@
   "speaker": "智恵",
   "scene": 138,
   "jp": "ゲ、ゲームセンターですか？{nl}私は行かないので{nl}なくてもいいんですけど。{nl}",
-  "en": ""
+  "en": "A-an arcade? I don't go to them, so I could do without one."
  },
  {
   "id": "s31.5B08",
@@ -9120,7 +9193,7 @@
   "speaker": "智恵",
   "scene": 138,
   "jp": "そういえば朱美と柊子も{nl}同じようなことを言ってましたね。{nl}",
-  "en": ""
+  "en": "Come to think of it, Akemi and Shuko were saying the same sort of thing."
  },
  {
   "id": "s31.5B38",
@@ -9132,7 +9205,7 @@
   "speaker": "智恵",
   "scene": 138,
   "jp": "このあたりも結構{nl}変わっているんですよ。{nl}今、工事中のビルがありますよね？{nl}",
-  "en": ""
+  "en": "This neighborhood has changed quite a bit too. You know that building that's under construction?"
  },
  {
   "id": "s31.5B50",
@@ -9144,7 +9217,7 @@
   "speaker": "智恵",
   "scene": 138,
   "jp": "あそこって、{nl}前は優しいお婆さんのいる{nl}駄菓子屋さんだったんですよ。{nl}",
-  "en": ""
+  "en": "There used to be an old-fashioned candy shop there, run by a kind old lady."
  },
  {
   "id": "s31.5B68",
@@ -9156,7 +9229,7 @@
   "speaker": "",
   "scene": 138,
   "jp": "駄菓子屋にはよく行ったよ。",
-  "en": ""
+  "en": "I was always at the candy shop."
  },
  {
   "id": "s31.5B6C",
@@ -9168,7 +9241,7 @@
   "speaker": "",
   "scene": 138,
   "jp": "お店の人は、なぜかお婆さんだよね。",
-  "en": ""
+  "en": "Why is it always an old lady?"
  },
  {
   "id": "s31.5B70",
@@ -9180,7 +9253,7 @@
   "speaker": "",
   "scene": 138,
   "jp": "せちがらい世の中だねえ。",
-  "en": ""
+  "en": "It's a cold, hard world, huh?"
  },
  {
   "id": "s31.5BA4",
@@ -9192,7 +9265,7 @@
   "speaker": "智恵",
   "scene": 139,
   "jp": "男の人は特にそうですよね。{nl}でも、女の子も{nl}結構いってたりするんですよ。{nl}",
-  "en": ""
+  "en": "Boys especially, I imagine. But we girls went quite often too, you know."
  },
  {
   "id": "s31.5BD4",
@@ -9204,7 +9277,7 @@
   "speaker": "智恵",
   "scene": 139,
   "jp": "そういえばそうですよね。{nl}",
-  "en": ""
+  "en": "Now that you mention it, you're right."
  },
  {
   "id": "s31.5BE4",
@@ -9216,7 +9289,7 @@
   "speaker": "智恵",
   "scene": 139,
   "jp": "私の覚えているお店の人も{nl}お婆さんでしたね。{nl}なぜなんでしょうね？{nl}",
-  "en": ""
+  "en": "The shopkeeper I remember was an old lady too. I wonder why that is?"
  },
  {
   "id": "s31.5C0C",
@@ -9228,7 +9301,7 @@
   "speaker": "智恵",
   "scene": 139,
   "jp": "本当にそうですよね。{nl}最近は駄菓子屋さんがなくなって{nl}少し寂しいですよね。{nl}",
-  "en": ""
+  "en": "It truly is. Those little candy shops are disappearing these days, and it's a bit sad."
  },
  {
   "id": "s31.5C3C",
@@ -9240,7 +9313,7 @@
   "speaker": "{first}",
   "scene": 139,
   "jp": "ジェットコースターに行こうよ。{nl}",
-  "en": ""
+  "en": "Let's go on the roller coaster."
  },
  {
   "id": "s31.5C4C",
@@ -9252,7 +9325,7 @@
   "speaker": "智恵",
   "scene": 139,
   "jp": "そうですね。行きましょう。{nl}",
-  "en": ""
+  "en": "All right. Let's go."
  },
  {
   "id": "s31.5C68",
@@ -9264,7 +9337,7 @@
   "speaker": "智恵",
   "scene": 139,
   "jp": "ア、アハハ{sweat}{nl}ジェットコースターって{nl}すごいですね。{nl}",
-  "en": ""
+  "en": "A-ahaha{sweat} Roller coasters are really something, aren't they?"
  },
  {
   "id": "s31.5C80",
@@ -9276,7 +9349,7 @@
   "speaker": "",
   "scene": 139,
   "jp": "最高だったね！",
-  "en": ""
+  "en": "That was awesome!"
  },
  {
   "id": "s31.5C84",
@@ -9288,7 +9361,7 @@
   "speaker": "",
   "scene": 139,
   "jp": "びびっちゃったよ。",
-  "en": ""
+  "en": "I was scared stiff."
  },
  {
   "id": "s31.5C88",
@@ -9300,7 +9373,19 @@
   "speaker": "",
   "scene": 139,
   "jp": "もう一回乗ろうよ。",
-  "en": ""
+  "en": "Let's ride it again!"
+ },
+ {
+  "id": "s31.5CBC",
+  "at": [
+   23740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 140,
+  "jp": "そうですね。{nl}",
+  "en": "Well, yes."
  },
  {
   "id": "s31.5CD0",
@@ -9312,7 +9397,7 @@
   "speaker": "智恵",
   "scene": 140,
   "jp": "でも、できれば二人で{nl}ゆっくりできる所がいいですね。{nl}",
-  "en": ""
+  "en": "But if possible, I'd like to go somewhere the two of us can take our time."
  },
  {
   "id": "s31.5CFC",
@@ -9324,7 +9409,7 @@
   "speaker": "智恵",
   "scene": 140,
   "jp": "アハハ、乗ってる時、{nl}<name>すごい顔してましたよ{heart}{nl}",
-  "en": ""
+  "en": "Ahaha, you should have seen the face you were making on the ride, <name>{heart}"
  },
  {
   "id": "s31.5D10",
@@ -9336,7 +9421,7 @@
   "speaker": "{first}",
   "scene": 140,
   "jp": "そ、そうかな？！{nl}",
-  "en": ""
+  "en": "R-really!?"
  },
  {
   "id": "s31.5D34",
@@ -9348,7 +9433,7 @@
   "speaker": "智恵",
   "scene": 140,
   "jp": "ごめんなさい、{nl}遠慮しときますね{sigh}{nl}ちょっと疲れちゃった。{nl}",
-  "en": ""
+  "en": "I'm sorry, but I think I'll pass{sigh} I'm a little worn out."
  },
  {
   "id": "s31.5D64",
@@ -9360,7 +9445,7 @@
   "speaker": "{first}",
   "scene": 140,
   "jp": "ホラーハウスに行こうよ。{nl}",
-  "en": ""
+  "en": "Let's go to the Horror House."
  },
  {
   "id": "s31.5D74",
@@ -9372,7 +9457,7 @@
   "speaker": "智恵",
   "scene": 140,
   "jp": "そうですね。行きましょ♪{nl}",
-  "en": ""
+  "en": "Good idea. Let's go♪"
  },
  {
   "id": "s31.5D8C",
@@ -9384,7 +9469,7 @@
   "speaker": "智恵",
   "scene": 140,
   "jp": "アハハ、<name>、{nl}面白かったね{heart}{nl}",
-  "en": ""
+  "en": "Ahaha, that was fun, wasn't it, <name>{heart}"
  },
  {
   "id": "s31.5DA8",
@@ -9396,7 +9481,7 @@
   "speaker": "",
   "scene": 140,
   "jp": "こ、恐くなかったの？",
-  "en": ""
+  "en": "Y-you weren't scared?"
  },
  {
   "id": "s31.5DAC",
@@ -9408,7 +9493,7 @@
   "speaker": "",
   "scene": 140,
   "jp": "こ、恐くなかったよ、俺は。",
-  "en": ""
+  "en": "I-I wasn't scared. Not me."
  },
  {
   "id": "s31.5DB0",
@@ -9420,7 +9505,7 @@
   "speaker": "",
   "scene": 140,
   "jp": "こ、恐かった。",
-  "en": ""
+  "en": "Th-that was scary."
  },
  {
   "id": "s31.5DE4",
@@ -9432,7 +9517,7 @@
   "speaker": "智恵",
   "scene": 141,
   "jp": "あら、恐かったですよ。{nl}私だって女の子なんですもの。{nl}",
-  "en": ""
+  "en": "Why, of course I was scared. I am a girl, after all."
  },
  {
   "id": "s31.5DF4",
@@ -9444,7 +9529,7 @@
   "speaker": "{first}",
   "scene": 141,
   "jp": "（………そういやホラー映画が{nl}　好きなんだっけ{sweat}）{nl}",
-  "en": ""
+  "en": "(...Oh yeah, she's a horror movie fan{sweat})"
  },
  {
   "id": "s31.5E1C",
@@ -9456,7 +9541,7 @@
   "speaker": "智恵",
   "scene": 141,
   "jp": "そうよね？{nl}恐いっていうより、面白かったよね。{nl}",
-  "en": ""
+  "en": "I know! It wasn't so much scary as fun, was it?"
  },
  {
   "id": "s31.5E2C",
@@ -9468,7 +9553,7 @@
   "speaker": "{first}",
   "scene": 141,
   "jp": "そ、そうだね………。{nl}",
-  "en": ""
+  "en": "Y-yeah, I guess..."
  },
  {
   "id": "s31.5E50",
@@ -9480,7 +9565,7 @@
   "speaker": "智恵",
   "scene": 141,
   "jp": "本当ね、{nl}私も恐かった♪{nl}",
-  "en": ""
+  "en": "It really was. I was scared too♪"
  },
  {
   "id": "s31.5E60",
@@ -9492,7 +9577,7 @@
   "speaker": "{first}",
   "scene": 141,
   "jp": "（喜んでいるように見えるけど{sweat}）{nl}",
-  "en": ""
+  "en": "(She looks pretty happy about it to me{sweat})"
  },
  {
   "id": "s31.5E8C",
@@ -9504,7 +9589,7 @@
   "speaker": "智恵",
   "scene": 141,
   "jp": "<name>は何か飲みますか？{nl}ずっと歩いていて喉がカラカラに{nl}なっちゃった{sigh}{nl}",
-  "en": ""
+  "en": "<name>, would you like something to drink? After all that walking, my throat is parched{sigh}"
  },
  {
   "id": "s31.5EA8",
@@ -9516,7 +9601,7 @@
   "speaker": "",
   "scene": 141,
   "jp": "オレンジジュース",
-  "en": ""
+  "en": "Orange juice"
  },
  {
   "id": "s31.5EAC",
@@ -9528,7 +9613,7 @@
   "speaker": "",
   "scene": 141,
   "jp": "水道の水",
-  "en": ""
+  "en": "Tap water"
  },
  {
   "id": "s31.5EB0",
@@ -9540,7 +9625,7 @@
   "speaker": "",
   "scene": 141,
   "jp": "お金が無い。",
-  "en": ""
+  "en": "I'm out of money."
  },
  {
   "id": "s31.5EF8",
@@ -9552,7 +9637,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "ここのジュースは高いんですよね。{nl}でも遊園地の中ですから。{nl}",
-  "en": ""
+  "en": "The juice here is expensive, isn't it? But then, we are in an amusement park."
  },
  {
   "id": "s31.5F08",
@@ -9564,7 +9649,7 @@
   "speaker": "{first}",
   "scene": 143,
   "jp": "まあ、しょうがないか。{nl}",
-  "en": ""
+  "en": "Oh well, what can you do?"
  },
  {
   "id": "s31.5F1C",
@@ -9576,7 +9661,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "ふふ、そうですね。{nl}",
-  "en": ""
+  "en": "Hee hee, I suppose so."
  },
  {
   "id": "s31.5F40",
@@ -9588,7 +9673,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "ここの水道は有料なんですね{sweat}{nl}",
-  "en": ""
+  "en": "It seems they charge for the tap water here{sweat}"
  },
  {
   "id": "s31.5F4C",
@@ -9600,7 +9685,7 @@
   "speaker": "{first}",
   "scene": 143,
   "jp": "な、なにぃ！{nl}１００円も取るのか！！{nl}これなら自販機に方が良いぞ。{nl}",
-  "en": ""
+  "en": "Wh-what!? A hundred yen!? We'd be better off with a vending machine!"
  },
  {
   "id": "s31.5F68",
@@ -9612,7 +9697,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "そうですね、そうしましょう。{nl}",
-  "en": ""
+  "en": "You're right. Let's do that."
  },
  {
   "id": "s31.5F8C",
@@ -9624,7 +9709,7 @@
   "speaker": "{first}",
   "scene": 143,
   "jp": "しまった、お金がつきた………。{nl}",
-  "en": ""
+  "en": "Oh no, I'm flat broke..."
  },
  {
   "id": "s31.5F9C",
@@ -9636,7 +9721,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "あ、心配しなくていいですよ。{nl}私が出しておきますから。{nl}",
-  "en": ""
+  "en": "Oh, please don't worry. I'll pay for it."
  },
  {
   "id": "s31.5FAC",
@@ -9648,7 +9733,7 @@
   "speaker": "{first}",
   "scene": 143,
   "jp": "ごめん。後で返すよ。{nl}",
-  "en": ""
+  "en": "Sorry. I'll pay you back later."
  },
  {
   "id": "s31.5FC0",
@@ -9660,7 +9745,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "別にかまいませんよ{heart}{nl}",
-  "en": ""
+  "en": "I really don't mind{heart}"
  },
  {
   "id": "s31.5FEC",
@@ -9672,7 +9757,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "この遊園地って{nl}思ったより広いんです。{nl}",
-  "en": ""
+  "en": "This amusement park is bigger than I expected."
  },
  {
   "id": "s31.6000",
@@ -9684,7 +9769,7 @@
   "speaker": "智恵",
   "scene": 143,
   "jp": "一日では{nl}廻り切れないかもしれないですよ。{nl}",
-  "en": ""
+  "en": "We may not be able to get around it all in one day."
  },
  {
   "id": "s31.6014",
@@ -9696,7 +9781,7 @@
   "speaker": "",
   "scene": 143,
   "jp": "ゆっくり廻ろうよ。",
-  "en": ""
+  "en": "Let's take it slow."
  },
  {
   "id": "s31.6018",
@@ -9708,7 +9793,7 @@
   "speaker": "",
   "scene": 143,
   "jp": "じゃあ、急がないとね。",
-  "en": ""
+  "en": "Then we'd better hurry."
  },
  {
   "id": "s31.601C",
@@ -9720,7 +9805,7 @@
   "speaker": "",
   "scene": 143,
   "jp": "探検してみよう。",
-  "en": ""
+  "en": "Let's go exploring."
  },
  {
   "id": "s31.604C",
@@ -9732,7 +9817,7 @@
   "speaker": "智恵",
   "scene": 144,
   "jp": "そうですよね。{nl}急いで廻っても面白くないですよね。{nl}ゆっくり行きましょう。{nl}",
-  "en": ""
+  "en": "I agree. It's no fun if you rush through it. Let's take our time."
  },
  {
   "id": "s31.6078",
@@ -9744,7 +9829,7 @@
   "speaker": "智恵",
   "scene": 144,
   "jp": "そんなに急いでも疲れるだけですよ{sweat}{nl}私はゆっくり廻った方が良いですよ。{nl}",
-  "en": ""
+  "en": "Hurrying like that will only tire us out{sweat} I'd much rather go around slowly."
  },
  {
   "id": "s31.60A0",
@@ -9756,7 +9841,7 @@
   "speaker": "智恵",
   "scene": 144,
   "jp": "探検ですか？{nl}",
-  "en": ""
+  "en": "Exploring?"
  },
  {
   "id": "s31.60AC",
@@ -9768,7 +9853,7 @@
   "speaker": "{first}",
   "scene": 144,
   "jp": "遊園地をぐるりと{nl}一周するってのはどうかな？{nl}",
-  "en": ""
+  "en": "How about we do one big lap around the whole park?"
  },
  {
   "id": "s31.60C4",
@@ -9780,7 +9865,7 @@
   "speaker": "智恵",
   "scene": 144,
   "jp": "ふふ、面白そうですね。{nl}そうですね、そうしましょう。{nl}",
-  "en": ""
+  "en": "Hee hee, that sounds like fun. Yes, let's do that."
  },
  {
   "id": "s31.60F4",
@@ -9792,7 +9877,7 @@
   "speaker": "智恵",
   "scene": 144,
   "jp": "あ、<name>、{nl}広場の方でぬいぐるみショーを{nl}やっているみたいですよ。{nl}",
-  "en": ""
+  "en": "Oh, <name>, it looks like they're putting on a costumed character show over in the plaza."
  },
  {
   "id": "s31.6114",
@@ -9804,7 +9889,7 @@
   "speaker": "",
   "scene": 144,
   "jp": "可愛いぬいぐるみだね。",
-  "en": ""
+  "en": "Those characters are cute."
  },
  {
   "id": "s31.6118",
@@ -9816,7 +9901,7 @@
   "speaker": "",
   "scene": 144,
   "jp": "風船もらおうよ。",
-  "en": ""
+  "en": "Let's go get a balloon."
  },
  {
   "id": "s31.611C",
@@ -9828,7 +9913,7 @@
   "speaker": "",
   "scene": 144,
   "jp": "あんなの無視。",
-  "en": ""
+  "en": "Just ignore it."
  },
  {
   "id": "s31.6150",
@@ -9840,7 +9925,7 @@
   "speaker": "智恵",
   "scene": 145,
   "jp": "本当、可愛いですよね。{nl}見てください。{nl}あんなに子供が集まってますよ。{nl}",
-  "en": ""
+  "en": "They really are cute, aren't they? Look at all those children crowding around!"
  },
  {
   "id": "s31.617C",
@@ -9852,7 +9937,7 @@
   "speaker": "智恵",
   "scene": 145,
   "jp": "<name>、{nl}以外と子供っぽいところが{nl}あるんですね。{nl}",
-  "en": ""
+  "en": "<name>, you have quite a childlike side, don't you?"
  },
  {
   "id": "s31.6198",
@@ -9864,7 +9949,7 @@
   "speaker": "智恵",
   "scene": 145,
   "jp": "でも、そういうのって{nl}私は嫌いじゃないですよ。{nl}",
-  "en": ""
+  "en": "But I don't dislike that sort of thing, you know."
  },
  {
   "id": "s31.61C0",
@@ -9876,7 +9961,7 @@
   "speaker": "智恵",
   "scene": 145,
   "jp": "せっかく遊園地に来たんですから、{nl}少しだけでも見て行きませんか？{nl}きっと楽しいですよ。{nl}",
-  "en": ""
+  "en": "We've come all the way to an amusement park, so why don't we watch for just a bit? I'm sure it'll be fun."
  },
  {
   "id": "s31.61F4",
@@ -9888,7 +9973,7 @@
   "speaker": "智恵",
   "scene": 145,
   "jp": "この港の海ってキレイですよね。{nl}海は好きですか？{nl}",
-  "en": ""
+  "en": "The sea is beautiful here at the harbor, isn't it? Do you like the sea?"
  },
  {
   "id": "s31.6208",
@@ -9900,7 +9985,19 @@
   "speaker": "",
   "scene": 145,
   "jp": "海は大好き！",
-  "en": ""
+  "en": "I love the sea!"
+ },
+ {
+  "id": "s31.620C",
+  "at": [
+   25100
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 145,
+  "jp": "そうでもないな。",
+  "en": "Not really, no."
  },
  {
   "id": "s31.6210",
@@ -9912,7 +10009,7 @@
   "speaker": "",
   "scene": 145,
   "jp": "俺は山男なんだよ。",
-  "en": ""
+  "en": "I'm more of a mountain man."
  },
  {
   "id": "s31.6240",
@@ -9924,7 +10021,7 @@
   "speaker": "智恵",
   "scene": 146,
   "jp": "ふふ、そうですね。{nl}私、この街に幼稚園の時から{nl}住んでいるんです。{nl}",
-  "en": ""
+  "en": "Hee hee, I can tell. I've lived in this town ever since I was in kindergarten."
  },
  {
   "id": "s31.6258",
@@ -9936,7 +10033,7 @@
   "speaker": "智恵",
   "scene": 146,
   "jp": "この港にもよく来ました。{nl}そのせいかもしれないですね、{nl}私も海が好きなんです。{nl}",
-  "en": ""
+  "en": "I used to come to this harbor often. Perhaps that's why I love the sea too."
  },
  {
   "id": "s31.6288",
@@ -9948,7 +10045,7 @@
   "speaker": "智恵",
   "scene": 146,
   "jp": "そうですか。{nl}私はずっとこの街に住んでるから、{nl}海には愛着があるんです。{nl}",
-  "en": ""
+  "en": "I see. I've lived in this town all my life, so I'm quite attached to the sea."
  },
  {
   "id": "s31.62A4",
@@ -9960,7 +10057,7 @@
   "speaker": "智恵",
   "scene": 146,
   "jp": "でも、あまり泳げないですけど{sweat}{nl}",
-  "en": ""
+  "en": "Although I can hardly swim{sweat}"
  },
  {
   "id": "s31.62C8",
@@ -9972,7 +10069,7 @@
   "speaker": "智恵",
   "scene": 146,
   "jp": "ウフッ、{nl}山男には気を付けなくちゃね。{nl}",
-  "en": ""
+  "en": "Hee hee, I'd better be careful around mountain men, then."
  },
  {
   "id": "s31.62D8",
@@ -9984,7 +10081,7 @@
   "speaker": "{first}",
   "scene": 146,
   "jp": "（うーむ）{nl}",
-  "en": ""
+  "en": "(Hmmm.)"
  },
  {
   "id": "s31.6304",
@@ -9996,7 +10093,7 @@
   "speaker": "智恵",
   "scene": 146,
   "jp": "ここの公園は夕方をすぎると{nl}カップルでにぎわうらしいですよ。{nl}",
-  "en": ""
+  "en": "I hear this park gets quite crowded with couples once evening comes."
  },
  {
   "id": "s31.6318",
@@ -10008,7 +10105,7 @@
   "speaker": "",
   "scene": 146,
   "jp": "別の場所にしようか？",
-  "en": ""
+  "en": "Want to go somewhere else?"
  },
  {
   "id": "s31.631C",
@@ -10020,7 +10117,7 @@
   "speaker": "",
   "scene": 146,
   "jp": "ブリッジの方に行ってみよう。",
-  "en": ""
+  "en": "Let's head over to the bridge."
  },
  {
   "id": "s31.6320",
@@ -10032,7 +10129,7 @@
   "speaker": "",
   "scene": 146,
   "jp": "カップルに見えるかな？",
-  "en": ""
+  "en": "Think we look like a couple?"
  },
  {
   "id": "s31.6350",
@@ -10044,7 +10141,7 @@
   "speaker": "智恵",
   "scene": 147,
   "jp": "あ、いえ、{nl}別に気にしなくてもいいですよ。{nl}まだそんな時間じゃないですし。{nl}",
-  "en": ""
+  "en": "Oh, no, please don't worry about it. It isn't even that late yet."
  },
  {
   "id": "s31.637C",
@@ -10056,7 +10153,7 @@
   "speaker": "智恵",
   "scene": 147,
   "jp": "そうですね。{nl}あそこならみはらしも良いし、{nl}海も見えますし。行ってみましょう。{nl}",
-  "en": ""
+  "en": "Good idea. There's a nice view from there, and we can see the ocean too. Let's go."
  },
  {
   "id": "s31.63AC",
@@ -10068,7 +10165,7 @@
   "speaker": "智恵",
   "scene": 147,
   "jp": "………。{nl}あ、あの、………、{nl}",
-  "en": ""
+  "en": "... U-um... ..."
  },
  {
   "id": "s31.63C0",
@@ -10080,7 +10177,7 @@
   "speaker": "柊子",
   "scene": 147,
   "jp": "ぶぅ～ん、{nl}",
-  "en": ""
+  "en": "Vrooooom!"
  },
  {
   "id": "s31.63D0",
@@ -10092,7 +10189,7 @@
   "speaker": "朱美",
   "scene": 147,
   "jp": "だだだだだだっ！{nl}",
-  "en": ""
+  "en": "Rat-a-tat-tat-tat!"
  },
  {
   "id": "s31.63DC",
@@ -10104,7 +10201,7 @@
   "speaker": "{first}",
   "scene": 147,
   "jp": "（な、なんだ！？）{nl}",
-  "en": ""
+  "en": "(Wh-what the!?)"
  },
  {
   "id": "s31.63F8",
@@ -10116,7 +10213,7 @@
   "speaker": "柊子",
   "scene": 147,
   "jp": "お元気娘、力の１号、参上っ！！{nl}",
-  "en": ""
+  "en": "Peppy Girl Number One, Master of Power, has arrived!!"
  },
  {
   "id": "s31.640C",
@@ -10128,7 +10225,7 @@
   "speaker": "朱美",
   "scene": 147,
   "jp": "同じく技の２号、参上っ！！{nl}",
-  "en": ""
+  "en": "And Peppy Girl Number Two, Master of Skill, has arrived!!"
  },
  {
   "id": "s31.6420",
@@ -10140,7 +10237,7 @@
   "speaker": "柊子",
   "scene": 147,
   "jp": "おやおやぁ～、{nl}よいのですか？{nl}よいのですか？{nl}コーコーセイがこんな所に来てぇ{heart}{nl}",
-  "en": ""
+  "en": "My, my, myyy! Is this allowed? Is this allowed? High schoolers, in a place like this{heart}"
  },
  {
   "id": "s31.6440",
@@ -10152,7 +10249,7 @@
   "speaker": "朱美",
   "scene": 147,
   "jp": "へっへっへ、{nl}よいではないか？{nl}よいではないか？{nl}",
-  "en": ""
+  "en": "Heh heh heh! Oh, where's the harm? Where's the harm?"
  },
  {
   "id": "s31.645C",
@@ -10164,7 +10261,7 @@
   "speaker": "柊子",
   "scene": 147,
   "jp": "あ～れ～、{nl}おだいかん様ぁ{heart}{nl}",
-  "en": ""
+  "en": "Eeeeek! Have mercy, m'lord{heart}"
  },
  {
   "id": "s31.6474",
@@ -10176,7 +10273,7 @@
   "speaker": "柊子",
   "scene": 147,
   "jp": "あははは。{nl}",
-  "en": ""
+  "en": "Ahahaha!"
  },
  {
   "id": "s31.6488",
@@ -10188,7 +10285,7 @@
   "speaker": "朱美",
   "scene": 147,
   "jp": "それじゃあね～♪{nl}",
-  "en": ""
+  "en": "Well, see ya laterrr♪"
  },
  {
   "id": "s31.64A8",
@@ -10200,7 +10297,7 @@
   "speaker": "智恵",
   "scene": 147,
   "jp": "も、もう、二人ったら{sigh}{nl}ごめんね、<name>。{nl}",
-  "en": ""
+  "en": "H-honestly, those two{sigh} I'm sorry about that, <name>."
  },
  {
   "id": "s31.64E0",
@@ -10212,7 +10309,7 @@
   "speaker": "智恵",
   "scene": 147,
   "jp": "海って大きいですね。{nl}なんだか心まで広くなるような……{nl}",
-  "en": ""
+  "en": "The ocean is so vast, isn't it? I feel as if it's opening up my heart as well..."
  },
  {
   "id": "s31.64F4",
@@ -10224,7 +10321,7 @@
   "speaker": "智恵",
   "scene": 147,
   "jp": "ねえ、<name>、{nl}海の向こうには何があるのかしら。{nl}",
-  "en": ""
+  "en": "Tell me, <name>, what do you suppose lies across the sea?"
  },
  {
   "id": "s31.650C",
@@ -10236,7 +10333,7 @@
   "speaker": "{first}",
   "scene": 147,
   "jp": "（へ？む、難しい質問だな。）{nl}",
-  "en": ""
+  "en": "(Huh? Th-that's a tough question.)"
  },
  {
   "id": "s31.651C",
@@ -10248,7 +10345,7 @@
   "speaker": "",
   "scene": 147,
   "jp": "外国の陸地があるんじゃない。",
-  "en": ""
+  "en": "Some foreign country, I guess."
  },
  {
   "id": "s31.6520",
@@ -10260,7 +10357,7 @@
   "speaker": "",
   "scene": 147,
   "jp": "希望だよ！男のロマンがそこにある",
-  "en": ""
+  "en": "Hope! Adventure! A man's dreams!"
  },
  {
   "id": "s31.6524",
@@ -10272,7 +10369,7 @@
   "speaker": "",
   "scene": 147,
   "jp": "絶望の滝があるんだっけ？",
-  "en": ""
+  "en": "The Falls of Despair, right?"
  },
  {
   "id": "s31.6554",
@@ -10284,7 +10381,7 @@
   "speaker": "智恵",
   "scene": 148,
   "jp": "そうですよね。{nl}こうして海を眺めていると、{nl}想像がつかないですね。{nl}",
-  "en": ""
+  "en": "I suppose so. But when I'm gazing at the sea like this, I can hardly imagine it."
  },
  {
   "id": "s31.6584",
@@ -10296,7 +10393,7 @@
   "speaker": "智恵",
   "scene": 148,
   "jp": "大航海時代ですね。{nl}私も好きです。{nl}",
-  "en": ""
+  "en": "Like the Age of Exploration. I'm fond of that too."
  },
  {
   "id": "s31.659C",
@@ -10308,7 +10405,7 @@
   "speaker": "智恵",
   "scene": 148,
   "jp": "夢とロマン。ステキな言葉ですね。{nl}",
-  "en": ""
+  "en": "Dreams and adventure. What lovely words."
  },
  {
   "id": "s31.65C4",
@@ -10320,7 +10417,7 @@
   "speaker": "智恵",
   "scene": 148,
   "jp": "うふふ、面白いですね。{nl}もし本当にそうなっていたら{nl}どんな世界になるんでしょうね。{nl}",
-  "en": ""
+  "en": "Hee hee, that's funny. If it really were like that, I wonder what sort of world this would be."
  },
  {
   "id": "s31.65F8",
@@ -10332,7 +10429,7 @@
   "speaker": "智恵",
   "scene": 148,
   "jp": "今年の夏休みに、{nl}柊子達と海に行った時に。{nl}",
-  "en": ""
+  "en": "This summer vacation, when I went to the beach with Shuko and the others..."
  },
  {
   "id": "s31.660C",
@@ -10344,7 +10441,7 @@
   "speaker": "智恵",
   "scene": 148,
   "jp": "スキューバダイビングしようって{nl}誘われたんですけど………{nl}",
-  "en": ""
+  "en": "...they invited me to go scuba diving with them, but..."
  },
  {
   "id": "s31.6624",
@@ -10356,7 +10453,7 @@
   "speaker": "智恵",
   "scene": 148,
   "jp": "私、そういうの得意じゃないんで、{nl}断ったんです。{nl}でも、きっとステキなんでしょうね？{nl}",
-  "en": ""
+  "en": "I'm not good at that sort of thing, so I said no. Still, it must be wonderful, don't you think?"
  },
  {
   "id": "s31.663C",
@@ -10368,7 +10465,7 @@
   "speaker": "",
   "scene": 148,
   "jp": "俺が教えてあげるよ。",
-  "en": ""
+  "en": "I'll teach you."
  },
  {
   "id": "s31.6640",
@@ -10380,7 +10477,7 @@
   "speaker": "",
   "scene": 148,
   "jp": "柊子に教えてもらえば？",
-  "en": ""
+  "en": "Why not have Shuko teach you?"
  },
  {
   "id": "s31.6644",
@@ -10392,7 +10489,7 @@
   "speaker": "",
   "scene": 148,
   "jp": "俺も得意じゃないなあ。",
-  "en": ""
+  "en": "I'm not good at it either."
  },
  {
   "id": "s31.6678",
@@ -10404,7 +10501,7 @@
   "speaker": "智恵",
   "scene": 149,
   "jp": "………そうですね。{nl}もし、その時がきたらお願いします。{nl}",
-  "en": ""
+  "en": "...All right. If the time ever comes, I'll be counting on you."
  },
  {
   "id": "s31.669C",
@@ -10416,7 +10513,7 @@
   "speaker": "智恵",
   "scene": 149,
   "jp": "でも、きっと柊子の{nl}足手まといになっちゃうだけだから{sigh}{nl}やっぱり、いいです{sweat}{nl}",
-  "en": ""
+  "en": "But I'm sure I'd only slow Shuko down{sigh} I think I'll pass after all{sweat}"
  },
  {
   "id": "s31.66CC",
@@ -10428,7 +10525,7 @@
   "speaker": "智恵",
   "scene": 149,
   "jp": "私と同じですね。{nl}でも、正直にいうと、{nl}うらやましいです。{nl}",
-  "en": ""
+  "en": "Then you're the same as me. But to be honest, I do envy them."
  },
  {
   "id": "s31.66FC",
@@ -10440,7 +10537,7 @@
   "speaker": "{first}",
   "scene": 149,
   "jp": "今日は、指輪してるんだね。{nl}",
-  "en": ""
+  "en": "You're wearing a ring today, huh?"
  },
  {
   "id": "s31.670C",
@@ -10452,7 +10549,7 @@
   "speaker": "智恵",
   "scene": 149,
   "jp": "これはですね、{nl}お店で作ってもらったんです。{nl}",
-  "en": ""
+  "en": "Oh, this? I had it made for me at a shop."
  },
  {
   "id": "s31.6720",
@@ -10464,7 +10561,7 @@
   "speaker": "智恵",
   "scene": 149,
   "jp": "自分にあったデザインの{nl}指輪なんですよ。{nl}",
-  "en": ""
+  "en": "They design a ring that suits you personally."
  },
  {
   "id": "s31.6734",
@@ -10476,7 +10573,19 @@
   "speaker": "智恵",
   "scene": 149,
   "jp": "柊子にお店を教えてもらって、{nl}私も一つ作ってもらったんです。{nl}",
-  "en": ""
+  "en": "Shuko told me about the shop, so I had them make one for me too."
+ },
+ {
+  "id": "s31.6748",
+  "at": [
+   26440
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 149,
+  "jp": "似合うと思うよ。",
+  "en": "I think they'd suit you."
  },
  {
   "id": "s31.674C",
@@ -10488,7 +10597,7 @@
   "speaker": "",
   "scene": 149,
   "jp": "良いデザインだ。",
-  "en": ""
+  "en": "It's a nice design."
  },
  {
   "id": "s31.6750",
@@ -10500,7 +10609,7 @@
   "speaker": "",
   "scene": 149,
   "jp": "指輪ねえ。",
-  "en": ""
+  "en": "A ring, huh..."
  },
  {
   "id": "s31.6784",
@@ -10512,7 +10621,19 @@
   "speaker": "智恵",
   "scene": 150,
   "jp": "私は、あまりアクセサリーを{nl}身に付けたことがないので、{nl}そういってもらえると嬉しいです。{nl}",
-  "en": ""
+  "en": "I've hardly ever worn any accessories, so I'm very happy to hear you say that."
+ },
+ {
+  "id": "s31.679C",
+  "at": [
+   26524
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "智恵",
+  "scene": 150,
+  "jp": "ありがとうございます。{nl}",
+  "en": "Thank you very much."
  },
  {
   "id": "s31.67C0",
@@ -10524,7 +10645,7 @@
   "speaker": "智恵",
   "scene": 150,
   "jp": "私も気に入っているんです。{nl}また作ってもうらおうかなって{nl}思っているんですよ。{nl}",
-  "en": ""
+  "en": "I'm quite fond of it too. I've been thinking of having them make me another one."
  },
  {
   "id": "s31.67EC",
@@ -10536,7 +10657,7 @@
   "speaker": "智恵",
   "scene": 150,
   "jp": "すみません。{nl}あまり興味なかったみたいですね。{nl}",
-  "en": ""
+  "en": "I'm sorry. I see this doesn't interest you very much."
  },
  {
   "id": "s31.681C",
@@ -10548,7 +10669,7 @@
   "speaker": "智恵",
   "scene": 150,
   "jp": "「天の川」って見たことありますか？{nl}私、初めて見たときは感動しました。{nl}",
-  "en": ""
+  "en": "Have you ever seen the Milky Way? The first time I saw it, I was so moved."
  },
  {
   "id": "s31.6830",
@@ -10560,7 +10681,7 @@
   "speaker": "智恵",
   "scene": 150,
   "jp": "このあたりでは見れないんですけど、{nl}海にブリッジと空には「天の川」。{nl}",
-  "en": ""
+  "en": "You can't see it from around here, but just picture the bridge over the sea, and the Milky Way above."
  },
  {
   "id": "s31.6844",
@@ -10572,7 +10693,7 @@
   "speaker": "智恵",
   "scene": 150,
   "jp": "もし、見れるとしたら、{nl}とても良い絵になると思いませんか？{nl}",
-  "en": ""
+  "en": "If we could see that, don't you think it would make a beautiful picture?"
  },
  {
   "id": "s31.6858",
@@ -10584,7 +10705,7 @@
   "speaker": "",
   "scene": 150,
   "jp": "ロマンチックな夜だろうね。",
-  "en": ""
+  "en": "That'd be one romantic night."
  },
  {
   "id": "s31.685C",
@@ -10596,7 +10717,7 @@
   "speaker": "",
   "scene": 150,
   "jp": "天の川って何？",
-  "en": ""
+  "en": "What's the Milky Way?"
  },
  {
   "id": "s31.6860",
@@ -10608,7 +10729,7 @@
   "speaker": "",
   "scene": 150,
   "jp": "智恵の方がキレイだよ。",
-  "en": ""
+  "en": "You're prettier, Tomoe."
  },
  {
   "id": "s31.6894",
@@ -10620,7 +10741,7 @@
   "speaker": "智恵",
   "scene": 151,
   "jp": "ロマンチックですか。{nl}そうですよね、そうなると思います。{nl}一度でいいから見てみたいですよね。{nl}",
-  "en": ""
+  "en": "Romantic? Yes, I think it would be. I'd love to see it, even if only once."
  },
  {
   "id": "s31.68C0",
@@ -10632,7 +10753,7 @@
   "speaker": "智恵",
   "scene": 151,
   "jp": "天の川というのはですね、{nl}銀河系を横からみた姿なんです。{nl}織姫と彦星の物語に出てきますよ。{nl}",
-  "en": ""
+  "en": "The Milky Way is our galaxy, seen from the side. It appears in the legend of Orihime and Hikoboshi."
  },
  {
   "id": "s31.68F0",
@@ -10644,6 +10765,6 @@
   "speaker": "智恵",
   "scene": 151,
   "jp": "変な冗談はよしてください。{nl}聞いてる方が恥ずかしいですよ。{nl}",
-  "en": ""
+  "en": "Please don't make strange jokes. It's embarrassing just to listen to you."
  }
 ]

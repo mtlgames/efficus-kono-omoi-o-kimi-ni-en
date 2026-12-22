@@ -17,6 +17,7 @@ from pathlib import Path
 import dialogue
 import fad
 import font
+import gfx
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "script"
@@ -59,6 +60,14 @@ def insert_script(blob: bytes, meta: dict, entries: list[dict], text: dict[str, 
     for b in boxes:
         if b["id"] in text:
             word |= {o: (op, s) for o, op, s in box_words(blob, b, text[b["id"]])}
+        if b["id"] in dialogue.SPEAKERS:
+            tag = b["at"][0] - 4
+            while blob[tag + 3] not in (0x41, 0x42):  # clear the box, name tag
+                tag -= 4
+            if len(b["at"]) > 1 or blob[tag + 3] == 0x41:
+                raise ValueError(f"{b['id']}: no name tag of its own")
+            who = dialogue.SPEAKERS[b["id"]]
+            word[tag] = next(word[r] for e in entries if e["jp"] == who for r in e["refs"] if blob[r + 3] == 0x42)
     out = bytearray(blob)
     lo, hi = meta["code_end"], meta["str_end"]
     out[lo:hi] = bytes(hi - lo)
@@ -169,6 +178,7 @@ def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
     f0[3].data = bitmap[:at] + bytes(extra) + bitmap[at + len(extra):]
 
     insert_fields(exe, script["slps_015_49"], text | NAME_HINT)
+    gfx.apply(exe, recs["FILES.FAD"])
     for a, r in recs.items():
         data, table = fad.pack_archive(r)
         (disc / a).write_bytes(data)

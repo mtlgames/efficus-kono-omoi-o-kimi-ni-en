@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "うわー！いきなり雨が降ってきた。{nl}夕立か、まいっちゃうなぁ。{nl}",
-  "en": ""
+  "en": "Whoa! It just started pouring out of nowhere. A sudden shower, huh? Just great."
  },
  {
   "id": "s21.0084",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あれ、小犬がいる………{nl}",
-  "en": ""
+  "en": "Huh, there's a puppy..."
  },
  {
   "id": "s21.0090",
@@ -33,7 +33,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "首輪がついてるけど飼い犬なのかな？{nl}おまえ、ご主人様はどうしたんだ？{nl}ずぶ濡れになって可哀想だな。{nl}",
-  "en": ""
+  "en": "It's got a collar, so it must be somebody's pet. Hey, where's your owner? You're soaked, you poor thing."
  },
  {
   "id": "s21.00A8",
@@ -45,7 +45,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "抱き上げる",
-  "en": ""
+  "en": "Pick it up"
  },
  {
   "id": "s21.00AC",
@@ -57,7 +57,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "どうするか考える",
-  "en": ""
+  "en": "Think about what to do"
  },
  {
   "id": "s21.00B0",
@@ -69,7 +69,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "しかとする",
-  "en": ""
+  "en": "Ignore it"
  },
  {
   "id": "s21.00E8",
@@ -81,7 +81,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "うわっ、あばれるなって。{nl}こいつ、ここから動くのを{nl}嫌がってるな。{nl}誰かを待ってるのかな？{nl}",
-  "en": ""
+  "en": "Whoa, hey, quit squirming! Looks like it doesn't want to leave this spot. Maybe it's waiting for somebody?"
  },
  {
   "id": "s21.0100",
@@ -93,7 +93,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "うーん…………{nl}このままだとかわいそうだし……{nl}しかたない、{nl}僕のジャケットを貸してあげよう。{nl}",
-  "en": ""
+  "en": "Hmm... I'd feel bad just leaving it like this... Oh, all right. I'll lend you my jacket."
  },
  {
   "id": "s21.011C",
@@ -105,7 +105,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "よしよし、大丈夫か？{nl}もう寒くないぞ。{nl}と、そろそろ行かないと。{nl}",
-  "en": ""
+  "en": "There, there. You okay? You won't be cold anymore. Well, I'd better get going."
  },
  {
   "id": "s21.0130",
@@ -117,7 +117,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "そのジャケットは{nl}おまえにかしといてあげるよ。{nl}それじゃあ、ご主人様によろしくな。{nl}",
-  "en": ""
+  "en": "You can borrow that jacket for a while. See you, then. Say hi to your owner for me."
  },
  {
   "id": "s21.0180",
@@ -129,7 +129,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "なんだか寒そうだな。{nl}なにかかけてあげるものはないかな？{nl}うーん、ハンカチだと小さいし。{nl}どうするか………{nl}",
-  "en": ""
+  "en": "It looks cold. Don't I have something to put over it? Hmm, a handkerchief's too small. What to do..."
  },
  {
   "id": "s21.019C",
@@ -141,7 +141,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "ジャケットでもかぶせてあげる",
-  "en": ""
+  "en": "Cover it with my jacket"
  },
  {
   "id": "s21.01A0",
@@ -153,7 +153,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "犬を助ける理由はない",
-  "en": ""
+  "en": "I've got no reason to help a dog"
  },
  {
   "id": "s21.01C4",
@@ -165,7 +165,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "僕もずぶ濡れだよ。{nl}こんな犬にかまっている{nl}ひまないし………。{nl}早くやまないかな。{nl}",
-  "en": ""
+  "en": "I'm soaking wet myself. I don't have time to fuss over some dog... I wish this rain would hurry up and stop."
  },
  {
   "id": "s21.0200",
@@ -177,7 +177,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "やっ、<name>。{nl}学校には、なれた？{nl}",
-  "en": ""
+  "en": "Heya, <name>! Gotten used to the school yet?"
  },
  {
   "id": "s21.0218",
@@ -189,7 +189,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "うーん、ぼちぼちかなぁ。{nl}ところで、そちらの人は？{nl}",
-  "en": ""
+  "en": "Hmm, I'm getting there. By the way, who's this with you?"
  },
  {
   "id": "s21.022C",
@@ -201,7 +201,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "あは、紹介するね。{nl}彼女が転校してきた{nl}五百蔵夏樹ちゃん。{nl}",
-  "en": ""
+  "en": "Aha, let me introduce you! This is Natsuki-chan, Natsuki Ioroi. She just transferred here!"
  },
  {
   "id": "s21.0248",
@@ -213,7 +213,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "はじめまして。{nl}",
-  "en": ""
+  "en": "How do you do?"
  },
  {
   "id": "s21.0258",
@@ -225,7 +225,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "校内を案内してあげてるんだ。{nl}夏樹ちゃん、彼は<name>。{nl}彼もつい最近転校してきたんだよ。{nl}",
-  "en": ""
+  "en": "I'm showing her around the school. Natsuki-chan, this is <name>. He just transferred here too!"
  },
  {
   "id": "s21.0278",
@@ -237,7 +237,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "男の人なんですね………{nl}私、今日来るまで、{nl}女子校だと思ってたので………{nl}",
-  "en": ""
+  "en": "Oh, a boy... Until I came here today, I thought this was a girls' school, so..."
  },
  {
   "id": "s21.0290",
@@ -249,7 +249,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "同じ転校生同士、{nl}仲良くしてあげてね。{nl}",
-  "en": ""
+  "en": "You're both transfer students, so be good to her, okay?"
  },
  {
   "id": "s21.02A4",
@@ -261,7 +261,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "あの………{nl}よろしくお願いします。{nl}",
-  "en": ""
+  "en": "Um... It's nice to meet you."
  },
  {
   "id": "s21.02BC",
@@ -273,7 +273,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "じゃあ、行こう。{nl}次は体育館に案内してあげるね。{nl}<name>、またねー。{nl}",
-  "en": ""
+  "en": "Okay, let's go! I'll show you the gym next. See ya, <name>!"
  },
  {
   "id": "s21.0310",
@@ -285,7 +285,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "やあ、夏樹ちゃん。{nl}もう学校には慣れてきた？{nl}",
-  "en": ""
+  "en": "Hey, Natsuki-chan. Are you getting used to the school?"
  },
  {
   "id": "s21.0324",
@@ -297,7 +297,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "いえ、まだちょっと{sigh}{nl}でも、柊子ちゃんたちとは{nl}仲良くなれたと思います。{nl}",
-  "en": ""
+  "en": "No, not quite yet{sigh} But I think I've made friends with Shuko-chan and the others."
  },
  {
   "id": "s21.0338",
@@ -309,7 +309,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "そっか。{nl}お互い転校生同士だし、{nl}がんばろうね。{nl}",
-  "en": ""
+  "en": "That's good. We're both transfer students, so let's hang in there together."
  },
  {
   "id": "s21.0354",
@@ -321,7 +321,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "はい。{nl}",
-  "en": ""
+  "en": "Yes, let's."
  },
  {
   "id": "s21.037C",
@@ -333,7 +333,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "あっ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s21.0394",
@@ -345,7 +345,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "今、柊子ちゃんがバスケットボールの{nl}試合に出てるから見に行こうかと{nl}思っているんだけど、{nl}",
-  "en": ""
+  "en": "Shuko-chan's playing in a basketball game right now, and I was thinking of going to watch..."
  },
  {
   "id": "s21.03AC",
@@ -357,7 +357,7 @@
   "speaker": "夏樹",
   "scene": 2,
   "jp": "一緒に行かない？{nl}",
-  "en": ""
+  "en": "Want to come with me?"
  },
  {
   "id": "s21.03C0",
@@ -369,7 +369,7 @@
   "speaker": "",
   "scene": 2,
   "jp": "悪いけど遠慮するよ",
-  "en": ""
+  "en": "Sorry, I'll pass"
  },
  {
   "id": "s21.03C4",
@@ -381,7 +381,7 @@
   "speaker": "",
   "scene": 2,
   "jp": "行こうか！",
-  "en": ""
+  "en": "Sure, let's go!"
  },
  {
   "id": "s21.03E8",
@@ -393,7 +393,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "そう？{nl}じゃあ、私は応援に行ってくるね。{nl}",
-  "en": ""
+  "en": "Oh. Well, I'll go and cheer for her, then."
  },
  {
   "id": "s21.0410",
@@ -405,7 +405,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "もう始まってるみたいだから、{nl}早く行きましょ♪{nl}",
-  "en": ""
+  "en": "It looks like it's already started, so let's hurry♪"
  },
  {
   "id": "s21.043C",
@@ -417,7 +417,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "やってる、やってる。{nl}あっ！智恵ちゃんも来てるんだ。{nl}",
-  "en": ""
+  "en": "It's on, it's on! Oh! Tomoe-chan's here too."
  },
  {
   "id": "s21.0454",
@@ -429,7 +429,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "<name>も応援に来たんだ。{nl}じゃあ、一緒に応援しましょ。{nl}",
-  "en": ""
+  "en": "So you came to cheer as well, <name>. Then let's cheer together."
  },
  {
   "id": "s21.04A8",
@@ -441,7 +441,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "柊子ちゃん、ファイトー！{nl}",
-  "en": ""
+  "en": "Go, Shuko-chan, go!"
  },
  {
   "id": "s21.04B8",
@@ -453,7 +453,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "ほら、夏樹ちゃん、{nl}柊子が投げるよ。{nl}",
-  "en": ""
+  "en": "Look, Natsuki-chan. Shuko's about to shoot."
  },
  {
   "id": "s21.04CC",
@@ -465,7 +465,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "すごーい！{nl}入ったー！{nl}柊子ちゃん強ーい！{nl}",
-  "en": ""
+  "en": "Wow! It went in! Shuko-chan, you're so good!"
  },
  {
   "id": "s21.0508",
@@ -477,7 +477,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "やっほー。{nl}みんな、応援ありがとー{heart}{nl}",
-  "en": ""
+  "en": "Woo-hoo! Thanks for cheering, everybody{heart}"
  },
  {
   "id": "s21.0520",
@@ -489,7 +489,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "柊子ちゃんてすごいよね。{nl}スポーツはなんでも得意なんでしょ。{nl}",
-  "en": ""
+  "en": "You're amazing, Shuko-chan. You're good at every sport there is, aren't you?"
  },
  {
   "id": "s21.0538",
@@ -501,7 +501,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "へっへー、まあねー。{nl}",
-  "en": ""
+  "en": "Heh heh, I guess I am!"
  },
  {
   "id": "s21.054C",
@@ -513,7 +513,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "スポーツは大の得意なんだ！{nl}もう、体を動かすことなら、{nl}なんでも来いってねー。{nl}",
-  "en": ""
+  "en": "Sports are my specialty! Anything active, I say bring it on!"
  },
  {
   "id": "s21.0564",
@@ -525,7 +525,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "柊子らしいわ{sigh}{nl}",
-  "en": ""
+  "en": "That's our Shuko for you{sigh}"
  },
  {
   "id": "s21.0574",
@@ -537,7 +537,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "ふふふ…………{nl}",
-  "en": ""
+  "en": "Hee hee hee..."
  },
  {
   "id": "s21.059C",
@@ -549,7 +549,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "あれ、<name>。{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, <name>. What is it?"
  },
  {
   "id": "s21.05B4",
@@ -561,7 +561,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "いや、ちょっと夏樹ちゃんの様子を{nl}見に来たんだ。{nl}",
-  "en": ""
+  "en": "Nothing, I just came to see how you were doing, Natsuki-chan."
  },
  {
   "id": "s21.05CC",
@@ -573,7 +573,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "そうなの。{nl}",
-  "en": ""
+  "en": "I see."
  },
  {
   "id": "s21.05E0",
@@ -585,7 +585,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "それにしても、昨日の柊子ちゃんは{nl}すごかったわね。{nl}",
-  "en": ""
+  "en": "You know, Shuko-chan really was amazing yesterday."
  },
  {
   "id": "s21.05F0",
@@ -598,20 +598,19 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "そうだね。{nl}あれだけ運動できると、{nl}毎日健康だろうね。{nl}",
-  "en": ""
+  "en": "Yeah. When you can move like that, you must feel healthy every day."
  },
  {
   "id": "s21.060C",
   "at": [
-   1548,
-   1752
+   1548
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "夏樹",
   "scene": 3,
   "jp": "そうね、うらやましいわ。{nl}",
-  "en": ""
+  "en": "Mm-hm... I envy her."
  },
  {
   "id": "s21.0618",
@@ -623,20 +622,19 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "え？{nl}",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "s21.062C",
   "at": [
-   1580,
-   1784
+   1580
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "夏樹",
   "scene": 3,
   "jp": "ううん、なんでもない。{nl}",
-  "en": ""
+  "en": "No, it's nothing."
  },
  {
   "id": "s21.0640",
@@ -648,23 +646,19 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "それじゃ、教室に戻るね。{nl}",
-  "en": ""
+  "en": "Well, I'll go back to the classroom now."
  },
  {
   "id": "s21.064C",
   "at": [
-   1612,
-   1816,
-   2352,
-   2460,
-   2708
+   1612
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 3,
   "jp": "ああ、それじゃ。{nl}",
-  "en": ""
+  "en": "Yeah, see you."
  },
  {
   "id": "s21.0670",
@@ -676,7 +670,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "夏樹ちゃん、こんにちは。{nl}",
-  "en": ""
+  "en": "Hi there, Natsuki-chan."
  },
  {
   "id": "s21.0684",
@@ -688,7 +682,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "こんにちは。{nl}今日はどこかへお出かけ？{nl}",
-  "en": ""
+  "en": "Hello. Are you on your way somewhere today?"
  },
  {
   "id": "s21.0694",
@@ -700,7 +694,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "いや、ただの散歩。{nl}",
-  "en": ""
+  "en": "No, I'm just out for a walk."
  },
  {
   "id": "s21.06A8",
@@ -712,7 +706,19 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "そうなんだ。{nl}ねえ、昨日の柊子ちゃん、{nl}すごかったね。{nl}",
-  "en": ""
+  "en": "Oh, are you? You know, Shuko-chan was amazing yesterday, wasn't she?"
+ },
+ {
+  "id": "s21.06D8",
+  "at": [
+   1752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 3,
+  "jp": "そうね、うらやましいわ。{nl}",
+  "en": "Mm-hm... I envy her."
  },
  {
   "id": "s21.06E4",
@@ -724,7 +730,19 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "え？{nl}",
-  "en": ""
+  "en": "Huh?"
+ },
+ {
+  "id": "s21.06F8",
+  "at": [
+   1784
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 3,
+  "jp": "ううん、なんでもない。{nl}",
+  "en": "No, it's nothing."
  },
  {
   "id": "s21.070C",
@@ -736,7 +754,19 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "それじゃ、私、お買い物があるから。{nl}",
-  "en": ""
+  "en": "Well, I have some shopping to do, so..."
+ },
+ {
+  "id": "s21.0718",
+  "at": [
+   1816
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": "Yeah, see you."
  },
  {
   "id": "s21.073C",
@@ -748,7 +778,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "夏樹ちゃん、こんにちは。{nl}もう、体の方は大丈夫？{nl}",
-  "en": ""
+  "en": "Hi there, Natsuki-chan. Are you feeling all right now?"
  },
  {
   "id": "s21.0750",
@@ -760,7 +790,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "ええ、一晩寝たから、もう大丈夫。{nl}",
-  "en": ""
+  "en": "Mm-hm. I had a good night's sleep, so I'm fine now."
  },
  {
   "id": "s21.075C",
@@ -772,7 +802,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "そっか、テストは疲れたもんね。{nl}またさ、今度一緒にカラオケに{nl}行こうよ。{nl}",
-  "en": ""
+  "en": "Good. Those exams really wore us all out, huh? Let's go do karaoke together again sometime."
  },
  {
   "id": "s21.0778",
@@ -784,7 +814,7 @@
   "speaker": "夏樹",
   "scene": 3,
   "jp": "うん。{nl}また一緒に行こ。{nl}",
-  "en": ""
+  "en": "Mm-hm. Let's go together again."
  },
  {
   "id": "s21.07A4",
@@ -796,7 +826,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "やっ、<name>。{nl}昨日は、ちゃんと家まで送った？{nl}",
-  "en": ""
+  "en": "Heeey, <name>! Did you, like, walk her all the way home yesterday?"
  },
  {
   "id": "s21.07BC",
@@ -808,7 +838,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "ああ。{nl}",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "s21.07CC",
@@ -820,7 +850,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "夏樹の、家までだよ。{nl}",
-  "en": ""
+  "en": "To Natsuki's home, I mean."
  },
  {
   "id": "s21.07D8",
@@ -832,7 +862,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "ああ、きちんと送り届けたよ。{nl}",
-  "en": ""
+  "en": "Yeah, I got her home safe and sound."
  },
  {
   "id": "s21.07E8",
@@ -844,7 +874,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "ほんとに？{nl}ほんとに？{nl}ほんとにぃ～？{nl}",
-  "en": ""
+  "en": "Really? Really? Reeeally?"
  },
  {
   "id": "s21.07FC",
@@ -856,7 +886,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "本当だってば{sigh}{nl}",
-  "en": ""
+  "en": "I'm telling you, I did{sigh}"
  },
  {
   "id": "s21.0810",
@@ -868,7 +898,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "なーんだ、つまらない。{nl}",
-  "en": ""
+  "en": "Aw, man. You're no fun."
  },
  {
   "id": "s21.081C",
@@ -880,7 +910,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "（こいつは…………）{nl}",
-  "en": ""
+  "en": "(Seriously, this girl...)"
  },
  {
   "id": "s21.0830",
@@ -892,7 +922,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "じゃね、あたし用があるから。{nl}",
-  "en": ""
+  "en": "See ya! I've got stuff to do."
  },
  {
   "id": "s21.083C",
@@ -904,7 +934,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "ああ、またな。{nl}",
-  "en": ""
+  "en": "Yeah, see you."
  },
  {
   "id": "s21.0864",
@@ -916,7 +946,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "あ、<name>。{nl}夏樹ちゃん、大丈夫だった？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Was Natsuki-chan all right?"
  },
  {
   "id": "s21.087C",
@@ -928,7 +958,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "ああ。{nl}ちゃんと帰れたよ。{nl}",
-  "en": ""
+  "en": "Yeah. She got home just fine."
  },
  {
   "id": "s21.0890",
@@ -940,7 +970,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "そう、よかった。{nl}それじゃ、私、行きますね。{nl}",
-  "en": ""
+  "en": "I see. That's a relief. Well, I'll be going now."
  },
  {
   "id": "s21.08A0",
@@ -952,7 +982,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "うん、それじゃ。{nl}",
-  "en": ""
+  "en": "Okay, see you."
  },
  {
   "id": "s21.08C8",
@@ -964,7 +994,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "あっ、<name>。{nl}昨日、夏樹ちゃんの様子は{nl}どうだった？{nl}",
-  "en": ""
+  "en": "Oh, <name>! How was Natsuki-chan doing yesterday?"
  },
  {
   "id": "s21.08E4",
@@ -976,7 +1006,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "大丈夫、ちょっと疲れただけみたい。{nl}",
-  "en": ""
+  "en": "She's okay. I think she was just a little worn out."
  },
  {
   "id": "s21.08F8",
@@ -988,7 +1018,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "ねえ、ボクが誘ったから{nl}いけなかったのかなぁ？{nl}",
-  "en": ""
+  "en": "Hey, was it my fault, 'cause I'm the one who asked her along?"
  },
  {
   "id": "s21.0908",
@@ -1000,7 +1030,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "そんなことはないよ。{nl}夏樹ちゃんも楽しそうだったしさ。{nl}",
-  "en": ""
+  "en": "No way. And Natsuki-chan looked like she was having fun, too."
  },
  {
   "id": "s21.0920",
@@ -1012,7 +1042,19 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "そうだよね、うん。{nl}じゃ、ボクはもう行くね。{nl}",
-  "en": ""
+  "en": "Yeah, you're right! Yep! Okay, I'm gonna get going."
+ },
+ {
+  "id": "s21.0930",
+  "at": [
+   2352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": "Yeah, see you."
  },
  {
   "id": "s21.0954",
@@ -1024,7 +1066,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "あ、柊子。{nl}夏樹ちゃんの様子はどう？{nl}",
-  "en": ""
+  "en": "Oh, Shuko. How's Natsuki-chan doing?"
  },
  {
   "id": "s21.0968",
@@ -1036,7 +1078,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "うん、大丈夫みたい。{nl}ちょっと、疲れが溜まってたん{nl}だって。{nl}",
-  "en": ""
+  "en": "Yep, looks like she's okay! She said she was just kinda run-down."
  },
  {
   "id": "s21.097C",
@@ -1048,7 +1090,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "そうか、なら大丈夫だね。{nl}",
-  "en": ""
+  "en": "Oh, good. Then she'll be fine."
  },
  {
   "id": "s21.098C",
@@ -1060,7 +1102,19 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "うん。{nl}じゃ、ボクはもう行くから。{nl}",
-  "en": ""
+  "en": "Yep! Okay, I'm gonna get going."
+ },
+ {
+  "id": "s21.099C",
+  "at": [
+   2460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": "Yeah, see you."
  },
  {
   "id": "s21.09C4",
@@ -1072,7 +1126,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "やっ、<name>。{nl}昨日、大丈夫だったかな？{nl}",
-  "en": ""
+  "en": "Heeey, <name>. You think they were okay yesterday?"
  },
  {
   "id": "s21.09DC",
@@ -1084,7 +1138,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "夏樹ちゃんと柊子？{nl}う～ん、{nl}柊子がついていれば大丈夫だろ。{nl}",
-  "en": ""
+  "en": "Natsuki-chan and Shuko? Hmm, as long as Shuko was with her, I'm sure they were fine."
  },
  {
   "id": "s21.09F8",
@@ -1096,7 +1150,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "ふつ～、あ～いう時は、{nl}男が送ってあげるもんだよ。{nl}",
-  "en": ""
+  "en": "Y'know, normally, at a time like that, it's the guy who's supposed to walk her home."
  },
  {
   "id": "s21.0A08",
@@ -1108,7 +1162,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "そ、そうか。{nl}",
-  "en": ""
+  "en": "Oh... R-right."
  },
  {
   "id": "s21.0A1C",
@@ -1120,7 +1174,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "あてにならないなぁ{sweat}{nl}",
-  "en": ""
+  "en": "You're, like, totally useless{sweat}"
  },
  {
   "id": "s21.0A2C",
@@ -1132,7 +1186,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "まあ、いいわ。{nl}柊子にでも聞いてみよっと。{nl}じゃね。{nl}",
-  "en": ""
+  "en": "Well, whatever. I'll just go ask Shuko or somebody. See ya!"
  },
  {
   "id": "s21.0A5C",
@@ -1144,7 +1198,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "あ、<name>。{nl}夏樹ちゃんのこと、何か聞いてる？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Have you heard anything about Natsuki-chan?"
  },
  {
   "id": "s21.0A74",
@@ -1156,7 +1210,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "いや、まだな～んにも。{nl}",
-  "en": ""
+  "en": "No, not a thing yet."
  },
  {
   "id": "s21.0A84",
@@ -1168,7 +1222,19 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "そう……………{nl}それじゃ、私行きます。{nl}",
-  "en": ""
+  "en": "I see... Well, I'll be going now."
+ },
+ {
+  "id": "s21.0A94",
+  "at": [
+   2708
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 3,
+  "jp": "ああ、それじゃ。{nl}",
+  "en": "Yeah, see you."
  },
  {
   "id": "s21.0AB0",
@@ -1180,7 +1246,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "（あっ、夏樹ちゃんと柊子だ。{nl}　………どうしたんだろう？）{nl}",
-  "en": ""
+  "en": "(Oh, it's Natsuki-chan and Shuko. ...I wonder what's going on?)"
  },
  {
   "id": "s21.0AC4",
@@ -1192,7 +1258,7 @@
   "speaker": "",
   "scene": 3,
   "jp": "様子を見る",
-  "en": ""
+  "en": "Watch what happens"
  },
  {
   "id": "s21.0AC8",
@@ -1204,7 +1270,7 @@
   "speaker": "",
   "scene": 3,
   "jp": "無視して帰る",
-  "en": ""
+  "en": "Ignore them and go home"
  },
  {
   "id": "s21.0AF8",
@@ -1216,7 +1282,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "夏樹ちゃんもやってみなよ。{nl}",
-  "en": ""
+  "en": "C'mon, Natsuki-chan, you try it too!"
  },
  {
   "id": "s21.0B08",
@@ -1228,7 +1294,7 @@
   "speaker": "夏樹",
   "scene": 4,
   "jp": "えっ、駄目だよ………{nl}",
-  "en": ""
+  "en": "What? No, I can't..."
  },
  {
   "id": "s21.0B18",
@@ -1240,7 +1306,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "少しぐらい体を{nl}動かさなきゃ駄目だよ。{nl}",
-  "en": ""
+  "en": "You've gotta get at least a little exercise!"
  },
  {
   "id": "s21.0B2C",
@@ -1252,7 +1318,7 @@
   "speaker": "夏樹",
   "scene": 4,
   "jp": "嫌！{nl}",
-  "en": ""
+  "en": "No!"
  },
  {
   "id": "s21.0B3C",
@@ -1264,7 +1330,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "………{nl}夏樹ちゃんのためを思って{nl}言ってるのに。{nl}なんでそんなに嫌なの？{nl}",
-  "en": ""
+  "en": "... I'm only saying it for your own good, Natsuki-chan. Why do you hate it so much?"
  },
  {
   "id": "s21.0B58",
@@ -1276,7 +1342,7 @@
   "speaker": "夏樹",
   "scene": 4,
   "jp": "………{nl}そんなの………{nl}そんなの柊子ちゃんには{nl}わからないよ！{nl}",
-  "en": ""
+  "en": "... You... You could never understand, Shuko-chan!"
  },
  {
   "id": "s21.0B74",
@@ -1288,7 +1354,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "あっ！夏樹ちゃん！{nl}",
-  "en": ""
+  "en": "Ah! Natsuki-chan!"
  },
  {
   "id": "s21.0B8C",
@@ -1300,7 +1366,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "俺は、揉め事に関わっているほど{nl}暇ではないのだ。{nl}",
-  "en": ""
+  "en": "I'm not so idle that I can go getting mixed up in other people's quarrels."
  },
  {
   "id": "s21.0BAC",
@@ -1312,7 +1378,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "（……………二人の間に、{nl}　なにがあったんだろう。）{nl}",
-  "en": ""
+  "en": "(...What happened between those two?)"
  },
  {
   "id": "s21.0BC0",
@@ -1324,7 +1390,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "ねえ、<name>！！{nl}",
-  "en": ""
+  "en": "Hey, <name>!!"
  },
  {
   "id": "s21.0BD8",
@@ -1336,7 +1402,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "おわっ！！！！{nl}",
-  "en": ""
+  "en": "Gwah!!!!"
  },
  {
   "id": "s21.0BEC",
@@ -1348,7 +1414,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "ど、どうしたの？{nl}変な声出して？{nl}",
-  "en": ""
+  "en": "Wh-what's up? What's with the weird noise?"
  },
  {
   "id": "s21.0BFC",
@@ -1360,7 +1426,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "い、いや。{nl}それよりも、夏樹ちゃんと{nl}何かあったの？{nl}",
-  "en": ""
+  "en": "N-nothing. Never mind that. Did something happen with you and Natsuki-chan?"
  },
  {
   "id": "s21.0C14",
@@ -1372,7 +1438,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "見てたんだ………………{nl}",
-  "en": ""
+  "en": "You were watching, huh..."
  },
  {
   "id": "s21.0C24",
@@ -1384,7 +1450,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "あのね、夏樹ちゃんって、{nl}体育の時間も休みがちで、{nl}いまいち体が強くないんだよね。{nl}",
-  "en": ""
+  "en": "See, Natsuki-chan sits out of gym class a lot. She's just not all that strong, y'know?"
  },
  {
   "id": "s21.0C38",
@@ -1396,7 +1462,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "（柊子ほど強くても困るが………）{nl}",
-  "en": ""
+  "en": "(Though being as strong as Shuko would be a problem too...)"
  },
  {
   "id": "s21.0C48",
@@ -1408,7 +1474,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "だから一緒に運動して、{nl}体を鍛えようっていったんだけど、{nl}夏樹ちゃんは嫌がっちゃって。{nl}",
-  "en": ""
+  "en": "So I said we should work out together and build her up. But Natsuki-chan didn't want to."
  },
  {
   "id": "s21.0C64",
@@ -1420,7 +1486,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "ボクの考えが間違ってるのかなぁ{sweat}{nl}",
-  "en": ""
+  "en": "Did I get it all wrong?{sweat}"
  },
  {
   "id": "s21.0C70",
@@ -1432,7 +1498,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "どうだろう？{nl}とにかく今度、{nl}夏樹ちゃんと話してみるよ。{nl}",
-  "en": ""
+  "en": "Hard to say. Anyway, I'll try talking to Natsuki-chan soon."
  },
  {
   "id": "s21.0C88",
@@ -1444,7 +1510,7 @@
   "speaker": "柊子",
   "scene": 4,
   "jp": "うん、よろしくお願いするね。{nl}",
-  "en": ""
+  "en": "Okay! I'm counting on you."
  },
  {
   "id": "s21.0CF8",
@@ -1456,7 +1522,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "電話だ。誰からだろう？{nl}",
-  "en": ""
+  "en": "The phone. Who could that be?"
  },
  {
   "id": "s21.0D00",
@@ -1468,7 +1534,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "はい、もしもし？{nl}",
-  "en": ""
+  "en": "Yes, hello?"
  },
  {
   "id": "s21.0D10",
@@ -1480,7 +1546,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "もしもし、<name>？{nl}大変なんだよ。{nl}夏樹ちゃんが家に{nl}帰ってないんだって。{nl}",
-  "en": ""
+  "en": "Hello, <name>? This is bad! They say Natsuki-chan hasn't come home!"
  },
  {
   "id": "s21.0D34",
@@ -1492,7 +1558,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "もしかして、{nl}今日ボクが変な事いったからかなぁ{sweat}{nl}どうしよーーーーー{sweat}{nl}",
-  "en": ""
+  "en": "Is it 'cause I said something dumb to her today?{sweat} What do I dooooo?{sweat}"
  },
  {
   "id": "s21.0D48",
@@ -1504,7 +1570,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "お、おちつけ柊子。{nl}とにかく、夏樹ちゃんを{nl}探してみるから。{nl}",
-  "en": ""
+  "en": "C-calm down, Shuko. Anyway, I'll go look for Natsuki-chan."
  },
  {
   "id": "s21.0D60",
@@ -1516,7 +1582,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "うん。{nl}お願い、夏樹ちゃんに{nl}もしものことがあったら…………{nl}",
-  "en": ""
+  "en": "Okay. Please! If anything happened to Natsuki-chan, I..."
  },
  {
   "id": "s21.0D74",
@@ -1528,7 +1594,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "大丈夫。{nl}それじゃ、探してみるから。{nl}",
-  "en": ""
+  "en": "It'll be fine. I'm going to go look for her now."
  },
  {
   "id": "s21.0DB4",
@@ -1540,21 +1606,19 @@
   "speaker": "{first}",
   "scene": 9,
   "jp": "電話だ。{nl}",
-  "en": ""
+  "en": "The phone."
  },
  {
   "id": "s21.0DBC",
   "at": [
-   3516,
-   3840,
-   4040
+   3516
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 9,
   "jp": "もしもし？{nl}",
-  "en": ""
+  "en": "Hello?"
  },
  {
   "id": "s21.0DCC",
@@ -1567,20 +1631,19 @@
   "speaker": "朱美",
   "scene": 9,
   "jp": "もしもし、<name>でしょ？{nl}",
-  "en": ""
+  "en": "Hello, <name>? That's you, right?"
  },
  {
   "id": "s21.0DE0",
   "at": [
-   3552,
-   3876
+   3552
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 9,
   "jp": "ああ、そうだけど。{nl}",
-  "en": ""
+  "en": "Yeah, it's me."
  },
  {
   "id": "s21.0DF0",
@@ -1592,7 +1655,7 @@
   "speaker": "朱美",
   "scene": 9,
   "jp": "大変なのよ～{sigh}{nl}夏樹が今日、家に帰ってないんだって。{nl}",
-  "en": ""
+  "en": "This is, like, super bad!{sigh} I heard Natsuki hasn't come home today!"
  },
  {
   "id": "s21.0E00",
@@ -1604,7 +1667,7 @@
   "speaker": "{first}",
   "scene": 9,
   "jp": "ああ。{nl}さっき柊子から聞いた。{nl}俺はこれから、{nl}夏樹ちゃんを探しに行ってくる。{nl}",
-  "en": ""
+  "en": "Yeah, I just heard from Shuko. I'm about to go out and look for Natsuki-chan."
  },
  {
   "id": "s21.0E1C",
@@ -1616,7 +1679,7 @@
   "speaker": "朱美",
   "scene": 9,
   "jp": "うん、よろしくね。{nl}",
-  "en": ""
+  "en": "Okay. We're counting on you."
  },
  {
   "id": "s21.0E54",
@@ -1628,7 +1691,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "夏樹ちゃん？{nl}もしもし？{nl}",
-  "en": ""
+  "en": "Natsuki-chan? Hello?"
  },
  {
   "id": "s21.0E68",
@@ -1641,7 +1704,7 @@
   "speaker": "智恵",
   "scene": 10,
   "jp": "もしもし、<name>ですか？{nl}",
-  "en": ""
+  "en": "Hello, is this <name>?"
  },
  {
   "id": "s21.0E7C",
@@ -1653,7 +1716,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "なんだ、智恵か{sweat}{nl}",
-  "en": ""
+  "en": "Oh, it's just you, Tomoe{sweat}"
  },
  {
   "id": "s21.0E8C",
@@ -1665,7 +1728,7 @@
   "speaker": "智恵",
   "scene": 10,
   "jp": "なんだ智恵かって…………{nl}",
-  "en": ""
+  "en": "\"Just you, Tomoe\"? What is that supposed to mean...?"
  },
  {
   "id": "s21.0E98",
@@ -1677,7 +1740,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "夏樹ちゃんのことなら聞いてるよ。{nl}今、夏樹ちゃんから電話が来たのかと{nl}思ったんだ。{nl}",
-  "en": ""
+  "en": "If it's about Natsuki-chan, I already heard. I thought it was her calling just now."
  },
  {
   "id": "s21.0EB0",
@@ -1689,7 +1752,7 @@
   "speaker": "智恵",
   "scene": 10,
   "jp": "そうだったの。{nl}",
-  "en": ""
+  "en": "Oh, so that was it."
  },
  {
   "id": "s21.0EBC",
@@ -1701,7 +1764,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "今から探しに行くから、{nl}心配しないで待っててくれ。{nl}",
-  "en": ""
+  "en": "I'm going out to look for her now, so try not to worry, and wait there."
  },
  {
   "id": "s21.0ED0",
@@ -1713,7 +1776,7 @@
   "speaker": "智恵",
   "scene": 10,
   "jp": "うん、そうする…………{nl}",
-  "en": ""
+  "en": "All right, I will..."
  },
  {
   "id": "s21.0EF8",
@@ -1725,7 +1788,31 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "電話だ、こんな時間に誰だろう？{nl}",
-  "en": ""
+  "en": "The phone. Who'd be calling at this hour?"
+ },
+ {
+  "id": "s21.0F00",
+  "at": [
+   3840
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "もしもし？{nl}",
+  "en": "Hello?"
+ },
+ {
+  "id": "s21.0F24",
+  "at": [
+   3876
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "ああ、そうだけど。{nl}",
+  "en": "Yeah, it's me."
  },
  {
   "id": "s21.0F34",
@@ -1737,7 +1824,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "大変なのよ～{sigh}{nl}夏樹が今日、{nl}家に帰ってないんだって。{nl}",
-  "en": ""
+  "en": "This is, like, super bad!{sigh} I heard Natsuki hasn't come home today!"
  },
  {
   "id": "s21.0F48",
@@ -1749,7 +1836,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "なに？{nl}いったいどうして？{nl}",
-  "en": ""
+  "en": "What? But why?"
  },
  {
   "id": "s21.0F5C",
@@ -1761,7 +1848,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "あたしに聞かれても、{nl}さっぱりのぷーだよ。{nl}<name>は心当たり無い？{nl}",
-  "en": ""
+  "en": "Beats me, I'm drawing a total blank! Got any ideas, <name>?"
  },
  {
   "id": "s21.0F74",
@@ -1773,7 +1860,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "心当たりといわれても………{nl}とにかく探してくるよ。{nl}見つかったら、電話するから。{nl}",
-  "en": ""
+  "en": "Any idea? Not really... Anyway, I'll go look for her. I'll call you if I find her."
  },
  {
   "id": "s21.0F8C",
@@ -1785,7 +1872,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "よろしくね。{nl}",
-  "en": ""
+  "en": "I'm counting on you."
  },
  {
   "id": "s21.0FC0",
@@ -1797,7 +1884,19 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "はて、こんな時間に誰だろう？{nl}",
-  "en": ""
+  "en": "Huh, who could that be at this hour?"
+ },
+ {
+  "id": "s21.0FC8",
+  "at": [
+   4040
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "もしもし？{nl}",
+  "en": "Hello?"
  },
  {
   "id": "s21.0FEC",
@@ -1809,7 +1908,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "ああ、智恵か。{nl}どうしたの、こんな時間に？{nl}",
-  "en": ""
+  "en": "Oh, Tomoe. What's up, calling at this hour?"
  },
  {
   "id": "s21.1000",
@@ -1821,7 +1920,7 @@
   "speaker": "智恵",
   "scene": 11,
   "jp": "実はね、夏樹ちゃんが今日、{nl}家に戻ってないんだって{sweat}{nl}",
-  "en": ""
+  "en": "The thing is, I heard Natsuki-chan hasn't come home today{sweat}"
  },
  {
   "id": "s21.1010",
@@ -1833,7 +1932,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "なに？{nl}",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "s21.1020",
@@ -1845,7 +1944,7 @@
   "speaker": "智恵",
   "scene": 11,
   "jp": "それでね、<name>の家に{nl}いってないかって思って{nl}電話したんですけど。{nl}",
-  "en": ""
+  "en": "So I called because I wondered if she might have gone to your place, <name>."
  },
  {
   "id": "s21.103C",
@@ -1857,7 +1956,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "そうか…………{nl}わかった。{nl}心当たりを探してみるよ。{nl}",
-  "en": ""
+  "en": "I see... Okay. I'll try looking in the places I can think of."
  },
  {
   "id": "s21.1054",
@@ -1869,7 +1968,7 @@
   "speaker": "智恵",
   "scene": 11,
   "jp": "わかったわ。{nl}夏樹ちゃんのこと、お願いします。{nl}",
-  "en": ""
+  "en": "All right. I'm counting on you to find Natsuki-chan."
  },
  {
   "id": "s21.1078",
@@ -1881,7 +1980,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "さて、どこをどう探せばいいのやら。{nl}とにかく………{nl}",
-  "en": ""
+  "en": "Now, where and how am I supposed to look? Anyway..."
  },
  {
   "id": "s21.108C",
@@ -1893,7 +1992,7 @@
   "speaker": "",
   "scene": 11,
   "jp": "とりあえず外に出よう",
-  "en": ""
+  "en": "Go outside, for a start"
  },
  {
   "id": "s21.1090",
@@ -1905,7 +2004,7 @@
   "speaker": "",
   "scene": 11,
   "jp": "やっぱ今日はめんどくさい",
-  "en": ""
+  "en": "Nah, too much bother tonight"
  },
  {
   "id": "s21.10D8",
@@ -1917,7 +2016,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "外へ出たのはいいけれど、{nl}いったい夏樹ちゃんは、{nl}どこにいるんだろう。{nl}",
-  "en": ""
+  "en": "Well, I came outside, but where on earth could Natsuki-chan be?"
  },
  {
   "id": "s21.10F0",
@@ -1929,7 +2028,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "犬の鳴き声？{nl}公園からか………{nl}",
-  "en": ""
+  "en": "A dog barking? Is it coming from the park...?"
  },
  {
   "id": "s21.111C",
@@ -1941,20 +2040,19 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "そうだな。{nl}どこを探せばいいかもわからないし、{nl}今日はゆっくり寝よう。{nl}おやすみなさーい。{nl}",
-  "en": ""
+  "en": "Well, yeah. I don't even know where I'd look for her, so I'll just get a good night's sleep. Good niiight."
  },
  {
   "id": "s21.1194",
   "at": [
-   4500,
-   4792
+   4500
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 14,
   "jp": "あれは………夏樹ちゃん？{nl}",
-  "en": ""
+  "en": "Is that... Natsuki-chan?"
  },
  {
   "id": "s21.11A8",
@@ -1966,7 +2064,7 @@
   "speaker": "夏樹",
   "scene": 14,
   "jp": "あっ………、{nl}<name>………？{nl}",
-  "en": ""
+  "en": "Oh... <name>...?"
  },
  {
   "id": "s21.11BC",
@@ -1978,7 +2076,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "みんなが心配しているよ。{nl}さあ、帰ろう。{nl}",
-  "en": ""
+  "en": "Everybody's worried about you. Come on, let's go home."
  },
  {
   "id": "s21.11E0",
@@ -1990,7 +2088,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "はて、外で犬が鳴いてる。{nl}",
-  "en": ""
+  "en": "Huh, there's a dog barking outside."
  },
  {
   "id": "s21.11F0",
@@ -2002,7 +2100,7 @@
   "speaker": "",
   "scene": 14,
   "jp": "うるさいから無視",
-  "en": ""
+  "en": "Ignore it, it's too noisy"
  },
  {
   "id": "s21.11F4",
@@ -2014,7 +2112,7 @@
   "speaker": "",
   "scene": 14,
   "jp": "どこかで聞いたような泣き声だな？",
-  "en": ""
+  "en": "Haven't I heard that bark before?"
  },
  {
   "id": "s21.1214",
@@ -2026,7 +2124,7 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "犬なんぞ無視だな。{nl}とっとと寝よう。{nl}",
-  "en": ""
+  "en": "I'm not getting up for some dog. Time to hit the hay."
  },
  {
   "id": "s21.1230",
@@ -2038,7 +2136,7 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "まさか、いつかの小犬？{nl}………なわけないか{sigh}{nl}でも、ちょっと気になるな。{nl}外へいってみよう。{nl}",
-  "en": ""
+  "en": "Could it be that puppy from before? ...Nah, no way{sigh} Still, it's kind of bugging me. I'll go outside and see."
  },
  {
   "id": "s21.1274",
@@ -2050,7 +2148,19 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "たしか公園の方から聞こえたな。{nl}",
-  "en": ""
+  "en": "I'm pretty sure it came from the park."
+ },
+ {
+  "id": "s21.12B8",
+  "at": [
+   4792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "あれは………夏樹ちゃん？{nl}",
+  "en": "Is that... Natsuki-chan?"
  },
  {
   "id": "s21.12CC",
@@ -2062,7 +2172,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "あっ………{nl}<name>………？{nl}",
-  "en": ""
+  "en": "Oh... <name>...?"
  },
  {
   "id": "s21.12E0",
@@ -2074,7 +2184,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "どうしたの、こんな時間に。{nl}家の人も、きっと心配してるよ。{nl}",
-  "en": ""
+  "en": "What are you doing out at this hour? Your family must be worried too."
  },
  {
   "id": "s21.12F4",
@@ -2086,7 +2196,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "ごめんなさい…………………{nl}",
-  "en": ""
+  "en": "I'm sorry..."
  },
  {
   "id": "s21.1300",
@@ -2098,7 +2208,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "（悩み事があるのかな………）{nl}",
-  "en": ""
+  "en": "(Is something troubling her...?)"
  },
  {
   "id": "s21.1320",
@@ -2110,20 +2220,19 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "………ごめんなさい。{nl}心配かけちゃって…………{nl}",
-  "en": ""
+  "en": "...I'm sorry. I made you worry..."
  },
  {
   "id": "s21.1338",
   "at": [
-   4920,
-   5024
+   4920
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 17,
   "jp": "その小犬は？{nl}",
-  "en": ""
+  "en": "What's with the puppy?"
  },
  {
   "id": "s21.1348",
@@ -2136,7 +2245,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "あ、この子ね、ずん吉っていうの。{nl}覚えてる？{nl}",
-  "en": ""
+  "en": "Oh, this little one? His name's Zunkichi. Do you remember him?"
  },
  {
   "id": "s21.135C",
@@ -2148,20 +2257,19 @@
   "speaker": "",
   "scene": 17,
   "jp": "覚えてるよ",
-  "en": ""
+  "en": "I remember him"
  },
  {
   "id": "s21.1360",
   "at": [
-   4960,
-   5064
+   4960
   ],
   "n": 1,
   "box": "choice",
   "speaker": "",
   "scene": 17,
   "jp": "犬の顔など覚えてられない",
-  "en": ""
+  "en": "I can't remember a dog's face"
  },
  {
   "id": "s21.1390",
@@ -2173,7 +2281,19 @@
   "speaker": "夏樹",
   "scene": 18,
   "jp": "私、どうしたらいいのか…………{nl}",
-  "en": ""
+  "en": "I don't know what I should do..."
+ },
+ {
+  "id": "s21.13A0",
+  "at": [
+   5024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "その小犬は？{nl}",
+  "en": "What's with the puppy?"
  },
  {
   "id": "s21.13C4",
@@ -2185,7 +2305,19 @@
   "speaker": "",
   "scene": 18,
   "jp": "覚えてるよ",
-  "en": ""
+  "en": "I remember him"
+ },
+ {
+  "id": "s21.13C8",
+  "at": [
+   5064
+  ],
+  "n": 1,
+  "box": "choice",
+  "speaker": "",
+  "scene": 18,
+  "jp": "犬の顔など覚えてられない",
+  "en": "I can't remember a dog's face"
  },
  {
   "id": "s21.13EC",
@@ -2197,7 +2329,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "あの日、私、見てたの。{nl}<name>が、ずん吉にジャケットを{nl}かけてくれた時………、{nl}",
-  "en": ""
+  "en": "That day, I was watching. When you put your jacket over Zunkichi, <name>..."
  },
  {
   "id": "s21.1408",
@@ -2209,7 +2341,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "それで、あの………{nl}すごく優しい人だなって思って。{nl}",
-  "en": ""
+  "en": "And, um... I thought, what a kind person."
  },
  {
   "id": "s21.141C",
@@ -2221,7 +2353,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "でも……、{nl}お礼を言おうと思ってたんだけど、{nl}その時はもう<name>はいなくて。{nl}",
-  "en": ""
+  "en": "But... I wanted to thank you, and by then you were already gone, <name>."
  },
  {
   "id": "s21.143C",
@@ -2233,7 +2365,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "だから………{nl}学校で初めて会った時は、{nl}本当に嬉しかったの。{nl}",
-  "en": ""
+  "en": "So... when I met you for the first time at school, I was really happy."
  },
  {
   "id": "s21.1454",
@@ -2245,7 +2377,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "ジャケットのことはごめんなさい。{nl}返しそびれちゃって。{nl}",
-  "en": ""
+  "en": "I'm sorry about your jacket. I missed my chance to give it back."
  },
  {
   "id": "s21.1468",
@@ -2257,7 +2389,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "なんか返しづらくなっちゃって………{nl}ごめんなさい…………{nl}",
-  "en": ""
+  "en": "It kind of got awkward to return it... I'm sorry..."
  },
  {
   "id": "s21.1478",
@@ -2269,7 +2401,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "ははは、ジャケットくらい、いいよ。{nl}そんな事、気にするなよ。{nl}",
-  "en": ""
+  "en": "Ha ha ha, it's only a jacket. Don't worry about a thing like that."
  },
  {
   "id": "s21.148C",
@@ -2281,7 +2413,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "ありがとう。{nl}<name>は…………やさしい。{nl}",
-  "en": ""
+  "en": "Thank you. You're... so kind, <name>."
  },
  {
   "id": "s21.14A4",
@@ -2293,7 +2425,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "………ねえ、聞いてくれる？{nl}",
-  "en": ""
+  "en": "...Um, will you listen to something?"
  },
  {
   "id": "s21.14B0",
@@ -2305,7 +2437,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "あ、ああ。{nl}",
-  "en": ""
+  "en": "Uh, okay."
  },
  {
   "id": "s21.14D0",
@@ -2317,7 +2449,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "そう……………{nl}でもね、私は覚えてるの。{nl}あの、雨の日…………{nl}",
-  "en": ""
+  "en": "I see... But you know, I remember. That rainy day..."
  },
  {
   "id": "s21.1500",
@@ -2329,7 +2461,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "私ね、子供のころは、{nl}すごく病弱だったの。{nl}いつも、入院と退院を繰り返してた。{nl}",
-  "en": ""
+  "en": "You know, when I was little, I was very sickly. I was always going in and out of the hospital."
  },
  {
   "id": "s21.1518",
@@ -2341,7 +2473,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "退院するたびに思ったわ。{nl}もっとみんなと遊びたいって。{nl}",
-  "en": ""
+  "en": "Every time I got out, I'd think how I wanted to play with everyone more."
  },
  {
   "id": "s21.152C",
@@ -2353,7 +2485,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "でも運動するたびに、{nl}また入院して……{nl}",
-  "en": ""
+  "en": "But every time I exercised, I'd end up in the hospital again..."
  },
  {
   "id": "s21.1540",
@@ -2365,7 +2497,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "気がつくと、{nl}私と一緒にいてくれる人は、{nl}もう誰もいなかった……………{nl}",
-  "en": ""
+  "en": "And before I knew it, there was nobody left who'd stay by my side..."
  },
  {
   "id": "s21.1574",
@@ -2377,7 +2509,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "大丈夫だよ。{nl}柊子も、朱美も、智恵も、{nl}みんな夏樹ちゃんが入院したからって{nl}離れたり嫌いになったりはしないよ。{nl}",
-  "en": ""
+  "en": "It'll be okay. Shuko, Akemi, Tomoe... None of them would leave you or stop liking you just because you ended up in the hospital, Natsuki-chan."
  },
  {
   "id": "s21.1590",
@@ -2389,7 +2521,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "ええ…………でもね、{nl}入院すると、時が過ぎていくの………{nl}",
-  "en": ""
+  "en": "Mm-hm... But, you know, when you're in the hospital, time just passes you by..."
  },
  {
   "id": "s21.15A4",
@@ -2401,7 +2533,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "みんなが学校に行って、{nl}遊びに行って…………{nl}",
-  "en": ""
+  "en": "Everyone else is going to school, and going out to have fun..."
  },
  {
   "id": "s21.15B8",
@@ -2413,7 +2545,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "思い出を作っている時に、{nl}私は、病室で一人ぼっち………{nl}",
-  "en": ""
+  "en": "And while they're all making memories, I'm in my hospital room, all alone..."
  },
  {
   "id": "s21.15CC",
@@ -2425,7 +2557,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "俺が一緒にいるよ！{nl}",
-  "en": ""
+  "en": "I'll be with you!"
  },
  {
   "id": "s21.15DC",
@@ -2437,7 +2569,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "え？{nl}",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "s21.15E8",
@@ -2449,7 +2581,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "俺はいつも夏樹ちゃんと一緒にいる。{nl}入院したって、毎日遊びに行くよ。{nl}だから、だから夏樹ちゃんを{nl}独りぼっちになんてしない！{nl}",
-  "en": ""
+  "en": "I'll always be with you, Natsuki-chan. Even if you're in the hospital, I'll come see you every day. So I won't... I won't ever let you be all alone!"
  },
  {
   "id": "s21.1604",
@@ -2461,7 +2593,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "無理よ、そんなの………{nl}",
-  "en": ""
+  "en": "You can't... That's impossible..."
  },
  {
   "id": "s21.1610",
@@ -2473,7 +2605,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "無理じゃない！{nl}俺は、絶対に約束を守る！！{nl}",
-  "en": ""
+  "en": "Yes, I can! I swear I'll keep my promise!!"
  },
  {
   "id": "s21.1638",
@@ -2485,7 +2617,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "少し、考えさせて……………{nl}",
-  "en": ""
+  "en": "Let me think about it for a little while..."
  },
  {
   "id": "s21.1644",
@@ -2497,7 +2629,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "夏樹ちゃん！{nl}",
-  "en": ""
+  "en": "Natsuki-chan!"
  },
  {
   "id": "s21.1654",
@@ -2509,7 +2641,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "ちゃんと帰るから…………{nl}おやすみなさい……………{nl}",
-  "en": ""
+  "en": "I'll go home, I promise... Good night..."
  },
  {
   "id": "s21.166C",
@@ -2521,7 +2653,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "…………………{nl}夏樹ちゃんは行ってしまった。{nl}立ち直ってくれるといいけど…………{nl}",
-  "en": ""
+  "en": "... Natsuki-chan's gone. I hope she can get back on her feet..."
  },
  {
   "id": "s21.16C4",
@@ -2533,7 +2665,7 @@
   "speaker": "柊子",
   "scene": 19,
   "jp": "やっ、<name>。{nl}",
-  "en": ""
+  "en": "Hey, <name>!"
  },
  {
   "id": "s21.16D8",
@@ -2545,7 +2677,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "よお、柊子。{nl}どうしたんだ、体操服なんかで？{nl}",
-  "en": ""
+  "en": "Hey, Shuko. What's with the gym clothes?"
  },
  {
   "id": "s21.16E8",
@@ -2557,7 +2689,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "<name>。{nl}",
-  "en": ""
+  "en": "<name>."
  },
  {
   "id": "s21.16FC",
@@ -2569,7 +2701,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "な、夏樹ちゃん。{nl}その格好は？{nl}",
-  "en": ""
+  "en": "N-Natsuki-chan. Why are you dressed like that?"
  },
  {
   "id": "s21.1714",
@@ -2581,7 +2713,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "私ね、柊子ちゃんに鍛えてもらおう{nl}と思うの。{nl}もっと丈夫になりたいし。{nl}",
-  "en": ""
+  "en": "You know, I'm going to have Shuko-chan train me. I want to be stronger."
  },
  {
   "id": "s21.1728",
@@ -2593,7 +2725,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "じゃあ…………{nl}",
-  "en": ""
+  "en": "Then you're..."
  },
  {
   "id": "s21.173C",
@@ -2605,7 +2737,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "ええ、もう大丈夫。{nl}",
-  "en": ""
+  "en": "Mm-hm. I'm all right now."
  },
  {
   "id": "s21.174C",
@@ -2617,7 +2749,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "何かあっても、ずっと一緒に{nl}いてくれる人がいるし{heart}{nl}",
-  "en": ""
+  "en": "Whatever happens, there's someone who'll always be with me{heart}"
  },
  {
   "id": "s21.175C",
@@ -2629,7 +2761,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "うん。{nl}がんばるんだよ。{nl}",
-  "en": ""
+  "en": "Yeah. Do your best, okay?"
  },
  {
   "id": "s21.1770",
@@ -2641,7 +2773,7 @@
   "speaker": "夏樹",
   "scene": 19,
   "jp": "それじゃ{heart}{nl}",
-  "en": ""
+  "en": "See you later{heart}"
  },
  {
   "id": "s21.1784",
@@ -2653,7 +2785,7 @@
   "speaker": "柊子",
   "scene": 19,
   "jp": "心配しなくても大丈夫！{nl}３０kmダッシュ出来るくらいに{nl}鍛えてあげるよ。{nl}",
-  "en": ""
+  "en": "Don't you worry! I'm gonna train her till she can do a 30 km dash!"
  },
  {
   "id": "s21.17A0",
@@ -2665,7 +2797,7 @@
   "speaker": "{first}",
   "scene": 19,
   "jp": "そんなことしたら、{nl}マラソン選手でも入院するぞ{sweat}{nl}でも、元気になって良かったな。{nl}",
-  "en": ""
+  "en": "That'd put even a marathon runner in the hospital{sweat} Still, I'm glad she's feeling better."
  },
  {
   "id": "s21.1804",
@@ -2677,7 +2809,7 @@
   "speaker": "柊子",
   "scene": 20,
   "jp": "<name>！{nl}昨日は、いったいどうしたのさ！！{nl}",
-  "en": ""
+  "en": "<name>! What the heck were you doing yesterday!!"
  },
  {
   "id": "s21.1818",
@@ -2689,7 +2821,7 @@
   "speaker": "{first}",
   "scene": 20,
   "jp": "いや、そのー…………眠くて。{nl}",
-  "en": ""
+  "en": "Well, uh... I was sleepy."
  },
  {
   "id": "s21.1834",
@@ -2701,7 +2833,7 @@
   "speaker": "{first}",
   "scene": 20,
   "jp": "いてててて…………{nl}柊子のやつ、{nl}思いっきり殴りやがった………{nl}",
-  "en": ""
+  "en": "Ow, ow, ow, ow... Shuko really hauled off and slugged me..."
  },
  {
   "id": "s21.1898",
@@ -2713,7 +2845,7 @@
   "speaker": "{first}",
   "scene": 24,
   "jp": "どうしたんだ、朱美、{nl}恐い顔して………？{nl}",
-  "en": ""
+  "en": "What's wrong, Akemi? Why the scary face...?"
  },
  {
   "id": "s21.18AC",
@@ -2725,7 +2857,7 @@
   "speaker": "朱美",
   "scene": 24,
   "jp": "ねえ、ゆうべあんた、どうしたの？{nl}",
-  "en": ""
+  "en": "Hey, you. What were you doing last night?"
  },
  {
   "id": "s21.18B8",
@@ -2737,7 +2869,7 @@
   "speaker": "{first}",
   "scene": 24,
   "jp": "寝てた。{nl}",
-  "en": ""
+  "en": "Sleeping."
  },
  {
   "id": "s21.18D4",
@@ -2749,7 +2881,7 @@
   "speaker": "{first}",
   "scene": 24,
   "jp": "ぐ、ぐおぉぉぉぉぉ……………{nl}あ、朱美のやつ、{nl}なんて所を蹴るんだ……………{nl}",
-  "en": ""
+  "en": "G-guhhhhhh... A-Akemi, of all the places to kick a guy..."
  },
  {
   "id": "s21.1930",
@@ -2761,7 +2893,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "と、智恵……………{nl}",
-  "en": ""
+  "en": "T-Tomoe..."
  },
  {
   "id": "s21.1940",
@@ -2773,7 +2905,7 @@
   "speaker": "智恵",
   "scene": 27,
   "jp": "なにか、言い残すことはあるかしら？{nl}",
-  "en": ""
+  "en": "Do you have any last words?"
  },
  {
   "id": "s21.194C",
@@ -2785,7 +2917,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "ありません……………{nl}",
-  "en": ""
+  "en": "No, ma'am..."
  },
  {
   "id": "s21.1978",
@@ -2797,7 +2929,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "（薄れゆく意識の中………{nl}　俺は思った………{nl}　だって眠かったんだもーん）{nl}",
-  "en": ""
+  "en": "(As my consciousness faded away... I thought to myself... But I was sooo sleepyyy...)"
  },
  {
   "id": "s21.198C",
@@ -2809,7 +2941,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "………{nl}………{nl}（ＧＡＭＥ　ＯＶＥＲ）{nl}",
-  "en": ""
+  "en": "... ... (GAME OVER)"
  },
  {
   "id": "s21.19A0",
@@ -2821,7 +2953,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "………{nl}………{nl}いや、死んでない、死んでない{sigh}{nl}",
-  "en": ""
+  "en": "... ... Wait, no, I'm not dead, I'm not dead{sigh}"
  },
  {
   "id": "s21.19C0",
@@ -2833,7 +2965,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "痛たたたたたたたた…………{nl}したたかに殴られて、{nl}鼻血が出ちゃったよ。{nl}",
-  "en": ""
+  "en": "Ow, ow, ow, ow, ow... They beat me up so bad, my nose is bleeding."
  },
  {
   "id": "s21.19EC",
@@ -2845,7 +2977,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "あれ、お客さんだ。{nl}",
-  "en": ""
+  "en": "Huh, somebody's at the door."
  },
  {
   "id": "s21.19F8",
@@ -2857,7 +2989,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "だれだろう？{nl}",
-  "en": ""
+  "en": "Who could it be?"
  },
  {
   "id": "s21.1A08",
@@ -2869,7 +3001,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "はいはい、今あけます。{nl}",
-  "en": ""
+  "en": "Coming, coming. I'll get the door."
  },
  {
   "id": "s21.1A28",
@@ -2881,7 +3013,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "あっ、こんにちは、夏樹ちゃん。{nl}今日は、どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, hi there, Natsuki-chan. What brings you here today?"
  },
  {
   "id": "s21.1A3C",
@@ -2893,7 +3025,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "あのね、これからみんなで、{nl}クリスマスパーティーをするの。{nl}",
-  "en": ""
+  "en": "You know, we're all about to have a Christmas party."
  },
  {
   "id": "s21.1A54",
@@ -2905,7 +3037,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "それで、一緒に行ってくれない{nl}かなって思って。{nl}",
-  "en": ""
+  "en": "So I was wondering if you'd come with me."
  },
  {
   "id": "s21.1A64",
@@ -2917,7 +3049,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "うん、いいよ。{nl}それじゃ、行こうか。{nl}",
-  "en": ""
+  "en": "Sure, I'd love to. Let's get going."
  },
  {
   "id": "s21.1A90",
@@ -2929,7 +3061,7 @@
   "speaker": "柊子",
   "scene": 27,
   "jp": "それじゃ、{nl}パーっっと、さわぎましょー！！{nl}",
-  "en": ""
+  "en": "Okay, everybody, let's paaarty!!"
  },
  {
   "id": "s21.1AA4",
@@ -2941,7 +3073,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "本日の司会は、朱美ちゃんでーす。{nl}",
-  "en": ""
+  "en": "Your host for today is Akemi-chan!"
  },
  {
   "id": "s21.1AB4",
@@ -2953,7 +3085,7 @@
   "speaker": "朱美",
   "scene": 27,
   "jp": "よろしくー♪{nl}",
-  "en": ""
+  "en": "Let's have a blast♪"
  },
  {
   "id": "s21.1AC0",
@@ -2965,7 +3097,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "いいぞー、朱美～{nl}",
-  "en": ""
+  "en": "Woo-hoo! Go, Akemiii!"
  },
  {
   "id": "s21.1AD0",
@@ -2977,7 +3109,7 @@
   "speaker": "智恵",
   "scene": 27,
   "jp": "あっ、けっ、みっ、ちゃーん♪{nl}",
-  "en": ""
+  "en": "A! Ke! Mi! Chaaan♪"
  },
  {
   "id": "s21.1AE0",
@@ -2989,7 +3121,7 @@
   "speaker": "朱美",
   "scene": 27,
   "jp": "今日はめでたいクリスマス。{nl}ケーキもジュースも、{nl}食べ放題♪　飲み放題♪{nl}",
-  "en": ""
+  "en": "It's a merry, merry Christmas today! Cake and juice, all you can eat♪ And all you can drink♪"
  },
  {
   "id": "s21.1AF8",
@@ -3001,7 +3133,7 @@
   "speaker": "朱美",
   "scene": 27,
   "jp": "さぁ、じゃんじゃん飲んで、{nl}じゃんじゃん食べましょー！{nl}",
-  "en": ""
+  "en": "So c'mon, drink up, and eat up, and don't you dare hold back!"
  },
  {
   "id": "s21.1B0C",
@@ -3013,7 +3145,7 @@
   "speaker": "朱美",
   "scene": 27,
   "jp": "それでは、{nl}メリークリスマース！！！！{nl}",
-  "en": ""
+  "en": "And now... Merry Christmaaas!!!!"
  },
  {
   "id": "s21.1B20",
@@ -3025,7 +3157,7 @@
   "speaker": "全員",
   "scene": 27,
   "jp": "メリークリスマース！！！！{nl}",
-  "en": ""
+  "en": "Merry Christmaaas!!!!"
  },
  {
   "id": "s21.1B3C",
@@ -3037,7 +3169,7 @@
   "speaker": "柊子",
   "scene": 27,
   "jp": "いやー、今年の冬は{nl}いろいろあったねー。{nl}",
-  "en": ""
+  "en": "Man, a whole lot happened this winter, huh?"
  },
  {
   "id": "s21.1B50",
@@ -3049,7 +3181,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "そうね。{nl}体育祭に文化祭………{nl}修学旅行もあったし。{nl}",
-  "en": ""
+  "en": "It did. There was the Sports Festival, and the Culture Festival... And the school trip, too."
  },
  {
   "id": "s21.1B68",
@@ -3061,7 +3193,7 @@
   "speaker": "朱美",
   "scene": 27,
   "jp": "それに、いきなり二人も{nl}転校してきたからねー。{nl}",
-  "en": ""
+  "en": "Plus, like, two new kids transferred in outta nowhere!"
  },
  {
   "id": "s21.1B7C",
@@ -3073,7 +3205,7 @@
   "speaker": "智恵",
   "scene": 27,
   "jp": "そうね。{nl}とっても新鮮で楽しかったわ。{nl}",
-  "en": ""
+  "en": "That's true. It was such a breath of fresh air, and so much fun."
  },
  {
   "id": "s21.1B8C",
@@ -3085,7 +3217,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "ははは………{nl}",
-  "en": ""
+  "en": "Hahaha..."
  },
  {
   "id": "s21.1BC0",
@@ -3097,7 +3229,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ふふふ、楽しかったわね。{nl}",
-  "en": ""
+  "en": "Hee hee, that was fun, wasn't it?"
  },
  {
   "id": "s21.1BCC",
@@ -3109,7 +3241,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "本当に。{nl}ところで、{nl}なんでみんなは来ないんだ？{nl}",
-  "en": ""
+  "en": "It really was. By the way, how come nobody else is coming?"
  },
  {
   "id": "s21.1BE8",
@@ -3121,7 +3253,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ふふ……きっと気を利かせてくれた{nl}んだと思う。{nl}",
-  "en": ""
+  "en": "Hee hee... I think they're being thoughtful."
  },
  {
   "id": "s21.1BF8",
@@ -3133,7 +3265,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "え？{nl}",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "s21.1C08",
@@ -3145,7 +3277,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "なんでもない{heart}{nl}………あぁ、雪？{nl}",
-  "en": ""
+  "en": "Oh, nothing{heart} ...Ah, is that snow?"
  },
  {
   "id": "s21.1C30",
@@ -3157,7 +3289,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "雪、雪よ！{nl}ねえ、本物の雪。{nl}",
-  "en": ""
+  "en": "It's snow, it's snow! Look, it's real snow."
  },
  {
   "id": "s21.1C40",
@@ -3169,7 +3301,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "ほんとだ、雪だ…………{nl}夏樹ちゃんは、雪が珍しいの？{nl}",
-  "en": ""
+  "en": "Hey, you're right, it's snowing... Don't you see much snow, Natsuki-chan?"
  },
  {
   "id": "s21.1C54",
@@ -3181,7 +3313,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ええ。{nl}私、雪に触れるのは初めて。{nl}うれしい……………{nl}",
-  "en": ""
+  "en": "Mm-hm. I've never touched snow before. I'm so happy..."
  },
  {
   "id": "s21.1C68",
@@ -3193,7 +3325,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "積もるといいね。{nl}",
-  "en": ""
+  "en": "I hope it sticks."
  },
  {
   "id": "s21.1C78",
@@ -3205,7 +3337,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ええ。{nl}とってもきれいな雪……………{nl}",
-  "en": ""
+  "en": "Me too. This snow is so beautiful..."
  },
  {
   "id": "s21.1C88",
@@ -3217,7 +3349,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s21.1C94",
@@ -3229,7 +3361,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "夏樹ちゃん？{nl}",
-  "en": ""
+  "en": "Natsuki-chan?"
  },
  {
   "id": "s21.1CA4",
@@ -3241,7 +3373,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ねえ、私、あなたに会えてよかった。{nl}",
-  "en": ""
+  "en": "You know, I'm so glad I met you."
  },
  {
   "id": "s21.1CB4",
@@ -3253,7 +3385,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "あの日、出会ってなければ、{nl}きっとこんなに楽しい日々は{nl}送れなかったと思う。{nl}",
-  "en": ""
+  "en": "If we hadn't met that day, I don't think my days here would ever have been this happy."
  },
  {
   "id": "s21.1CCC",
@@ -3265,7 +3397,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ありがとう。{nl}",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "s21.1CD8",
@@ -3277,7 +3409,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "俺の方こそ、夏樹ちゃんと出会えて{nl}よかった。{nl}",
-  "en": ""
+  "en": "I'm the one who's glad I met you, Natsuki-chan."
  },
  {
   "id": "s21.1CEC",
@@ -3289,7 +3421,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ありがとう………{nl}本当に……………{nl}",
-  "en": ""
+  "en": "Thank you... Really..."
  },
  {
   "id": "s21.1D00",
@@ -3301,7 +3433,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "私、あなたのことが好き。{nl}他の何よりも……………{nl}",
-  "en": ""
+  "en": "I love you. More than anything else..."
  },
  {
   "id": "s21.1D14",
@@ -3313,7 +3445,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "こんな私ですけど、{nl}これからも、{nl}一緒にいてくれますか？{nl}",
-  "en": ""
+  "en": "I know I'm not much, but will you stay with me from now on, too?"
  },
  {
   "id": "s21.1D28",
@@ -3325,7 +3457,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s21.1D50",
@@ -3337,7 +3469,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "あっ…………………{heart}{nl}",
-  "en": ""
+  "en": "Ah...{heart}"
  },
  {
   "id": "s21.1D7C",
@@ -3349,7 +3481,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "大丈夫ですか？{nl}少し休みましょう？{nl}",
-  "en": ""
+  "en": "Are you all right? Shall we rest a little?"
  },
  {
   "id": "s21.1D90",
@@ -3361,7 +3493,7 @@
   "speaker": "柊子",
   "scene": 27,
   "jp": "もうへばったのぉ？{nl}なっさけないなー{sigh}{nl}",
-  "en": ""
+  "en": "You're pooped already? Man, that's just sad{sigh}"
  },
  {
   "id": "s21.1DB0",
@@ -3373,7 +3505,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "そうは、いって、もなぁ…………{nl}ハァ、ハァ、ハァ…………{nl}俺は、４０kmも、ふぅ………{nl}はしれ………ないよ……………{nl}",
-  "en": ""
+  "en": "Easy for... you to say... Huff, huff, huff... There's no way... I can run... whew... 40 kilometers..."
  },
  {
   "id": "s21.1DCC",
@@ -3385,7 +3517,7 @@
   "speaker": "柊子",
   "scene": 27,
   "jp": "なにいってんのよ。{nl}まだ２０kmしか走ってないよ。{nl}",
-  "en": ""
+  "en": "What're you talking about? We've only run 20 so far!"
  },
  {
   "id": "s21.1DE0",
@@ -3397,7 +3529,7 @@
   "speaker": "柊子",
   "scene": 27,
   "jp": "夏樹ちゃんなんて、{nl}息も切らせてないじゃない。{nl}",
-  "en": ""
+  "en": "And look, Natsuki-chan's not even out of breath!"
  },
  {
   "id": "s21.1DF4",
@@ -3409,7 +3541,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ねぇ、少し休も{heart}{nl}",
-  "en": ""
+  "en": "Come on, let's rest a little{heart}"
  },
  {
   "id": "s21.1E00",
@@ -3421,7 +3553,7 @@
   "speaker": "{first}",
   "scene": 27,
   "jp": "ハァ、ハァ………{nl}それにしても、確かに情けないな。{nl}俺も、柊子に鍛えてもらおうか？{nl}",
-  "en": ""
+  "en": "Huff, huff... Still, it really is pretty sad. Maybe I should have Shuko train me too?"
  },
  {
   "id": "s21.1E20",
@@ -3433,7 +3565,7 @@
   "speaker": "夏樹",
   "scene": 27,
   "jp": "ええ、毎朝一緒に走りましょう{heart}{nl}",
-  "en": ""
+  "en": "Mm-hm, let's run together every morning{heart}"
  },
  {
   "id": "s21.1E4C",
@@ -3522,8 +3654,7 @@
  {
   "id": "s21.1EB0",
   "at": [
-   7856,
-   7908
+   7856
   ],
   "n": 1,
   "box": "dialogue",
@@ -3567,6 +3698,18 @@
   "scene": 31,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s21.1EE4",
+  "at": [
+   7908
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 31,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s21.1EF4",

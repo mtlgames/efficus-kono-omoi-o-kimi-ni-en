@@ -86,8 +86,7 @@
  {
   "id": "s08.0744",
   "at": [
-   1860,
-   1912
+   1860
   ],
   "n": 1,
   "box": "dialogue",
@@ -131,6 +130,18 @@
   "scene": 34,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s08.0778",
+  "at": [
+   1912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 34,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s08.0788",
@@ -226,7 +237,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>。{nl}どう、調子は？{nl}",
-  "en": ""
+  "en": "Oh, hey, <name>! So, how's it going?"
  },
  {
   "id": "s08.0800",
@@ -238,7 +249,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "まだこれからって感じですね。{nl}",
-  "en": ""
+  "en": "I feel like I'm only just getting started."
  },
  {
   "id": "s08.080C",
@@ -250,7 +261,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうよねえ。{nl}まだここに来て{nl}１週間たってないものね。{nl}",
-  "en": ""
+  "en": "Yeah, I bet. You haven't even been here a week yet, have you?"
  },
  {
   "id": "s08.0820",
@@ -262,7 +273,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええ。{nl}",
-  "en": ""
+  "en": "Right."
  },
  {
   "id": "s08.082C",
@@ -274,7 +285,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "早く慣れるといいね。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "Hope you get used to it soon. See you!"
  },
  {
   "id": "s08.0850",
@@ -286,7 +297,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>じゃない。{nl}もしかして道に迷ったのかな。{nl}案内してあげようか？{nl}",
-  "en": ""
+  "en": "Well, if it isn't <name>! Don't tell me you're lost? Want me to show you around?"
  },
  {
   "id": "s08.086C",
@@ -298,7 +309,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、泉さんですか。{nl}い、いえ別に迷った訳じゃ{nl}ないですよ{sigh}{nl}",
-  "en": ""
+  "en": "Oh, it's you, Izumi-san. N-no, it's not like I was lost or anything{sigh}"
  },
  {
   "id": "s08.0884",
@@ -310,7 +321,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、そうなの。{nl}でも、わからないことがあったら{nl}いろいろ聞いてちょうだい。{nl}",
-  "en": ""
+  "en": "Oh, you're not? Well, if there's anything you're not sure about, just ask me."
  },
  {
   "id": "s08.08AC",
@@ -322,7 +333,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、<name>。{nl}もうすぐ体育祭みたいね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. I hear the Sports Festival's coming up."
  },
  {
   "id": "s08.08C4",
@@ -334,7 +345,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さん達は体育祭とかは{nl}ないんですか？{nl}",
-  "en": ""
+  "en": "Don't you university students have a Sports Festival, Izumi-san?"
  },
  {
   "id": "s08.08D4",
@@ -346,7 +357,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "私達はそういうイベントは{nl}ないから、いつもどうりよ。{nl}",
-  "en": ""
+  "en": "We don't get events like that, so it's business as usual for us."
  },
  {
   "id": "s08.08E8",
@@ -358,7 +369,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "でも、私はああいうのって{nl}好きだからまたやってみたいな。{nl}な～んて、冗談よ。{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "I love that sort of thing, though, so I wouldn't mind doing it again. Just kidding! See you."
  },
  {
   "id": "s08.0914",
@@ -370,7 +381,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、<name>。{nl}どう調子は？{nl}皆と仲良くやっている？{nl}",
-  "en": ""
+  "en": "Oh, <name>. How are things? Getting along with everybody?"
  },
  {
   "id": "s08.0930",
@@ -382,7 +393,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええ、なんとか。{nl}",
-  "en": ""
+  "en": "Yeah, more or less."
  },
  {
   "id": "s08.0940",
@@ -394,7 +405,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "良いことじゃないの。{nl}これからもその調子でね。{nl}じゃあね{nl}",
-  "en": ""
+  "en": "Well, that's good to hear. Keep it up, okay? Bye now!"
  },
  {
   "id": "s08.0968",
@@ -406,7 +417,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, what's up?"
  },
  {
   "id": "s08.0974",
@@ -418,7 +429,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さんって俺のことを{nl}すぐにおぼえてくれましたよね。{nl}普通ならあまりおぼえて{nl}くれないかなって思うんですけど。{nl}",
-  "en": ""
+  "en": "You remembered me right away, didn't you, Izumi-san? I'd have figured most people wouldn't."
  },
  {
   "id": "s08.0990",
@@ -430,7 +441,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "なあんだ、そんなことか。{nl}エフィカス学園って男の人が{nl}少ないでしょ。やっぱ目立つしね。{nl}",
-  "en": ""
+  "en": "Oh, is that all? There aren't many men at Efficus Academy, you know. You stand out."
  },
  {
   "id": "s08.09A4",
@@ -442,7 +453,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "それに柊子ちゃん達の友達で、{nl}恵とも知り合いなんだから{nl}嫌でもおぼえるわよ。{nl}",
-  "en": ""
+  "en": "Besides, you're friends with Shuko-chan's bunch, and you know Megumi too. I couldn't forget you if I tried!"
  },
  {
   "id": "s08.09B8",
@@ -454,20 +465,19 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、なるほど。{nl}そう言われればそうですね。{nl}",
-  "en": ""
+  "en": "Oh, right. Now that you mention it, that makes sense."
  },
  {
   "id": "s08.09C8",
   "at": [
-   2504,
-   7104
+   2504
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "泉",
   "scene": 37,
   "jp": "そういうこと。{nl}",
-  "en": ""
+  "en": "Yep, that's right."
  },
  {
   "id": "s08.09E8",
@@ -479,7 +489,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "どう、勉強頑張ってる？{nl}もうすぐ中間テストでしょ。{nl}",
-  "en": ""
+  "en": "So, are you hitting the books? Midterms are coming up, aren't they?"
  },
  {
   "id": "s08.09F8",
@@ -491,7 +501,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうですね。{nl}そうだ、泉さん勉強を{nl}教えてくださいよ。{nl}",
-  "en": ""
+  "en": "Yeah, they are. Hey, Izumi-san, how about you tutor me?"
  },
  {
   "id": "s08.0A10",
@@ -503,7 +513,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "私？{nl}う～ん、教えてあげらんない{nl}ことはないんだけど………{nl}やっぱりダメかな。{nl}最近いそがしいのよね。{nl}ごめんね。{nl}",
-  "en": ""
+  "en": "Me? Hmm, it's not that I couldn't teach you, but... No, I'd better not. I've been so busy lately. Sorry!"
  },
  {
   "id": "s08.0A44",
@@ -515,7 +525,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ねえ、もうすぐテストでしょ。{nl}この時期になると騒がしくなって{nl}面白いでしょ。{nl}",
-  "en": ""
+  "en": "Hey, you've got tests soon, right? It always gets so noisy around this time. It's fun to watch."
  },
  {
   "id": "s08.0A58",
@@ -527,7 +537,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へっ？{nl}普通は静かになると{nl}思うんですけど。{nl}",
-  "en": ""
+  "en": "Huh? I'd have thought things would get quieter."
  },
  {
   "id": "s08.0A6C",
@@ -539,7 +549,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふふ、柊子ちゃんに会えば{nl}わかるわよ。{nl}",
-  "en": ""
+  "en": "Heh heh, go see Shuko-chan and you'll understand."
  },
  {
   "id": "s08.0A90",
@@ -551,7 +561,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "テスト終わったんでしょ？{nl}だったら今度、遊びに行かない？{nl}たまには息抜きしないとね。{nl}",
-  "en": ""
+  "en": "Your tests are over, right? Then why don't we go out sometime? You've got to unwind now and then."
  },
  {
   "id": "s08.0AA4",
@@ -563,7 +573,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうですね。{nl}また、後で連絡しますよ。{nl}",
-  "en": ""
+  "en": "Good idea. I'll give you a call later."
  },
  {
   "id": "s08.0AB4",
@@ -575,7 +585,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふふふ、そうね。{nl}無理に誘っている訳じゃないから{nl}気が向いたらでいいわよ。{nl}じゃあね。{nl}",
-  "en": ""
+  "en": "Heh heh, you do that. I'm not twisting your arm, so only if you feel like it. Bye now!"
  },
  {
   "id": "s08.0AE0",
@@ -587,7 +597,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "さあ、もう１０月も終わりね。{nl}１１月になると学園のイベントが{nl}多いから大変よ。{nl}",
-  "en": ""
+  "en": "Well, October's almost over. November's packed with school events, so you'll have your hands full."
  },
  {
   "id": "s08.0AF4",
@@ -599,7 +609,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "文化祭とか修学旅行とか{nl}ありますからね。{nl}",
-  "en": ""
+  "en": "Yeah, there's the Culture Festival, the school trip and all that."
  },
  {
   "id": "s08.0B08",
@@ -611,23 +621,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "でも、楽しいんじゃないかな。{nl}そういったイベントばかりだものね。{nl}",
-  "en": ""
+  "en": "Sounds like fun to me, though. It's just one big event after another."
  },
  {
   "id": "s08.0B2C",
   "at": [
-   2860,
-   3712,
-   4740,
-   5648,
-   9256
+   2860
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、泉さん。{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san."
  },
  {
   "id": "s08.0B3C",
@@ -639,7 +645,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>。{nl}ごめんね、今ちょっと急いでいるの{sigh}{nl}また今度、ね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Sorry, I'm in a bit of a rush right now{sigh} Some other time, okay?"
  },
  {
   "id": "s08.0B58",
@@ -651,7 +657,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、はい{sigh}{nl}",
-  "en": ""
+  "en": "Oh, okay{sigh}"
  },
  {
   "id": "s08.0B68",
@@ -663,7 +669,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "よかったら、また後で{nl}連絡をちょうだい{heart}{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "Give me a call later if you like{heart} See you!"
  },
  {
   "id": "s08.0B90",
@@ -675,7 +681,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>。{nl}ん～、なにをしているのかな～？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Hmm, and what might you be up to?"
  },
  {
   "id": "s08.0BA8",
@@ -687,7 +693,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "え？{nl}これといってないですけど。{nl}",
-  "en": ""
+  "en": "Huh? Nothing in particular."
  },
  {
   "id": "s08.0BBC",
@@ -699,7 +705,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "んもう、ダメじゃない。{nl}いい若い者がブラブラしてちゃ。{nl}",
-  "en": ""
+  "en": "Oh, come on, that won't do! A strapping young man like you, just loafing around."
  },
  {
   "id": "s08.0BCC",
@@ -711,7 +717,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そういう泉さんは{nl}今なにをしているんです？{nl}",
-  "en": ""
+  "en": "And what are you doing right now, Izumi-san?"
  },
  {
   "id": "s08.0BE0",
@@ -723,7 +729,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "私？{nl}私はこれから恵と遊びに行くのよ♪{nl}じゃ、そういうことで。{nl}",
-  "en": ""
+  "en": "Me? I'm off to have some fun with Megumi♪ So, on that note, bye!"
  },
  {
   "id": "s08.0BF4",
@@ -735,7 +741,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "………………{sweat}{sweat}{sweat}{sweat}{nl}",
-  "en": ""
+  "en": "...{sweat}{sweat}{sweat}{sweat}"
  },
  {
   "id": "s08.0C14",
@@ -748,7 +754,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、<name>。{nl}ねえねえ、恵知らない？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Hey, you haven't seen Megumi, have you?"
  },
  {
   "id": "s08.0C2C",
@@ -760,7 +766,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いえ、見かけていませんけど。{nl}",
-  "en": ""
+  "en": "No, I haven't seen her."
  },
  {
   "id": "s08.0C3C",
@@ -772,7 +778,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "おっかしいなあ。{nl}待ち合わせ場所間違えたのかな？{nl}",
-  "en": ""
+  "en": "That's funny. Did I get the meeting place wrong?"
  },
  {
   "id": "s08.0C4C",
@@ -784,7 +790,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "恵さんと待ち合わせですか？{nl}",
-  "en": ""
+  "en": "Were you supposed to meet Megumi-san?"
  },
  {
   "id": "s08.0C5C",
@@ -796,7 +802,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ん？{nl}ああ、ごめんね。{nl}そうなのよ。{nl}待ち合わせ場所に行っても{nl}恵がいなくて{sigh}{nl}",
-  "en": ""
+  "en": "Hm? Oh, sorry. Yes, that's right. I went to the place we'd agreed on, but Megumi wasn't there{sigh}"
  },
  {
   "id": "s08.0C7C",
@@ -808,7 +814,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "しょうがないなあ、{nl}もう少し探すか{sweat}{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "Oh well, guess I'll look around a little more{sweat} See you."
  },
  {
   "id": "s08.0CA4",
@@ -821,7 +827,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ねえねえ、<name>。{nl}たまには大学部にも遊びに{nl}きなさいよ。{nl}",
-  "en": ""
+  "en": "Hey, hey, <name>. You should come hang out on the university side once in a while."
  },
  {
   "id": "s08.0CC0",
@@ -834,7 +840,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さん、それはマズイですよ{sigh}{nl}まりあ先生にも立ち入り禁止だって{nl}言われていますし{sigh}{nl}",
-  "en": ""
+  "en": "Izumi-san, I'd get in trouble{sigh} Maria-sensei told me it's off-limits, too{sigh}"
  },
  {
   "id": "s08.0CD4",
@@ -847,7 +853,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そっか、残念。{nl}楽しいと思うのにな。{nl}",
-  "en": ""
+  "en": "Aw, too bad. I think you'd have fun."
  },
  {
   "id": "s08.0CE8",
@@ -860,7 +866,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ま、気が向いたらいつでも{nl}いらっしゃい。歓迎するわよ{heart}{nl}",
-  "en": ""
+  "en": "Well, come over any time the mood strikes you. You'll be very welcome{heart}"
  },
  {
   "id": "s08.0D0C",
@@ -872,7 +878,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ねえねえ、高等部って{nl}もうすぐ文化祭だよね。{nl}うふふ、楽しみ楽しみ♪{nl}",
-  "en": ""
+  "en": "Hey, the high school's got its Culture Festival soon, right? Ooh, I can't wait♪"
  },
  {
   "id": "s08.0D20",
@@ -884,7 +890,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さんも文化祭に来るんですか？{nl}",
-  "en": ""
+  "en": "Are you coming to the Culture Festival too, Izumi-san?"
  },
  {
   "id": "s08.0D30",
@@ -896,7 +902,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "当然よ～。{nl}こんなお祭り黙って{nl}見過ごす訳がないでしょ。{nl}",
-  "en": ""
+  "en": "Well, of course! You think I'd just sit back and miss a party like that?"
  },
  {
   "id": "s08.0D44",
@@ -908,7 +914,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "じゃあ、きっと{nl}恵さんと一緒ですね。{nl}",
-  "en": ""
+  "en": "Then I bet you'll be with Megumi-san."
  },
  {
   "id": "s08.0D54",
@@ -920,7 +926,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、よくわかったわね。{nl}でも、<name>と{nl}一緒に行ってもよかったかな？{nl}",
-  "en": ""
+  "en": "My, how did you guess? Though maybe I should've gone with you instead, <name>?"
  },
  {
   "id": "s08.0D74",
@@ -932,7 +938,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "うふふ、それじゃ。{nl}",
-  "en": ""
+  "en": "Hee hee, see you!"
  },
  {
   "id": "s08.0D94",
@@ -944,7 +950,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、どうしたの？{nl}なにか楽しそうじゃない。{nl}",
-  "en": ""
+  "en": "Oh, what's going on? You look like you're in a good mood."
  },
  {
   "id": "s08.0DA4",
@@ -956,7 +962,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "もうすぐ、修学旅行ですからね。{nl}そうだ、お土産買ってきますよ。{nl}",
-  "en": ""
+  "en": "The school trip's coming up, that's why. Oh, I know, I'll bring you back a souvenir."
  },
  {
   "id": "s08.0DB4",
@@ -968,7 +974,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "嬉しいこと言うじゃない。{nl}でも、そんなに気を{nl}使わなくてもいいわよ。{nl}しかし、もうそんな季節なのね。{nl}寒くなる訳よね。{nl}",
-  "en": ""
+  "en": "Aren't you sweet! You don't have to go to any trouble, though. Is it that time of year already? No wonder it's getting cold."
  },
  {
   "id": "s08.0DE4",
@@ -980,7 +986,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "もうすぐね。{nl}修学旅行。{nl}",
-  "en": ""
+  "en": "Almost time for your school trip."
  },
  {
   "id": "s08.0DF4",
@@ -992,7 +998,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええ、楽しみですよ。{nl}そういえば泉さんの頃の{nl}修学旅行って、{nl}どこに行ったんですか？{nl}",
-  "en": ""
+  "en": "Yeah, I can't wait. Come to think of it, where did you go on your school trip, Izumi-san?"
  },
  {
   "id": "s08.0E0C",
@@ -1004,7 +1010,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうねえ、{nl}たしか京都だったかしら。{nl}",
-  "en": ""
+  "en": "Let's see... I believe it was Kyoto."
  },
  {
   "id": "s08.0E1C",
@@ -1016,7 +1022,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "なんだ、同じ場所なんですね。{nl}",
-  "en": ""
+  "en": "Oh, so it's the same place."
  },
  {
   "id": "s08.0E28",
@@ -1028,7 +1034,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "変わってないのねえ。{nl}違う所にすればいいのにね。{nl}",
-  "en": ""
+  "en": "They haven't changed it, huh? You'd think they'd pick somewhere different."
  },
  {
   "id": "s08.0E38",
@@ -1040,7 +1046,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "俺は初めてだから、{nl}今から楽しみですよ。{nl}",
-  "en": ""
+  "en": "It'll be my first time there, so I'm already looking forward to it."
  },
  {
   "id": "s08.0E48",
@@ -1052,7 +1058,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふうん、そうなんだ。{nl}じゃ、別にかまわないか。{nl}",
-  "en": ""
+  "en": "Ohh, is that so? Then I guess it's fine as it is."
  },
  {
   "id": "s08.0E6C",
@@ -1064,7 +1070,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "やほ～、<name>。{nl}",
-  "en": ""
+  "en": "Hiii, <name>!"
+ },
+ {
+  "id": "s08.0E80",
+  "at": [
+   3712
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 37,
+  "jp": "あ、泉さん。{nl}",
+  "en": "Oh, Izumi-san."
  },
  {
   "id": "s08.0E8C",
@@ -1076,7 +1094,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "修学旅行も終わって、{nl}また学園がにぎやかに{nl}なったわね～。{nl}",
-  "en": ""
+  "en": "With the school trip over, the academy's gotten lively again, hasn't it?"
  },
  {
   "id": "s08.0EA0",
@@ -1088,7 +1106,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうですね。{nl}それにもうすぐ{nl}球技大会がありますから。{nl}",
-  "en": ""
+  "en": "It sure has. Plus, the Ball Game Tournament's coming up."
  },
  {
   "id": "s08.0EB8",
@@ -1100,7 +1118,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、なるほどね。{nl}それで柊子ちゃんって{nl}あんなに張り切っていたんだ。{nl}",
-  "en": ""
+  "en": "Oh, that explains it. So that's why Shuko-chan was so fired up."
  },
  {
   "id": "s08.0EE0",
@@ -1113,7 +1131,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "うう、寒い、寒い。{nl}こんな日は早く家に帰って、{nl}暖まりたいわ。{nl}",
-  "en": ""
+  "en": "Brrr, it's cold, it's cold! On a day like this, I just want to hurry home and get warm."
  },
  {
   "id": "s08.0EF4",
@@ -1126,20 +1144,19 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうですよね。{nl}最近めっきり冷え込んで{nl}きましたからね。{nl}",
-  "en": ""
+  "en": "I know what you mean. It's gotten really chilly lately."
  },
  {
   "id": "s08.0F08",
   "at": [
-   3848,
-   5512
+   3848
   ],
   "n": 2,
   "box": "dialogue",
   "speaker": "泉",
   "scene": 37,
   "jp": "本当よね。{nl}あー、やだやだ。{nl}",
-  "en": ""
+  "en": "It really has. Ugh, I hate it, I hate it!"
  },
  {
   "id": "s08.0F2C",
@@ -1151,7 +1168,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "もうすぐ球技大会でしょ。{nl}しかし、あなた達も大変ねえ{nl}今月はいろいろとイベントがあって。{nl}",
-  "en": ""
+  "en": "The Ball Game Tournament's soon, right? You kids have it rough, with so many events this month."
  },
  {
   "id": "s08.0F40",
@@ -1163,7 +1180,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いや、そうでもないですよ。{nl}結構、楽しいし。{nl}",
-  "en": ""
+  "en": "Nah, it's not so bad. It's actually pretty fun."
  },
  {
   "id": "s08.0F54",
@@ -1175,7 +1192,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうよね。{nl}別にテストがある訳じゃないものね。{nl}私もあの頃はそうだったものね。{nl}",
-  "en": ""
+  "en": "I guess so. It's not like it's a test or anything. I was the same way back then."
  },
  {
   "id": "s08.0F68",
@@ -1187,7 +1204,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、そうだったんですか。{nl}",
-  "en": ""
+  "en": "Oh, so that's how it was."
  },
  {
   "id": "s08.0F74",
@@ -1199,21 +1216,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "まあね。{nl}あっと、そろそろ時間かな。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "Pretty much. Oops, it's about that time. See you!"
  },
  {
   "id": "s08.0F9C",
   "at": [
-   3996,
-   4112,
-   10064
+   3996
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.0FB0",
@@ -1225,7 +1240,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さん、どうしたんですか。{nl}むずかしい顔して。{nl}",
-  "en": ""
+  "en": "What's the matter, Izumi-san? You look so serious."
  },
  {
   "id": "s08.0FC4",
@@ -1237,7 +1252,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "別にたいしたことじゃないのよ。{nl}ちょっと恵に頼まれごとをね。{nl}",
-  "en": ""
+  "en": "Oh, it's no big deal. Megumi just asked me to do something for her."
  },
  {
   "id": "s08.0FD4",
@@ -1249,7 +1264,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、そうなんですか。{nl}恵さんが頼みごとするなんて{nl}珍しいですね。{nl}",
-  "en": ""
+  "en": "Huh, really? It's not often Megumi-san asks anyone for a favor."
  },
  {
   "id": "s08.0FE8",
@@ -1261,7 +1276,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "まあね。{nl}でも、大したことじゃ{nl}ないし。なんとかなるわよ。{nl}",
-  "en": ""
+  "en": "True. But it's nothing major. I'll manage somehow."
+ },
+ {
+  "id": "s08.1010",
+  "at": [
+   4112
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.1024",
@@ -1273,7 +1300,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さん、なんか忙しそうですね。{nl}",
-  "en": ""
+  "en": "You look kind of busy, Izumi-san."
  },
  {
   "id": "s08.1034",
@@ -1285,7 +1312,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうなのよ。{nl}友達にいろいろ頼まれちゃってね。{nl}ごめんね、それじゃ。{nl}",
-  "en": ""
+  "en": "I am! My friends have asked me for all sorts of favors. Sorry, I've got to run!"
  },
  {
   "id": "s08.10C4",
@@ -1297,7 +1324,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あれ、泉さん{nl}調子でも悪いんですか？{nl}",
-  "en": ""
+  "en": "Huh? Aren't you feeling well, Izumi-san?"
  },
  {
   "id": "s08.10D4",
@@ -1309,7 +1336,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ん、ああ、<name>か。{nl}ちょっとね。{nl}今日は恵の料理を食べに{nl}行くことになっているから{sweat}{nl}",
-  "en": ""
+  "en": "Hm? Oh, it's you, <name>. Not really. I'm going over to eat Megumi's cooking today{sweat}"
  },
  {
   "id": "s08.10F4",
@@ -1321,7 +1348,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、俺にはうらやましく{nl}聞こえますけど。{nl}",
-  "en": ""
+  "en": "Really? Sounds pretty nice to me."
  },
  {
   "id": "s08.1104",
@@ -1333,7 +1360,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "知らないってことは{nl}良いことかもね。{nl}はあ…それじゃ。{nl}",
-  "en": ""
+  "en": "Ignorance really is bliss, isn't it? Haah... Well, see you."
  },
  {
   "id": "s08.112C",
@@ -1345,7 +1372,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、<name>。{nl}まりあ先生がすごい形相で{nl}歩いていたけど。{nl}なにかあったの？{nl}",
-  "en": ""
+  "en": "Oh, <name>. I saw Maria-sensei walking around with a terrifying look on her face. Did something happen?"
  },
  {
   "id": "s08.114C",
@@ -1357,7 +1384,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "テストが近いですからね。{nl}それでだと思いますよ。{nl}",
-  "en": ""
+  "en": "Our tests are coming up. I think that's probably why."
  },
  {
   "id": "s08.1160",
@@ -1369,7 +1396,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あはは、まりあ先生って{nl}勉強には厳しいものね。{nl}わからなくもないわね。{nl}",
-  "en": ""
+  "en": "Ah ha ha! Maria-sensei is strict about studying, isn't she? I can't really blame her."
  },
  {
   "id": "s08.1174",
@@ -1381,7 +1408,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さんは違うんですか？{nl}",
-  "en": ""
+  "en": "Wasn't she like that with you, Izumi-san?"
  },
  {
   "id": "s08.1180",
@@ -1393,7 +1420,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "私はまりあ先生とは{nl}仲がよかったもの。{nl}まあ、<name>も{nl}怒られないようにしないとね。{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "Oh, Maria-sensei and I got along just fine. You'd better make sure she doesn't yell at you, though, <name>. See you!"
  },
  {
   "id": "s08.11B8",
@@ -1405,7 +1432,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あれ、泉さん今日は嬉しそうですね。{nl}",
-  "en": ""
+  "en": "Oh? You look happy today, Izumi-san."
  },
  {
   "id": "s08.11C4",
@@ -1417,7 +1444,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "わかる？{nl}今日は恵と一緒にお鍋でも{nl}食べようって話をしていたのよ♪{nl}",
-  "en": ""
+  "en": "Can you tell? Megumi and I were just talking about having hot pot together tonight♪"
  },
  {
   "id": "s08.11D8",
@@ -1429,7 +1456,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、いいですね。{nl}俺も行きたいな。{nl}",
-  "en": ""
+  "en": "Oh, nice. I wish I could go too."
  },
  {
   "id": "s08.11E8",
@@ -1441,7 +1468,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "いいわよ、一緒に来る？{nl}でも、居酒屋で食べるんだけど。{nl}",
-  "en": ""
+  "en": "Sure, want to come along? We'll be eating at a pub, though."
  },
  {
   "id": "s08.11F8",
@@ -1453,7 +1480,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "やっぱり、やめときます{sweat}{nl}",
-  "en": ""
+  "en": "On second thought, I'll pass{sweat}"
  },
  {
   "id": "s08.1218",
@@ -1465,7 +1492,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "<name>じゃない。{nl}どうしたの、浮かない顔して。{nl}",
-  "en": ""
+  "en": "If it isn't <name>. What's with the long face?"
  },
  {
   "id": "s08.122C",
@@ -1477,7 +1504,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、どうも泉さん。{nl}もうすぐ期末テストですからね。{nl}",
-  "en": ""
+  "en": "Oh, hi, Izumi-san. It's just that finals are coming up."
  },
  {
   "id": "s08.123C",
@@ -1489,7 +1516,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、なるほどね。{nl}それで柊子ちゃん達{nl}暗かったんだ。{nl}",
-  "en": ""
+  "en": "Oh, I get it. So that's why Shuko-chan and the others were so gloomy."
  },
  {
   "id": "s08.1250",
@@ -1501,7 +1528,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "この時期は皆そうですよ。{nl}",
-  "en": ""
+  "en": "Everybody's like that this time of year."
  },
  {
   "id": "s08.125C",
@@ -1513,7 +1540,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "それじゃあ、邪魔しちゃ悪いわね。{nl}テスト頑張ってね。{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "Then I'd better not get in your way. Good luck on your tests! See you."
+ },
+ {
+  "id": "s08.1284",
+  "at": [
+   4740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 37,
+  "jp": "あ、泉さん。{nl}",
+  "en": "Oh, Izumi-san."
  },
  {
   "id": "s08.1290",
@@ -1525,7 +1564,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>。{nl}ごめんね。{nl}私はこれから恵と買い物に{nl}行く約束があるのよ。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Sorry! I've got plans to go shopping with Megumi now."
  },
  {
   "id": "s08.12B0",
@@ -1537,7 +1576,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、いいですよ。{nl}俺もテスト前ですし。{nl}",
-  "en": ""
+  "en": "Oh, that's okay. I've got tests coming up anyway."
  },
  {
   "id": "s08.12C0",
@@ -1549,7 +1588,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、そうか、そうよね。{nl}じゃ、テスト頑張ってね。{nl}",
-  "en": ""
+  "en": "Oh, right, of course you do. Well, good luck on your tests!"
  },
  {
   "id": "s08.12E4",
@@ -1562,7 +1601,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>じゃない。{nl}",
-  "en": ""
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s08.12F8",
@@ -1574,7 +1613,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "どうも泉さん。{nl}",
-  "en": ""
+  "en": "Hi there, Izumi-san."
  },
  {
   "id": "s08.1308",
@@ -1586,7 +1625,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "さあ、もうすぐ冬休みねえ。{nl}<name>は、{nl}冬休みってどうするの？{nl}",
-  "en": ""
+  "en": "Well, it's almost winter break! What are you doing for the holidays, <name>?"
  },
  {
   "id": "s08.1320",
@@ -1598,7 +1637,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "う～ん、そうですね。{nl}特に考えてなかったから。{nl}",
-  "en": ""
+  "en": "Hmm, good question. I hadn't really thought about it."
  },
  {
   "id": "s08.1334",
@@ -1610,7 +1649,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そんなことでどうするのよ。{nl}女の子でも誘って遊びに行くとか{nl}すればいいのに。{nl}",
-  "en": ""
+  "en": "What am I going to do with you? You could at least ask a girl out somewhere."
  },
  {
   "id": "s08.1348",
@@ -1622,7 +1661,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "え、俺は別にそんな{sigh}{nl}",
-  "en": ""
+  "en": "Huh? No, I'm not really...{sigh}"
  },
  {
   "id": "s08.1358",
@@ -1634,23 +1673,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あはは、なに照れているのよ。{nl}冗談よ、冗談。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "Ah ha ha, what are you blushing for? I'm kidding, just kidding! See you!"
  },
  {
   "id": "s08.1380",
   "at": [
-   4992,
-   6712,
-   6920,
-   7960,
-   8652
+   4992
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.1394",
@@ -1662,7 +1697,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、泉さん。{nl}なんかいい匂いさせてますね。{nl}もしかして焼きイモですか。{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. Something smells good. Is that a roasted sweet potato, by any chance?"
  },
  {
   "id": "s08.13AC",
@@ -1674,7 +1709,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、よくわかったわね。{nl}一本あげるから、{nl}皆にはナイショね{heart}{nl}",
-  "en": ""
+  "en": "My, good guess! I'll give you one, so don't tell the others, okay{heart}"
  },
  {
   "id": "s08.13C0",
@@ -1686,7 +1721,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あはは、わかりました。{nl}",
-  "en": ""
+  "en": "Ha ha, you got it."
  },
  {
   "id": "s08.13E0",
@@ -1698,7 +1733,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふう、寒くなってきたわねえ。{nl}こう寒いと、ミカンでも食べながら{nl}コタツで丸まっていたいわね。{nl}",
-  "en": ""
+  "en": "Whew, it's getting cold. Makes me want to curl up under the kotatsu and eat mandarin oranges."
  },
  {
   "id": "s08.13F4",
@@ -1710,7 +1745,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "まるで年寄りみたいですね{sweat}{nl}",
-  "en": ""
+  "en": "You sound just like an old lady{sweat}"
  },
  {
   "id": "s08.1404",
@@ -1722,7 +1757,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "もう！{nl}年寄りって言わないでよ。{nl}",
-  "en": ""
+  "en": "Hey! Don't you call me old!"
  },
  {
   "id": "s08.1418",
@@ -1734,7 +1769,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "私って結構、冷え性なのよ。{nl}だから寒いとこたえるのよね。{nl}",
-  "en": ""
+  "en": "I get cold really easily, you know. That's why this weather's so hard on me."
  },
  {
   "id": "s08.1428",
@@ -1746,7 +1781,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうなんですか。{nl}すみません{sigh}{nl}",
-  "en": ""
+  "en": "Oh, is that why? I'm sorry{sigh}"
  },
  {
   "id": "s08.143C",
@@ -1758,7 +1793,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あはは、謝らなくてもいいわよ。{nl}気にしてないから。{nl}",
-  "en": ""
+  "en": "Ah ha ha, you don't have to apologize. I don't mind."
  },
  {
   "id": "s08.1460",
@@ -1770,7 +1805,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "<name>って、{nl}あまり厚着しないのね。{nl}寒くないの？{nl}",
-  "en": ""
+  "en": "You don't bundle up much, do you, <name>? Aren't you cold?"
  },
  {
   "id": "s08.1478",
@@ -1782,7 +1817,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええ、１年の時に{nl}鍛えられましたから。{nl}このくらいなら。{nl}",
-  "en": ""
+  "en": "Nah, my first year of high school toughened me up. This much is nothing."
  },
  {
   "id": "s08.148C",
@@ -1794,7 +1829,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そういや、前は男子校なんだっけ。{nl}今とはまったく逆だったんだ。{nl}",
-  "en": ""
+  "en": "Oh yeah, you used to go to a boys' school, right? So it was the exact opposite of here."
  },
  {
   "id": "s08.149C",
@@ -1806,7 +1841,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あまり思い出したくないですけどね{sweat}{nl}",
-  "en": ""
+  "en": "I'd rather not remember it, though{sweat}"
  },
  {
   "id": "s08.14AC",
@@ -1818,7 +1853,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "でも、そのおかげで{nl}丈夫になったんでしょ。{nl}なら、いいじゃないの。{nl}",
-  "en": ""
+  "en": "But it made you good and tough, didn't it? Then it all worked out."
  },
  {
   "id": "s08.14C0",
@@ -1830,7 +1865,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "は…ははは………{sweat}{sweat}{sweat}{nl}",
-  "en": ""
+  "en": "Ha... ha ha ha...{sweat}{sweat}{sweat}"
  },
  {
   "id": "s08.14E0",
@@ -1842,7 +1877,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "う～、ね、眠い～。{nl}あ、<name>か。{nl}",
-  "en": ""
+  "en": "Uuugh, s-so sleepy... Oh, it's you, <name>."
  },
  {
   "id": "s08.14F8",
@@ -1854,7 +1889,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さんじゃないですか。{nl}どうしたんです。{nl}なんか眠たそうですね。{nl}",
-  "en": ""
+  "en": "Izumi-san? What's wrong? You look kind of sleepy."
  },
  {
   "id": "s08.150C",
@@ -1866,7 +1901,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ちょっとね～。{nl}昨日徹夜したものだから。{nl}",
-  "en": ""
+  "en": "Yeah, a little. I was up all night, that's why."
  },
  {
   "id": "s08.151C",
@@ -1878,7 +1913,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、やっぱ論文とかを{nl}まとめたりしてたんですか？{nl}",
-  "en": ""
+  "en": "Wow, so you were writing up a paper or something?"
  },
  {
   "id": "s08.152C",
@@ -1890,7 +1925,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "……ゲームしてたの{sweat}{nl}おかげでもう眠くて{sweat}{sweat}{nl}それじゃあね…。{nl}",
-  "en": ""
+  "en": "...I was playing video games{sweat} And now I can barely keep my eyes open{sweat}{sweat} See you..."
  },
  {
   "id": "s08.1540",
@@ -1902,7 +1937,19 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "き、気をつけてくださいね{sweat}{nl}",
-  "en": ""
+  "en": "T-take care of yourself, okay?{sweat}"
+ },
+ {
+  "id": "s08.1588",
+  "at": [
+   5512
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "本当よね。{nl}あー、やだやだ。{nl}",
+  "en": "It really has. Ugh, I hate it, I hate it!"
  },
  {
   "id": "s08.15AC",
@@ -1914,7 +1961,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "なにをしているのかな？{nl}<name>。{nl}",
-  "en": ""
+  "en": "And what might you be up to, <name>?"
  },
  {
   "id": "s08.15C0",
@@ -1926,7 +1973,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、泉さん。{nl}散歩みたいなものかな。{nl}早く慣れようと思って。{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. Just taking a walk, I guess. I want to get used to this place soon."
  },
  {
   "id": "s08.15D8",
@@ -1938,7 +1985,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "なるほどね。{nl}早く慣れるといいわね。{nl}",
-  "en": ""
+  "en": "Ah, good thinking. I hope you settle in quickly."
  },
  {
   "id": "s08.15FC",
@@ -1950,7 +1997,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "はーい、<name>。{nl}",
-  "en": ""
+  "en": "Hiii, <name>!"
+ },
+ {
+  "id": "s08.1610",
+  "at": [
+   5648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 37,
+  "jp": "あ、泉さん。{nl}",
+  "en": "Oh, Izumi-san."
  },
  {
   "id": "s08.161C",
@@ -1962,7 +2021,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "まだ、わからない{nl}ことが多いでしょ。{nl}遊びに誘ってくれたら{nl}その時に色々と教えてあげるわよ。{nl}",
-  "en": ""
+  "en": "There's still a lot you don't know around here, right? Ask me out sometime and I'll teach you all sorts of things."
  },
  {
   "id": "s08.1634",
@@ -1974,7 +2033,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "はは、その時はお願いします。{nl}",
-  "en": ""
+  "en": "Ha ha, I'll take you up on that."
  },
  {
   "id": "s08.1654",
@@ -1986,7 +2045,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あれ、<name>じゃない。{nl}",
-  "en": ""
+  "en": "Oh, if it isn't <name>."
  },
  {
   "id": "s08.1668",
@@ -1998,7 +2057,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "どうも、泉さん。{nl}",
-  "en": ""
+  "en": "Hi, Izumi-san."
  },
  {
   "id": "s08.1674",
@@ -2010,7 +2069,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "皆とうまくやってる？{nl}仲良くやっていかなきゃダメだぞ。{nl}",
-  "en": ""
+  "en": "Getting along with everybody? You've got to be nice to them, you hear?"
  },
  {
   "id": "s08.1684",
@@ -2022,7 +2081,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええ、もちろんですよ。{nl}",
-  "en": ""
+  "en": "Yeah, of course."
  },
  {
   "id": "s08.16A4",
@@ -2034,7 +2093,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そういえばさ、<name>は{nl}体育祭の種目って何に出るの？{nl}",
-  "en": ""
+  "en": "By the way, <name>, which event are you in at the Sports Festival?"
  },
  {
   "id": "s08.16BC",
@@ -2046,7 +2105,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "俺の出る種目ですか？{nl}１５００ｍですよ。{nl}",
-  "en": ""
+  "en": "My event? The 1,500 meters."
  },
  {
   "id": "s08.16D0",
@@ -2058,7 +2117,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふうん、走るの得意なんだ。{nl}",
-  "en": ""
+  "en": "Ooh, so you're a good runner."
  },
  {
   "id": "s08.16DC",
@@ -2070,7 +2129,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そういうわけじゃないんですけどね。{nl}たまたま選ばれてっていうか。{nl}",
-  "en": ""
+  "en": "Not really. I just sort of happened to get picked."
  },
  {
   "id": "s08.16F0",
@@ -2082,7 +2141,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、そうだったの。{nl}でも選ばれたんなら頑張んなきゃね。{nl}",
-  "en": ""
+  "en": "Oh, was that it? Well, if they picked you, you've got to give it your best."
  },
  {
   "id": "s08.1704",
@@ -2094,7 +2153,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "応援しているわよ。{nl}",
-  "en": ""
+  "en": "I'll be rooting for you."
  },
  {
   "id": "s08.1710",
@@ -2106,7 +2165,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "はは、ありがとうございます。{nl}",
-  "en": ""
+  "en": "Ha ha, thank you."
  },
  {
   "id": "s08.1730",
@@ -2118,7 +2177,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そういや、泉さんって{nl}運動はできる方なんですか？{nl}",
-  "en": ""
+  "en": "Come to think of it, are you any good at sports, Izumi-san?"
  },
  {
   "id": "s08.1744",
@@ -2130,7 +2189,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふふ、運動は得意よ。{nl}私も高等部の時代には{nl}運動会で大活躍したんだから。{nl}",
-  "en": ""
+  "en": "Heh heh, I'm great at sports. Back in high school, I was the star of our sports day!"
  },
  {
   "id": "s08.1758",
@@ -2142,7 +2201,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、そうだったんですか。{nl}泉さんやるじゃないですか。{nl}",
-  "en": ""
+  "en": "Wow, you were? That's pretty impressive, Izumi-san!"
  },
  {
   "id": "s08.176C",
@@ -2154,7 +2213,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "でも柊子ちゃんには{nl}負けるけどね。{nl}",
-  "en": ""
+  "en": "I'm no match for Shuko-chan, though."
  },
  {
   "id": "s08.1790",
@@ -2166,7 +2225,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、<name>じゃない。{nl}ん、どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, if it isn't <name>. Hm? What's the matter?"
  },
  {
   "id": "s08.17A8",
@@ -2178,7 +2237,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いえ、恵さんを{nl}見かけないなと思って。{nl}",
-  "en": ""
+  "en": "Oh, I was just thinking I hadn't seen Megumi-san around."
  },
  {
   "id": "s08.17B8",
@@ -2190,7 +2249,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そういえば今日はあまり{nl}あってないわね。{nl}",
-  "en": ""
+  "en": "Now that you mention it, I haven't seen much of her today either."
  },
  {
   "id": "s08.17CC",
@@ -2202,7 +2261,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ま、いつも一緒って{nl}わけじゃないからね。{nl}たまにはこういうこともあるわ。{nl}",
-  "en": ""
+  "en": "Well, we're not always together, you know. Some days are like this."
  },
  {
   "id": "s08.17F4",
@@ -2214,7 +2273,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、泉さん。{nl}泉さんって恵さんと仲が{nl}いいんですよね。{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. You and Megumi-san are really close, aren't you?"
  },
  {
   "id": "s08.1808",
@@ -2226,7 +2285,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうねえ。{nl}結構、似た者同士な所が{nl}あるからかな。{nl}",
-  "en": ""
+  "en": "I guess we are. Maybe it's because we're so much alike in some ways."
  },
  {
   "id": "s08.1820",
@@ -2238,7 +2297,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "一緒にいると楽しいのよね。{nl}でも、それがどうかしたの？{nl}",
-  "en": ""
+  "en": "She's just fun to be with. But why do you ask?"
  },
  {
   "id": "s08.1830",
@@ -2250,7 +2309,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いえ、別に深い理由が{nl}あるわけじゃないんです。{nl}ただなんとなく{sigh}{nl}",
-  "en": ""
+  "en": "Oh, there's no deep reason or anything. I was just sort of wondering{sigh}"
  },
  {
   "id": "s08.1848",
@@ -2262,7 +2321,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、そうなの。{nl}まぁ、とりあえずそういう事よ。{nl}",
-  "en": ""
+  "en": "Oh, really? Well, that's how it is."
  },
  {
   "id": "s08.186C",
@@ -2274,7 +2333,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あれ、泉さん。{nl}なにをしているんですか？{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. What are you doing?"
  },
  {
   "id": "s08.187C",
@@ -2286,7 +2345,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "んー、ちょっと物思いに{nl}ふけっていただけよ。{nl}別に呆けていた訳じゃないのよ。{nl}",
-  "en": ""
+  "en": "Mmm, I was just lost in thought for a bit. I was not spacing out, okay?"
  },
  {
   "id": "s08.1890",
@@ -2298,7 +2357,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、じゃあ、お邪魔でしたか。{nl}",
-  "en": ""
+  "en": "Oh, then was I interrupting?"
  },
  {
   "id": "s08.189C",
@@ -2310,7 +2369,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そんなことないわよ。{nl}それじゃあね。{nl}ふわぁー、眠いなぁ…{nl}",
-  "en": ""
+  "en": "Not at all. Well, see you. (Yaaawn) I'm so sleepy..."
  },
  {
   "id": "s08.18B0",
@@ -2322,7 +2381,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、はい{sigh}{nl}（やっぱり呆けていたんじゃ{sweat}）{nl}",
-  "en": ""
+  "en": "Oh, okay{sigh} (So she was spacing out after all{sweat})"
  },
  {
   "id": "s08.18D4",
@@ -2334,7 +2393,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "なんか暗い顔しているわね。{nl}もっと明るくしなきゃダメじゃない。{nl}",
-  "en": ""
+  "en": "You're looking pretty gloomy. Come on, you've got to cheer up!"
  },
  {
   "id": "s08.18E4",
@@ -2346,7 +2405,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "暗くしているつもりはないんですが。{nl}試験が近いですからね、{nl}真剣にもなりますよ。{nl}",
-  "en": ""
+  "en": "I don't mean to look gloomy. It's just that exams are coming up, so I've got to get serious."
  },
  {
   "id": "s08.18FC",
@@ -2358,7 +2417,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、そうだったわね。{nl}じゃあ、頑張らないとね。{nl}",
-  "en": ""
+  "en": "Oh, that's right. Then you'd better work hard."
  },
  {
   "id": "s08.1910",
@@ -2370,7 +2429,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "成績悪いと、まりあ先生が{nl}怒って追いかけてくるわよ。{nl}",
-  "en": ""
+  "en": "Get bad grades and Maria-sensei will come chasing after you in a rage."
  },
  {
   "id": "s08.1920",
@@ -2382,7 +2441,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "おどかさないでくださいよ{sigh}{nl}",
-  "en": ""
+  "en": "Please don't scare me like that{sigh}"
  },
  {
   "id": "s08.1930",
@@ -2394,7 +2453,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "アハハ、ごめんね。{nl}",
-  "en": ""
+  "en": "Ah ha ha, sorry!"
  },
  {
   "id": "s08.1950",
@@ -2406,7 +2465,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふふ、頑張ってるみたいね。{nl}",
-  "en": ""
+  "en": "Heh heh, looks like you're working hard."
  },
  {
   "id": "s08.195C",
@@ -2418,7 +2477,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さん達は試験とかないんですか？{nl}",
-  "en": ""
+  "en": "Don't you university students have exams, Izumi-san?"
  },
  {
   "id": "s08.1968",
@@ -2430,7 +2489,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "テスト？ないわよ。{nl}まあ、あってもそんなに{nl}あせるわけでもないし。{nl}",
-  "en": ""
+  "en": "Tests? Nope. Well, even if we did, it's not like I'd panic over them."
  },
  {
   "id": "s08.197C",
@@ -2442,7 +2501,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "なんか余裕があっていいですね。{nl}",
-  "en": ""
+  "en": "Must be nice to be so relaxed about it."
  },
  {
   "id": "s08.198C",
@@ -2454,7 +2513,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "別に余裕があるわけじゃないのよ。{nl}そういう性格なだけよ。{nl}",
-  "en": ""
+  "en": "It's not that I can afford to relax. That's just the way I am."
  },
  {
   "id": "s08.199C",
@@ -2466,7 +2525,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "な、なるほど{sweat}{nl}",
-  "en": ""
+  "en": "I-I get it{sweat}"
  },
  {
   "id": "s08.19BC",
@@ -2478,7 +2537,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>♪{nl}",
-  "en": ""
+  "en": "Oh, hi, <name>♪"
  },
  {
   "id": "s08.19D0",
@@ -2490,7 +2549,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あれ、泉さん、{nl}なんか機嫌がいいですね。{nl}",
-  "en": ""
+  "en": "Huh, you're in a good mood, Izumi-san."
  },
  {
   "id": "s08.19E0",
@@ -2502,7 +2561,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふふ、新しいゲームソフトを{nl}買ったのよ。{nl}これがなかなか面白くてね。{nl}",
-  "en": ""
+  "en": "Heh heh, I bought a new video game. It's turning out to be a lot of fun."
  },
  {
   "id": "s08.19F4",
@@ -2514,7 +2573,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、泉さんってゲームを{nl}するんですか。{nl}",
-  "en": ""
+  "en": "Wow, you play video games, Izumi-san?"
  },
  {
   "id": "s08.1A08",
@@ -2526,20 +2585,31 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "もちろんよ。{nl}ストレス解消にはもってこいよね。{nl}",
-  "en": ""
+  "en": "Of course I do! There's no better way to blow off steam."
  },
  {
   "id": "s08.1A18",
   "at": [
-   6680,
-   7216
+   6680
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 37,
   "jp": "うーん、そうだったのか。{nl}",
-  "en": ""
+  "en": "Huh, I had no idea."
+ },
+ {
+  "id": "s08.1A38",
+  "at": [
+   6712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "あら、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.1A4C",
@@ -2551,7 +2621,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、泉さんじゃないですか。{nl}あれ、なんか湿布くさくないですか？{nl}",
-  "en": ""
+  "en": "Oh, it's you, Izumi-san. Huh? Do I smell a pain relief patch?"
  },
  {
   "id": "s08.1A60",
@@ -2563,7 +2633,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、やっぱりそう思う。{nl}テニスやってて、{nl}少し筋肉痛なのよね。{nl}",
-  "en": ""
+  "en": "Ah, so you noticed it too. I've been playing tennis, and my muscles are a little sore."
  },
  {
   "id": "s08.1A74",
@@ -2575,7 +2645,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "じゃあ、しょうがないですね。{nl}",
-  "en": ""
+  "en": "Well, I guess you can't help that, then."
  },
  {
   "id": "s08.1A80",
@@ -2587,7 +2657,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "うーん、でもなんか{nl}恥ずかしいなあ。{nl}はがしちゃおうかなあ。{nl}",
-  "en": ""
+  "en": "Hmm, but it's kind of embarrassing. Maybe I should just peel it off."
  },
  {
   "id": "s08.1AA8",
@@ -2599,7 +2669,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あれ、泉さん。どこか{nl}出かけるんですか？{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. Are you going out somewhere?"
  },
  {
   "id": "s08.1ABC",
@@ -2611,7 +2681,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ちょっとね、テニスシューズが{nl}古くなったから新しいのが{nl}欲しいかなって思って。{nl}",
-  "en": ""
+  "en": "Just for a bit. My tennis shoes are getting old, so I was thinking I'd like a new pair."
  },
  {
   "id": "s08.1AD0",
@@ -2623,7 +2693,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、そうなんですか。{nl}",
-  "en": ""
+  "en": "Oh, really?"
  },
  {
   "id": "s08.1AE0",
@@ -2635,7 +2705,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうなのよ。{nl}あ、恵を待たせているから{nl}もう行くわね。{nl}",
-  "en": ""
+  "en": "That's right. Oh, I'm keeping Megumi waiting, so I'd better go."
+ },
+ {
+  "id": "s08.1B08",
+  "at": [
+   6920
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "あら、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.1B1C",
@@ -2647,7 +2729,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あっ、こんにちは、泉さん。{nl}",
-  "en": ""
+  "en": "Oh, hello, Izumi-san."
  },
  {
   "id": "s08.1B28",
@@ -2659,7 +2741,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "どう？{nl}元気にやってる？{nl}",
-  "en": ""
+  "en": "So, how are you? Doing okay?"
  },
  {
   "id": "s08.1B38",
@@ -2671,7 +2753,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええ、もちろん。{nl}泉さんも元気そうですね。{nl}",
-  "en": ""
+  "en": "Yeah, of course. You seem to be doing well too, Izumi-san."
  },
  {
   "id": "s08.1B4C",
@@ -2683,7 +2765,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "うふふ、柊子ちゃん達には{nl}負けるけどね。{nl}",
-  "en": ""
+  "en": "Hee hee, not as well as Shuko-chan and her gang, though."
  },
  {
   "id": "s08.1B70",
@@ -2695,7 +2777,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "<name>。{nl}なにやっているのかな～？{nl}",
-  "en": ""
+  "en": "<name>! And what are we up to, hmm?"
  },
  {
   "id": "s08.1B84",
@@ -2707,7 +2789,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いえ、これといっては。{nl}泉さんは恵さんとは{nl}一緒じゃないんですか？{nl}",
-  "en": ""
+  "en": "Oh, nothing much. Aren't you with Megumi-san today, Izumi-san?"
  },
  {
   "id": "s08.1B9C",
@@ -2719,7 +2801,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "やあね。いくら仲が良いからって{nl}ずっと一緒にいるわけ{nl}ないじゃないの。{nl}",
-  "en": ""
+  "en": "Oh, come on. We may be good friends, but that doesn't mean we're together every single minute."
  },
  {
   "id": "s08.1BB0",
@@ -2731,7 +2813,19 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "それはそうですね。{nl}",
-  "en": ""
+  "en": "I guess that's true."
+ },
+ {
+  "id": "s08.1BC0",
+  "at": [
+   7104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "そういうこと。{nl}",
+  "en": "Yep, that's right."
  },
  {
   "id": "s08.1BE0",
@@ -2743,7 +2837,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、泉さん。{nl}肩に毛虫がついてますよ。{nl}早くとらないと{sigh}{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. There's a caterpillar on your shoulder. You'd better get it off, quick{sigh}"
  },
  {
   "id": "s08.1BF8",
@@ -2755,7 +2849,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "え？あら、本当だわ。{nl}もう、しょうがないわね。{nl}（ポイッ）{nl}",
-  "en": ""
+  "en": "Huh? Oh, so there is. Honestly, what a nuisance. (Flick!)"
  },
  {
   "id": "s08.1C0C",
@@ -2767,7 +2861,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、あれ？{nl}泉さんは虫とかは平気なんですか？{nl}",
-  "en": ""
+  "en": "H-huh? Bugs don't bother you, Izumi-san?"
  },
  {
   "id": "s08.1C20",
@@ -2779,7 +2873,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうねえ、別に嫌いって{nl}わけじゃないから。{nl}",
-  "en": ""
+  "en": "Well, it's not like I hate them or anything."
+ },
+ {
+  "id": "s08.1C30",
+  "at": [
+   7216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 37,
+  "jp": "うーん、そうだったのか。{nl}",
+  "en": "Huh, I had no idea."
  },
  {
   "id": "s08.1C50",
@@ -2791,7 +2897,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "文化祭かあ。{nl}私の時は確か喫茶店を{nl}やってたわね。{nl}",
-  "en": ""
+  "en": "The Culture Festival, huh? I'm pretty sure we ran a cafe in my day."
  },
  {
   "id": "s08.1C64",
@@ -2803,7 +2909,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "定番ですねえ。{nl}",
-  "en": ""
+  "en": "Ah, the old standby."
  },
  {
   "id": "s08.1C74",
@@ -2815,7 +2921,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "甘いわね。{nl}感じのいい飾り付けに、{nl}本格的な紅茶やコーヒーを作って、{nl}私や恵がウエイトレスをしたりして{nl}学園内でも１・２を{nl}争う人気だったのよ。{nl}",
-  "en": ""
+  "en": "Oh, you're so naive. We had lovely decorations and made proper tea and coffee, with Megumi and me as waitresses. We were one of the top two attractions in the whole academy!"
  },
  {
   "id": "s08.1C94",
@@ -2827,7 +2933,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "なんだかすごいですね{sigh}{nl}",
-  "en": ""
+  "en": "Wow, that sounds pretty amazing{sigh}"
  },
  {
   "id": "s08.1CA4",
@@ -2839,7 +2945,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうでしょ。{nl}評判が良かったから、それからの{nl}文化祭では私達がやった喫茶店を{nl}受け継いでやっているみたいよ。{nl}",
-  "en": ""
+  "en": "Doesn't it? It was such a hit that they've apparently kept our cafe going at every Culture Festival since."
  },
  {
   "id": "s08.1CC0",
@@ -2851,7 +2957,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "今年もやっているんじゃないかしら。{nl}",
-  "en": ""
+  "en": "I bet they're doing it again this year."
  },
  {
   "id": "s08.1CE0",
@@ -2863,7 +2969,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そういえば、<name>は{nl}文化祭ではなにをやるの？{nl}",
-  "en": ""
+  "en": "By the way, <name>, what are you doing for the Culture Festival?"
  },
  {
   "id": "s08.1CF8",
@@ -2875,7 +2981,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いや、これといって{nl}やらないんですよ。{nl}",
-  "en": ""
+  "en": "Well, nothing in particular, actually."
  },
  {
   "id": "s08.1D08",
@@ -2887,7 +2993,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、そうなの。{nl}残念ね、見に行こうと{nl}思っていたのに。{nl}",
-  "en": ""
+  "en": "Oh, really? That's a shame. I was planning to come and see it."
  },
  {
   "id": "s08.1D30",
@@ -2899,7 +3005,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "１１月ですね。{nl}もうすぐ寒さも{nl}本格的になってきますね。{nl}",
-  "en": ""
+  "en": "It's November already. The real cold will be setting in soon."
  },
  {
   "id": "s08.1D44",
@@ -2911,7 +3017,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうなのよね。{nl}もう私の家はコタツに{nl}ヒーターが全開で動いているわよ。{nl}",
-  "en": ""
+  "en": "I know! At my place, the kotatsu and the heater are already going full blast."
  },
  {
   "id": "s08.1D58",
@@ -2923,7 +3029,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "準備が早いですねえ。{nl}",
-  "en": ""
+  "en": "You sure get ready early."
  },
  {
   "id": "s08.1D68",
@@ -2935,7 +3041,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ふふ、私が寒がりな{nl}だけなんだけどね。{nl}",
-  "en": ""
+  "en": "Heh heh, it's just that I can't stand the cold."
  },
  {
   "id": "s08.1D8C",
@@ -2947,7 +3053,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "文化祭の次は修学旅行ね。{nl}今までにぎやかだったのに{nl}急に静かになるわね。{nl}",
-  "en": ""
+  "en": "After the Culture Festival comes the school trip. It's been so lively, and now it'll suddenly go quiet."
  },
  {
   "id": "s08.1DA0",
@@ -2959,7 +3065,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "またすぐに、にぎやかに{nl}なりますよ。{nl}",
-  "en": ""
+  "en": "It'll get lively again in no time."
  },
  {
   "id": "s08.1DB4",
@@ -2971,7 +3077,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "それもそうね。{nl}じゃあ、その間は{nl}静かな学園生活を楽しみますか。{nl}",
-  "en": ""
+  "en": "That's true. I guess I'll enjoy some peace and quiet at the academy in the meantime."
  },
  {
   "id": "s08.1DDC",
@@ -2983,7 +3089,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そういえば泉さんって{nl}ゲームセンターとかには{nl}いかないですよね。{nl}",
-  "en": ""
+  "en": "Come to think of it, you don't really go to arcades, do you, Izumi-san?"
  },
  {
   "id": "s08.1DF0",
@@ -2995,7 +3101,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうね。嫌いじゃないんだけどね。{nl}恵があまり興味をもってないし、{nl}それでかな。{nl}",
-  "en": ""
+  "en": "No, I don't. I've got nothing against them. Maybe it's because Megumi's not very interested."
  },
  {
   "id": "s08.1E08",
@@ -3007,7 +3113,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "それに家でやっている方が{nl}じっくりとできるものね。{nl}",
-  "en": ""
+  "en": "Besides, when you play at home, you can really take your time with a game."
  },
  {
   "id": "s08.1E2C",
@@ -3019,7 +3125,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>。{nl}もう、旅行の準備は出来てるの？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Are you all packed for your trip?"
  },
  {
   "id": "s08.1E44",
@@ -3031,7 +3137,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええ、バッチリですよ。{nl}",
-  "en": ""
+  "en": "Yep, I'm all set."
  },
  {
   "id": "s08.1E54",
@@ -3043,7 +3149,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そう、それならいいわね。{nl}",
-  "en": ""
+  "en": "Good, then you've got nothing to worry about."
  },
  {
   "id": "s08.1E64",
@@ -3055,7 +3161,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "私が高校の頃は、{nl}前日まで支度をしてたのよ。{nl}",
-  "en": ""
+  "en": "When I was in high school, I was still packing the day before."
  },
  {
   "id": "s08.1E74",
@@ -3067,7 +3173,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "男は、荷物が少ないですから。{nl}",
-  "en": ""
+  "en": "Well, guys don't have much to pack."
  },
  {
   "id": "s08.1E84",
@@ -3079,7 +3185,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうね。{nl}",
-  "en": ""
+  "en": "That's true."
  },
  {
   "id": "s08.1EA4",
@@ -3091,7 +3197,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ねえ、柊子ちゃんも、{nl}一緒に旅行に行くのよね？{nl}",
-  "en": ""
+  "en": "Say, Shuko-chan's going on the trip with you, isn't she?"
  },
  {
   "id": "s08.1EB4",
@@ -3103,7 +3209,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そりゃまあ、同学年ですから。{nl}",
-  "en": ""
+  "en": "Well, sure, we're in the same year."
  },
  {
   "id": "s08.1EC4",
@@ -3115,7 +3221,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうよね………{nl}でも、柊子ちゃん、{nl}まだ支度してないのよ{sweat}{nl}",
-  "en": ""
+  "en": "That's what I thought... But Shuko-chan hasn't packed yet{sweat}"
  },
  {
   "id": "s08.1ED8",
@@ -3127,7 +3233,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ええっ{sigh}　まだ出来てないの？{nl}",
-  "en": ""
+  "en": "Whaaat{sigh} She's still not done?"
  },
  {
   "id": "s08.1EE8",
@@ -3139,7 +3245,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "一応、鉄アレイとエアロバイクが{nl}用意してあったけど………{nl}",
-  "en": ""
+  "en": "Well, she did have her dumbbells and an exercise bike set out..."
  },
  {
   "id": "s08.1EF8",
@@ -3151,7 +3257,19 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "何処に行く気だ、柊子は………{sweat}{nl}",
-  "en": ""
+  "en": "Where does Shuko think she's going...?{sweat}"
+ },
+ {
+  "id": "s08.1F18",
+  "at": [
+   7960
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "あら、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.1F30",
@@ -3163,7 +3281,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "もうじき修学旅行だけど、{nl}夜ばいなんか、かけちゃダメよ。{nl}",
-  "en": ""
+  "en": "Your school trip's coming up, but no sneaking into the girls' rooms at night, okay?"
  },
  {
   "id": "s08.1F40",
@@ -3175,7 +3293,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "しませんって{sigh}{nl}俺が、そんな男に見えますか？{nl}",
-  "en": ""
+  "en": "I won't{sigh} Do I look like that kind of guy to you?"
  },
  {
   "id": "s08.1F54",
@@ -3187,7 +3305,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "少なくとも、しないようには{nl}見えないわね。{nl}",
-  "en": ""
+  "en": "Well, you certainly don't look like the kind who wouldn't."
  },
  {
   "id": "s08.1F64",
@@ -3199,7 +3317,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "おーい………{sigh}{nl}",
-  "en": ""
+  "en": "Hey, come on...{sigh}"
  },
  {
   "id": "s08.1F74",
@@ -3211,7 +3329,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "なんてね、冗談よ♪{nl}",
-  "en": ""
+  "en": "Just kidding! It's a joke♪"
  },
  {
   "id": "s08.1F94",
@@ -3223,7 +3341,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "うーん。困った。{nl}",
-  "en": ""
+  "en": "Hmm. This is a problem."
  },
  {
   "id": "s08.1FA0",
@@ -3235,7 +3353,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さんどうしたんです？{nl}",
-  "en": ""
+  "en": "What's wrong, Izumi-san?"
  },
  {
   "id": "s08.1FAC",
@@ -3247,7 +3365,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "んー、ゲームでつまっちゃってね。{nl}まあ、たいしたことじゃ{nl}ないんだけど。{nl}",
-  "en": ""
+  "en": "Mmm, I'm stuck in a video game. Well, it's no big deal, though."
  },
  {
   "id": "s08.1FC0",
@@ -3259,7 +3377,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、そうなんですか{sweat}{nl}",
-  "en": ""
+  "en": "Oh, is that all?{sweat}"
  },
  {
   "id": "s08.1FCC",
@@ -3271,7 +3389,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "んー、それじゃあね。{nl}",
-  "en": ""
+  "en": "Mmm... Well, see you."
  },
  {
   "id": "s08.1FEC",
@@ -3283,7 +3401,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、<name>。{nl}ちょうど今から飲み物を{nl}買いに行くところなのよ。{nl}",
-  "en": ""
+  "en": "Oh, <name>. I was just on my way to buy something to drink."
  },
  {
   "id": "s08.2008",
@@ -3295,7 +3413,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、いいですね。{nl}",
-  "en": ""
+  "en": "Oh, sounds good."
  },
  {
   "id": "s08.2018",
@@ -3307,7 +3425,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "一緒に来る？{nl}おごってあげるわよ。{nl}",
-  "en": ""
+  "en": "Want to come along? My treat."
  },
  {
   "id": "s08.2028",
@@ -3319,7 +3437,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "本当ですか？{nl}行きます、行きます。{nl}ラッキー！！{nl}",
-  "en": ""
+  "en": "Really? I'm coming, I'm coming! Lucky me!!"
  },
  {
   "id": "s08.204C",
@@ -3331,7 +3449,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "はい、<name>のよ。{nl}",
-  "en": ""
+  "en": "Here, this one's for you, <name>."
  },
  {
   "id": "s08.2060",
@@ -3343,7 +3461,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "どうもありがとうございます。{nl}",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "s08.2070",
@@ -3355,7 +3473,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "いいって、いいって。{nl}",
-  "en": ""
+  "en": "Don't mention it, don't mention it."
  },
  {
   "id": "s08.20A8",
@@ -3367,7 +3485,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "はい？恵さんですか？{nl}この近くにはいないと{nl}思いますけど。{nl}",
-  "en": ""
+  "en": "Sorry? Megumi-san? I don't think she's anywhere around here."
  },
  {
   "id": "s08.20C0",
@@ -3379,7 +3497,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あら、そうなの。{nl}ちょっと用事があったんだけど。{nl}もう少し探してみるかな。{nl}",
-  "en": ""
+  "en": "Oh, she's not? I had something to talk to her about. Maybe I'll look around a little more."
  },
  {
   "id": "s08.20E8",
@@ -3391,7 +3509,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "高等部は球技大会かあ。{nl}<name>は参加するのかな？{nl}",
-  "en": ""
+  "en": "So the high school's having its Ball Game Tournament. Are you going to play, <name>?"
  },
  {
   "id": "s08.20FC",
@@ -3403,7 +3521,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "実はまだ考えてないんですよね{sigh}{nl}",
-  "en": ""
+  "en": "Actually, I haven't decided yet{sigh}"
  },
  {
   "id": "s08.210C",
@@ -3415,7 +3533,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうなんだ。{nl}私なら喜んで参加するけどね。{nl}",
-  "en": ""
+  "en": "Oh, you haven't? If it were me, I'd jump at the chance."
  },
  {
   "id": "s08.211C",
@@ -3427,7 +3545,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さんって、{nl}なんか柊子みたいですね。{nl}",
-  "en": ""
+  "en": "You know, Izumi-san, you're kind of like Shuko."
  },
  {
   "id": "s08.212C",
@@ -3439,7 +3557,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あはは、案外そうかもね。{nl}",
-  "en": ""
+  "en": "Ah ha ha, you might just be right."
  },
  {
   "id": "s08.214C",
@@ -3451,7 +3569,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "球技大会って野球をするんでしょ。{nl}野球も楽しいのよね。{nl}",
-  "en": ""
+  "en": "You're playing baseball at the Ball Game Tournament, right? Baseball's fun too."
  },
  {
   "id": "s08.215C",
@@ -3463,7 +3581,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "ソフトボールですけどね。{nl}泉さんって野球もするんですか？{nl}",
-  "en": ""
+  "en": "It's softball, actually. Do you play baseball too, Izumi-san?"
  },
  {
   "id": "s08.216C",
@@ -3475,7 +3593,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そんなにやらないけどね。{nl}でも、球を打つってところは{nl}テニスと同じよね。{nl}",
-  "en": ""
+  "en": "Not all that much. But when it comes to hitting the ball, it's just like tennis."
  },
  {
   "id": "s08.2184",
@@ -3487,7 +3605,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ラケットで打っていいんなら、{nl}高打率の自信があるわよ。{nl}",
-  "en": ""
+  "en": "If they'd let me use a racket, I bet I'd have a great batting average."
  },
  {
   "id": "s08.2194",
@@ -3499,7 +3617,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "それじゃあ反則ですよ{sweat}{nl}それにラケットを壊しちゃいますよ。{nl}",
-  "en": ""
+  "en": "That'd be cheating{sweat} Besides, you'd break your racket."
  },
  {
   "id": "s08.21A4",
@@ -3511,7 +3629,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "冗談に決まってるじゃない。{nl}でも、ラケットが{nl}壊れるのは勘弁よね。{nl}",
-  "en": ""
+  "en": "I'm joking, silly. I sure wouldn't want to break my racket, though."
+ },
+ {
+  "id": "s08.21CC",
+  "at": [
+   8652
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "あら、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.21E0",
@@ -3523,7 +3653,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "こんにちは泉さん。{nl}めずらしいですね、{nl}参考書かなにかですか？{nl}",
-  "en": ""
+  "en": "Hello, Izumi-san. That's unusual. Is that a reference book or something?"
  },
  {
   "id": "s08.21F4",
@@ -3535,7 +3665,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ええ、そうよ。{nl}ちょっと調べ物でね。{nl}",
-  "en": ""
+  "en": "Yes, that's right. I'm just looking something up."
  },
  {
   "id": "s08.2208",
@@ -3547,7 +3677,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "でも、めずらしいは{nl}ないんじゃない。{nl}",
-  "en": ""
+  "en": "But \"unusual\"? That's not very nice."
  },
  {
   "id": "s08.2218",
@@ -3559,7 +3689,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、すみません{sigh}{nl}",
-  "en": ""
+  "en": "Oh, I'm sorry{sigh}"
  },
  {
   "id": "s08.2228",
@@ -3571,7 +3701,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "でも、確かにめずらしいかな。{nl}私って、いつもはそんな{nl}感じじゃないものね。{nl}",
-  "en": ""
+  "en": "Then again, maybe it is unusual. This isn't what I'm usually like, is it?"
  },
  {
   "id": "s08.2250",
@@ -3583,7 +3713,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "<name>。{nl}どう、調子は？{nl}１１月はいろいろと大変でしょ？{nl}",
-  "en": ""
+  "en": "<name>! So, how's it going? November must be keeping you busy, huh?"
  },
  {
   "id": "s08.2268",
@@ -3595,7 +3725,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "学園のイベントが多いですからね。{nl}でも楽しいですよ。{nl}",
-  "en": ""
+  "en": "Yeah, there are a lot of school events. It's fun, though."
  },
  {
   "id": "s08.2278",
@@ -3607,7 +3737,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうよね。{nl}準備が大変だけど、{nl}その分、楽しいものね。{nl}",
-  "en": ""
+  "en": "Isn't it? It's a lot of work to get ready, but that just makes it more fun."
  },
  {
   "id": "s08.22A0",
@@ -3619,7 +3749,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "本格的に寒くなってきたわねえ。{nl}こんな日は熱々の日本酒が{nl}恋しくなるのよねえ。{nl}",
-  "en": ""
+  "en": "It's really gotten cold, hasn't it? Days like this make me long for some piping hot sake."
  },
  {
   "id": "s08.22B4",
@@ -3631,7 +3761,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さん、おやじくさいですよ{sweat}{nl}",
-  "en": ""
+  "en": "Izumi-san, you sound like some old guy{sweat}"
  },
  {
   "id": "s08.22C4",
@@ -3643,7 +3773,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "そうかな？{nl}私はそうは思わないんだけどね。{nl}",
-  "en": ""
+  "en": "You think so? I don't see it that way."
  },
  {
   "id": "s08.22E8",
@@ -3655,7 +3785,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "今年のクリスマスは{nl}どうしようかな。{nl}",
-  "en": ""
+  "en": "What should I do for Christmas this year?"
  },
  {
   "id": "s08.22F8",
@@ -3667,7 +3797,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あれ、泉さんは予定は{nl}ないんですか？{nl}",
-  "en": ""
+  "en": "Huh? Don't you have any plans, Izumi-san?"
  },
  {
   "id": "s08.2308",
@@ -3679,7 +3809,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ないことはないんだけどね。{nl}あんまり乗り気じゃないのよ。{nl}今年は家でのんびりしてようかな。{nl}",
-  "en": ""
+  "en": "It's not that I don't have any. I'm just not that into them. Maybe I'll take it easy at home this year."
  },
  {
   "id": "s08.2330",
@@ -3691,7 +3821,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ねえねえ、聞いて。{nl}今までやっていたゲームが{nl}やっと終わったのよ♪{nl}",
-  "en": ""
+  "en": "Hey, hey, guess what! I finally finished that video game I've been playing♪"
  },
  {
   "id": "s08.2344",
@@ -3703,7 +3833,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "へえ、そうなんですか。{nl}面白かったですか。{nl}",
-  "en": ""
+  "en": "Oh, you did? Was it good?"
  },
  {
   "id": "s08.2358",
@@ -3715,7 +3845,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ええ、楽しかったわ。{nl}エンディングも最高だったわよ。{nl}よければ今度、貸してあげるわね。{nl}",
-  "en": ""
+  "en": "Yes, it was a lot of fun. The ending was fantastic, too! I'll lend it to you sometime if you like."
  },
  {
   "id": "s08.2380",
@@ -3727,7 +3857,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あ、<name>。{nl}もうすぐ今年最後の{nl}テストなんでしょ。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Your last tests of the year are coming up, aren't they?"
  },
  {
   "id": "s08.239C",
@@ -3739,7 +3869,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうなんですよ。{nl}これが終われば冬休みですからね。{nl}頑張りますよ。{nl}",
-  "en": ""
+  "en": "They sure are. Once they're over, it's winter break, so I'm going to give it my all."
  },
  {
   "id": "s08.23B4",
@@ -3751,7 +3881,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "お、張り切っているわね。{nl}じゃあ、頑張ってね。{nl}",
-  "en": ""
+  "en": "Ooh, you're all fired up! Well, good luck."
  },
  {
   "id": "s08.23D8",
@@ -3763,7 +3893,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "テストっていえば恵の家のことを{nl}思い出しちゃうわね。{nl}柊子ちゃんと{nl}遥ちゃんが大騒ぎするって。{nl}",
-  "en": ""
+  "en": "Speaking of tests, they remind me of Megumi's house. I hear Shuko-chan and Haruka-chan raise a huge ruckus."
  },
  {
   "id": "s08.23F0",
@@ -3775,7 +3905,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうなんですか。{nl}しかし、いつもにぎやかな{nl}イメージがあるからなあ。{nl}",
-  "en": ""
+  "en": "Oh, do they? Then again, I kind of picture that place as always being lively."
  },
  {
   "id": "s08.2408",
@@ -3787,7 +3917,19 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あはは、そうかもしれなわね。{nl}",
-  "en": ""
+  "en": "Ah ha ha, you may be right about that."
+ },
+ {
+  "id": "s08.2428",
+  "at": [
+   9256
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 37,
+  "jp": "あ、泉さん。{nl}",
+  "en": "Oh, Izumi-san."
  },
  {
   "id": "s08.2434",
@@ -3799,7 +3941,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "う～、<name>。{nl}使い捨てカイロとか持ってない。{nl}寒くて、寒くて…{nl}",
-  "en": ""
+  "en": "Ooooh, <name>. You wouldn't have a hand warmer, would you? I'm so, so cold..."
  },
  {
   "id": "s08.2450",
@@ -3811,7 +3953,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いえ、持ってないですけど{sigh}{nl}",
-  "en": ""
+  "en": "No, I don't have one{sigh}"
  },
  {
   "id": "s08.245C",
@@ -3823,7 +3965,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "失敗したわ。{nl}こんなに寒くなるなんて…{nl}",
-  "en": ""
+  "en": "I really blew it. I never thought it'd get this cold..."
  },
  {
   "id": "s08.246C",
@@ -3835,7 +3977,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "すみません、役に立てなくて{sigh}{nl}",
-  "en": ""
+  "en": "I'm sorry I can't be of any help{sigh}"
  },
  {
   "id": "s08.2478",
@@ -3847,7 +3989,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "別に謝らなくてもいいわよ。{nl}私が悪いんだし。{nl}うーん、恵に助けをもとめるかあ{sweat}{nl}",
-  "en": ""
+  "en": "You don't have to apologize. It's my own fault. Hmm, maybe I'll go beg Megumi for help{sweat}"
  },
  {
   "id": "s08.24A0",
@@ -3859,7 +4001,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "もうすぐ年末ねえ。{nl}<name>は、お正月は{nl}予定とかあるのかな？{nl}",
-  "en": ""
+  "en": "It's almost the end of the year. Do you have any plans for New Year's, <name>?"
  },
  {
   "id": "s08.24B8",
@@ -3871,7 +4013,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "いえ、これといって{nl}ないですけど。{nl}",
-  "en": ""
+  "en": "No, nothing in particular."
  },
  {
   "id": "s08.24CC",
@@ -3883,7 +4025,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "じゃあさ、一緒に{nl}初もうでにいかない。{nl}",
-  "en": ""
+  "en": "Then why don't we go on the first shrine visit of the year together?"
  },
  {
   "id": "s08.24DC",
@@ -3895,7 +4037,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さんと２人でですか？{nl}もちろん行きますよ。{nl}",
-  "en": ""
+  "en": "Just the two of us, Izumi-san? Of course I'll go!"
  },
  {
   "id": "s08.24EC",
@@ -3907,7 +4049,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "残念でした。{nl}恵や柊子ちゃん達と一緒よ。{nl}",
-  "en": ""
+  "en": "Too bad! Megumi, Shuko-chan and the others are coming too."
  },
  {
   "id": "s08.24FC",
@@ -3919,7 +4061,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "うーん、そうなんですか{sigh}{nl}でも、にぎやかそうですね。{nl}",
-  "en": ""
+  "en": "Hmm, so that's how it is{sigh} Sounds like it'll be lively, though."
  },
  {
   "id": "s08.2510",
@@ -3931,7 +4073,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ええ、きっと面白いわよ。{nl}",
-  "en": ""
+  "en": "Yes, I'm sure it'll be fun."
  },
  {
   "id": "s08.2530",
@@ -3943,7 +4085,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あれ、泉さん。{nl}考え事ですか。{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. Something on your mind?"
  },
  {
   "id": "s08.2544",
@@ -3955,7 +4097,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "もうすぐ冬休みでしょ。{nl}この時期は面白いゲームが{nl}いろいろと発売されるから{nl}私も迷っちゃうのよね。{nl}",
-  "en": ""
+  "en": "It's almost winter break, right? So many good video games come out around now that I can't make up my mind."
  },
  {
   "id": "s08.255C",
@@ -3967,7 +4109,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そういうことですか{sweat}{nl}",
-  "en": ""
+  "en": "Oh, so that's what it is{sweat}"
  },
  {
   "id": "s08.256C",
@@ -3979,7 +4121,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "本当はそれだけじゃないんだけどね。{nl}",
-  "en": ""
+  "en": "Well, to be honest, that's not all."
  },
  {
   "id": "s08.257C",
@@ -3991,7 +4133,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "冬のバーゲンセールとかもあるし、{nl}計画立てないとあっという間に{nl}お金がなくなるものね。{nl}",
-  "en": ""
+  "en": "There are the winter sales and everything, too. If I don't plan ahead, my money will be gone in a flash."
  },
  {
   "id": "s08.2590",
@@ -4003,7 +4145,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "なんか大変ですね。{nl}",
-  "en": ""
+  "en": "Sounds kind of tough."
  },
  {
   "id": "s08.25A0",
@@ -4015,7 +4157,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ま、たいしたことじゃないわよ。{nl}",
-  "en": ""
+  "en": "Oh, it's no big deal."
  },
  {
   "id": "s08.25C0",
@@ -4027,7 +4169,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "うーん、どうしようかな。{nl}",
-  "en": ""
+  "en": "Hmm, what should I do?"
  },
  {
   "id": "s08.25CC",
@@ -4039,7 +4181,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あれ、泉さん、{nl}どうしたんです。{nl}",
-  "en": ""
+  "en": "Huh, what's the matter, Izumi-san?"
  },
  {
   "id": "s08.25DC",
@@ -4051,7 +4193,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ん？{nl}ああ、<name>か。{nl}別にたいしたことじゃないわよ。{nl}",
-  "en": ""
+  "en": "Hm? Oh, it's you, <name>. It's really nothing much."
  },
  {
   "id": "s08.25F8",
@@ -4063,7 +4205,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "俺にできることなら{nl}なんでも手伝いますよ。{nl}",
-  "en": ""
+  "en": "If there's anything I can do, I'll be glad to help."
  },
  {
   "id": "s08.260C",
@@ -4075,7 +4217,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "本当にたいしたことじゃないのよ。{nl}ヤキイモを買おうかで{nl}考えてただけなんだから。{nl}",
-  "en": ""
+  "en": "It really is nothing much. I was only wondering whether to buy a roasted sweet potato."
  },
  {
   "id": "s08.2620",
@@ -4087,7 +4229,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あ、そうなんですか…{nl}（本当にたいしたことじゃないな{sweat}）{nl}",
-  "en": ""
+  "en": "Oh, is that right...? (It really is nothing much{sweat})"
  },
  {
   "id": "s08.2658",
@@ -4099,7 +4241,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "あれ、ちょっと声が変ですよ。{nl}風邪ですか？{nl}",
-  "en": ""
+  "en": "Huh? Your voice sounds a little funny. Do you have a cold?"
  },
  {
   "id": "s08.2668",
@@ -4111,7 +4253,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "あらそう？{nl}別にそうは感じないんだけど。{nl}",
-  "en": ""
+  "en": "Oh, does it? I don't really feel like I do."
  },
  {
   "id": "s08.267C",
@@ -4123,7 +4265,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "でも、用心に{nl}こしたことはないわね。{nl}今日は早めに帰ろうかしら。{nl}",
-  "en": ""
+  "en": "Still, better safe than sorry. Maybe I'll head home early today."
  },
  {
   "id": "s08.2690",
@@ -4135,7 +4277,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そうした方が良いですよ。{nl}",
-  "en": ""
+  "en": "I think that's a good idea."
  },
  {
   "id": "s08.26A0",
@@ -4147,7 +4289,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "じゃあ、家で玉子酒でも作って{nl}のんびりしようかな♪{nl}",
-  "en": ""
+  "en": "Then I'll go home, make myself some hot sake with egg, and take it easy♪"
  },
  {
   "id": "s08.26B0",
@@ -4159,7 +4301,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "そ、そうですね{sweat}{nl}",
-  "en": ""
+  "en": "S-sure, sounds good{sweat}"
  },
  {
   "id": "s08.26D0",
@@ -4171,7 +4313,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "ねぇ、<name>。{nl}<name>は、大学部に{nl}進学するの？{nl}",
-  "en": ""
+  "en": "Say, <name>. Are you planning to go on to the university here?"
  },
  {
   "id": "s08.26F0",
@@ -4183,7 +4325,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "一応そのつもりですけど、{nl}まだ何とも………{sigh}{nl}",
-  "en": ""
+  "en": "That's the plan for now, but I can't really say yet...{sigh}"
  },
  {
   "id": "s08.2704",
@@ -4195,7 +4337,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "だめよ、今のうちから{nl}ちゃんと決めないと。{nl}",
-  "en": ""
+  "en": "That won't do. You've got to start making up your mind now."
  },
  {
   "id": "s08.2718",
@@ -4207,7 +4349,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "それじゃぁ、しっかりね。{nl}",
-  "en": ""
+  "en": "Well, see you. Don't put it off too long, okay?"
  },
  {
   "id": "s08.272C",
@@ -4219,7 +4361,19 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "うーん………大学かぁ。{nl}柊子達も、進学するんだろうか？{nl}",
-  "en": ""
+  "en": "Hmm... University, huh? I wonder if Shuko and the others are going too."
+ },
+ {
+  "id": "s08.2750",
+  "at": [
+   10064
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 37,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s08.2768",
@@ -4231,7 +4385,7 @@
   "speaker": "恵",
   "scene": 37,
   "jp": "あら、どうしたの。{nl}",
-  "en": ""
+  "en": "Oh my, what is it?"
  },
  {
   "id": "s08.2774",
@@ -4243,7 +4397,7 @@
   "speaker": "{first}",
   "scene": 37,
   "jp": "泉さん、それに恵さんも。{nl}なにしているんですか？{nl}",
-  "en": ""
+  "en": "Izumi-san, and Megumi-san too. What are you two up to?"
  },
  {
   "id": "s08.2788",
@@ -4255,7 +4409,7 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "これからなにか食べに行こうってね{nl}相談していたところなのよ。{nl}ね、恵。{nl}",
-  "en": ""
+  "en": "We were just talking about going to get something to eat. Right, Megumi?"
  },
  {
   "id": "s08.27A0",
@@ -4267,7 +4421,7 @@
   "speaker": "恵",
   "scene": 37,
   "jp": "もう、泉ったら。{nl}ええ、そうなのよ。{nl}",
-  "en": ""
+  "en": "Oh, honestly, Izumi. Yes, that's right."
  },
  {
   "id": "s08.27B4",
@@ -4279,6 +4433,6 @@
   "speaker": "泉",
   "scene": 37,
   "jp": "じゃ、そういうことでね。{nl}またね。{nl}",
-  "en": ""
+  "en": "So, that's the story. See you!"
  }
 ]

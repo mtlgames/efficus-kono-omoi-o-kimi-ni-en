@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ふぁーあ………{nl}そうだよ、今日は中間テストだ。{nl}遅刻するわけにもいかないなぁ。{nl}",
-  "en": ""
+  "en": "*Yaaawn*... Oh, right, midterms start today. I can't exactly show up late."
  },
  {
   "id": "s40.006C",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "これから悪夢の３日間か{sweat}{nl}がんばろー{sigh}{nl}",
-  "en": ""
+  "en": "So begins my three-day nightmare{sweat} Here goes nothing{sigh}"
  },
  {
   "id": "s40.0098",
@@ -33,7 +33,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "うーん、ぼちぼちかなぁ{sweat}{nl}少なくとも、赤点ではないだろう{sigh}{nl}",
-  "en": ""
+  "en": "Hmm, so-so, I guess{sweat} At least I shouldn't have failed{sigh}"
  },
  {
   "id": "s40.00C8",
@@ -48,7 +48,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "やれやれ………{nl}一夜づけとはいえ、{nl}少しは勉強しておこう。{nl}",
-  "en": ""
+  "en": "Good grief... It's only last-minute cramming, but I'd better get some studying in."
  },
  {
   "id": "s40.0100",
@@ -60,7 +60,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "今日もテストだ{sweat}{nl}あー、面倒くさい。{nl}",
-  "en": ""
+  "en": "More tests today{sweat} Ugh, what a pain."
  },
  {
   "id": "s40.0138",
@@ -72,7 +72,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "早く終わってくれないかな………{nl}",
-  "en": ""
+  "en": "I wish they'd hurry up and be over..."
  },
  {
   "id": "s40.0160",
@@ -84,7 +84,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "なんとか……かな？{nl}結果が出ないと、わからないや。{nl}",
-  "en": ""
+  "en": "I managed... maybe? Won't know until I get the results."
  },
  {
   "id": "s40.01C4",
@@ -96,7 +96,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "今日でようやく、テストも終わりだ。{nl}さて、がんばろう。{nl}",
-  "en": ""
+  "en": "The tests are finally over after today. All right, let's do this."
  },
  {
   "id": "s40.01FC",
@@ -108,7 +108,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あとちょっとだし、{nl}気合いを入れて行こう！{nl}",
-  "en": ""
+  "en": "Just a little more to go. Time to psych myself up!"
  },
  {
   "id": "s40.0228",
@@ -120,7 +120,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "お、終わった………{nl}さらばテストよ。{nl}もう、帰って来なくていいよ。{nl}",
-  "en": ""
+  "en": "I-it's over... Farewell, tests. You don't ever have to come back."
  },
  {
   "id": "s40.0274",
@@ -133,7 +133,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "明日からは、またゆっくり遊べるな♪{nl}さて、今日はもう寝てしまおう。{nl}",
-  "en": ""
+  "en": "Starting tomorrow, I can take it easy and have fun again♪ Well, time to turn in for the night."
  },
  {
   "id": "s40.02B8",
@@ -145,7 +145,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "むむ……もしかして、{nl}今日は期末テストか…………{sweat}{nl}これは困った{sweat}{nl}",
-  "en": ""
+  "en": "Uh-oh... Don't tell me finals start today...{sweat} This is bad{sweat}"
  },
  {
   "id": "s40.02F0",
@@ -157,7 +157,7 @@
   "speaker": "遥",
   "scene": 3,
   "jp": "おっはようでーす♪{nl}今日は期末テストですよ。{nl}張り切って行きましょー♪{nl}",
-  "en": ""
+  "en": "Good mooorning♪ Final exams start today. Let us go and give it our all♪"
  },
  {
   "id": "s40.0308",
@@ -169,7 +169,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "まずい………{sweat}{nl}全然、勉強してないや{sweat}{nl}",
-  "en": ""
+  "en": "Oh, crap...{sweat} I haven't studied at all{sweat}"
  },
  {
   "id": "s40.033C",
@@ -181,7 +181,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "やばいなー………{nl}冬休みの補習だけは避けないと{sweat}{nl}",
-  "en": ""
+  "en": "This is bad... I've got to stay out of make-up classes over winter vacation, at least{sweat}"
  },
  {
   "id": "s40.0368",
@@ -193,7 +193,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "とりあえずセーフ{sigh}{nl}たぶん、大丈夫だろう。{nl}",
-  "en": ""
+  "en": "Safe for now{sigh} I should be all right, probably."
  },
  {
   "id": "s40.03D4",
@@ -205,7 +205,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "うーん、休みたい…………{sweat}{nl}",
-  "en": ""
+  "en": "Ugh, I want to stay home...{sweat}"
  },
  {
   "id": "s40.0404",
@@ -217,7 +217,7 @@
   "speaker": "遥",
   "scene": 4,
   "jp": "ちゃんと勉強してるですか？{nl}今日は期末テストの２日目です。{nl}がんばりましょー♪{nl}",
-  "en": ""
+  "en": "Are you studying properly? Today is the second day of final exams. Let us do our best♪"
  },
  {
   "id": "s40.041C",
@@ -229,7 +229,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "うむー……ここさえ越えれば、{nl}後はゆっくり休めるか………{nl}がんばって行こう。{nl}",
-  "en": ""
+  "en": "Hmm... Once I make it through this, I can finally get some rest, huh...? Let's give it a shot."
  },
  {
   "id": "s40.0454",
@@ -241,7 +241,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "予想が当たれば、{nl}それなりの点は取れるだろう………{nl}",
-  "en": ""
+  "en": "If I guessed the questions right, I should get a halfway decent score..."
  },
  {
   "id": "s40.0480",
@@ -253,7 +253,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "………全滅{sweat}{nl}これはピンチだ………{nl}",
-  "en": ""
+  "en": "...Total wipeout{sweat} I'm in serious trouble..."
  },
  {
   "id": "s40.04E8",
@@ -265,7 +265,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "今日で地獄も終わりだ。{nl}もうじきクリスマスだし、{nl}がんばろー。{nl}",
-  "en": ""
+  "en": "Today's the last day of this hell. It's almost Christmas, too, so let's push through."
  },
  {
   "id": "s40.0520",
@@ -277,7 +277,7 @@
   "speaker": "遥",
   "scene": 5,
   "jp": "起きてるですか？{nl}今日でテストも終わりです。{nl}がんばるですよ♪{nl}",
-  "en": ""
+  "en": "Are you awake? The tests end today. Do your best♪"
  },
  {
   "id": "s40.0538",
@@ -289,7 +289,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "うん……がんばる。{nl}さて、もう起きよう。{nl}",
-  "en": ""
+  "en": "Yeah... I'll do my best. Well, time to get up."
  },
  {
   "id": "s40.056C",
@@ -301,7 +301,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "下手をすると、{nl}冬休みも勉強しに来る{nl}勤勉少年なりかねないなぁ。{nl}",
-  "en": ""
+  "en": "One wrong move and I'll end up a model student who comes in to study even over winter vacation."
  },
  {
   "id": "s40.059C",
@@ -313,7 +313,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "終わったーーーーー{sigh}{nl}後はもう、遊ぶだけだな♪{nl}",
-  "en": ""
+  "en": "It's overrrrr{sigh} Now there's nothing left to do but have fun♪"
  },
  {
   "id": "s40.05F8",
@@ -325,7 +325,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "あれ？　夏樹ちゃん、どうしたの？{nl}",
-  "en": ""
+  "en": "Huh? What's up, Natsuki-chan?"
  },
  {
   "id": "s40.0608",
@@ -337,7 +337,7 @@
   "speaker": "夏樹",
   "scene": 5,
   "jp": "<name>。{nl}柊子ちゃん達知らない？{nl}",
-  "en": ""
+  "en": "<name>. Have you seen Shuko-chan and the others?"
  },
  {
   "id": "s40.061C",
@@ -349,7 +349,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "いや、見てないけど。{nl}なにかあったの？{nl}",
-  "en": ""
+  "en": "No, I haven't. Did something happen?"
  },
  {
   "id": "s40.0630",
@@ -361,7 +361,7 @@
   "speaker": "夏樹",
   "scene": 5,
   "jp": "やっと試験も終わったし、{nl}遊びに行こうって誘われて。{nl}でも、途中ではぐれちゃったの。{nl}",
-  "en": ""
+  "en": "The tests are finally over, so they asked me to come out with them. But I lost them along the way."
  },
  {
   "id": "s40.0648",
@@ -373,7 +373,7 @@
   "speaker": "柊子",
   "scene": 5,
   "jp": "夏樹ちゃん！{nl}",
-  "en": ""
+  "en": "Natsuki-chan!"
  },
  {
   "id": "s40.065C",
@@ -385,7 +385,7 @@
   "speaker": "柊子",
   "scene": 5,
   "jp": "どこ行ってたの？　探したよ。{nl}あっ、<name>も一緒なんだ。{nl}",
-  "en": ""
+  "en": "Where'd you go? We were looking all over! Oh, hey, <name>'s here, too!"
  },
  {
   "id": "s40.0678",
@@ -397,7 +397,7 @@
   "speaker": "柊子",
   "scene": 5,
   "jp": "私たちこれからカラオケに行くの。{nl}よかったら行かない？{nl}",
-  "en": ""
+  "en": "We're all off to karaoke now! Wanna come along?"
  },
  {
   "id": "s40.068C",
@@ -409,7 +409,7 @@
   "speaker": "",
   "scene": 5,
   "jp": "行く行く！",
-  "en": ""
+  "en": "You bet I do!"
  },
  {
   "id": "s40.0690",
@@ -421,7 +421,7 @@
   "speaker": "",
   "scene": 5,
   "jp": "今日は忙しいんだ",
-  "en": ""
+  "en": "I'm busy today"
  },
  {
   "id": "s40.0694",
@@ -433,7 +433,7 @@
   "speaker": "",
   "scene": 5,
   "jp": "これから二人でデートしよう",
-  "en": ""
+  "en": "Let's go on a date, just us two"
  },
  {
   "id": "s40.06D4",
@@ -445,7 +445,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "そうこなくっちゃね！{nl}",
-  "en": ""
+  "en": "Now you're talking!"
  },
  {
   "id": "s40.06E4",
@@ -457,7 +457,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "朱美と智恵も来てるんだよ。{nl}",
-  "en": ""
+  "en": "Akemi and Tomoe are here, too!"
  },
  {
   "id": "s40.06F8",
@@ -469,7 +469,7 @@
   "speaker": "夏樹",
   "scene": 6,
   "jp": "本当？{nl}嬉しいな。{nl}<name>、早く行こ。{nl}",
-  "en": ""
+  "en": "Really? I'm so glad. <name>, come on, let's go."
  },
  {
   "id": "s40.0720",
@@ -481,7 +481,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "そっかぁ、{nl}それじゃ、しょうがないね。{nl}",
-  "en": ""
+  "en": "Aw, okay. Oh well, some other time, then."
  },
  {
   "id": "s40.0730",
@@ -493,7 +493,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ごめんね。また今度。{nl}それじゃ、柊子、夏樹ちゃん、{nl}バイバイ。{nl}",
-  "en": ""
+  "en": "Sorry. Next time, okay? Well, Shuko, Natsuki-chan, bye-bye."
  },
  {
   "id": "s40.0748",
@@ -505,20 +505,19 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "バイバーイ♪{nl}",
-  "en": ""
+  "en": "Bye-byeee♪"
  },
  {
   "id": "s40.075C",
   "at": [
-   1884,
-   2024
+   1884
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "夏樹",
   "scene": 6,
   "jp": "それじゃあね、さよなら。{nl}",
-  "en": ""
+  "en": "See you, then. Goodbye."
  },
  {
   "id": "s40.0770",
@@ -530,7 +529,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "さって、これからどうしよう。{nl}",
-  "en": ""
+  "en": "Now then, what should I do with myself?"
  },
  {
   "id": "s40.0794",
@@ -542,7 +541,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "ねえ、{nl}頭にウジわいてる？{nl}",
-  "en": ""
+  "en": "Hey, have you got maggots in your head?"
  },
  {
   "id": "s40.07A4",
@@ -554,7 +553,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "……………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s40.07B4",
@@ -566,7 +565,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "さっ、ボクたちはカラオケに行こー。{nl}",
-  "en": ""
+  "en": "C'mon, let's get going to karaoke!"
  },
  {
   "id": "s40.07C0",
@@ -578,7 +577,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "お、俺は？{nl}",
-  "en": ""
+  "en": "Wh-what about me?"
  },
  {
   "id": "s40.07D0",
@@ -590,7 +589,19 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "悦子さんでも誘ったら？{nl}じゃねー。{nl}",
-  "en": ""
+  "en": "Why don't you ask Etsuko-san or somebody? See ya!"
+ },
+ {
+  "id": "s40.07E8",
+  "at": [
+   2024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 6,
+  "jp": "それじゃあね、さよなら。{nl}",
+  "en": "See you, then. Goodbye."
  },
  {
   "id": "s40.07FC",
@@ -602,7 +613,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "誰もいない………{nl}さびしいなぁ。{nl}",
-  "en": ""
+  "en": "Everybody's gone... Now I'm lonely."
  },
  {
   "id": "s40.0830",
@@ -614,7 +625,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "遅いぞ。{nl}早く入ろうよ。{nl}",
-  "en": ""
+  "en": "You're late! C'mon, let's get in there!"
  },
  {
   "id": "s40.0848",
@@ -626,7 +637,7 @@
   "speaker": "智恵",
   "scene": 6,
   "jp": "あっ、<name>も来たんだ。{nl}",
-  "en": ""
+  "en": "Oh, you came too, <name>."
  },
  {
   "id": "s40.0864",
@@ -638,7 +649,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "それじゃぁ５人で、レッツゴー♪{nl}",
-  "en": ""
+  "en": "Okay, that makes five of us, so let's gooo♪"
  },
  {
   "id": "s40.088C",
@@ -650,7 +661,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "さあ！盛り上がってまいりました！{nl}お次は！{nl}",
-  "en": ""
+  "en": "All riiight! This party is totally heating up! And next on stage...!"
  },
  {
   "id": "s40.08A0",
@@ -662,7 +673,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "われらがアイドル、{nl}柊子ちゃんでーす！！{nl}",
-  "en": ""
+  "en": "It's our veeery own idol, Shuko-chan!!"
  },
  {
   "id": "s40.08B4",
@@ -674,7 +685,7 @@
   "speaker": "夏樹",
   "scene": 6,
   "jp": "柊子ちゃん～、素敵～。{nl}",
-  "en": ""
+  "en": "Shuko-chan! You're wonderfuuul!"
  },
  {
   "id": "s40.08C4",
@@ -686,7 +697,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "ひゅーひゅー。{nl}",
-  "en": ""
+  "en": "Woo-hoo!"
  },
  {
   "id": "s40.08D4",
@@ -698,7 +709,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "いっくよー！！！{nl}",
-  "en": ""
+  "en": "Here I gooo!!!"
  },
  {
   "id": "s40.08E4",
@@ -710,7 +721,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "智恵、たまにはあんたも歌いなよ。",
-  "en": ""
+  "en": "Tomoe, c'mon, you should sing for once, too."
  },
  {
   "id": "s40.08F4",
@@ -722,7 +733,7 @@
   "speaker": "智恵",
   "scene": 6,
   "jp": "あ、あはは………。{nl}いつもなに歌おうか迷っちゃって{sweat}{nl}",
-  "en": ""
+  "en": "A-ahaha... I'm afraid I can never decide what to sing{sweat}"
  },
  {
   "id": "s40.0908",
@@ -734,7 +745,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "今日は歌ってもらうからね。{nl}",
-  "en": ""
+  "en": "Well, you're gonna sing today, got it?"
  },
  {
   "id": "s40.0918",
@@ -746,7 +757,7 @@
   "speaker": "夏樹",
   "scene": 6,
   "jp": "きゃはは、{nl}柊子ちゃん、うまい、うまい♪{nl}",
-  "en": ""
+  "en": "Ahaha! Shuko-chan, you're so good, so good♪"
  },
  {
   "id": "s40.0928",
@@ -758,7 +769,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "（盛り上がってるなあ………{nl}　柊子と朱美はノリノリだし、{nl}　夏樹ちゃんも珍しくはしゃいでら。{nl}",
-  "en": ""
+  "en": "(They're really getting into it... Shuko and Akemi are on a roll, and even Natsuki-chan's cutting loose for a change."
  },
  {
   "id": "s40.093C",
@@ -770,7 +781,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "　智恵は………{nl}　難しそうな顔してるけど{sweat}{nl}　まっ、テストも終わったし、{nl}　こうやって羽を伸ばすのもいいな。）{nl}",
-  "en": ""
+  "en": "As for Tomoe... she looks pretty stressed{sweat} Well, tests are over, so it's nice to unwind like this.)"
  },
  {
   "id": "s40.0970",
@@ -782,7 +793,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "<name>、楽しんでるぅ～？{nl}",
-  "en": ""
+  "en": "<name>, are you having fuuun?"
  },
  {
   "id": "s40.0980",
@@ -794,7 +805,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "あ、ああ。{nl}",
-  "en": ""
+  "en": "Uh, yeah."
  },
  {
   "id": "s40.0990",
@@ -806,7 +817,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "こうやって美女４人と{nl}カラオケなんて、{nl}君は幸せ者だぞぉ～♪{nl}",
-  "en": ""
+  "en": "Karaoke with four gorgeous girls like this? You are one lucky guy, y'know♪"
  },
  {
   "id": "s40.09A4",
@@ -818,7 +829,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "はは、ははははは。{nl}どれ、俺も何か歌おうかな。{nl}",
-  "en": ""
+  "en": "Haha, hahahaha. All right, maybe I'll sing something, too."
  },
  {
   "id": "s40.09B8",
@@ -830,7 +841,7 @@
   "speaker": "",
   "scene": 6,
   "jp": "Ｄｒｅｍｉｎ　Ｗｉｔｈ　Ｙｏｕ♪",
-  "en": ""
+  "en": "Dreamin' With You♪"
  },
  {
   "id": "s40.09BC",
@@ -842,7 +853,7 @@
   "speaker": "",
   "scene": 6,
   "jp": "ガンダーロボ♪",
-  "en": ""
+  "en": "Gunder Robo♪"
  },
  {
   "id": "s40.09C0",
@@ -854,7 +865,7 @@
   "speaker": "",
   "scene": 6,
   "jp": "帝国のマーチ♪",
-  "en": ""
+  "en": "Imperial March♪"
  },
  {
   "id": "s40.0A08",
@@ -866,7 +877,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "おっ！{nl}最新の歌じゃん♪{nl}<name>も、{nl}けっこう通ってるねー。{nl}",
-  "en": ""
+  "en": "Whoa! That's, like, the newest song out♪ You must come here a lot too, <name>!"
  },
  {
   "id": "s40.0A28",
@@ -878,7 +889,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "この歌、私も好きです。{nl}",
-  "en": ""
+  "en": "I like this song, too."
  },
  {
   "id": "s40.0A54",
@@ -890,7 +901,7 @@
   "speaker": "夏樹",
   "scene": 7,
   "jp": "あ、この歌、{nl}子供のころに聞いたことある♪{nl}たしか、ロボットアニメの曲ね。{nl}",
-  "en": ""
+  "en": "Oh, I heard this song when I was little♪ It's from a robot anime, isn't it?"
  },
  {
   "id": "s40.0A6C",
@@ -902,7 +913,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "ははっ、ノリのいい曲だねー。{nl}",
-  "en": ""
+  "en": "Haha, this one's got a great beat!"
  },
  {
   "id": "s40.0A98",
@@ -914,7 +925,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "何の曲？{nl}",
-  "en": ""
+  "en": "What song's this?"
  },
  {
   "id": "s40.0AA8",
@@ -926,7 +937,7 @@
   "speaker": "夏樹",
   "scene": 7,
   "jp": "？？？{nl}わからないわ。{nl}テンポはいい曲なんだけど？{nl}",
-  "en": ""
+  "en": "??? I don't know. It has a nice tempo, though...?"
  },
  {
   "id": "s40.0AC0",
@@ -938,7 +949,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "これって、たしか軍歌じゃない？{nl}",
-  "en": ""
+  "en": "If I'm not mistaken, isn't this a military march?"
  },
  {
   "id": "s40.0AD0",
@@ -950,7 +961,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "うわっ、アナクロ！{nl}サイテー！！！{nl}",
-  "en": ""
+  "en": "Ugh, that's, like, prehistoric! You're the worst!!!"
  },
  {
   "id": "s40.0AE0",
@@ -962,7 +973,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "（しまった！{nl}　うけなかったか………{sweat}）{nl}",
-  "en": ""
+  "en": "(Crap! That one bombed...{sweat})"
  },
  {
   "id": "s40.0B0C",
@@ -974,7 +985,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "さー、お次はわれらが朱美ちゃん！{nl}エントリーナンバー４７、{nl}Ｓｏｍｅｄａｙですー！！{nl}",
-  "en": ""
+  "en": "Okaaay, next up is our very own Akemi-chan! Entry number 47, singing \"Someday\"!!"
  },
  {
   "id": "s40.0B24",
@@ -986,7 +997,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "まっかしてー♪{nl}",
-  "en": ""
+  "en": "Leave it to meee♪"
  },
  {
   "id": "s40.0B3C",
@@ -998,7 +1009,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "えっっ！！！{nl}",
-  "en": ""
+  "en": "Whaaat!!!"
  },
  {
   "id": "s40.0B60",
@@ -1010,7 +1021,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "夏樹ちゃん！{nl}",
-  "en": ""
+  "en": "Natsuki-chan!"
  },
  {
   "id": "s40.0B74",
@@ -1022,7 +1033,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "夏樹！　大丈夫？{nl}",
-  "en": ""
+  "en": "Natsuki! Are you okay?"
  },
  {
   "id": "s40.0B88",
@@ -1034,7 +1045,7 @@
   "speaker": "夏樹",
   "scene": 7,
   "jp": "ええ、大丈夫………。{nl}ごめんね、ちょっと{nl}はしゃぎすぎちゃったみたい。{nl}",
-  "en": ""
+  "en": "Mm-hm, I'm all right... I'm sorry, I think I got a little too excited."
  },
  {
   "id": "s40.0BA4",
@@ -1046,7 +1057,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "いきなり倒れたから{nl}ビックリしちゃったよ。{nl}",
-  "en": ""
+  "en": "You just fell over all of a sudden! You scared us!"
  },
  {
   "id": "s40.0BB8",
@@ -1058,7 +1069,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "夏樹ちゃん、大丈夫？{nl}家まで送っていこうか？{nl}",
-  "en": ""
+  "en": "Natsuki-chan, are you okay? Want me to take you home?"
  },
  {
   "id": "s40.0BE0",
@@ -1070,7 +1081,7 @@
   "speaker": "",
   "scene": 7,
   "jp": "僕もついてくよ。",
-  "en": ""
+  "en": "I'll come along, too."
  },
  {
   "id": "s40.0BE4",
@@ -1082,7 +1093,7 @@
   "speaker": "",
   "scene": 7,
   "jp": "柊子にまかせる。",
-  "en": ""
+  "en": "I'll leave it to Shuko."
  },
  {
   "id": "s40.0BE8",
@@ -1094,7 +1105,7 @@
   "speaker": "",
   "scene": 7,
   "jp": "僕が夏樹を送っていくよ。",
-  "en": ""
+  "en": "I'll take Natsuki home."
  },
  {
   "id": "s40.0C14",
@@ -1106,7 +1117,7 @@
   "speaker": "柊子",
   "scene": 8,
   "jp": "じゃあ、まかせるから。{nl}",
-  "en": ""
+  "en": "Okay, then I'm counting on you!"
  },
  {
   "id": "s40.0C2C",
@@ -1118,7 +1129,7 @@
   "speaker": "朱美",
   "scene": 8,
   "jp": "<name>、{nl}送り狼になるんじゃないよ。{nl}",
-  "en": ""
+  "en": "<name>, no turning into a big bad wolf on the way, got it?"
  },
  {
   "id": "s40.0C48",
@@ -1130,7 +1141,7 @@
   "speaker": "智恵",
   "scene": 8,
   "jp": "<name>。{nl}夏樹ちゃんをよろしくね。{nl}",
-  "en": ""
+  "en": "<name>, please take good care of Natsuki-chan."
  },
  {
   "id": "s40.0C88",
@@ -1142,7 +1153,7 @@
   "speaker": "柊子",
   "scene": 8,
   "jp": "じゃあ、私達、送っていくから。{nl}",
-  "en": ""
+  "en": "Okay, the two of us will take her home."
  },
  {
   "id": "s40.0C9C",
@@ -1154,7 +1165,7 @@
   "speaker": "智恵",
   "scene": 8,
   "jp": "二人いれば大丈夫だよね？{nl}",
-  "en": ""
+  "en": "With the two of you there, she should be fine, right?"
  },
  {
   "id": "s40.0CB0",
@@ -1166,7 +1177,7 @@
   "speaker": "朱美",
   "scene": 8,
   "jp": "夏樹、またね。{nl}",
-  "en": ""
+  "en": "See ya, Natsuki."
  },
  {
   "id": "s40.0CCC",
@@ -1178,7 +1189,7 @@
   "speaker": "柊子",
   "scene": 8,
   "jp": "じゃあ、私送っていくから。{nl}",
-  "en": ""
+  "en": "Okay, I'll take her home, then."
  },
  {
   "id": "s40.0CDC",
@@ -1190,7 +1201,7 @@
   "speaker": "朱美",
   "scene": 8,
   "jp": "気をつけてね。{nl}",
-  "en": ""
+  "en": "Take care, okay?"
  },
  {
   "id": "s40.0CEC",
@@ -1202,7 +1213,7 @@
   "speaker": "智恵",
   "scene": 8,
   "jp": "柊子。{nl}夏樹ちゃんのこと、よろしくね。{nl}",
-  "en": ""
+  "en": "Shuko, please take good care of Natsuki-chan."
  },
  {
   "id": "s40.0D1C",
@@ -1214,7 +1225,7 @@
   "speaker": "夏樹",
   "scene": 8,
   "jp": "どうもありがとう。{nl}ごめんね。{nl}せっかく盛り上がってたのに………{nl}",
-  "en": ""
+  "en": "Thank you so much. I'm sorry. And everyone was having so much fun, too..."
  },
  {
   "id": "s40.0D34",
@@ -1226,7 +1237,7 @@
   "speaker": "",
   "scene": 8,
   "jp": "気にするなよ",
-  "en": ""
+  "en": "Don't worry about it."
  },
  {
   "id": "s40.0D38",
@@ -1238,7 +1249,7 @@
   "speaker": "",
   "scene": 8,
   "jp": "それより大丈夫？",
-  "en": ""
+  "en": "Never mind that, are you okay?"
  },
  {
   "id": "s40.0D70",
@@ -1250,7 +1261,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "私、あまり体が強くないから………{nl}柊子ちゃんがうらやましいな。{nl}",
-  "en": ""
+  "en": "I'm not very strong, you know... I envy Shuko-chan."
  },
  {
   "id": "s40.0D88",
@@ -1262,7 +1273,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "本当に、ごめんね。{nl}<name>、今日はありがとう。{nl}それじゃあ、おやすみ。{nl}",
-  "en": ""
+  "en": "I really am sorry. Thank you for today, <name>. Well, good night."
  },
  {
   "id": "s40.0DBC",
@@ -1274,7 +1285,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "ええ、もう大丈夫だから。{nl}<name>ってやさしいね。{nl}",
-  "en": ""
+  "en": "Mm-hm, I'm all right now. You're so kind, <name>."
  },
  {
   "id": "s40.0DD8",
@@ -1286,7 +1297,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "今日はね、みんなに{nl}迷惑かけちゃったけど{nl}………また、行きたいな。{nl}",
-  "en": ""
+  "en": "I was a bother to everyone today... but I'd like to go again sometime."
  },
  {
   "id": "s40.0DF4",
@@ -1298,7 +1309,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "それじゃあ、おやすみ。{nl}",
-  "en": ""
+  "en": "Well, good night."
  },
  {
   "id": "s40.0E58",
@@ -1310,7 +1321,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "ごめんね。{nl}せっかく盛り上がってたのに………{nl}",
-  "en": ""
+  "en": "I'm sorry. And everyone was having so much fun, too..."
  },
  {
   "id": "s40.0E6C",
@@ -1322,7 +1333,7 @@
   "speaker": "柊子",
   "scene": 9,
   "jp": "そんなこと気にしなくていいよ。{nl}それより、もう大丈夫なの？{nl}",
-  "en": ""
+  "en": "Hey, don't you worry about that! Never mind us, are you okay now?"
  },
  {
   "id": "s40.0E84",
@@ -1334,7 +1345,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "ええ、もう大丈夫だから。{nl}明日、朱美ちゃんと智恵ちゃんにも{nl}謝らなきゃ………{nl}",
-  "en": ""
+  "en": "Mm-hm, I'm all right now. I'll have to say sorry to Akemi-chan and Tomoe-chan tomorrow, too..."
  },
  {
   "id": "s40.0E9C",
@@ -1346,7 +1357,7 @@
   "speaker": "夏樹",
   "scene": 9,
   "jp": "柊子ちゃん、<name>。{nl}今日は本当にありがとう。{nl}それじゃあ、おやすみなさい。{nl}",
-  "en": ""
+  "en": "Shuko-chan, <name>, thank you so much for today. Well, good night."
  },
  {
   "id": "s40.0EFC",
@@ -1358,7 +1369,7 @@
   "speaker": "朱美",
   "scene": 9,
   "jp": "いやー、でもびっくりしたね。{nl}",
-  "en": ""
+  "en": "Man, that totally freaked me out, though."
  },
  {
   "id": "s40.0F10",
@@ -1370,7 +1381,7 @@
   "speaker": "智恵",
   "scene": 9,
   "jp": "夏樹ちゃん、大丈夫かしら？{nl}",
-  "en": ""
+  "en": "I wonder if Natsuki-chan will be all right."
  },
  {
   "id": "s40.0F1C",
@@ -1382,7 +1393,7 @@
   "speaker": "{first}",
   "scene": 9,
   "jp": "とりあえず、ここは柊子に任せて{nl}俺達も帰ろう。{nl}",
-  "en": ""
+  "en": "Let's leave this to Shuko for now and head home ourselves."
  },
  {
   "id": "s40.0F30",
@@ -1394,7 +1405,7 @@
   "speaker": "智恵",
   "scene": 9,
   "jp": "そうね。{nl}それじゃ、さよなら。{nl}",
-  "en": ""
+  "en": "Yes, let's. Well then, goodbye."
  },
  {
   "id": "s40.0F48",
@@ -1406,7 +1417,7 @@
   "speaker": "朱美",
   "scene": 9,
   "jp": "じゃあねー。{nl}",
-  "en": ""
+  "en": "See ya!"
  },
  {
   "id": "s40.0FB4",
@@ -1495,8 +1506,7 @@
  {
   "id": "s40.1018",
   "at": [
-   4120,
-   4172
+   4120
   ],
   "n": 1,
   "box": "dialogue",
@@ -1540,6 +1550,18 @@
   "scene": 13,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s40.104C",
+  "at": [
+   4172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 13,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s40.105C",

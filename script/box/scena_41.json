@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "今日はクリスマスか………{nl}暇だなぁ……………{nl}ふう…………………{nl}",
-  "en": ""
+  "en": "So today's Christmas... I've got nothing to do... Haah..."
  },
  {
   "id": "s41.0034",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あれ、電話だ。{nl}誰だろう？{nl}",
-  "en": ""
+  "en": "Huh, the phone. Who could that be?"
  },
  {
   "id": "s41.0048",
@@ -33,7 +33,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "はい、{last}ですが。{nl}",
-  "en": ""
+  "en": "Hello, {last} speaking."
  },
  {
   "id": "s41.0054",
@@ -45,7 +45,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "…………{last}か？{nl}",
-  "en": ""
+  "en": "...{last}, that you?"
  },
  {
   "id": "s41.0060",
@@ -57,7 +57,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "はい、そうですが………{nl}もしかして、中村さん？{nl}",
-  "en": ""
+  "en": "Yes, it's me... Wait, is this Nakamura-san?"
  },
  {
   "id": "s41.0070",
@@ -69,7 +69,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "ああ……そうだよ{sweat}{nl}お前、今日は暇か？{nl}",
-  "en": ""
+  "en": "Yeah... It's me{sweat} You free today?"
  },
  {
   "id": "s41.0080",
@@ -81,7 +81,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "え、ええ、一応…………{nl}",
-  "en": ""
+  "en": "Er, yeah, I guess so..."
  },
  {
   "id": "s41.008C",
@@ -93,7 +93,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "そうか……お前もか{sweat}{nl}お互い、寂しいなぁ………{sweat}{nl}",
-  "en": ""
+  "en": "I see... You too, huh{sweat} Couple of lonely guys, aren't we...{sweat}"
  },
  {
   "id": "s41.009C",
@@ -105,7 +105,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s41.00A8",
@@ -117,7 +117,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "こんな日に………ちくしょう{sweat}{nl}世間の奴等め、浮かれやがって{sweat}{nl}",
-  "en": ""
+  "en": "On a day like this... Damn it!{sweat} Everybody out there living it up!{sweat}"
  },
  {
   "id": "s41.00B8",
@@ -129,7 +129,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "いいか、今日は俺に付き合え！{nl}寂しい者同士、酒でも飲もう{sweat}{nl}",
-  "en": ""
+  "en": "Listen, you're with me today! Us lonely guys are gonna drink together!{sweat}"
  },
  {
   "id": "s41.00C8",
@@ -141,7 +141,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "えっ、俺は未成年ですよ。{nl}",
-  "en": ""
+  "en": "Huh? But I'm underage."
  },
  {
   "id": "s41.00D4",
@@ -153,7 +153,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "いいから！{nl}じゃ、そういう事でな。{nl}",
-  "en": ""
+  "en": "Who cares! Right, that's settled!"
  },
  {
   "id": "s41.00E8",
@@ -165,7 +165,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "時間も場所も告げずに、{nl}切ってしまった。{nl}",
-  "en": ""
+  "en": "He hung up without telling me when or where."
  },
  {
   "id": "s41.00F8",
@@ -177,7 +177,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "もしかして、酔ってるのかな？{nl}やれやれ…………{nl}",
-  "en": ""
+  "en": "Was he already drunk? Good grief..."
  },
  {
   "id": "s41.0124",
@@ -189,7 +189,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ああ、やっぱりここにいた{sigh}{nl}",
-  "en": ""
+  "en": "Yep, I knew he'd be here{sigh}"
  },
  {
   "id": "s41.0130",
@@ -201,7 +201,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "{last}{sweat}{nl}",
-  "en": ""
+  "en": "{last}{sweat}"
  },
  {
   "id": "s41.013C",
@@ -213,7 +213,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ほら、中村さん。{nl}いつまでもこんな所にいると、{nl}よけい惨めですよ。{nl}",
-  "en": ""
+  "en": "Come on, Nakamura-san. The longer you hang around here, the more miserable you'll feel."
  },
  {
   "id": "s41.0150",
@@ -225,7 +225,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "うっ、うっ{sweat}{nl}ちくしょう…………{sweat}{nl}",
-  "en": ""
+  "en": "Sniff, sniff{sweat} Damn it...{sweat}"
  },
  {
   "id": "s41.0160",
@@ -237,7 +237,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "さ、帰りましょう。{nl}",
-  "en": ""
+  "en": "Come on, let's go home."
  },
  {
   "id": "s41.016C",
@@ -249,7 +249,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "うう{sweat}{nl}お前は悲しくないのか？{nl}悔しくないのかぁ？{nl}",
-  "en": ""
+  "en": "Waaah{sweat} Aren't you sad? Doesn't it make you maaad?"
  },
  {
   "id": "s41.0180",
@@ -261,7 +261,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "えっ{sigh}{nl}そりゃあ、少しは………{nl}",
-  "en": ""
+  "en": "Huh{sigh} Well, sure, a little..."
  },
  {
   "id": "s41.0190",
@@ -273,7 +273,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "じゃあ、俺と一緒に叫ぼう。{nl}叫んで、全てを忘れよう。{nl}",
-  "en": ""
+  "en": "Then shout with me, buddy. Let's shout it out and forget everything."
  },
  {
   "id": "s41.01A0",
@@ -285,7 +285,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "そ、それじゃぁ、少し………{nl}",
-  "en": ""
+  "en": "W-well, okay, just a little..."
  },
  {
   "id": "s41.01B4",
@@ -297,7 +297,7 @@
   "speaker": "中村",
   "scene": 0,
   "jp": "バッカヤロー！！！！！{nl}",
-  "en": ""
+  "en": "YOU IDIOOOTS!!!!!"
  },
  {
   "id": "s41.0214",
@@ -309,7 +309,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "柊子のバカー！！！！！{nl}",
-  "en": ""
+  "en": "Shuko, you idiooot!!!!!"
  },
  {
   "id": "s41.0224",
@@ -321,7 +321,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "智恵のバカー！！！！！{nl}",
-  "en": ""
+  "en": "Tomoe, you idiooot!!!!!"
  },
  {
   "id": "s41.0234",
@@ -333,7 +333,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "朱美のバカー！！！！！{nl}",
-  "en": ""
+  "en": "Akemi, you idiooot!!!!!"
  },
  {
   "id": "s41.0244",
@@ -345,7 +345,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "夏樹のバカー！！！！！{nl}",
-  "en": ""
+  "en": "Natsuki, you idiooot!!!!!"
  },
  {
   "id": "s41.0254",
@@ -357,7 +357,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "恵さんのバカー！！！！！{nl}",
-  "en": ""
+  "en": "Megumi-san, you idiooot!!!!!"
  },
  {
   "id": "s41.0264",
@@ -369,7 +369,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "泉さんのバカー！！！！！{nl}",
-  "en": ""
+  "en": "Izumi-san, you idiooot!!!!!"
  },
  {
   "id": "s41.0274",
@@ -381,7 +381,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "遥ちゃんのバカー！！！！！{nl}",
-  "en": ""
+  "en": "Haruka-chan, you idiooot!!!!!"
  },
  {
   "id": "s41.0284",
@@ -393,7 +393,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "絵美ちゃんのバカー！！！！！{nl}",
-  "en": ""
+  "en": "Emi-chan, you idiooot!!!!!"
  },
  {
   "id": "s41.0294",
@@ -405,7 +405,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "まりあ先生のバカー！！！！！{nl}",
-  "en": ""
+  "en": "Maria-sensei, you idiooot!!!!!"
  },
  {
   "id": "s41.02A4",
@@ -417,7 +417,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "悦子さんのバカー！！！！！{nl}",
-  "en": ""
+  "en": "Etsuko-san, you idiooot!!!!!"
  },
  {
   "id": "s41.02B8",
@@ -429,7 +429,7 @@
   "speaker": "中村",
   "scene": 1,
   "jp": "えっ！？　お前も泉さんを{nl}ねらってたの？{nl}ちょっと、詳しく聞こうか{sweat}{nl}",
-  "en": ""
+  "en": "What!? You were after Izumi-san, too? You and I need to have a little talk{sweat}"
  },
  {
   "id": "s41.02D8",
@@ -441,7 +441,7 @@
   "speaker": "中村",
   "scene": 1,
   "jp": "えっ！？　お前、遥ちゃんを{nl}ねらってたの？{nl}………………ロリコン{sweat}{nl}",
-  "en": ""
+  "en": "What!? You were after Haruka-chan? ...Lolicon{sweat}"
  },
  {
   "id": "s41.02F4",
@@ -453,7 +453,7 @@
   "speaker": "中村",
   "scene": 1,
   "jp": "えっ！？　お前、絵美ちゃんを{nl}ねらってたの？{nl}………………ロリコン{sweat}{nl}",
-  "en": ""
+  "en": "What!? You were after Emi-chan? ...Lolicon{sweat}"
  },
  {
   "id": "s41.0310",
@@ -465,7 +465,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "グサッ！！！！{nl}",
-  "en": ""
+  "en": "URK!!!!"
  },
  {
   "id": "s41.0324",
@@ -477,7 +477,7 @@
   "speaker": "中村",
   "scene": 2,
   "jp": "えっ！？　お前悦子さんを{nl}ねらってたの？{nl}豪気だねぇ{sweat}{nl}",
-  "en": ""
+  "en": "What!? You were after Etsuko-san? You've got guts, buddy{sweat}"
  },
  {
   "id": "s41.0338",
@@ -489,6 +489,6 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ほっといてください{sweat}{nl}",
-  "en": ""
+  "en": "Just leave me alone{sweat}"
  }
 ]

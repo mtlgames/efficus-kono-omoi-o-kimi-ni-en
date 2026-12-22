@@ -9,7 +9,7 @@
   "speaker": "朱美",
   "scene": 0,
   "jp": "はーい！<name>{nl}どお？{nl}学校には慣れた？{nl}",
-  "en": ""
+  "en": "Hiii, <name>! How's it going? Gettin' used to the school?"
  },
  {
   "id": "s20.0088",
@@ -21,7 +21,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "慣れた",
-  "en": ""
+  "en": "I'm used to it"
  },
  {
   "id": "s20.008C",
@@ -33,7 +33,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "少しはね",
-  "en": ""
+  "en": "A little"
  },
  {
   "id": "s20.0090",
@@ -45,7 +45,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "全然！",
-  "en": ""
+  "en": "Not at all!"
  },
  {
   "id": "s20.00B8",
@@ -57,7 +57,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "ふーん。{nl}ねぇ、今から帰るだけっしょ？{nl}",
-  "en": ""
+  "en": "Hmm. Hey, you're just heading home now, right?"
  },
  {
   "id": "s20.00CC",
@@ -69,7 +69,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "エフィカス銀座とか案内して{nl}あげるからさ、一緒に帰ろうよ！{nl}",
-  "en": ""
+  "en": "I'll, like, show you around Efficus Ginza and stuff, so c'mon, let's walk home together!"
  },
  {
   "id": "s20.0104",
@@ -81,7 +81,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "ねぇねぇ、せっかくだからさ、{nl}プリクラ撮ってこうよ！{nl}",
-  "en": ""
+  "en": "Hey, hey, since we're here and all, let's go take some photo stickers!"
  },
  {
   "id": "s20.011C",
@@ -93,7 +93,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "大好きでさぁ、もう完っ璧に{nl}趣味の世界ってカンジ！{nl}もう１０冊くらいあるかなぁ。{nl}",
-  "en": ""
+  "en": "I'm, like, totally crazy about these! It's a full-on hobby by now. I've gotta have ten albums full!"
  },
  {
   "id": "s20.0138",
@@ -105,7 +105,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "最近は流行ってないみたいだけどぉ、{nl}新しいフレームが出続ける限り、{nl}私は撮り続けるつもりよ{heart}{nl}",
-  "en": ""
+  "en": "They're kinda out of style lately, but as long as new frames keep coming out, I'm gonna keep on snapping{heart}"
  },
  {
   "id": "s20.0178",
@@ -117,7 +117,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "結構よく撮れてるジャン。{nl}今まで撮った中でも{nl}５本の指に入るかわいさだわ。{nl}",
-  "en": ""
+  "en": "Hey, these came out pretty good! I look so cute, it's gotta be in my top five ever!"
  },
  {
   "id": "s20.0190",
@@ -129,7 +129,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "どぉ、私ってかわいいと思わない？{nl}早速手帳に貼っておかなくちゃね。{nl}",
-  "en": ""
+  "en": "Sooo, don't you think I'm cute? Gotta stick this in my planner right away!"
  },
  {
   "id": "s20.01C0",
@@ -141,7 +141,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "ああっと、{nl}あたしこれから用事があったんだ。{nl}今日はもう帰るね。ばぁーい。{nl}",
-  "en": ""
+  "en": "Oh, whoops! I've got a thing to get to. I'm gonna head home for today. Bye-byeee!"
  },
  {
   "id": "s20.01F8",
@@ -153,7 +153,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "ねぇ、<name>って、{nl}バイトしてるんだって？{nl}",
-  "en": ""
+  "en": "Hey, <name>, I heard you've got a part-time job?"
  },
  {
   "id": "s20.0210",
@@ -165,7 +165,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ一応{nl}、駅前のピザ屋でバイトしてるけど。{nl}どうかしたの？{nl}",
-  "en": ""
+  "en": "Yeah, sort of. I work at the pizza place by the station. Why do you ask?"
  },
  {
   "id": "s20.022C",
@@ -177,7 +177,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "べぇっつに～。{nl}どうってことはないんだけどね。{nl}やっぱ、男はお金だよねー。{nl}",
-  "en": ""
+  "en": "Oh, nooothing. No big deal. It's just, y'know, what counts in a guy is money!"
  },
  {
   "id": "s20.0240",
@@ -189,7 +189,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "（おいおい………{sweat}）{nl}",
-  "en": ""
+  "en": "(Hey, now...{sweat})"
  },
  {
   "id": "s20.0290",
@@ -201,7 +201,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "やほー、何うろうろしてんの？{nl}",
-  "en": ""
+  "en": "Heya! What're you wandering around for?"
  },
  {
   "id": "s20.029C",
@@ -213,7 +213,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "いや、{nl}別にうろうろしてるわけじゃぁ………{nl}",
-  "en": ""
+  "en": "Hey, I wouldn't say I'm wandering around..."
  },
  {
   "id": "s20.02B4",
@@ -225,7 +225,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "そういえば、<name>って、{nl}バイトしてるの？{nl}",
-  "en": ""
+  "en": "Oh yeah, <name>, do you have a part-time job?"
  },
  {
   "id": "s20.02CC",
@@ -237,7 +237,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "あれ？　朱美にも聞かれたけど。{nl}ビザ屋でバイトしてるんだ。{nl}",
-  "en": ""
+  "en": "Huh? Akemi just asked me that too. Yeah, I work at a pizza place."
  },
  {
   "id": "s20.02E0",
@@ -249,7 +249,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "あは、そうなんだ。{nl}たかられないように注意してね♪{nl}",
-  "en": ""
+  "en": "Aha, so that's it! Watch out she doesn't start sponging off you♪"
  },
  {
   "id": "s20.0364",
@@ -261,7 +261,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "あら、<name>{nl}誰か探してるの？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Are you looking for someone?"
  },
  {
   "id": "s20.037C",
@@ -273,7 +273,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "いや、そうじゃないんだけどね{sweat}{nl}",
-  "en": ""
+  "en": "No, not really{sweat}"
  },
  {
   "id": "s20.038C",
@@ -285,7 +285,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "あの、さっき朱美に聞いたんだけど、{nl}<name>って、{nl}アルバイトしてるの？{nl}",
-  "en": ""
+  "en": "Um, I just heard from Akemi... <name>, do you have a part-time job?"
  },
  {
   "id": "s20.03A4",
@@ -297,7 +297,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "ああ、ピザ屋で。{nl}",
-  "en": ""
+  "en": "Yeah, at a pizza place."
  },
  {
   "id": "s20.03B8",
@@ -309,7 +309,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "そ、そうなんですか{nl}。朱美にたかられないように{nl}気をつけてくださいね{sweat}{nl}",
-  "en": ""
+  "en": "O-oh, really? Please be careful that Akemi doesn't start sponging off you{sweat}"
  },
  {
   "id": "s20.0440",
@@ -321,7 +321,7 @@
   "speaker": "夏樹",
   "scene": 5,
   "jp": "あら、<name>{nl}さっき柊子ちゃんに聞いたんですけど{nl}ピザ屋さんで働いているんですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Shuko-chan just told me... Do you work at a pizza shop?"
  },
  {
   "id": "s20.045C",
@@ -333,7 +333,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "いや、ただのアルバイトだよ。{nl}",
-  "en": ""
+  "en": "Well, it's only a part-time job."
  },
  {
   "id": "s20.0470",
@@ -345,7 +345,7 @@
   "speaker": "夏樹",
   "scene": 5,
   "jp": "そうよね。{nl}私たちはまだ学生ですし。{nl}",
-  "en": ""
+  "en": "Of course. We're still students, after all."
  },
  {
   "id": "s20.0480",
@@ -357,7 +357,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "そうそう。{nl}",
-  "en": ""
+  "en": "Right, right."
  },
  {
   "id": "s20.04A8",
@@ -369,7 +369,7 @@
   "speaker": "夏樹",
   "scene": 5,
   "jp": "あっ、<name>。{nl}さっき智恵ちゃんに聞いたけど………{nl}",
-  "en": ""
+  "en": "Oh, <name>. Tomoe-chan just told me..."
  },
  {
   "id": "s20.04C0",
@@ -381,7 +381,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "うん、ピザ屋でバイトしてて、{nl}朱美に注意するんだよね。{nl}",
-  "en": ""
+  "en": "Yep, I work part-time at a pizza place, and I should watch out for Akemi, right?"
  },
  {
   "id": "s20.04D8",
@@ -393,7 +393,7 @@
   "speaker": "夏樹",
   "scene": 5,
   "jp": "あら、そうなの{sigh}{nl}",
-  "en": ""
+  "en": "Oh my, is that so?{sigh}"
  },
  {
   "id": "s20.0504",
@@ -405,7 +405,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "うう、忙しい。{nl}なんで今日はこんなに忙しいんだ。{nl}",
-  "en": ""
+  "en": "Ugh, I'm swamped. Why is it so busy today of all days?"
  },
  {
   "id": "s20.0518",
@@ -417,20 +417,19 @@
   "speaker": "中村",
   "scene": 5,
   "jp": "{last}。{nl}こっちはいいから、{nl}注文とってきてくれ。{nl}",
-  "en": ""
+  "en": "{last}! I've got this covered, go take their orders!"
  },
  {
   "id": "s20.052C",
   "at": [
-   1324,
-   4868
+   1324
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 5,
   "jp": "はい、わかりました。{nl}",
-  "en": ""
+  "en": "Okay, got it."
  },
  {
   "id": "s20.0550",
@@ -442,7 +441,7 @@
   "speaker": "朱美",
   "scene": 5,
   "jp": "はぁーい{heart}{nl}遊びに来たよー。{nl}",
-  "en": ""
+  "en": "Hiii{heart} I came to hang out!"
  },
  {
   "id": "s20.0560",
@@ -454,7 +453,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "おい。{nl}",
-  "en": ""
+  "en": "Hey."
  },
  {
   "id": "s20.0570",
@@ -466,7 +465,7 @@
   "speaker": "朱美",
   "scene": 5,
   "jp": "あら、「おい」はないでしょ。{nl}あたしはお客さんだよ。{nl}",
-  "en": ""
+  "en": "Excuse me, \"hey\"? That's no way to talk to a paying customer!"
  },
  {
   "id": "s20.0580",
@@ -478,7 +477,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "いらっしゃいませ。{nl}ご注文は？{nl}",
-  "en": ""
+  "en": "Welcome. May I take your order?"
  },
  {
   "id": "s20.0594",
@@ -491,20 +490,19 @@
   "speaker": "朱美",
   "scene": 5,
   "jp": "ミックスピザとオレンジジュース。{nl}",
-  "en": ""
+  "en": "A mixed pizza and an orange juice."
  },
  {
   "id": "s20.05A0",
   "at": [
-   1440,
-   1500
+   1440
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 5,
   "jp": "かしこまりました。{nl}",
-  "en": ""
+  "en": "Certainly."
  },
  {
   "id": "s20.05B0",
@@ -516,7 +514,7 @@
   "speaker": "朱美",
   "scene": 5,
   "jp": "<name>のおごりでね{heart}{nl}",
-  "en": ""
+  "en": "<name>, that's on you, 'kay?{heart}"
  },
  {
   "id": "s20.05C0",
@@ -528,7 +526,19 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "はぁ？{nl}",
-  "en": ""
+  "en": "Huh?"
+ },
+ {
+  "id": "s20.05DC",
+  "at": [
+   1500
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "かしこまりました。{nl}",
+  "en": "Certainly."
  },
  {
   "id": "s20.05EC",
@@ -540,7 +550,7 @@
   "speaker": "朱美",
   "scene": 5,
   "jp": "おごりね{heart}{nl}",
-  "en": ""
+  "en": "Your treat, 'kay?{heart}"
  },
  {
   "id": "s20.05F8",
@@ -552,7 +562,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s20.0608",
@@ -564,7 +574,7 @@
   "speaker": "",
   "scene": 5,
   "jp": "たまにはいいだろう",
-  "en": ""
+  "en": "Just this once, I guess"
  },
  {
   "id": "s20.060C",
@@ -576,7 +586,7 @@
   "speaker": "",
   "scene": 5,
   "jp": "やだ！",
-  "en": ""
+  "en": "No way!"
  },
  {
   "id": "s20.0638",
@@ -588,7 +598,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "やったね{heart}{nl}それでこそ<name>。{nl}これで１食分、助かったわー。{nl}",
-  "en": ""
+  "en": "Yay{heart} That's the <name> I know! And that's one meal taken care of. What a lifesaver!"
  },
  {
   "id": "s20.0654",
@@ -600,7 +610,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "じゃあ、俺は仕事に戻るから。{nl}",
-  "en": ""
+  "en": "Okay, I'm getting back to work."
  },
  {
   "id": "s20.0664",
@@ -612,7 +622,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "うん。{nl}がんばってねー。{nl}",
-  "en": ""
+  "en": "'Kay! Good luck!"
  },
  {
   "id": "s20.06C8",
@@ -624,7 +634,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "ねぇねぇ、そんな事言わずに。{nl}お願い！　今月ピンチなの。{nl}",
-  "en": ""
+  "en": "Aw, c'mon, don't be like that. Pretty please! I'm, like, totally broke this month."
  },
  {
   "id": "s20.06DC",
@@ -636,7 +646,7 @@
   "speaker": "",
   "scene": 6,
   "jp": "仕方ないなぁ",
-  "en": ""
+  "en": "Oh, all right"
  },
  {
   "id": "s20.06E0",
@@ -648,7 +658,7 @@
   "speaker": "",
   "scene": 6,
   "jp": "絶対にヤダ",
-  "en": ""
+  "en": "Absolutely not"
  },
  {
   "id": "s20.070C",
@@ -660,7 +670,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "ホントに？{nl}サンキュー、助かるわぁ。{nl}",
-  "en": ""
+  "en": "For real? Thanks, you're a total lifesaver!"
  },
  {
   "id": "s20.071C",
@@ -672,7 +682,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "食べたら帰るんだよ。{nl}",
-  "en": ""
+  "en": "Eat up and then go home, okay?"
  },
  {
   "id": "s20.072C",
@@ -684,7 +694,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "はーい{heart}{nl}",
-  "en": ""
+  "en": "Okaaay{heart}"
  },
  {
   "id": "s20.078C",
@@ -696,23 +706,19 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "じゃあ水。{nl}",
-  "en": ""
+  "en": "Water, then."
  },
  {
   "id": "s20.0798",
   "at": [
-   1944,
-   2172,
-   4508,
-   7352,
-   9900
+   1944
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 7,
   "jp": "……………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s20.07A8",
@@ -724,7 +730,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "あたし、お金ないの。{nl}",
-  "en": ""
+  "en": "I don't have any money."
  },
  {
   "id": "s20.07B4",
@@ -736,7 +742,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "おまえ、もう帰れよ{sweat}{nl}",
-  "en": ""
+  "en": "Just go home already{sweat}"
  },
  {
   "id": "s20.07C4",
@@ -748,7 +754,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "ちぇっ、けちんぼだなぁ。{nl}もうかーえろっと。{nl}",
-  "en": ""
+  "en": "Tch, what a cheapskate. Fine, I'm goin' home."
  },
  {
   "id": "s20.07D4",
@@ -760,7 +766,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "（塩まいとこう………）{nl}",
-  "en": ""
+  "en": "(I should salt the doorstep to keep her out...)"
  },
  {
   "id": "s20.080C",
@@ -772,7 +778,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "あっ、<name>。{nl}昨日はサンキューね。{nl}また今度ヨロシク！{nl}",
-  "en": ""
+  "en": "Oh, <name>! Thanks for yesterday. Let's do it again sometime!"
  },
  {
   "id": "s20.0844",
@@ -784,7 +790,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "やっ、ちゃんとお昼食べた？{nl}",
-  "en": ""
+  "en": "Hey! Did you eat a proper lunch?"
  },
  {
   "id": "s20.0850",
@@ -796,7 +802,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "ああ。{nl}（昨日のことは気にして{nl}　ないみたいだな………）{nl}",
-  "en": ""
+  "en": "Yeah. (Doesn't look like she's holding yesterday against me...)"
  },
  {
   "id": "s20.086C",
@@ -808,7 +814,19 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "あたしも昼は食べたんだけどさぁ。{nl}昨日はピザを食べ損ねちゃって。{nl}",
-  "en": ""
+  "en": "I had lunch too, y'know? But yesterday I, like, totally missed out on pizza."
+ },
+ {
+  "id": "s20.087C",
+  "at": [
+   2172
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 7,
+  "jp": "……………{nl}",
+  "en": "..."
  },
  {
   "id": "s20.0890",
@@ -820,7 +838,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "あーあ、食べたかったなー{sweat}{nl}",
-  "en": ""
+  "en": "Ahhh, I really wanted that pizza{sweat}"
  },
  {
   "id": "s20.089C",
@@ -832,7 +850,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "わ、わかったよ。{nl}今度はちゃんとおごってあげよう{sigh}{nl}",
-  "en": ""
+  "en": "O-okay, okay. Next time I'll treat you for real{sigh}"
  },
  {
   "id": "s20.08B4",
@@ -844,7 +862,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "ほんと！うれしー{heart}{nl}絶対だよ。{nl}",
-  "en": ""
+  "en": "Really!? Yay{heart} That's a promise!"
  },
  {
   "id": "s20.08E4",
@@ -856,7 +874,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "結局、{nl}昨日は朱美にたかられたんだって？{nl}",
-  "en": ""
+  "en": "So Akemi ended up sponging off you yesterday after all, I hear?"
  },
  {
   "id": "s20.08F4",
@@ -868,7 +886,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "ははは………そうなるな。{nl}",
-  "en": ""
+  "en": "Ha ha ha... I guess you could say that."
  },
  {
   "id": "s20.0908",
@@ -880,7 +898,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "朱美も去年までは、{nl}あんなことなかったんだけどね{sigh}{nl}",
-  "en": ""
+  "en": "You know, until last year, Akemi never did that sort of thing{sigh}"
  },
  {
   "id": "s20.0918",
@@ -892,7 +910,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "何かあったの？{nl}",
-  "en": ""
+  "en": "Did something happen?"
  },
  {
   "id": "s20.092C",
@@ -904,7 +922,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "………教えてくれないのよ。{nl}でも、いつかは話してくれるかもね。{nl}",
-  "en": ""
+  "en": "...She won't tell me. But perhaps she will someday."
  },
  {
   "id": "s20.095C",
@@ -916,7 +934,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "ねえねえ、{nl}朱美にピザをおごったんだって？{nl}",
-  "en": ""
+  "en": "Hey, hey, I heard you treated Akemi to pizza!"
  },
  {
   "id": "s20.096C",
@@ -928,7 +946,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "あ、ああ………{nl}",
-  "en": ""
+  "en": "Y-Yeah..."
  },
  {
   "id": "s20.0980",
@@ -940,7 +958,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "ボクには？{nl}",
-  "en": ""
+  "en": "What about me?"
  },
  {
   "id": "s20.098C",
@@ -952,7 +970,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "へぇ？{nl}",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "s20.0998",
@@ -964,7 +982,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s20.09A4",
@@ -976,7 +994,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "わかりました………{nl}",
-  "en": ""
+  "en": "Yes, ma'am..."
  },
  {
   "id": "s20.09B8",
@@ -988,7 +1006,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "やったあ！{nl}約束だよ。{nl}",
-  "en": ""
+  "en": "All right! That's a promise!"
  },
  {
   "id": "s20.09D0",
@@ -1000,7 +1018,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "トホホ…………{nl}",
-  "en": ""
+  "en": "Sob..."
  },
  {
   "id": "s20.09F8",
@@ -1012,7 +1030,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s20.0A0C",
@@ -1024,7 +1042,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "やあ、昨日は楽しかったね。{nl}",
-  "en": ""
+  "en": "Hey, yesterday was fun, huh?"
  },
  {
   "id": "s20.0A20",
@@ -1036,7 +1054,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "うん。{nl}もうサイコーだったよ。{nl}来年も一緒に回ろうね♪{nl}",
-  "en": ""
+  "en": "Yeah, it was, like, the best! Let's go around together again next year♪"
  },
  {
   "id": "s20.0A50",
@@ -1048,7 +1066,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "あ、こんちわー{nl}",
-  "en": ""
+  "en": "Oh, heya!"
  },
  {
   "id": "s20.0A5C",
@@ -1060,7 +1078,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "あ、柊子。{nl}昨日は大変だったね。{nl}",
-  "en": ""
+  "en": "Oh, Shuko. Yesterday was rough, huh?"
  },
  {
   "id": "s20.0A74",
@@ -1072,7 +1090,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "そうなのよ………{nl}あーあ、自信なくしちゃうなー。{nl}",
-  "en": ""
+  "en": "Tell me about it... Man, there goes my confidence!"
  },
  {
   "id": "s20.0A88",
@@ -1084,7 +1102,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "怪我させないように技をかけた{nl}つもりだったのに。{nl}",
-  "en": ""
+  "en": "I really thought I was doing the moves so nobody'd get hurt."
  },
  {
   "id": "s20.0A98",
@@ -1096,7 +1114,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "まぁ、智恵もたいしたことがなくて{nl}良かったよ。{nl}",
-  "en": ""
+  "en": "Well, at least Tomoe wasn't badly hurt. That's a relief."
  },
  {
   "id": "s20.0AAC",
@@ -1108,7 +1126,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "うん、不幸中の幸いよねー{sweat}{nl}",
-  "en": ""
+  "en": "Yeah, it could've been a whole lot worse{sweat}"
  },
  {
   "id": "s20.0AD0",
@@ -1120,7 +1138,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "あれ、智恵！？{nl}もう、おきて大丈夫なの？{nl}",
-  "en": ""
+  "en": "Wait, Tomoe!? Is it okay for you to be up already?"
  },
  {
   "id": "s20.0AE4",
@@ -1132,7 +1150,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "うん、大丈夫。{nl}別に大怪我したわけじゃないから。{nl}",
-  "en": ""
+  "en": "Yes, I'm all right. It's not as if I was seriously injured."
  },
  {
   "id": "s20.0AF4",
@@ -1144,7 +1162,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "うん、それならいいけど。{nl}",
-  "en": ""
+  "en": "Well, okay, if you're sure."
  },
  {
   "id": "s20.0B04",
@@ -1156,7 +1174,7 @@
   "speaker": "智恵",
   "scene": 7,
   "jp": "あたしこれから買い物があるの。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "I have some shopping to do now. See you later."
  },
  {
   "id": "s20.0B14",
@@ -1168,7 +1186,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "うん、それじゃ。{nl}",
-  "en": ""
+  "en": "Okay, see you."
  },
  {
   "id": "s20.0B3C",
@@ -1180,7 +1198,7 @@
   "speaker": "夏樹",
   "scene": 7,
   "jp": "あら、<name>。{nl}昨日は大変だったんですって？{nl}",
-  "en": ""
+  "en": "Oh, <name>. I heard yesterday was terrible."
  },
  {
   "id": "s20.0B54",
@@ -1192,7 +1210,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "えっ、どうして？{nl}",
-  "en": ""
+  "en": "Huh? Why?"
  },
  {
   "id": "s20.0B64",
@@ -1204,7 +1222,7 @@
   "speaker": "夏樹",
   "scene": 7,
   "jp": "なんでも、{nl}学校に熊殺しの挌闘家が乱入して、{nl}智恵ちゃんが意識不明の重体って話。{nl}",
-  "en": ""
+  "en": "They say some bear-killing martial artist broke into the school, and now Tomoe-chan's in a coma..."
  },
  {
   "id": "s20.0B80",
@@ -1216,7 +1234,7 @@
   "speaker": "夏樹",
   "scene": 7,
   "jp": "心配だわ………{nl}",
-  "en": ""
+  "en": "I'm so worried..."
  },
  {
   "id": "s20.0B8C",
@@ -1228,7 +1246,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "（うーん、すごい誤解を{nl}　受けてるなぁ………）{nl}",
-  "en": ""
+  "en": "(Man, talk about a massive misunderstanding...)"
  },
  {
   "id": "s20.0BA4",
@@ -1240,7 +1258,7 @@
   "speaker": "夏樹",
   "scene": 7,
   "jp": "今から智恵ちゃんの家に{nl}お見舞いに行かなきゃ。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "I have to go to Tomoe-chan's house and see how she is. Bye for now."
  },
  {
   "id": "s20.0BD0",
@@ -1252,7 +1270,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "あれ？{nl}あそこから出てきたのは………{nl}あ、朱美！？{nl}",
-  "en": ""
+  "en": "Huh? That girl who just came out of there... I-is that Akemi!?"
  },
  {
   "id": "s20.0BF8",
@@ -1264,7 +1282,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "間違いない、たしかに朱美だ。{nl}でもここって、デートクラブだよな。{nl}まさかあいつ………{nl}",
-  "en": ""
+  "en": "No doubt about it, that's Akemi. But this place is a date club, isn't it? She couldn't be..."
  },
  {
   "id": "s20.0C0C",
@@ -1276,7 +1294,7 @@
   "speaker": "",
   "scene": 7,
   "jp": "声をかける{nl}",
-  "en": ""
+  "en": "Call out to her"
  },
  {
   "id": "s20.0C10",
@@ -1288,7 +1306,7 @@
   "speaker": "",
   "scene": 7,
   "jp": "無視する{nl}",
-  "en": ""
+  "en": "Ignore her"
  },
  {
   "id": "s20.0C44",
@@ -1300,7 +1318,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "朱美っ！{nl}",
-  "en": ""
+  "en": "Akemi!"
  },
  {
   "id": "s20.0C58",
@@ -1312,7 +1330,7 @@
   "speaker": "朱美",
   "scene": 8,
   "jp": "あれ、<name>。{nl}どうしたの？{nl}なんだか恐い顔してるよ？{nl}",
-  "en": ""
+  "en": "Oh, <name>! What's up? You've got kind of a scary look on your face."
  },
  {
   "id": "s20.0C74",
@@ -1324,7 +1342,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "朱美………あのさ………{nl}",
-  "en": ""
+  "en": "Akemi... Listen..."
  },
  {
   "id": "s20.0C84",
@@ -1336,7 +1354,7 @@
   "speaker": "",
   "scene": 8,
   "jp": "どうしてこんなバイトを？{nl}",
-  "en": ""
+  "en": "Why take a job like this?"
  },
  {
   "id": "s20.0C88",
@@ -1348,7 +1366,7 @@
   "speaker": "",
   "scene": 8,
   "jp": "いくら稼いだの？{nl}",
-  "en": ""
+  "en": "How much did you make?"
  },
  {
   "id": "s20.0C8C",
@@ -1360,7 +1378,7 @@
   "speaker": "",
   "scene": 8,
   "jp": "いや、なんでもない{nl}",
-  "en": ""
+  "en": "No, never mind"
  },
  {
   "id": "s20.0CD4",
@@ -1372,7 +1390,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "まあいいや。{nl}朱美がなにをしようと、{nl}俺には関係ないな。{nl}",
-  "en": ""
+  "en": "Oh, well. Whatever Akemi gets up to is no business of mine."
  },
  {
   "id": "s20.0D04",
@@ -1385,7 +1403,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "やあねぇ、{nl}お金のためにきまってんジャン！{nl}",
-  "en": ""
+  "en": "Duh! For the money, obviously!"
  },
  {
   "id": "s20.0D1C",
@@ -1398,7 +1416,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "世の中はね、お金が無いと{nl}なんにも出来ないのよ。{nl}",
-  "en": ""
+  "en": "That's how the world works. Without money, you can't do a single thing."
  },
  {
   "id": "s20.0D2C",
@@ -1410,7 +1428,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "（文化祭のときも、{nl}　そんな事を言ってたな………）{nl}",
-  "en": ""
+  "en": "(She said something like that at the Culture Festival, too...)"
  },
  {
   "id": "s20.0D44",
@@ -1422,7 +1440,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "あたしはね、そんなの絶対にイヤ！{nl}",
-  "en": ""
+  "en": "Well, I totally can't stand that!"
  },
  {
   "id": "s20.0D54",
@@ -1434,7 +1452,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "いい服だって着たいし、{nl}おいしいものだって食べたいし………{nl}とにかく、もう貧乏はイヤなの！！{nl}",
-  "en": ""
+  "en": "I wanna wear nice clothes, I wanna eat good food... I'm just sick of being poor, okay!?"
  },
  {
   "id": "s20.0D68",
@@ -1446,7 +1464,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "だからって、{nl}あんなところで働くことはないだろ！{nl}",
-  "en": ""
+  "en": "That's still no reason to go work in a place like that!"
  },
  {
   "id": "s20.0D80",
@@ -1459,7 +1477,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "べつに働いてなんかいないわよ。{nl}",
-  "en": ""
+  "en": "I'm not working there or anything."
  },
  {
   "id": "s20.0D8C",
@@ -1471,7 +1489,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "へ？{nl}だって、今デートクラブから{nl}出てきたじゃないか。{nl}",
-  "en": ""
+  "en": "Huh? But you just came out of that date club."
  },
  {
   "id": "s20.0DA8",
@@ -1484,7 +1502,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "そりゃあね、{nl}楽して稼げるかなーって、{nl}ちょっとは思ったのよ。{nl}",
-  "en": ""
+  "en": "Well, yeah, I did kinda think, like, maybe it'd be easy money."
  },
  {
   "id": "s20.0DC4",
@@ -1497,46 +1515,43 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "でもね、好きでもない相手に{nl}へらへらするほど、{nl}あたしは安くないの！{nl}",
-  "en": ""
+  "en": "But making nice with some guy I don't even like? Sorry, I don't come that cheap!"
  },
  {
   "id": "s20.0DD8",
   "at": [
-   3544,
-   3952
+   3544
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 10,
   "jp": "なんだ、良かった。{nl}",
-  "en": ""
+  "en": "Oh, thank goodness."
  },
  {
   "id": "s20.0DEC",
   "at": [
-   3564,
-   3972
+   3564
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "朱美",
   "scene": 10,
   "jp": "心配してくれたの？{nl}",
-  "en": ""
+  "en": "Were you worried about me?"
  },
  {
   "id": "s20.0DF8",
   "at": [
-   3576,
-   3984
+   3576
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 10,
   "jp": "あたりまえだろ？{nl}",
-  "en": ""
+  "en": "Of course I was!"
  },
  {
   "id": "s20.0E08",
@@ -1549,7 +1564,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "………ありがと{heart}{nl}",
-  "en": ""
+  "en": "...Thanks{heart}"
  },
  {
   "id": "s20.0E14",
@@ -1561,7 +1576,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "え？{nl}",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "s20.0E28",
@@ -1574,7 +1589,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "何でもないよ。{nl}さて、かーえろっと。{nl}",
-  "en": ""
+  "en": "Nothing! Well, I'm goin' home!"
  },
  {
   "id": "s20.0E40",
@@ -1586,7 +1601,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "さて、朱美も帰ったし、{nl}俺はこれからどうしようかな。{nl}",
-  "en": ""
+  "en": "Well, Akemi's gone home. Now what do I do with myself?"
  },
  {
   "id": "s20.0EB0",
@@ -1598,7 +1613,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "そんなにお金って大事なの？{nl}",
-  "en": ""
+  "en": "Is money really that important?"
  },
  {
   "id": "s20.0EC4",
@@ -1610,7 +1625,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "とーぜんでしょぉ！？{nl}お金さえあればね、{nl}カレーに毎回、肉が入るのよ！{nl}",
-  "en": ""
+  "en": "Well, duh!? If you've got money, you get meat in your curry every single time!"
  },
  {
   "id": "s20.0ED8",
@@ -1622,7 +1637,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "へ？{nl}",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "s20.0EEC",
@@ -1634,7 +1649,7 @@
   "speaker": "朱美",
   "scene": 10,
   "jp": "な、なんでも無いわ{sigh}{nl}今のは忘れて。{nl}",
-  "en": ""
+  "en": "N-never mind!{sigh} Forget I said that."
  },
  {
   "id": "s20.0EFC",
@@ -1646,7 +1661,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "ああ……わかった。{nl}………でもさ、{nl}いくらお金が大事だからって、{nl}あんな所で働くことはないだろ？{nl}",
-  "en": ""
+  "en": "Oh... Okay. ...But still, no matter how important money is, you don't have to work in a place like that, do you?"
  },
  {
   "id": "s20.0F24",
@@ -1658,7 +1673,43 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "ええっ？{nl}だって、今デートクラブから{nl}出てきたじゃないか。{nl}",
-  "en": ""
+  "en": "What? But you just came out of that date club."
+ },
+ {
+  "id": "s20.0F70",
+  "at": [
+   3952
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "なんだ、良かった。{nl}",
+  "en": "Oh, thank goodness."
+ },
+ {
+  "id": "s20.0F84",
+  "at": [
+   3972
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 10,
+  "jp": "心配してくれたの？{nl}",
+  "en": "Were you worried about me?"
+ },
+ {
+  "id": "s20.0F90",
+  "at": [
+   3984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 10,
+  "jp": "あたりまえだろ？{nl}",
+  "en": "Of course I was!"
  },
  {
   "id": "s20.0FAC",
@@ -1670,7 +1721,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "え？{nl}",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "s20.0FD4",
@@ -1682,21 +1733,19 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "さて朱美も帰ったし、{nl}俺はこれからどうしようかな。{nl}",
-  "en": ""
+  "en": "Well, Akemi's gone home. Now what do I do with myself?"
  },
  {
   "id": "s20.1018",
   "at": [
-   4120,
-   4148,
-   7340
+   4120
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "朱美",
   "scene": 10,
   "jp": "……………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s20.1024",
@@ -1708,7 +1757,19 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "ほ、ほら、デートクラブって、{nl}儲かるって話だから。{nl}",
-  "en": ""
+  "en": "Y-you know, they say there's good money in date clubs."
+ },
+ {
+  "id": "s20.1034",
+  "at": [
+   4148
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 10,
+  "jp": "……………{nl}",
+  "en": "..."
  },
  {
   "id": "s20.1040",
@@ -1720,7 +1781,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "朱美だったら、{nl}たくさん稼いだのかなー{sigh}{nl}………とか思ってさ。{nl}",
-  "en": ""
+  "en": "So I figured you must've made a ton, Akemi{sigh} ...or something like that."
  },
  {
   "id": "s20.105C",
@@ -1732,7 +1793,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "それとも、{nl}今は景気が悪いのかなーなんて。{nl}……………いなくなってる？{nl}変なやつ。{nl}",
-  "en": ""
+  "en": "Or, you know, maybe business is slow these days... ...Wait, she's gone? What a weirdo."
  },
  {
   "id": "s20.10EC",
@@ -1744,7 +1805,7 @@
   "speaker": "朱美",
   "scene": 11,
   "jp": "そぉ？{nl}じゃあいいわ。{nl}もう帰るね、バイバイ。{nl}",
-  "en": ""
+  "en": "Yeah? Okay, whatever. I'm goin' home, then. Bye-bye."
  },
  {
   "id": "s20.1100",
@@ -1756,7 +1817,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "うん、バイバイ。{nl}",
-  "en": ""
+  "en": "Yeah, bye."
  },
  {
   "id": "s20.1128",
@@ -1768,7 +1829,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "やぁ、朱美。{nl}",
-  "en": ""
+  "en": "Hey, Akemi."
  },
  {
   "id": "s20.1138",
@@ -1780,7 +1841,7 @@
   "speaker": "朱美",
   "scene": 11,
   "jp": "……………{nl}当分、あたしに話しかけないで。{nl}",
-  "en": ""
+  "en": "...Don't talk to me for a while."
  },
  {
   "id": "s20.1164",
@@ -1792,7 +1853,7 @@
   "speaker": "柊子",
   "scene": 11,
   "jp": "やっ、<name>。{nl}",
-  "en": ""
+  "en": "Hey, <name>!"
  },
  {
   "id": "s20.1178",
@@ -1804,7 +1865,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "やぁ、柊子。{nl}",
-  "en": ""
+  "en": "Hey, Shuko."
  },
  {
   "id": "s20.1188",
@@ -1816,7 +1877,19 @@
   "speaker": "柊子",
   "scene": 11,
   "jp": "ねえー、{nl}朱美がものすごく機嫌悪いのよ。{nl}理由、知らない？{nl}",
-  "en": ""
+  "en": "Hey, Akemi's in a super bad mood! Do you know why?"
+ },
+ {
+  "id": "s20.119C",
+  "at": [
+   4508
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "……………{nl}",
+  "en": "..."
  },
  {
   "id": "s20.11B0",
@@ -1828,7 +1901,7 @@
   "speaker": "柊子",
   "scene": 11,
   "jp": "あーあ、{nl}ああなったらしばらくは、{nl}機嫌直らないだろうなー。{nl}",
-  "en": ""
+  "en": "Oh, man. Once she gets like that, she's gonna stay mad for ages!"
  },
  {
   "id": "s20.11E0",
@@ -1840,7 +1913,7 @@
   "speaker": "智恵",
   "scene": 11,
   "jp": "こんにちは。{nl}",
-  "en": ""
+  "en": "Hello there."
  },
  {
   "id": "s20.11EC",
@@ -1852,7 +1925,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "やぁ。{nl}",
-  "en": ""
+  "en": "Hey."
  },
  {
   "id": "s20.11FC",
@@ -1864,7 +1937,7 @@
   "speaker": "智恵",
   "scene": 11,
   "jp": "ねぇ、朱美を見なかった？{nl}",
-  "en": ""
+  "en": "Say, have you seen Akemi?"
  },
  {
   "id": "s20.1208",
@@ -1876,7 +1949,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "どうかしたの？{nl}",
-  "en": ""
+  "en": "Why do you ask?"
  },
  {
   "id": "s20.1218",
@@ -1888,7 +1961,7 @@
   "speaker": "智恵",
   "scene": 11,
   "jp": "今日はものすごく機嫌が悪いの。{nl}なにかあったのかなって思って。{nl}",
-  "en": ""
+  "en": "She's in a dreadful mood today. I was wondering if something had happened."
  },
  {
   "id": "s20.1228",
@@ -1900,7 +1973,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "ふーん。{nl}",
-  "en": ""
+  "en": "Huh."
  },
  {
   "id": "s20.124C",
@@ -1912,7 +1985,7 @@
   "speaker": "夏樹",
   "scene": 11,
   "jp": "……………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s20.1258",
@@ -1924,7 +1997,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "夏樹ちゃん、どうかしたの？{nl}",
-  "en": ""
+  "en": "Natsuki-chan, is something wrong?"
  },
  {
   "id": "s20.1268",
@@ -1936,7 +2009,7 @@
   "speaker": "夏樹",
   "scene": 11,
   "jp": "どうかしたって、{nl}わけでは、ないんだけど………{nl}朱美ちゃんが………{nl}",
-  "en": ""
+  "en": "It's not that something's wrong, exactly... It's just, Akemi-chan is..."
  },
  {
   "id": "s20.127C",
@@ -1948,7 +2021,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "朱美がどうかしたの？{nl}",
-  "en": ""
+  "en": "What about Akemi?"
  },
  {
   "id": "s20.1290",
@@ -1960,7 +2033,7 @@
   "speaker": "夏樹",
   "scene": 11,
   "jp": "こんな状態なの。{nl}",
-  "en": ""
+  "en": "She's like this."
  },
  {
   "id": "s20.129C",
@@ -1972,7 +2045,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "なるほど。{nl}",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "s20.12B0",
@@ -1984,7 +2057,7 @@
   "speaker": "夏樹",
   "scene": 11,
   "jp": "早く、いつもの朱美ちゃんに、{nl}戻ってくれないかしら。{nl}",
-  "en": ""
+  "en": "I hope she goes back to being the usual Akemi-chan soon..."
  },
  {
   "id": "s20.12C0",
@@ -1996,7 +2069,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "そ、そうだね。{nl}",
-  "en": ""
+  "en": "Y-yeah, I hope so."
  },
  {
   "id": "s20.12E4",
@@ -2008,7 +2081,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "さてと、今日も一日がんばろう。{nl}",
-  "en": ""
+  "en": "All right, time for another hard day's work."
  },
  {
   "id": "s20.12F4",
@@ -2020,7 +2093,19 @@
   "speaker": "中村",
   "scene": 11,
   "jp": "よお、{last}。{nl}早速だけど、注文とって来てくれ。{nl}",
-  "en": ""
+  "en": "Hey, {last}! No time to waste, go take some orders!"
+ },
+ {
+  "id": "s20.1304",
+  "at": [
+   4868
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 11,
+  "jp": "はい、わかりました。{nl}",
+  "en": "Okay, got it."
  },
  {
   "id": "s20.1328",
@@ -2032,7 +2117,7 @@
   "speaker": "朱美",
   "scene": 11,
   "jp": "ハーイ。{nl}",
-  "en": ""
+  "en": "Hiii!"
  },
  {
   "id": "s20.1334",
@@ -2044,7 +2129,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "えっ{sigh}{nl}朱美、どうしてここに？{nl}",
-  "en": ""
+  "en": "What!?{sigh} Akemi, what are you doing here?"
  },
  {
   "id": "s20.1348",
@@ -2056,7 +2141,7 @@
   "speaker": "朱美",
   "scene": 11,
   "jp": "やっぱさぁー、{nl}お金は地道に稼がなくっちゃね。{nl}",
-  "en": ""
+  "en": "Y'know, I figure you've totally gotta earn your money the honest way."
  },
  {
   "id": "s20.135C",
@@ -2068,7 +2153,7 @@
   "speaker": "朱美",
   "scene": 11,
   "jp": "でないと、せっかくお金があっても{nl}つまんないもんね。{nl}",
-  "en": ""
+  "en": "'Cause if you don't, it's no fun even when you've got it, right?"
  },
  {
   "id": "s20.136C",
@@ -2080,7 +2165,7 @@
   "speaker": "{first}",
   "scene": 11,
   "jp": "うんうん。{nl}",
-  "en": ""
+  "en": "Yep, yep."
  },
  {
   "id": "s20.137C",
@@ -2092,7 +2177,7 @@
   "speaker": "朱美",
   "scene": 11,
   "jp": "それよりどぉ？{nl}この制服姿、{nl}かわいいでしょ？{nl}",
-  "en": ""
+  "en": "Anyway, how about it? Don't I look cute in this uniform?"
  },
  {
   "id": "s20.1390",
@@ -2104,7 +2189,7 @@
   "speaker": "",
   "scene": 11,
   "jp": "うん、かわいい{nl}",
-  "en": ""
+  "en": "Yeah, you look cute"
  },
  {
   "id": "s20.1394",
@@ -2116,7 +2201,7 @@
   "speaker": "",
   "scene": 11,
   "jp": "似合わないなぁ{nl}",
-  "en": ""
+  "en": "It doesn't suit you"
  },
  {
   "id": "s20.13BC",
@@ -2128,7 +2213,7 @@
   "speaker": "朱美",
   "scene": 12,
   "jp": "でしょ？{nl}ふふふ、{nl}これから一緒にがんばろうね。{nl}",
-  "en": ""
+  "en": "Right? Hee hee hee! Let's do our best together from now on, 'kay?"
  },
  {
   "id": "s20.13D0",
@@ -2140,7 +2225,7 @@
   "speaker": "{first}",
   "scene": 12,
   "jp": "ああ。{nl}",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "s20.13EC",
@@ -2152,7 +2237,7 @@
   "speaker": "朱美",
   "scene": 12,
   "jp": "なんだ、つまんないな。{nl}でもいいわ。{nl}これから一緒にがんばろうね。{nl}",
-  "en": ""
+  "en": "Aw, you're no fun. Oh, well. Let's do our best together from now on, 'kay?"
  },
  {
   "id": "s20.1400",
@@ -2164,7 +2249,7 @@
   "speaker": "{first}",
   "scene": 12,
   "jp": "ああ。{nl}",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "s20.142C",
@@ -2176,59 +2261,55 @@
   "speaker": "{first}",
   "scene": 12,
   "jp": "あれれ、なにやってんだ？{nl}",
-  "en": ""
+  "en": "Huh? What are they up to?"
  },
  {
   "id": "s20.143C",
   "at": [
-   5180,
-   5288
+   5180
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "朱美",
   "scene": 12,
   "jp": "神様仏様智恵様～{nl}",
-  "en": ""
+  "en": "O God, O Buddha, O Tomoe-samaaa!"
  },
  {
   "id": "s20.144C",
   "at": [
-   5196,
-   5304
+   5196
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 12,
   "jp": "智恵様～{nl}",
-  "en": ""
+  "en": "O Tomoe-samaaa!"
  },
  {
   "id": "s20.145C",
   "at": [
-   5212,
-   5320
+   5212
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "朱美",
   "scene": 12,
   "jp": "どうかどうーかこのとーり～{nl}",
-  "en": ""
+  "en": "Hear us, oh, hear us, we humbly beg of theeee!"
  },
  {
   "id": "s20.146C",
   "at": [
-   5228,
-   5336
+   5228
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 12,
   "jp": "このとーり～{nl}",
-  "en": ""
+  "en": "Humbly beg of theeee!"
  },
  {
   "id": "s20.147C",
@@ -2240,7 +2321,7 @@
   "speaker": "朱美",
   "scene": 12,
   "jp": "ノートを貸しておくんなまし～{nl}",
-  "en": ""
+  "en": "Lend us thy notes, we beseech theeee!"
  },
  {
   "id": "s20.148C",
@@ -2252,7 +2333,7 @@
   "speaker": "柊子",
   "scene": 12,
   "jp": "おくんなまし～{nl}",
-  "en": ""
+  "en": "Beseech theeee!"
  },
  {
   "id": "s20.1498",
@@ -2264,7 +2345,55 @@
   "speaker": "智恵",
   "scene": 12,
   "jp": "……………{nl}",
-  "en": ""
+  "en": "..."
+ },
+ {
+  "id": "s20.14A8",
+  "at": [
+   5288
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 12,
+  "jp": "神様仏様智恵様～{nl}",
+  "en": "O God, O Buddha, O Tomoe-samaaa!"
+ },
+ {
+  "id": "s20.14B8",
+  "at": [
+   5304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 12,
+  "jp": "智恵様～{nl}",
+  "en": "O Tomoe-samaaa!"
+ },
+ {
+  "id": "s20.14C8",
+  "at": [
+   5320
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 12,
+  "jp": "どうかどうーかこのとーり～{nl}",
+  "en": "Hear us, oh, hear us, we humbly beg of theeee!"
+ },
+ {
+  "id": "s20.14D8",
+  "at": [
+   5336
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 12,
+  "jp": "このとーり～{nl}",
+  "en": "Humbly beg of theeee!"
  },
  {
   "id": "s20.14E8",
@@ -2276,7 +2405,7 @@
   "speaker": "智恵",
   "scene": 12,
   "jp": "あなたたちねぇ{nl}、どうして毎度毎度、{nl}この時期になるとそうなるのぉ？{nl}",
-  "en": ""
+  "en": "Honestly, you two. Why must it come to this each and every time exams roll around?"
  },
  {
   "id": "s20.1500",
@@ -2288,7 +2417,7 @@
   "speaker": "智恵",
   "scene": 12,
   "jp": "授業中、いったい何やってたのよ？{nl}",
-  "en": ""
+  "en": "What on earth were you doing during class?"
  },
  {
   "id": "s20.1510",
@@ -2300,7 +2429,7 @@
   "speaker": "朱美",
   "scene": 12,
   "jp": "窓の外の葉っぱを数えてました{sweat}{nl}",
-  "en": ""
+  "en": "I was counting the leaves outside the window{sweat}"
  },
  {
   "id": "s20.1520",
@@ -2312,7 +2441,7 @@
   "speaker": "柊子",
   "scene": 12,
   "jp": "プロレス技の研究をしてました{sweat}{nl}",
-  "en": ""
+  "en": "I was researching wrestling moves{sweat}"
  },
  {
   "id": "s20.1530",
@@ -2324,7 +2453,7 @@
   "speaker": "智恵",
   "scene": 12,
   "jp": "面倒見きれないわ………{nl}",
-  "en": ""
+  "en": "I can't look after you forever..."
  },
  {
   "id": "s20.1540",
@@ -2336,7 +2465,7 @@
   "speaker": "朱美",
   "scene": 12,
   "jp": "そんなぁ、お願い{sigh}{nl}",
-  "en": ""
+  "en": "Aw, no, pretty please!{sigh}"
  },
  {
   "id": "s20.1550",
@@ -2348,7 +2477,7 @@
   "speaker": "柊子",
   "scene": 12,
   "jp": "智恵様ぁ～{sigh}{nl}",
-  "en": ""
+  "en": "Tomoe-samaaa!{sigh}"
  },
  {
   "id": "s20.155C",
@@ -2360,7 +2489,7 @@
   "speaker": "{first}",
   "scene": 12,
   "jp": "やれやれ{sweat}{nl}",
-  "en": ""
+  "en": "Good grief{sweat}"
  },
  {
   "id": "s20.156C",
@@ -2372,7 +2501,7 @@
   "speaker": "",
   "scene": 12,
   "jp": "貸してあげたら？{nl}",
-  "en": ""
+  "en": "Why not lend them your notes?"
  },
  {
   "id": "s20.1570",
@@ -2384,7 +2513,7 @@
   "speaker": "",
   "scene": 12,
   "jp": "他のところへ行こうっと{nl}",
-  "en": ""
+  "en": "Better go somewhere else"
  },
  {
   "id": "s20.159C",
@@ -2396,7 +2525,7 @@
   "speaker": "智恵",
   "scene": 13,
   "jp": "もう、{nl}<name>まで甘やかすんだから。{nl}",
-  "en": ""
+  "en": "Honestly! Now even <name> is spoiling them."
  },
  {
   "id": "s20.15B0",
@@ -2408,7 +2537,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "そうは言ってもさ。{nl}見なよ、彼女らの純真な瞳を。{nl}",
-  "en": ""
+  "en": "I know, I know. But look at them. Look at those pure, innocent eyes."
  },
  {
   "id": "s20.15C4",
@@ -2420,7 +2549,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "うるうる{sweat}{nl}",
-  "en": ""
+  "en": "(Big, teary eyes){sweat}"
  },
  {
   "id": "s20.15D4",
@@ -2432,7 +2561,7 @@
   "speaker": "柊子",
   "scene": 13,
   "jp": "うるうる{sweat}{nl}",
-  "en": ""
+  "en": "(Big, teary eyes){sweat}"
  },
  {
   "id": "s20.15E4",
@@ -2444,7 +2573,7 @@
   "speaker": "智恵",
   "scene": 13,
   "jp": "ぐっっ………もお、わかったわよ。{nl}今回だけだからね。{nl}",
-  "en": ""
+  "en": "Urk... Oh, all right, I give in. But only this once."
  },
  {
   "id": "s20.15F8",
@@ -2456,7 +2585,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "超サンキュー！{nl}これで後期テストもバッチリだわ。{nl}",
-  "en": ""
+  "en": "Thanks a ton! Now I'm gonna totally ace my finals!"
  },
  {
   "id": "s20.160C",
@@ -2468,7 +2597,7 @@
   "speaker": "柊子",
   "scene": 13,
   "jp": "わーい、ノートだノートだ{heart}{nl}",
-  "en": ""
+  "en": "Woo-hoo! Notes, notes, notes{heart}"
  },
  {
   "id": "s20.161C",
@@ -2480,7 +2609,7 @@
   "speaker": "智恵",
   "scene": 13,
   "jp": "ふぅ……………{nl}",
-  "en": ""
+  "en": "Sigh..."
  },
  {
   "id": "s20.1638",
@@ -2492,7 +2621,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "助けられそうに無いし、{nl}他のところへ行こう。{nl}",
-  "en": ""
+  "en": "Doesn't look like I can save them. I'll go somewhere else."
  },
  {
   "id": "s20.1664",
@@ -2504,7 +2633,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "やぁ、朱美。{nl}今日は買い物？{nl}",
-  "en": ""
+  "en": "Hey, Akemi. Out shopping today?"
  },
  {
   "id": "s20.1678",
@@ -2516,7 +2645,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "ううん。{nl}暇だったからさー、{nl}ちょっとぶらぶらしてただけ。{nl}",
-  "en": ""
+  "en": "Nuh-uh. I had nothing to do, so I was, like, just wandering around."
  },
  {
   "id": "s20.1690",
@@ -2528,7 +2657,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "<name>も暇？{nl}",
-  "en": ""
+  "en": "<name>, you free too?"
  },
  {
   "id": "s20.16A0",
@@ -2540,7 +2669,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "ああ、結構暇。{nl}",
-  "en": ""
+  "en": "Yeah, pretty much."
  },
  {
   "id": "s20.16B4",
@@ -2552,7 +2681,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "じゃあさ、{nl}二人でこれから{nl}カラオケにでも行かない？{nl}",
-  "en": ""
+  "en": "Then how about the two of us go do some karaoke or something?"
  },
  {
   "id": "s20.16C8",
@@ -2564,7 +2693,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "いいけど。{nl}",
-  "en": ""
+  "en": "Sure, why not?"
  },
  {
   "id": "s20.16D8",
@@ -2576,7 +2705,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "決まりね！{nl}じゃあ、早くいこーよ。{nl}",
-  "en": ""
+  "en": "It's settled! C'mon, let's get going!"
  },
  {
   "id": "s20.170C",
@@ -2588,7 +2717,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "さってとぉ、なにを歌おっかな。{nl}あたしはぁ、{nl}まずこれとこれとこれっと{heart}{nl}",
-  "en": ""
+  "en": "Okaaay, what am I gonna sing? For starters, I'll take this one, and this one, and this one{heart}"
  },
  {
   "id": "s20.1720",
@@ -2600,7 +2729,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "（げっ、いきなり３曲も入れたよ{sigh}）{nl}",
-  "en": ""
+  "en": "(Yikes, she put in three songs right off the bat{sigh})"
  },
  {
   "id": "s20.1730",
@@ -2612,7 +2741,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "ほらほら、早くきめなよ。{nl}",
-  "en": ""
+  "en": "C'mon, c'mon, hurry up and pick."
  },
  {
   "id": "s20.173C",
@@ -2624,7 +2753,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "と、とりあえずこれを入れとこう。{nl}",
-  "en": ""
+  "en": "I-I'll just put this one in for now."
  },
  {
   "id": "s20.174C",
@@ -2636,7 +2765,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "あ、はじまった。{nl}",
-  "en": ""
+  "en": "Ooh, it's starting!"
  },
  {
   "id": "s20.176C",
@@ -2648,7 +2777,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "うーん、上手だなぁ{nl}。………{nl}………{nl}",
-  "en": ""
+  "en": "Wow, she's good..."
  },
  {
   "id": "s20.1780",
@@ -2660,7 +2789,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "それに楽しそうに歌ってるや。{nl}………{nl}………{nl}",
-  "en": ""
+  "en": "And she looks like she's having so much fun up there... ... ..."
  },
  {
   "id": "s20.1794",
@@ -2672,7 +2801,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "こうやって見てると、{nl}朱美ってかわいいよなぁ。{nl}………{nl}",
-  "en": ""
+  "en": "Watching her like this, Akemi really is cute... ..."
  },
  {
   "id": "s20.17A8",
@@ -2684,7 +2813,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "…………考えてみれば、{nl}朱美といろいろな所に行ったけど、{nl}俺は朱美のことをあまり知らない{nl}ような気がする。{nl}",
-  "en": ""
+  "en": "...Come to think of it, I've gone to all sorts of places with Akemi, but I feel like I don't really know much about her."
  },
  {
   "id": "s20.17C0",
@@ -2696,7 +2825,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "………{nl}………{nl}うーん……………{nl}",
-  "en": ""
+  "en": "... ... Hmm..."
  },
  {
   "id": "s20.17D8",
@@ -2708,7 +2837,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "…………ねえ、どうしたの？{nl}",
-  "en": ""
+  "en": "...Hey, what's the matter?"
  },
  {
   "id": "s20.17E8",
@@ -2720,7 +2849,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "なんかー、難しい顔をしてたよ？{nl}つまらない？{nl}",
-  "en": ""
+  "en": "You had this, like, super serious look on your face. Are you bored?"
  },
  {
   "id": "s20.17F8",
@@ -2732,7 +2861,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "いや、なんでもないよ{sigh}{nl}さ、次は俺の番だ。{nl}",
-  "en": ""
+  "en": "No, it's nothing{sigh} Okay, my turn next!"
  },
  {
   "id": "s20.1828",
@@ -2744,7 +2873,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "いっやー、楽しかった♪{nl}",
-  "en": ""
+  "en": "Maaan, that was fun♪"
  },
  {
   "id": "s20.1838",
@@ -2756,7 +2885,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "ごめんね、{nl}あたしばっかり歌ってたのに、{nl}料金払わせちゃって。{nl}",
-  "en": ""
+  "en": "Sorry I made you pay when I'm the one who did all the singing."
  },
  {
   "id": "s20.184C",
@@ -2768,7 +2897,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "いや、いいよ、いいよ。{nl}俺も楽しかったよ。{nl}",
-  "en": ""
+  "en": "No, no, don't worry about it. I had fun too."
  },
  {
   "id": "s20.1878",
@@ -2780,7 +2909,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "また、一緒に来ようね。{nl}",
-  "en": ""
+  "en": "Let's come here together again, 'kay?"
  },
  {
   "id": "s20.1884",
@@ -2792,7 +2921,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "ああ、そうだね。{nl}",
-  "en": ""
+  "en": "Yeah, good idea."
  },
  {
   "id": "s20.1894",
@@ -2804,7 +2933,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "来月も来年もその先もずっと………{nl}<name>といけたらいいな。{nl}",
-  "en": ""
+  "en": "Next month, and next year, and always after that... I hope I can keep coming here with you, <name>."
  },
  {
   "id": "s20.18B0",
@@ -2816,7 +2945,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "あ、朱美？{nl}あーあ、もう帰ってしまった{sigh}{nl}",
-  "en": ""
+  "en": "Huh, Akemi? Aw, she's gone home already{sigh}"
  },
  {
   "id": "s20.18D4",
@@ -2828,7 +2957,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "それじゃ、帰ろーかな。{nl}",
-  "en": ""
+  "en": "Well, guess I'll head home."
  },
  {
   "id": "s20.18E0",
@@ -2840,7 +2969,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "ああ、そうだな。{nl}送ってくよ。{nl}",
-  "en": ""
+  "en": "Yeah, me too. I'll walk you home."
  },
  {
   "id": "s20.18F8",
@@ -2852,7 +2981,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "えっっ！{nl}い、いいよぉ。{nl}",
-  "en": ""
+  "en": "What!? N-no, that's okay!"
  },
  {
   "id": "s20.1910",
@@ -2864,7 +2993,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "もー、そんなに気を使わないでよ。{nl}",
-  "en": ""
+  "en": "C'mon, you don't have to go to all that trouble."
  },
  {
   "id": "s20.1924",
@@ -2876,7 +3005,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "じゃね、ばいばーい。{nl}",
-  "en": ""
+  "en": "See ya! Bye-byeee!"
  },
  {
   "id": "s20.1930",
@@ -2888,7 +3017,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "それじゃ。{nl}",
-  "en": ""
+  "en": "See you."
  },
  {
   "id": "s20.1958",
@@ -2900,7 +3029,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "いらっしゃいませー{heart}{nl}３番テーブルにどうぞー。{nl}",
-  "en": ""
+  "en": "Welcome{heart} Table three's all yours!"
  },
  {
   "id": "s20.1968",
@@ -2912,7 +3041,7 @@
   "speaker": "中村",
   "scene": 14,
   "jp": "いやー、彼女もなれてきたね。{nl}",
-  "en": ""
+  "en": "Well, well, she's really getting the hang of it!"
  },
  {
   "id": "s20.1974",
@@ -2924,7 +3053,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "そうですね。{nl}",
-  "en": ""
+  "en": "Yeah, it really is."
  },
  {
   "id": "s20.1980",
@@ -2936,7 +3065,7 @@
   "speaker": "中村",
   "scene": 14,
   "jp": "そうそう。{nl}それにさ、やっぱ若くてかわいい子が{nl}いる方が、お客さんも入るしねぇ。{nl}",
-  "en": ""
+  "en": "She sure is! And hey, you get more customers with a cute young girl around the place!"
  },
  {
   "id": "s20.1994",
@@ -2948,7 +3077,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "そ、そうですね。{nl}",
-  "en": ""
+  "en": "I-I guess so."
  },
  {
   "id": "s20.19A0",
@@ -2960,7 +3089,7 @@
   "speaker": "中村",
   "scene": 14,
   "jp": "同じ若いでも、{nl}むさい男はだめだねー。{nl}",
-  "en": ""
+  "en": "Now, a grubby young guy, on the other hand... No good at all!"
  },
  {
   "id": "s20.19B0",
@@ -2972,7 +3101,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "（それって、俺のこと………？）{nl}",
-  "en": ""
+  "en": "(Does he mean me...?)"
  },
  {
   "id": "s20.19C0",
@@ -2984,7 +3113,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "ありがとうございましたー{heart}{nl}",
-  "en": ""
+  "en": "Thank you, come again{heart}"
  },
  {
   "id": "s20.19EC",
@@ -2996,7 +3125,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "おつかれさまー。{nl}",
-  "en": ""
+  "en": "Good work today!"
  },
  {
   "id": "s20.19F8",
@@ -3008,7 +3137,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "おつかれー。{nl}",
-  "en": ""
+  "en": "You too."
  },
  {
   "id": "s20.1A08",
@@ -3020,7 +3149,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "それじゃぁ、{nl}着替えてから帰りますね。{nl}",
-  "en": ""
+  "en": "Okay, I'm gonna get changed and head home."
  },
  {
   "id": "s20.1A1C",
@@ -3032,7 +3161,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "あっ、それとあそこの残り物、{nl}持って帰っていいですよね？{nl}",
-  "en": ""
+  "en": "Oh, and it's okay if I take those leftovers home, right?"
  },
  {
   "id": "s20.1A2C",
@@ -3044,7 +3173,7 @@
   "speaker": "中村",
   "scene": 14,
   "jp": "ああ、いいよ。{nl}でも、いつもどうするんだい？{nl}切れ端ばかりで、{nl}まともに調理できそうにないけど。{nl}",
-  "en": ""
+  "en": "Sure, go ahead. But what do you always do with them? They're nothing but scraps. I doubt you could cook a real meal with them."
  },
  {
   "id": "s20.1A4C",
@@ -3056,7 +3185,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "えっ、えーっと、{nl}近所の野良犬たちにあげるんですよ。{nl}",
-  "en": ""
+  "en": "Huh? Ummm, I give 'em to the stray dogs around my place!"
  },
  {
   "id": "s20.1A64",
@@ -3068,7 +3197,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "あはは{sigh}{nl}それじゃ、お先にー。{nl}",
-  "en": ""
+  "en": "Ahaha{sigh} Okay, see ya later!"
  },
  {
   "id": "s20.1A7C",
@@ -3080,7 +3209,7 @@
   "speaker": "中村",
   "scene": 14,
   "jp": "さてと、俺達はかたづけをしよう。{nl}おや……………これは？{nl}おい、彼女、手帳を忘れていったぞ。{nl}",
-  "en": ""
+  "en": "All right, let's you and me clean up. Huh...? What's this? Hey, she forgot her planner."
  },
  {
   "id": "s20.1A90",
@@ -3092,7 +3221,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "あれ、ほんとだ。{nl}届けてあげなきゃ………{nl}とはいえ俺は朱美の家を知らないぞ？{nl}",
-  "en": ""
+  "en": "Oh, you're right. I should bring it to her... Except I don't know where Akemi lives."
  },
  {
   "id": "s20.1AA4",
@@ -3104,7 +3233,7 @@
   "speaker": "中村",
   "scene": 14,
   "jp": "彼女の家なら、{nl}名簿を見ればすぐに分かるよ。{nl}………あった、あった、ここだ。{nl}同級生だろ？　届けてあげろよ。{nl}",
-  "en": ""
+  "en": "Her place? Just look at the staff list. ...There we go, right here. You're classmates, aren't you? Go bring it to her."
  },
  {
   "id": "s20.1ABC",
@@ -3116,7 +3245,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "そうですね。{nl}では行ってきます。{nl}",
-  "en": ""
+  "en": "Right. I'll be off, then."
  },
  {
   "id": "s20.1AE8",
@@ -3128,7 +3257,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "たしか住所によるとこの辺り{nl}なんだけど………{nl}あるのはボロアパートだけか。{nl}まさかね？{nl}",
-  "en": ""
+  "en": "By the address, it should be around here... All I see is a run-down apartment building. It couldn't be..."
  },
  {
   "id": "s20.1B08",
@@ -3140,7 +3269,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "それじゃぁ、行ってくるねー。{nl}",
-  "en": ""
+  "en": "Okay, I'm heading out!"
  },
  {
   "id": "s20.1B14",
@@ -3152,7 +3281,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "あれ、朱美の声だ。{nl}たしかあのボロアパートから{nl}聞こえてきたような気が………{nl}",
-  "en": ""
+  "en": "Huh, that's Akemi's voice. I could swear it came from that run-down apartment building..."
  },
  {
   "id": "s20.1B3C",
@@ -3164,7 +3293,7 @@
   "speaker": "朱美の父",
   "scene": 14,
   "jp": "すまないなぁ。{nl}父さんの仕事がうまく行っていれば、{nl}おまえにこんな苦労をさせなくても{nl}いいのに。{nl}",
-  "en": ""
+  "en": "I'm so sorry, Akemi. If only my business had gone well, you wouldn't have to go through all this hardship."
  },
  {
   "id": "s20.1B58",
@@ -3176,7 +3305,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "もう、父ちゃんてば{sigh}{nl}",
-  "en": ""
+  "en": "Oh, Dad, come on{sigh}"
  },
  {
   "id": "s20.1B64",
@@ -3188,7 +3317,7 @@
   "speaker": "朱美の母",
   "scene": 14,
   "jp": "ゴホッ、ゴホッ………{nl}母さんがもう少し健康だったら、{nl}お前にこんな苦労はかけなかった{nl}のに………ゴホゴホッ。{nl}",
-  "en": ""
+  "en": "Cough, cough... If only I were a little healthier, you'd never have had to suffer like this... Cough, cough!"
  },
  {
   "id": "s20.1B80",
@@ -3200,7 +3329,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "母ちゃん、{nl}それはいわない約束でしょう。{nl}",
-  "en": ""
+  "en": "Mom, you promised you wouldn't say that anymore."
  },
  {
   "id": "s20.1B94",
@@ -3212,7 +3341,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "３丁目のごみ捨て場に、{nl}使えそうなラジオとちゃぶ台が{nl}捨ててあったんだ。{nl}",
-  "en": ""
+  "en": "Somebody threw out a radio and a low table at the trash spot over in 3-chome, and they still look usable."
  },
  {
   "id": "s20.1BAC",
@@ -3224,7 +3353,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "すぐに拾ってくるから待っててね。{nl}",
-  "en": ""
+  "en": "I'll go grab them and be right back, so wait here, okay?"
  },
  {
   "id": "s20.1BB8",
@@ -3236,7 +3365,7 @@
   "speaker": "朱美の父",
   "scene": 14,
   "jp": "朱美……………{nl}うぅっ、すまない………{sweat}{nl}",
-  "en": ""
+  "en": "Akemi... Sob... Forgive me...{sweat}"
  },
  {
   "id": "s20.1BCC",
@@ -3248,7 +3377,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "まだガスも水道も{nl}止まってないんだしさ{nl}何の心配も要らないよ。{nl}",
-  "en": ""
+  "en": "Hey, they haven't even shut off the gas or the water yet. There's nothing to worry about."
  },
  {
   "id": "s20.1BE4",
@@ -3260,7 +3389,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "まだまだ、あたしたちの未来は{nl}明るいって♪{nl}じゃ、行ってきまーす。{nl}",
-  "en": ""
+  "en": "We've still got a bright future ahead of us♪ Okay, I'm off!"
  },
  {
   "id": "s20.1C18",
@@ -3272,7 +3401,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "さてっと、早く拾ってこなくっちゃ。{nl}今回は布団まで捨ててあったし、{nl}なくなったら大変だもんね。{nl}",
-  "en": ""
+  "en": "Right, I've gotta get there fast. There's even a futon this time. It'd be awful if somebody beat me to it!"
  },
  {
   "id": "s20.1C2C",
@@ -3284,7 +3413,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "あ、朱美！{nl}",
-  "en": ""
+  "en": "Uh, Akemi!"
  },
  {
   "id": "s20.1C40",
@@ -3296,7 +3425,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "えっ！{nl}<name>、どうしてここに！？{nl}",
-  "en": ""
+  "en": "What!? <name>, what are you doing here!?"
  },
  {
   "id": "s20.1C54",
@@ -3308,7 +3437,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "そ、その………{nl}朱美が手帳を忘れたから………{nl}届けようと思って。{nl}じゅ、住所は、バイトの名簿で……{sweat}{nl}",
-  "en": ""
+  "en": "W-well... You forgot your planner, Akemi... I thought I'd bring it to you. I g-got the address from the staff list at work...{sweat}"
  },
  {
   "id": "s20.1C74",
@@ -3320,7 +3449,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "その様子だと、{nl}聞かれちゃったみたいね。{nl}いいわ、歩きながら話そう。{nl}",
-  "en": ""
+  "en": "From the look on your face, I guess you heard all that. It's okay. Let's talk while we walk."
  },
  {
   "id": "s20.1C88",
@@ -3332,7 +3461,31 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "うん………{sweat}{nl}",
-  "en": ""
+  "en": "Okay...{sweat}"
+ },
+ {
+  "id": "s20.1CAC",
+  "at": [
+   7340
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 14,
+  "jp": "……………{nl}",
+  "en": "..."
+ },
+ {
+  "id": "s20.1CB8",
+  "at": [
+   7352
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 14,
+  "jp": "……………{nl}",
+  "en": "..."
  },
  {
   "id": "s20.1CC8",
@@ -3344,7 +3497,7 @@
   "speaker": "朱美",
   "scene": 14,
   "jp": "ねえ、あたしが貧乏で、{nl}嫌いになった？{nl}",
-  "en": ""
+  "en": "Hey, do you hate me now that you know I'm poor?"
  },
  {
   "id": "s20.1CDC",
@@ -3356,7 +3509,7 @@
   "speaker": "",
   "scene": 14,
   "jp": "貧乏な朱美が好き{nl}",
-  "en": ""
+  "en": "Akemi, I like you poor"
  },
  {
   "id": "s20.1CE0",
@@ -3368,7 +3521,7 @@
   "speaker": "",
   "scene": 14,
   "jp": "お金は関係無い{nl}",
-  "en": ""
+  "en": "I don't care about money"
  },
  {
   "id": "s20.1CE4",
@@ -3380,7 +3533,7 @@
   "speaker": "",
   "scene": 14,
   "jp": "もとから好きじゃない{nl}",
-  "en": ""
+  "en": "I never liked you anyway"
  },
  {
   "id": "s20.1D14",
@@ -3392,7 +3545,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "あははっ、<name>はやさしいね。{nl}",
-  "en": ""
+  "en": "Ahaha! You're so sweet, <name>."
  },
  {
   "id": "s20.1D34",
@@ -3404,7 +3557,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "そうだといいんだけどね。{nl}現実は、やっぱ厳しいよ。{nl}",
-  "en": ""
+  "en": "I wish it were that simple. But the real world's pretty tough, you know?"
  },
  {
   "id": "s20.1D50",
@@ -3416,7 +3569,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "そうだよね………そうだよ。{nl}あたし、行かなきゃ。{nl}じゃあね、バイバイ。{nl}",
-  "en": ""
+  "en": "Right... Of course. I've gotta go. See you. Bye-bye."
  },
  {
   "id": "s20.1D80",
@@ -3428,7 +3581,7 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "行ってしまった………{nl}まぁいいや。俺も帰ろう{nl}。手帳は玄関前にでも置いておこう。{nl}",
-  "en": ""
+  "en": "She's gone... Oh, well. I'll go home too. I'll just leave her planner by the front door."
  },
  {
   "id": "s20.1DAC",
@@ -3440,7 +3593,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "去年まではね、{nl}お父さんも、小さいながらも{nl}それなりの会社を経営してたのよ。{nl}",
-  "en": ""
+  "en": "Until last year, my dad had his own company. It was small, but it did all right."
  },
  {
   "id": "s20.1DC4",
@@ -3452,7 +3605,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "でもね、いきなり経営が悪化して、{nl}あっという間に倒産しちゃったんだ。{nl}",
-  "en": ""
+  "en": "But then business suddenly took a dive, and it went bankrupt just like that."
  },
  {
   "id": "s20.1DD8",
@@ -3464,7 +3617,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "お母さんも、あたしの学費を稼ぐ{nl}ために無理して働いて、{nl}体を壊しちゃってさ。{nl}",
-  "en": ""
+  "en": "Then Mom pushed herself too hard working to pay for my school, and it ruined her health."
  },
  {
   "id": "s20.1DF0",
@@ -3476,7 +3629,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "もうどん底ってカンジ{sweat}{nl}",
-  "en": ""
+  "en": "So we've pretty much hit rock bottom{sweat}"
  },
  {
   "id": "s20.1E10",
@@ -3488,7 +3641,7 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "（………たしか、{nl}　朱美の様子が変わったのは、{nl}　今年からだって智恵がいってたな）{nl}",
-  "en": ""
+  "en": "(...That's right, Tomoe did say it was only this year that Akemi started acting different.)"
  },
  {
   "id": "s20.1E2C",
@@ -3500,7 +3653,7 @@
   "speaker": "朱美",
   "scene": 16,
   "jp": "あたしは中退するっていったんだけど{nl}高校だけは出ておけって、{nl}反対されちゃって。{nl}",
-  "en": ""
+  "en": "I told them I'd drop out, but they wouldn't have it. They said I had to at least finish high school."
  },
  {
   "id": "s20.1E44",
@@ -3512,7 +3665,7 @@
   "speaker": "朱美",
   "scene": 16,
   "jp": "だから、少しは家計のたしに{nl}なろうって、バイトを始めたの。{nl}",
-  "en": ""
+  "en": "So I started working part-time, to help out at home a little."
  },
  {
   "id": "s20.1E58",
@@ -3524,7 +3677,7 @@
   "speaker": "朱美",
   "scene": 16,
   "jp": "正直言うとさ………{nl}デートクラブで、{nl}<name>に会ってなかったら、{nl}",
-  "en": ""
+  "en": "To be honest... If I hadn't run into you at the date club, <name>..."
  },
  {
   "id": "s20.1E74",
@@ -3536,7 +3689,7 @@
   "speaker": "朱美",
   "scene": 16,
   "jp": "あそこで働いていたと思うよ。{nl}きっとね。{nl}",
-  "en": ""
+  "en": "I think I would've ended up working there. I'm pretty sure of it."
  },
  {
   "id": "s20.1EAC",
@@ -3549,7 +3702,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "修学旅行でさ、キーホルダー、{nl}買ってもらったよね。{nl}すごくうれしかった。{nl}",
-  "en": ""
+  "en": "You know that keychain you bought me on the school trip? That made me so happy."
  },
  {
   "id": "s20.1EC4",
@@ -3563,7 +3716,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "ちゃんとね、毎日持ってるんだよ。{nl}<name>が、{nl}そばにいるような気がしてさ。{nl}",
-  "en": ""
+  "en": "I really do carry it with me every day. It feels like you're right there beside me, <name>."
  },
  {
   "id": "s20.1EE0",
@@ -3575,7 +3728,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "だから、{nl}デートクラブにいったときも、{nl}罪悪感でいっぱいだった。{nl}",
-  "en": ""
+  "en": "That's why, when I went to that date club, I felt so horribly guilty."
  },
  {
   "id": "s20.1EF8",
@@ -3587,7 +3740,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "こんな所で働いたら、{nl}もう<name>と一緒に{nl}笑えないなって{nl}",
-  "en": ""
+  "en": "I thought, if I work in a place like this, I'll never be able to laugh with <name> again."
  },
  {
   "id": "s20.1F18",
@@ -3602,7 +3755,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "あの時はドキッとしたよぉ。{nl}止めに来てくれたのかなって、{nl}なぜか思った。{nl}",
-  "en": ""
+  "en": "My heart just about stopped back then. For some reason, I thought maybe you'd come to stop me."
  },
  {
   "id": "s20.1F2C",
@@ -3614,7 +3767,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "俺も、ちゃんと持ってるよ。{nl}修学旅行のキーホルダー。{nl}",
-  "en": ""
+  "en": "I've still got mine too, you know. My keychain from the school trip."
  },
  {
   "id": "s20.1F40",
@@ -3626,7 +3779,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "はは、うれしいな、とっても。{nl}",
-  "en": ""
+  "en": "Haha... That makes me happy. Really happy."
  },
  {
   "id": "s20.1F50",
@@ -3638,7 +3791,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "だから、決めたんだ。{nl}<name>と{nl}一緒のバイトしようって。{nl}",
-  "en": ""
+  "en": "So I made up my mind. I was going to work at the same place as you, <name>."
  },
  {
   "id": "s20.1F6C",
@@ -3653,22 +3806,19 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "少しでも一緒にいたかったし。{nl}今は、毎日すごく充実してる。{nl}",
-  "en": ""
+  "en": "And I wanted to be with you, even just a little more. These days, every single day feels so full."
  },
  {
   "id": "s20.1F7C",
   "at": [
-   8060,
-   8316,
-   8568,
-   8760
+   8060
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 17,
   "jp": "朱美………{nl}",
-  "en": ""
+  "en": "Akemi..."
  },
  {
   "id": "s20.1F8C",
@@ -3683,7 +3833,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "あっと、ごめんね、長話して。{nl}全部しゃべったら、{nl}すっきりしちゃった♪{nl}",
-  "en": ""
+  "en": "Oh, sorry for going on and on. Now that I've told you everything, I feel so much better♪"
  },
  {
   "id": "s20.1FA4",
@@ -3695,7 +3845,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "あたし、そろそろ行くから。{nl}",
-  "en": ""
+  "en": "I'd better get going."
  },
  {
   "id": "s20.1FB4",
@@ -3707,7 +3857,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "ラジオとちゃぶ台と布団が、{nl}あたしを待ってるの。{nl}じゃねー{heart}{nl}",
-  "en": ""
+  "en": "There's a radio, a low table and a futon out there waiting for me. See ya{heart}"
  },
  {
   "id": "s20.2008",
@@ -3720,7 +3870,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "あの日、{nl}デートクラブにいったときも、{nl}罪悪感でいっぱいだった。{nl}",
-  "en": ""
+  "en": "That day, when I went to the date club, I felt so horribly guilty."
  },
  {
   "id": "s20.2020",
@@ -3733,7 +3883,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "こんな所で働いたら、{nl}もう<name>と一緒に笑えないなって{nl}",
-  "en": ""
+  "en": "I thought, if I work in a place like this, I'll never be able to laugh with <name> again."
  },
  {
   "id": "s20.2054",
@@ -3746,7 +3896,19 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "だから、決めたんだ。{nl}<name>と一緒のバイトしようって。{nl}",
-  "en": ""
+  "en": "So I made up my mind. I was going to work at the same place as you, <name>."
+ },
+ {
+  "id": "s20.207C",
+  "at": [
+   8316
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "朱美………{nl}",
+  "en": "Akemi..."
  },
  {
   "id": "s20.20A4",
@@ -3760,7 +3922,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "あたし、そろそろ行くから。{nl}じゃねー{heart}{nl}",
-  "en": ""
+  "en": "I'd better get going. See ya{heart}"
  },
  {
   "id": "s20.20C0",
@@ -3772,7 +3934,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "修学旅行でさ{nl}、キーホルダー、買ったでしょ？{nl}",
-  "en": ""
+  "en": "You remember that keychain I bought on the school trip?"
  },
  {
   "id": "s20.20D4",
@@ -3784,7 +3946,19 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "結構、大冒険だったのよ。{nl}あたしにとっては。{nl}",
-  "en": ""
+  "en": "That was a pretty big adventure, you know. For me, anyway."
+ },
+ {
+  "id": "s20.2178",
+  "at": [
+   8568
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "朱美………{nl}",
+  "en": "Akemi..."
  },
  {
   "id": "s20.21BC",
@@ -3796,7 +3970,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "でもね………{nl}なぜか、<name>との事ばっかり{nl}思い出しちゃってさ。{nl}",
-  "en": ""
+  "en": "But then... for some reason, all I could think about was the times I'd had with you, <name>."
  },
  {
   "id": "s20.21DC",
@@ -3808,7 +3982,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "なんか、悲しくなっちゃって。{nl}それで帰ろうと思ったら、{nl}いきなりばったりでしょ。{nl}",
-  "en": ""
+  "en": "It made me kind of sad. So I decided to go home, and then I bumped right into you."
  },
  {
   "id": "s20.220C",
@@ -3820,7 +3994,19 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "だから、決めたんだ。{nl}<name>と一緒の{nl}バイトしようって。{nl}",
-  "en": ""
+  "en": "So I made up my mind. I was going to work at the same place as you, <name>."
+ },
+ {
+  "id": "s20.2238",
+  "at": [
+   8760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 17,
+  "jp": "朱美………{nl}",
+  "en": "Akemi..."
  },
  {
   "id": "s20.2288",
@@ -3832,7 +4018,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "朱美が、そんなに大変だったなんてな。{nl}",
-  "en": ""
+  "en": "I had no idea Akemi was having such a hard time."
  },
  {
   "id": "s20.2314",
@@ -3844,7 +4030,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "今まで、{nl}そんなそぶりを見せなかったのに。{nl}",
-  "en": ""
+  "en": "She never let on at all until now."
  },
  {
   "id": "s20.2338",
@@ -3856,7 +4042,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "考えてみれば、ずいぶんおごらされた{nl}気はするけど{sigh}{nl}",
-  "en": ""
+  "en": "Come to think of it, she did get me to pay for an awful lot of stuff, though{sigh}"
  },
  {
   "id": "s20.235C",
@@ -3868,7 +4054,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "キーホルダーか………{nl}あの時、買ってあげてよかったな。{nl}",
-  "en": ""
+  "en": "That keychain, huh... I'm glad I bought it for her back then."
  },
  {
   "id": "s20.2380",
@@ -3880,7 +4066,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "キーホルダーくらい、{nl}買ってあげればよかった。{nl}そうすればもっと、{nl}喜んでもらえたのにな。{nl}",
-  "en": ""
+  "en": "I should've at least bought her that keychain. That would have made her so much happier."
  },
  {
   "id": "s20.23AC",
@@ -3892,7 +4078,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "バイトの理由も、俺とは全然違うや。{nl}恥ずかしいなぁ。{nl}",
-  "en": ""
+  "en": "Even her reason for working is nothing like mine. I'm kind of ashamed of myself."
  },
  {
   "id": "s20.23D0",
@@ -3904,7 +4090,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "だからだろうな、{nl}あんなに、お金にこだわったのは。{nl}貧乏はつらい………か。{nl}",
-  "en": ""
+  "en": "That must be why she was so hung up on money. Being poor is hard... huh."
  },
  {
   "id": "s20.23F4",
@@ -3916,7 +4102,7 @@
   "speaker": "主人公",
   "scene": 23,
   "jp": "俺に、何かしてあげられることは{nl}ないだろうか………{nl}とりあえず、{nl}今は朱美を手伝ってあげよう。{nl}",
-  "en": ""
+  "en": "Isn't there something I can do for her...? For now, I'll go give Akemi a hand."
  },
  {
   "id": "s20.2450",
@@ -3928,7 +4114,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "ん？{nl}電話が鳴ってる。{nl}",
-  "en": ""
+  "en": "Hm? The phone's ringing."
  },
  {
   "id": "s20.245C",
@@ -3940,7 +4126,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "はい、もしもし？{nl}",
-  "en": ""
+  "en": "Yes, hello?"
  },
  {
   "id": "s20.246C",
@@ -3952,7 +4138,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "はぁい、<name>。{nl}ねえねえ、今日の７時にぃ、{nl}レストランの前で待ち合わせしよ。{nl}",
-  "en": ""
+  "en": "Hiii, <name>! Hey, hey, meet me in front of the restaurant at seven tonight!"
  },
  {
   "id": "s20.248C",
@@ -3964,7 +4150,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "いいよね！じゃあ。{nl}",
-  "en": ""
+  "en": "You're cool with that, right? Bye!"
  },
  {
   "id": "s20.2498",
@@ -3976,7 +4162,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "切れた？{nl}いったいどうしたんだろ？{nl}",
-  "en": ""
+  "en": "She hung up? What on earth was that about?"
  },
  {
   "id": "s20.24C8",
@@ -3988,7 +4174,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "やっぱ、来てくれたんだね。{nl}",
-  "en": ""
+  "en": "I knew you'd come."
  },
  {
   "id": "s20.24D4",
@@ -4000,7 +4186,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "ああ、それはいいけど。{nl}どうしたの、いったい？{nl}",
-  "en": ""
+  "en": "Yeah, well, sure. But what's this all about?"
  },
  {
   "id": "s20.24EC",
@@ -4012,7 +4198,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "いいからいいから。{nl}今日１日は、あたしとデートね。{nl}",
-  "en": ""
+  "en": "Never mind that! For today, you're on a date with me, 'kay?"
  },
  {
   "id": "s20.24FC",
@@ -4024,7 +4210,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "あ、ああ。{nl}",
-  "en": ""
+  "en": "Uh, okay."
  },
  {
   "id": "s20.250C",
@@ -4036,7 +4222,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "決まりね。{nl}じゃあ早速、食事しよ♪{nl}",
-  "en": ""
+  "en": "It's settled! So let's go eat, like, right now♪"
  },
  {
   "id": "s20.251C",
@@ -4048,7 +4234,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "お、おい、朱美！{nl}こらこら……………{sigh}{nl}",
-  "en": ""
+  "en": "H-hey, Akemi! Hold on a second...{sigh}"
  },
  {
   "id": "s20.2548",
@@ -4060,7 +4246,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "うふふふ♪{nl}",
-  "en": ""
+  "en": "Hee hee hee♪"
  },
  {
   "id": "s20.2554",
@@ -4072,7 +4258,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "おい、朱美。{nl}いいのか？{nl}",
-  "en": ""
+  "en": "Hey, Akemi. Are you sure about this?"
  },
  {
   "id": "s20.2568",
@@ -4084,7 +4270,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "なーに？{nl}",
-  "en": ""
+  "en": "About what?"
  },
  {
   "id": "s20.2574",
@@ -4096,7 +4282,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "こんな高そうな店、{nl}支払いは大丈夫なのか？{nl}",
-  "en": ""
+  "en": "This place looks expensive. Are you going to be okay with the bill?"
  },
  {
   "id": "s20.2588",
@@ -4108,7 +4294,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "だって、イブの日くらいは、{nl}好きな人と一緒に、{nl}きれいな店で食事したいんだもん{heart}{nl}",
-  "en": ""
+  "en": "But it's Christmas Eve! I just wanna have dinner in a pretty restaurant with the one I love{heart}"
  },
  {
   "id": "s20.259C",
@@ -4120,7 +4306,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "だもん{heart}って………{nl}（とほほ………今年のクリスマスは、{nl}　皿洗いで終わりそうだ。）{nl}",
-  "en": ""
+  "en": "\"Just wanna\"{heart}, she says... (Sob... Looks like I'll be spending this Christmas washing dishes.)"
  },
  {
   "id": "s20.25B0",
@@ -4132,7 +4318,7 @@
   "speaker": "ウエイター",
   "scene": 23,
   "jp": "お待たせいたしました。{nl}",
-  "en": ""
+  "en": "Thank you for waiting."
  },
  {
   "id": "s20.25C0",
@@ -4144,7 +4330,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "来た来た♪{nl}………では、{nl}",
-  "en": ""
+  "en": "It's here, it's here♪ ...All right, then!"
  },
  {
   "id": "s20.25D4",
@@ -4156,7 +4342,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "お父さんの事業成功を祝って！{nl}カンパーイ！！！{nl}",
-  "en": ""
+  "en": "Here's to my father's success in business! Cheeeers!!!"
  },
  {
   "id": "s20.25E4",
@@ -4168,7 +4354,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "へえっ！{nl}じゃぁ……………{nl}",
-  "en": ""
+  "en": "Whoa, really!? Then that means..."
  },
  {
   "id": "s20.25F8",
@@ -4180,7 +4366,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "うん！{nl}お父さんの事業がね、{nl}軌道に乗ったんだよ。{nl}",
-  "en": ""
+  "en": "Yep! My father's new business really took off!"
  },
  {
   "id": "s20.2610",
@@ -4192,7 +4378,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "それでね、もうお金に苦労しなくても{nl}よくなったの。{nl}",
-  "en": ""
+  "en": "So we don't have to struggle over money anymore."
  },
  {
   "id": "s20.2620",
@@ -4204,7 +4390,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "お、おめでとう！朱美。{nl}",
-  "en": ""
+  "en": "C-congratulations, Akemi!"
  },
  {
   "id": "s20.2630",
@@ -4216,7 +4402,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "それでね、{nl}家も引っ越すことになったんだけど、{nl}",
-  "en": ""
+  "en": "And, well, it turns out we're moving to a new house, too..."
  },
  {
   "id": "s20.2644",
@@ -4228,7 +4414,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "しばらくの間、{nl}海外へ旅行に行ってろって。{nl}",
-  "en": ""
+  "en": "And they told me to go travel overseas for a while in the meantime."
  },
  {
   "id": "s20.2654",
@@ -4240,7 +4426,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "へえ！？{nl}また急な話だね。{nl}そうか、海外か………{nl}",
-  "en": ""
+  "en": "What!? That's awfully sudden. So you're going overseas, huh..."
  },
  {
   "id": "s20.266C",
@@ -4252,7 +4438,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "うん、あたしもびっくりだよ。{nl}それで……さぁ…………{nl}",
-  "en": ""
+  "en": "Yeah, it surprised me too. So... um..."
  },
  {
   "id": "s20.2680",
@@ -4264,7 +4450,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "ねえ、一緒に行ってくれない？{nl}",
-  "en": ""
+  "en": "Hey, will you come with me?"
  },
  {
   "id": "s20.268C",
@@ -4276,7 +4462,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "えっ！{nl}",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "s20.269C",
@@ -4288,7 +4474,19 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "オーストラリアへさぁ………{nl}あたしと………二人で。{nl}",
-  "en": ""
+  "en": "To Australia... With me... Just the two of us."
+ },
+ {
+  "id": "s20.26AC",
+  "at": [
+   9900
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 23,
+  "jp": "……………{nl}",
+  "en": "..."
  },
  {
   "id": "s20.26BC",
@@ -4300,7 +4498,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "だめ？{nl}",
-  "en": ""
+  "en": "Is that a no?"
  },
  {
   "id": "s20.26C8",
@@ -4312,7 +4510,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "ふう…………{nl}では、あらためて。{nl}親父さんの事業成功と{nl}、二人の旅立ちに、乾杯！{nl}",
-  "en": ""
+  "en": "Whew... Well then, once more. To your father's success, and to the two of us setting off together. Cheers!"
  },
  {
   "id": "s20.26E4",
@@ -4324,7 +4522,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "うん………乾杯！{nl}",
-  "en": ""
+  "en": "Yeah... Cheers!"
  },
  {
   "id": "s20.270C",
@@ -4336,7 +4534,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "うーん、信号機が３本あるぅ………{nl}",
-  "en": ""
+  "en": "Mmm, there's three traffic lights over there..."
  },
  {
   "id": "s20.2718",
@@ -4348,7 +4546,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "ワインなんか飲むからだ。{nl}ほら、しっかり俺につかまって。{nl}",
-  "en": ""
+  "en": "That's what you get for drinking wine. Here, hold on to me tight."
  },
  {
   "id": "s20.272C",
@@ -4360,7 +4558,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "うふふー♪{nl}でも、あったかくって気持ちいい。{nl}",
-  "en": ""
+  "en": "Hee hee hee♪ But it's so warm, and it feels nice."
  },
  {
   "id": "s20.273C",
@@ -4372,7 +4570,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "しょうがないなぁ………{nl}",
-  "en": ""
+  "en": "What am I going to do with you..."
  },
  {
   "id": "s20.274C",
@@ -4384,7 +4582,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "ねえ………{nl}",
-  "en": ""
+  "en": "Hey..."
  },
  {
   "id": "s20.2758",
@@ -4396,7 +4594,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "うん？{nl}",
-  "en": ""
+  "en": "Hm?"
  },
  {
   "id": "s20.2778",
@@ -4408,7 +4606,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "ふふ、初めてだね{heart}{nl}",
-  "en": ""
+  "en": "Hee hee. That was our first, huh?{heart}"
  },
  {
   "id": "s20.2784",
@@ -4432,7 +4630,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "今日は、ずっと一緒にいてくれる？{nl}",
-  "en": ""
+  "en": "Will you stay right by my side today?"
  },
  {
   "id": "s20.27A0",
@@ -4444,7 +4642,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "ああ、ずっと一緒だ。{nl}これからも。{nl}",
-  "en": ""
+  "en": "Yeah, right by your side. And from now on, too."
  },
  {
   "id": "s20.27B4",
@@ -4456,7 +4654,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "んっ……………{heart}{nl}",
-  "en": ""
+  "en": "Mmm...{heart}"
  },
  {
   "id": "s20.27E0",
@@ -4468,7 +4666,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "いっやあー、{nl}やっぱ海外はすごいねー。{nl}太陽も空気も、全然違うよ。{nl}",
-  "en": ""
+  "en": "Maaan, going overseas is totally the best! The sun, the air, it's all, like, completely different!"
  },
  {
   "id": "s20.27F4",
@@ -4480,7 +4678,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "そうだね。{nl}",
-  "en": ""
+  "en": "Sure is."
  },
  {
   "id": "s20.2804",
@@ -4492,7 +4690,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "まわりに知ってる人もいないし、{nl}日本じゃないって実感するねー。{nl}",
-  "en": ""
+  "en": "And there's nobody around who knows us! It really hits you that this isn't Japan, huh?"
  },
  {
   "id": "s20.2814",
@@ -4504,7 +4702,7 @@
   "speaker": "？？？",
   "scene": 23,
   "jp": "オッホン！{nl}",
-  "en": ""
+  "en": "Ahem!"
  },
  {
   "id": "s20.2824",
@@ -4516,7 +4714,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "うるさい授業からも開放されて、{nl}ここはきっと楽園だよ。{nl}",
-  "en": ""
+  "en": "No more naggy classes, either! This has gotta be paradise!"
  },
  {
   "id": "s20.2834",
@@ -4528,7 +4726,7 @@
   "speaker": "？？？",
   "scene": 23,
   "jp": "オッホン！！！{nl}",
-  "en": ""
+  "en": "Ahem!!!"
  },
  {
   "id": "s20.2854",
@@ -4540,7 +4738,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "す、すみません、まりあ先生。{nl}おい、朱美！{nl}現実逃避する気持ちも分かるが、{nl}ちゃんと挨拶しないと。{nl}",
-  "en": ""
+  "en": "S-sorry, Maria-sensei! Hey, Akemi! I get why you want to escape from reality, but you've got to say hello properly."
  },
  {
   "id": "s20.286C",
@@ -4552,7 +4750,7 @@
   "speaker": "まりあ",
   "scene": 23,
   "jp": "オッホン！！！！！{nl}",
-  "en": ""
+  "en": "Ahem!!!!!"
  },
  {
   "id": "s20.2878",
@@ -4564,7 +4762,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "あ、す、すみません！{nl}ついつい本音が………てっ。{nl}いやそのぉ………{nl}",
-  "en": ""
+  "en": "Ah, s-sorry! What I really think just slipped out... I mean! No, that is, uh..."
  },
  {
   "id": "s20.288C",
@@ -4576,7 +4774,7 @@
   "speaker": "まりあ",
   "scene": 23,
   "jp": "まぁ、わからなくも{nl}ありませんけどね。{nl}",
-  "en": ""
+  "en": "Well, it is not as if I cannot understand the feeling."
  },
  {
   "id": "s20.289C",
@@ -4588,7 +4786,7 @@
   "speaker": "まりあ",
   "scene": 23,
   "jp": "本来なら！{nl}高校生二人だけでの海外旅行など、{nl}とても許せることではありませんが。{nl}",
-  "en": ""
+  "en": "By rights! Two high school students traveling overseas on their own is something I could never permit."
  },
  {
   "id": "s20.28B0",
@@ -4600,7 +4798,7 @@
   "speaker": "まりあ",
   "scene": 23,
   "jp": "後からご両親が到着するそうですし、{nl}しばらくは二人で羽を伸ばすのも{nl}よいでしょう。{nl}",
-  "en": ""
+  "en": "However, I hear your parents arrive later. Until then, I suppose the two of you may unwind a little."
  },
  {
   "id": "s20.28C4",
@@ -4612,7 +4810,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "（ふぅ…………{nl}我ながら大嘘ついたもんだよ。{nl}しかし機内でばったり会うなんて、{nl}ついてないなぁ）{nl}",
-  "en": ""
+  "en": "(Whew... That was one whopper of a lie, if I do say so myself. But bumping into her on the plane? Talk about rotten luck.)"
  },
  {
   "id": "s20.28DC",
@@ -4624,7 +4822,7 @@
   "speaker": "まりあ",
   "scene": 23,
   "jp": "………ちゃんと聞いてますか？{nl}",
-  "en": ""
+  "en": "...Are you listening to me?"
  },
  {
   "id": "s20.28E8",
@@ -4636,7 +4834,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "は、はい！{nl}",
-  "en": ""
+  "en": "Y-yes, of course!"
  },
  {
   "id": "s20.28FC",
@@ -4648,7 +4846,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "さあさあっ、{nl}いつまでも独り言いってないで。{nl}思いっきり、あっそぼー！！！{nl}",
-  "en": ""
+  "en": "C'mon, c'mon, quit mumbling to yourself already! Let's go have a total blast!!!"
  },
  {
   "id": "s20.2930",
@@ -4737,8 +4935,7 @@
  {
   "id": "s20.2994",
   "at": [
-   10644,
-   10696
+   10644
   ],
   "n": 1,
   "box": "dialogue",
@@ -4782,6 +4979,18 @@
   "scene": 27,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s20.29C8",
+  "at": [
+   10696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 27,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s20.29D8",

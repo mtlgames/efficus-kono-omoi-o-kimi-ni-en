@@ -9,23 +9,19 @@
   "speaker": "中村",
   "scene": 5,
   "jp": "おっ、来たな。{nl}早速はじめてくれ。{nl}",
-  "en": ""
+  "en": "Oh, there you are! Get to it!"
  },
  {
   "id": "f21.0084",
   "at": [
-   132,
-   264,
-   304,
-   348,
-   812
+   132
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 5,
   "jp": "はーい。{nl}",
-  "en": ""
+  "en": "Got it."
  },
  {
   "id": "f21.00A0",
@@ -37,7 +33,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "ふぅ、終わった、終わった。{nl}そろそろ帰ろっと。{nl}",
-  "en": ""
+  "en": "Phew, done, all done. Time to head home."
  },
  {
   "id": "f21.00C0",
@@ -49,7 +45,7 @@
   "speaker": "中村",
   "scene": 5,
   "jp": "よお、今日もしっかり頼むぞ。{nl}",
-  "en": ""
+  "en": "Hey there! Give it your all today, too, buddy!"
  },
  {
   "id": "f21.00CC",
@@ -61,7 +57,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "はい、任しといてください。{nl}",
-  "en": ""
+  "en": "Sure thing, leave it to me."
  },
  {
   "id": "f21.00E8",
@@ -73,20 +69,31 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "うーん、やっと終わった。{nl}",
-  "en": ""
+  "en": "Mmm, finally finished."
  },
  {
   "id": "f21.00F8",
   "at": [
-   248,
-   796
+   248
   ],
   "n": 2,
   "box": "dialogue",
   "speaker": "中村",
   "scene": 5,
   "jp": "お疲れさん。{nl}また頼むよ。{nl}",
-  "en": ""
+  "en": "Good work! See you next shift."
+ },
+ {
+  "id": "f21.0108",
+  "at": [
+   264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "はーい。{nl}",
+  "en": "Sure thing."
  },
  {
   "id": "f21.0124",
@@ -98,7 +105,19 @@
   "speaker": "中村",
   "scene": 5,
   "jp": "おっ、今日もがんばってくれよ。{nl}",
-  "en": ""
+  "en": "Hey, let's see some hustle again today!"
+ },
+ {
+  "id": "f21.0130",
+  "at": [
+   304
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "はーい。{nl}",
+  "en": "Got it."
  },
  {
   "id": "f21.014C",
@@ -110,7 +129,19 @@
   "speaker": "中村",
   "scene": 5,
   "jp": "ご苦労さん。{nl}また来いよ。{nl}",
-  "en": ""
+  "en": "Thanks for the hard work! See you next time, buddy."
+ },
+ {
+  "id": "f21.015C",
+  "at": [
+   348
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 5,
+  "jp": "はーい。{nl}",
+  "en": "Sure thing."
  },
  {
   "id": "f21.019C",
@@ -122,7 +153,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "や、今日もがんばろうね♪{nl}",
-  "en": ""
+  "en": "Hey, let's give it our best today, too♪"
  },
  {
   "id": "f21.01A8",
@@ -134,7 +165,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ああ。{nl}",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "f21.01C4",
@@ -146,7 +177,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "お疲れさま。{nl}さ、帰ろうよ。{nl}",
-  "en": ""
+  "en": "Good work today! C'mon, let's go home."
  },
  {
   "id": "f21.01D4",
@@ -158,7 +189,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ああ、そうしよう。{nl}",
-  "en": ""
+  "en": "Yeah, let's."
  },
  {
   "id": "f21.01F0",
@@ -170,7 +201,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "はーい。{nl}今日もしっかりね。{nl}",
-  "en": ""
+  "en": "Hiii! No slacking off today, 'kay?"
  },
  {
   "id": "f21.0200",
@@ -182,7 +213,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "朱美もな。{nl}",
-  "en": ""
+  "en": "Same to you, Akemi."
  },
  {
   "id": "f21.021C",
@@ -194,7 +225,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "おっつかれさまー♪{nl}",
-  "en": ""
+  "en": "All dooone! Nice work♪"
  },
  {
   "id": "f21.022C",
@@ -206,7 +237,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "さて、あたしはそろそろ帰るね。{nl}",
-  "en": ""
+  "en": "Well, I'm gonna head on home."
  },
  {
   "id": "f21.0238",
@@ -218,7 +249,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ああ、俺も帰ろう。{nl}",
-  "en": ""
+  "en": "Yeah, I'll get going, too."
  },
  {
   "id": "f21.0254",
@@ -230,7 +261,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "あ、来た来た。{nl}",
-  "en": ""
+  "en": "Oh, there you are!"
  },
  {
   "id": "f21.0260",
@@ -242,7 +273,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "やあ、今日もがんばろうな。{nl}",
-  "en": ""
+  "en": "Hey. Let's do our best again today."
  },
  {
   "id": "f21.027C",
@@ -254,7 +285,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "いやー、疲れた。{nl}もうクタクタよぉ{sigh}{nl}お金稼ぐって、大変だわ。{nl}",
-  "en": ""
+  "en": "Maaan, I'm beat. I'm, like, totally wiped out{sigh} Earning money is hard work!"
  },
  {
   "id": "f21.0290",
@@ -266,7 +297,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "まあね。{nl}",
-  "en": ""
+  "en": "Tell me about it."
  },
  {
   "id": "f21.02A0",
@@ -278,7 +309,7 @@
   "speaker": "朱美",
   "scene": 6,
   "jp": "さ、帰ろうよ。{nl}",
-  "en": ""
+  "en": "C'mon, let's go home."
  },
  {
   "id": "f21.02AC",
@@ -290,7 +321,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ああ、そうだね。{nl}",
-  "en": ""
+  "en": "Yeah, good idea."
  },
  {
   "id": "f21.02F0",
@@ -302,7 +333,7 @@
   "speaker": "中村",
   "scene": 7,
   "jp": "何やってんだ。{nl}遅いぞ。{nl}",
-  "en": ""
+  "en": "What do you think you're doing? You're late!"
  },
  {
   "id": "f21.0300",
@@ -314,6 +345,30 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "す、すみません{sigh}",
-  "en": ""
+  "en": "S-Sorry{sigh}"
+ },
+ {
+  "id": "f21.031C",
+  "at": [
+   796
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "中村",
+  "scene": 7,
+  "jp": "お疲れさん。{nl}また頼むよ。{nl}",
+  "en": "Good work! See you next shift."
+ },
+ {
+  "id": "f21.032C",
+  "at": [
+   812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 7,
+  "jp": "はーい。{nl}",
+  "en": "Sure thing."
  }
 ]

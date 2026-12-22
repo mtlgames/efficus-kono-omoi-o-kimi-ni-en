@@ -86,8 +86,7 @@
  {
   "id": "s09.0ACC",
   "at": [
-   2764,
-   2816
+   2764
   ],
   "n": 1,
   "box": "dialogue",
@@ -131,6 +130,18 @@
   "scene": 38,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s09.0B00",
+  "at": [
+   2816
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 38,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s09.0B10",
@@ -219,17 +230,14 @@
  {
   "id": "s09.0B70",
   "at": [
-   2928,
-   9376,
-   9496,
-   13272
+   2928
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、<name>です。{nl}",
-  "en": ""
+  "en": "Oh, it is <name>."
  },
  {
   "id": "s09.0B88",
@@ -241,7 +249,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥に、なにか用事ですか？{nl}",
-  "en": ""
+  "en": "Do you need something from Haruka?"
  },
  {
   "id": "s09.0B94",
@@ -253,7 +261,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "いや、姿を見掛けたもんで………{sigh}{nl}エフィカスのこととか、{nl}色々と聞こうと思って。{nl}",
-  "en": ""
+  "en": "No, I just happened to see you...{sigh} I thought I'd ask you about Efficus and stuff."
  },
  {
   "id": "s09.0BA8",
@@ -265,7 +273,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです。{nl}なんでも、聞いてください♪{nl}",
-  "en": ""
+  "en": "Yes, indeed! Please ask Haruka anything♪"
  },
  {
   "id": "s09.0BB8",
@@ -277,7 +285,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ええとね……………{nl}",
-  "en": ""
+  "en": "Well, let's see..."
  },
  {
   "id": "s09.0BD4",
@@ -289,7 +297,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "わかったですか？{nl}",
-  "en": ""
+  "en": "Did you understand?"
  },
  {
   "id": "s09.0BE0",
@@ -301,21 +309,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、大体わかったよ。{nl}",
-  "en": ""
+  "en": "Yeah, I've pretty much got it."
  },
  {
   "id": "s09.0BEC",
   "at": [
-   3052,
-   6028,
-   11028
+   3052
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "では、遥は行くですね。{nl}",
-  "en": ""
+  "en": "Then Haruka will be going now."
  },
  {
   "id": "s09.0C0C",
@@ -327,21 +333,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あ、遥ちゃん。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. Hi there."
  },
  {
   "id": "s09.0C1C",
   "at": [
-   3100,
-   7436,
-   8308
+   3100
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、こんにちはです。{nl}",
-  "en": ""
+  "en": "Oh, good afternoon."
  },
  {
   "id": "s09.0C28",
@@ -353,7 +357,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そういえば、遥ちゃんは、{nl}柊子の妹だよね。{nl}柊子って、普段はどんな感じ？{nl}",
-  "en": ""
+  "en": "Come to think of it, you're Shuko's little sister, right, Haruka-chan? What's Shuko usually like?"
  },
  {
   "id": "s09.0C3C",
@@ -365,7 +369,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "そうですねえ………{nl}",
-  "en": ""
+  "en": "Let Haruka think..."
  },
  {
   "id": "s09.0C4C",
@@ -377,7 +381,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "普段も全然変わらないですよ♪{nl}",
-  "en": ""
+  "en": "She is always exactly the same♪"
  },
  {
   "id": "s09.0C5C",
@@ -389,7 +393,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "たくさん食べて、{nl}たくさん運動するです。{nl}",
-  "en": ""
+  "en": "She eats a lot and she exercises a lot."
  },
  {
   "id": "s09.0C70",
@@ -401,7 +405,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "でも、物忘れが激しいですから、{nl}注意した方がいいですよ。{nl}",
-  "en": ""
+  "en": "But she is terribly forgetful, so you had better watch out."
  },
  {
   "id": "s09.0C80",
@@ -413,7 +417,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "はは、ありがとう。{nl}",
-  "en": ""
+  "en": "Ha ha, thanks."
  },
  {
   "id": "s09.0C90",
@@ -425,30 +429,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです。{nl}では、遥は行くです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Then Haruka will be going."
  },
  {
   "id": "s09.0CB4",
   "at": [
-   3252,
-   3540,
-   4660,
-   5752,
-   5832,
-   5956,
-   6144,
-   6284,
-   15324,
-   15512,
-   15936,
-   16064
+   3252
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.0CC8",
@@ -460,7 +453,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やぁ、遥ちゃん。{nl}遥ちゃんは、中等部だよね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. You're in middle school, right?"
  },
  {
   "id": "s09.0CDC",
@@ -472,7 +465,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです。{nl}遥は、中等部の２年生です。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka is a second-year in the middle school."
  },
  {
   "id": "s09.0CF0",
@@ -484,7 +477,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "先輩も、一度遊びに来るです。{nl}",
-  "en": ""
+  "en": "Senpai should come and visit sometime."
  },
  {
   "id": "s09.0CFC",
@@ -496,23 +489,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "はは、今度ね{sigh}{nl}",
-  "en": ""
+  "en": "Ha ha, maybe some other time{sigh}"
  },
  {
   "id": "s09.0D1C",
   "at": [
-   3356,
-   3424,
-   8528,
-   14408,
-   14628
+   3356
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s09.0D30",
@@ -524,7 +513,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれま………{nl}悲しそうに歩いていってしまった。{nl}",
-  "en": ""
+  "en": "Oh, man... She walked off looking so sad."
  },
  {
   "id": "s09.0D54",
@@ -536,7 +525,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あ、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan."
+ },
+ {
+  "id": "s09.0D60",
+  "at": [
+   3424
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "…………………{nl}",
+  "en": "..."
  },
  {
   "id": "s09.0D74",
@@ -548,20 +549,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "いったい、どうしたんだろう？{nl}",
-  "en": ""
+  "en": "What in the world is wrong with her?"
  },
  {
   "id": "s09.0D94",
   "at": [
-   3476,
-   12204
+   3476
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "遥ちゃん？{nl}",
-  "en": ""
+  "en": "Haruka-chan?"
  },
  {
   "id": "s09.0DA0",
@@ -573,7 +573,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥には、夢も希望も無いです………{sweat}{nl}",
-  "en": ""
+  "en": "Haruka has no hopes and no dreams...{sweat}"
  },
  {
   "id": "s09.0DB4",
@@ -585,7 +585,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おーい……………{sigh}{nl}",
-  "en": ""
+  "en": "Helloooo...?{sigh}"
+ },
+ {
+  "id": "s09.0DD4",
+  "at": [
+   3540
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.0DE8",
@@ -597,7 +609,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、遥ちゃん。{nl}もうすぐ、体育祭だね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. The Sports Festival's coming up."
  },
  {
   "id": "s09.0DFC",
@@ -610,7 +622,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです………{sweat}{nl}",
-  "en": ""
+  "en": "Yes, indeed...{sweat}"
  },
  {
   "id": "s09.0E10",
@@ -622,7 +634,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれれ………？{nl}何か、まずいことを言ったかな{sweat}{nl}",
-  "en": ""
+  "en": "Uh-oh...? Did I say something wrong?{sweat}"
  },
  {
   "id": "s09.0E34",
@@ -634,7 +646,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}もうすぐ、中間試験ですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. It is almost time for midterms."
  },
  {
   "id": "s09.0E4C",
@@ -646,7 +658,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "もしかして、中等部も同じ日なの？{nl}",
-  "en": ""
+  "en": "Don't tell me the middle school has them on the same day?"
  },
  {
   "id": "s09.0E58",
@@ -658,7 +670,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "中等部の中間試験は、{nl}もう少し先です。{nl}",
-  "en": ""
+  "en": "The middle school midterms are a little later."
  },
  {
   "id": "s09.0E6C",
@@ -670,7 +682,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "でも、遥は高等部の中間試験も{nl}受けるです♪{nl}",
-  "en": ""
+  "en": "But Haruka is taking the high school midterms too♪"
  },
  {
   "id": "s09.0E7C",
@@ -682,7 +694,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "えっ！そうなの？{nl}",
-  "en": ""
+  "en": "What!? You are?"
  },
  {
   "id": "s09.0E88",
@@ -694,7 +706,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです。{nl}どっちが良い点を取れるか、{nl}競争です。{nl}",
-  "en": ""
+  "en": "Yes, indeed! It is a contest to see who gets the better score."
  },
  {
   "id": "s09.0E9C",
@@ -706,7 +718,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーむ………負けると悲しいなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Hmm... It'd be pretty sad if I lost{sigh}"
  },
  {
   "id": "s09.0EBC",
@@ -718,7 +730,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}もうすぐ中間試験ですけど、{nl}ちゃんと勉強してるですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Midterms are coming soon. Are you studying properly?"
  },
  {
   "id": "s09.0ED8",
@@ -730,7 +742,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーん……一応は{sigh}{nl}",
-  "en": ""
+  "en": "Uhh... more or less{sigh}"
  },
  {
   "id": "s09.0EE8",
@@ -742,7 +754,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "柊子お姉ちゃんも、{nl}少しくらいはテスト勉強を{nl}してほしいです。{nl}",
-  "en": ""
+  "en": "Haruka wishes Shuko-oneechan would study for her tests too, even just a little."
  },
  {
   "id": "s09.0EFC",
@@ -754,7 +766,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そればっかりは、{nl}本人の意思だからなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Well, that part's up to her{sigh}"
  },
  {
   "id": "s09.0F0C",
@@ -766,7 +778,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "今回は、監禁してでも{nl}勉強させるです。{nl}",
-  "en": ""
+  "en": "This time, Haruka will make her study, even if it means locking her up."
  },
  {
   "id": "s09.0F30",
@@ -778,7 +790,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}先輩は、兄弟はいないですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Do you not have any brothers or sisters, Senpai?"
  },
  {
   "id": "s09.0F48",
@@ -790,7 +802,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、一人っ子だよ。{nl}",
-  "en": ""
+  "en": "Nope, I'm an only child."
  },
  {
   "id": "s09.0F54",
@@ -802,7 +814,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "寂しくはないですか？{nl}",
-  "en": ""
+  "en": "Do you not get lonely?"
  },
  {
   "id": "s09.0F60",
@@ -814,7 +826,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーん……もう慣れたなぁ。{nl}",
-  "en": ""
+  "en": "Hmm... I'm used to it by now."
  },
  {
   "id": "s09.0F6C",
@@ -826,7 +838,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "そうなんですか。{nl}",
-  "en": ""
+  "en": "Is that so?"
  },
  {
   "id": "s09.0F7C",
@@ -838,7 +850,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "寂しかったら、いつでも遥の家に、{nl}遊びに来てくださいね♪{nl}",
-  "en": ""
+  "en": "If you are ever lonely, please come and visit Haruka's house anytime♪"
  },
  {
   "id": "s09.0F8C",
@@ -850,23 +862,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ははは、ありがとう。{nl}",
-  "en": ""
+  "en": "Ha ha ha, thanks."
  },
  {
   "id": "s09.0FAC",
   "at": [
-   4012,
-   5464,
-   7292,
-   10704,
-   11140
+   4012
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Hey there, Haruka-chan."
  },
  {
   "id": "s09.0FBC",
@@ -878,7 +886,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、こんにちはです。{nl}そういえば、<name>は{nl}プログラムには興味あるですか？{nl}",
-  "en": ""
+  "en": "Oh, good afternoon. By the way, <name>, are you interested in programming?"
  },
  {
   "id": "s09.0FD8",
@@ -890,7 +898,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "少しくらいなら………{sigh}{nl}",
-  "en": ""
+  "en": "Maybe a little...{sigh}"
  },
  {
   "id": "s09.0FE8",
@@ -902,7 +910,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "興味があるなら、{nl}遥が教えてあげるです♪{nl}",
-  "en": ""
+  "en": "If you are interested, Haruka will teach you♪"
  },
  {
   "id": "s09.0FF8",
@@ -914,20 +922,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "プログラムか………いいかも{sigh}{nl}今度、教えてね。{nl}",
-  "en": ""
+  "en": "Programming, huh... That might be nice{sigh} Teach me sometime, okay?"
  },
  {
   "id": "s09.1008",
   "at": [
-   4104,
-   4280
+   4104
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです♪{nl}",
-  "en": ""
+  "en": "Yes, of course♪"
  },
  {
   "id": "s09.1028",
@@ -939,7 +946,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}何してるですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. What are you doing?"
  },
  {
   "id": "s09.1040",
@@ -953,48 +960,43 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、遥ちゃんを探してたんだ。{nl}",
-  "en": ""
+  "en": "Well, I was looking for you, Haruka-chan."
  },
  {
   "id": "s09.104C",
   "at": [
-   4172,
-   4520
+   4172
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "遥をですか？{nl}",
-  "en": ""
+  "en": "For Haruka?"
  },
  {
   "id": "s09.105C",
   "at": [
-   4188,
-   4364,
-   4536
+   4188
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "ちょっと照れちゃうです。{nl}",
-  "en": ""
+  "en": "That makes Haruka a little bashful."
  },
  {
   "id": "s09.106C",
   "at": [
-   4204,
-   4380,
-   4552
+   4204
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "遥に、何かご用ですか？{nl}",
-  "en": ""
+  "en": "Do you need something from Haruka?"
  },
  {
   "id": "s09.1078",
@@ -1006,7 +1008,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、遥ちゃんは、{nl}どんな所が好き？{nl}",
-  "en": ""
+  "en": "Yeah. What kind of places do you like, Haruka-chan?"
  },
  {
   "id": "s09.108C",
@@ -1018,7 +1020,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥は、公園とか遊園地が好きです。{nl}",
-  "en": ""
+  "en": "Haruka likes parks and amusement parks."
  },
  {
   "id": "s09.109C",
@@ -1030,7 +1032,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "今度、一緒に行くです♪{nl}",
-  "en": ""
+  "en": "We will go together sometime♪"
  },
  {
   "id": "s09.10A8",
@@ -1042,7 +1044,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そうだね。{nl}今度、一緒に行こうか。{nl}",
-  "en": ""
+  "en": "Sure. Let's go together sometime."
+ },
+ {
+  "id": "s09.10B8",
+  "at": [
+   4280
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "はいです♪{nl}",
+  "en": "Yes, of course♪"
  },
  {
   "id": "s09.10D8",
@@ -1055,7 +1069,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、<name>。{nl}何してるですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>! What are you doing?"
  },
  {
   "id": "s09.10FC",
@@ -1067,7 +1081,31 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "遥をですか？{nl}",
-  "en": ""
+  "en": "For Haruka?"
+ },
+ {
+  "id": "s09.110C",
+  "at": [
+   4364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "ちょっと照れちゃうです。{nl}",
+  "en": "That makes Haruka a little bashful."
+ },
+ {
+  "id": "s09.111C",
+  "at": [
+   4380
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥に、何かご用ですか？{nl}",
+  "en": "Do you need something from Haruka?"
  },
  {
   "id": "s09.1128",
@@ -1079,7 +1117,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、柊子のことで{nl}聞きたいんだけど………{nl}",
-  "en": ""
+  "en": "Yeah, I wanted to ask you about Shuko..."
  },
  {
   "id": "s09.113C",
@@ -1091,7 +1129,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "なんだぁ、柊子お姉ちゃんの{nl}ことですか{sweat}{nl}",
-  "en": ""
+  "en": "Oh. It is only about Shuko-oneechan{sweat}"
  },
  {
   "id": "s09.1150",
@@ -1103,7 +1141,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥は忙しいですから、{nl}また今度にするです。{nl}",
-  "en": ""
+  "en": "Haruka is busy, so it will have to be another time."
  },
  {
   "id": "s09.1160",
@@ -1115,7 +1153,43 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "う、うん…………{nl}そうする{sigh}{nl}",
-  "en": ""
+  "en": "O-okay... Another time, then{sigh}"
+ },
+ {
+  "id": "s09.11A8",
+  "at": [
+   4520
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥をですか？{nl}",
+  "en": "For Haruka?"
+ },
+ {
+  "id": "s09.11B8",
+  "at": [
+   4536
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "ちょっと照れちゃうです。{nl}",
+  "en": "That makes Haruka a little bashful."
+ },
+ {
+  "id": "s09.11C8",
+  "at": [
+   4552
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "遥に、何かご用ですか？{nl}",
+  "en": "Do you need something from Haruka?"
  },
  {
   "id": "s09.11D4",
@@ -1127,7 +1201,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、恵さんのことで{nl}聞きたいんだけど………{nl}",
-  "en": ""
+  "en": "Yeah, I wanted to ask you about Megumi-san..."
  },
  {
   "id": "s09.11E8",
@@ -1139,7 +1213,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "恵お姉ちゃんのことですか？{nl}",
-  "en": ""
+  "en": "About Megumi-oneechan?"
  },
  {
   "id": "s09.11F8",
@@ -1151,7 +1225,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "男の人は、みんな恵お姉ちゃんの事を{nl}聞きたがるです！{nl}",
-  "en": ""
+  "en": "Men always want to ask about Megumi-oneechan!"
  },
  {
   "id": "s09.1210",
@@ -1163,7 +1237,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あ、遥ちゃん{sigh}{nl}………行っちゃった{sweat}{nl}",
-  "en": ""
+  "en": "Ah, Haruka-chan{sigh} ...And there she goes{sweat}"
+ },
+ {
+  "id": "s09.1234",
+  "at": [
+   4660
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.1248",
@@ -1175,7 +1261,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、もうすぐ文化祭だね。{nl}",
-  "en": ""
+  "en": "Hey, the Culture Festival's coming up."
  },
  {
   "id": "s09.1258",
@@ -1187,33 +1273,31 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです！{nl}遥は、すごく楽しみです♪{nl}<name>も楽しんでくださいね。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka is really looking forward to it♪ Please have fun too, <name>."
  },
  {
   "id": "s09.1284",
   "at": [
-   4740,
-   5084
+   4740
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "やぁ、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan."
  },
  {
   "id": "s09.1294",
   "at": [
-   4756,
-   16216
+   4756
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、こんにちはです。{nl}",
-  "en": ""
+  "en": "Oh, good afternoon."
  },
  {
   "id": "s09.12A0",
@@ -1225,7 +1309,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "遥ちゃんは、{nl}文化祭の準備とかはしないの？{nl}",
-  "en": ""
+  "en": "Don't you have to get ready for the Culture Festival, Haruka-chan?"
  },
  {
   "id": "s09.12B4",
@@ -1237,35 +1321,31 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はい、しないです。{nl}遥のクラスは催しはしませんし、{nl}クラブとかにも入ってないです。{nl}",
-  "en": ""
+  "en": "No, Haruka does not. Haruka's class is not putting anything on, and Haruka is not in any clubs either."
  },
  {
   "id": "s09.12C8",
   "at": [
-   4808,
-   13960
+   4808
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "そうなんだ{sigh}{nl}",
-  "en": ""
+  "en": "Oh, I see{sigh}"
  },
  {
   "id": "s09.12E8",
   "at": [
-   4840,
-   5348,
-   6472,
-   16376
+   4840
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>です。{nl}",
-  "en": ""
+  "en": "Ah, it is <name>."
  },
  {
   "id": "s09.12FC",
@@ -1277,7 +1357,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、遥ちゃん。{nl}遥ちゃんは、文化祭は一人？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. Are you going to the Culture Festival by yourself?"
  },
  {
   "id": "s09.130C",
@@ -1289,7 +1369,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥は、絵美ちゃんと一緒に{nl}見学するです♪{nl}",
-  "en": ""
+  "en": "Haruka is going to look around with Emi-chan♪"
  },
  {
   "id": "s09.1320",
@@ -1301,39 +1381,31 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "毎年恒例なんですよ。{nl}",
-  "en": ""
+  "en": "It is a yearly tradition."
  },
  {
   "id": "s09.132C",
   "at": [
-   4908,
-   11852
+   4908
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "そうなんだ。{nl}",
-  "en": ""
+  "en": "Oh, I see."
  },
  {
   "id": "s09.133C",
   "at": [
-   4924,
-   7644,
-   11740,
-   13512,
-   13884,
-   14376,
-   14968,
-   15780
+   4924
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです。{nl}",
-  "en": ""
+  "en": "Yes, indeed!"
  },
  {
   "id": "s09.134C",
@@ -1345,7 +1417,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "もし遥たちに会ったら、{nl}声をかけてくださいね。{nl}",
-  "en": ""
+  "en": "If you see Haruka and Emi-chan there, please say hello."
  },
  {
   "id": "s09.135C",
@@ -1357,7 +1429,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、わかった。{nl}",
-  "en": ""
+  "en": "Yeah, will do."
  },
  {
   "id": "s09.137C",
@@ -1369,7 +1441,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}<name>は、もうじき、{nl}修学旅行に行くですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. You are going on your school trip soon."
  },
  {
   "id": "s09.13A0",
@@ -1381,7 +1453,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥も、一緒に行きたいです{sweat}{nl}",
-  "en": ""
+  "en": "Haruka wants to go with you too{sweat}"
  },
  {
   "id": "s09.13AC",
@@ -1393,7 +1465,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ちゃ、ちゃんとお土産を{nl}買ってくるから{sigh}{nl}",
-  "en": ""
+  "en": "I-I'll be sure to bring you back a souvenir{sigh}"
  },
  {
   "id": "s09.13BC",
@@ -1405,7 +1477,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです………{nl}",
-  "en": ""
+  "en": "Yes, indeed..."
+ },
+ {
+  "id": "s09.13DC",
+  "at": [
+   5084
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やぁ、遥ちゃん。{nl}",
+  "en": "Hey, Haruka-chan."
  },
  {
   "id": "s09.13EC",
@@ -1417,7 +1501,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>！{nl}",
-  "en": ""
+  "en": "Oh, <name>!"
  },
  {
   "id": "s09.1404",
@@ -1429,7 +1513,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "来週、<name>は{nl}修学旅行ですね。{nl}",
-  "en": ""
+  "en": "Next week is your school trip, <name>."
  },
  {
   "id": "s09.141C",
@@ -1441,7 +1525,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、そうだよ。{nl}京都に行って来る。{nl}お土産は、何がいい？{nl}",
-  "en": ""
+  "en": "Yep, that's right. I'm off to Kyoto. What would you like for a souvenir?"
  },
  {
   "id": "s09.1434",
@@ -1453,7 +1537,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥は、木彫りの熊がいいです♪{nl}",
-  "en": ""
+  "en": "Haruka would like a carved wooden bear♪"
  },
  {
   "id": "s09.1440",
@@ -1465,7 +1549,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "それは北海道のお土産だよ{sweat}{nl}",
-  "en": ""
+  "en": "That's a souvenir from Hokkaido{sweat}"
  },
  {
   "id": "s09.1460",
@@ -1477,7 +1561,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}もうすぐ、球技大会ですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. The Ball Game Tournament is coming soon."
  },
  {
   "id": "s09.1478",
@@ -1489,7 +1573,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "遥ちゃんは、何の競技に出るの？{nl}",
-  "en": ""
+  "en": "What are you playing in, Haruka-chan?"
  },
  {
   "id": "s09.1484",
@@ -1501,7 +1585,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥はバレーボールです。{nl}今回は、補欠なので気が楽です。{nl}",
-  "en": ""
+  "en": "Haruka is in volleyball. This time it is only as a substitute, so there is no pressure."
  },
  {
   "id": "s09.1498",
@@ -1513,7 +1597,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "絵美ちゃんも、{nl}一緒に補欠なんですよ。{nl}",
-  "en": ""
+  "en": "Emi-chan is a substitute too, together with Haruka."
  },
  {
   "id": "s09.14A8",
@@ -1525,7 +1609,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そうなんだ。{nl}がんばってね。{nl}",
-  "en": ""
+  "en": "Oh, okay. Good luck out there."
  },
  {
   "id": "s09.14BC",
@@ -1537,7 +1621,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいです。{nl}でも、出ないですむ方が、{nl}遥は嬉しいです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! But Haruka would be happier not having to play."
+ },
+ {
+  "id": "s09.14E4",
+  "at": [
+   5348
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>です。{nl}",
+  "en": "Ah, it is <name>."
  },
  {
   "id": "s09.14F8",
@@ -1549,7 +1645,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、遥ちゃん。{nl}そうだ、遥ちゃんに{nl}聞きたいことがあったんだ。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. Oh, right, there was something I wanted to ask you."
  },
  {
   "id": "s09.1510",
@@ -1561,7 +1657,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "なんですか？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s09.151C",
@@ -1573,7 +1669,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あのね…………{nl}",
-  "en": ""
+  "en": "Well, you see..."
  },
  {
   "id": "s09.1530",
@@ -1585,7 +1681,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、恵お姉ちゃんからの{nl}呼び出しです。{nl}また、今度にするですね。{nl}",
-  "en": ""
+  "en": "Oh, Megumi-oneechan is calling for Haruka. It will have to be another time."
+ },
+ {
+  "id": "s09.1558",
+  "at": [
+   5464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、遥ちゃん。{nl}",
+  "en": "Hey there, Haruka-chan."
  },
  {
   "id": "s09.1564",
@@ -1597,20 +1705,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}もしかして、遥を探してたですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Were you looking for Haruka, by any chance?"
  },
  {
   "id": "s09.157C",
   "at": [
-   5500,
-   6356
+   5500
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "まあね{sigh}{nl}",
-  "en": ""
+  "en": "Sort of{sigh}"
  },
  {
   "id": "s09.1588",
@@ -1622,7 +1729,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥も、<name>を{nl}探してたですよ。{nl}",
-  "en": ""
+  "en": "Haruka was looking for you too, <name>."
  },
  {
   "id": "s09.15A8",
@@ -1634,20 +1741,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、柊子お姉ちゃんが呼んでるです。{nl}遥は、行くですね。{nl}",
-  "en": ""
+  "en": "Oh, Shuko-oneechan is calling. Haruka will be going now."
  },
  {
   "id": "s09.15B8",
   "at": [
-   5560,
-   6992
+   5560
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、それじゃぁ。{nl}",
-  "en": ""
+  "en": "Okay, see you."
  },
  {
   "id": "s09.15D8",
@@ -1659,7 +1765,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}いよいよ期末試験です。{nl}ちゃんと、勉強してるですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Finals are almost here. Are you studying properly?"
  },
  {
   "id": "s09.15F4",
@@ -1671,7 +1777,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ははは、それなりかな。{nl}",
-  "en": ""
+  "en": "Ha ha ha, well enough, I guess."
  },
  {
   "id": "s09.1604",
@@ -1683,7 +1789,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "それなりですか？{nl}",
-  "en": ""
+  "en": "Well enough?"
  },
  {
   "id": "s09.1614",
@@ -1695,7 +1801,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "ちゃんとやらなくっちゃ、{nl}ダメですよ。{nl}",
-  "en": ""
+  "en": "That will not do. You must study properly."
  },
  {
   "id": "s09.1628",
@@ -1707,7 +1813,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥と<name>は、{nl}一緒に大学部に進むですからね。{nl}",
-  "en": ""
+  "en": "Haruka and <name> are going to go on to the university together, after all."
  },
  {
   "id": "s09.1640",
@@ -1719,7 +1825,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "はは………わかったよ{sigh}{nl}",
-  "en": ""
+  "en": "Ha ha... All right, I get it{sigh}"
  },
  {
   "id": "s09.1654",
@@ -1731,7 +1837,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "俺が大学４年生のときに、{nl}遥ちゃんが１年生か………{nl}",
-  "en": ""
+  "en": "When I'm in my fourth year of university, Haruka-chan will be in her first, huh..."
+ },
+ {
+  "id": "s09.1678",
+  "at": [
+   5752
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.1690",
@@ -1743,7 +1861,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "ちゃんと、試験勉強を{nl}するですよ♪{nl}",
-  "en": ""
+  "en": "Be sure to study for your exams♪"
  },
  {
   "id": "s09.16A8",
@@ -1755,7 +1873,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あらら、行っちゃった{sigh}{nl}",
-  "en": ""
+  "en": "Whoops, there she goes{sigh}"
+ },
+ {
+  "id": "s09.16C8",
+  "at": [
+   5832
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.16E0",
@@ -1767,7 +1897,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥、お願いがあるです。{nl}",
-  "en": ""
+  "en": "Haruka has a favor to ask."
  },
  {
   "id": "s09.16EC",
@@ -1779,7 +1909,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "なんだい？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s09.16FC",
@@ -1791,7 +1921,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "柊子お姉ちゃんにあったら、{nl}ちゃんと勉強するようにって、{nl}言ってほしいです。{nl}",
-  "en": ""
+  "en": "If you see Shuko-oneechan, Haruka wants you to tell her to study properly."
  },
  {
   "id": "s09.1710",
@@ -1803,7 +1933,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "う、うん、わかった{sigh}{nl}",
-  "en": ""
+  "en": "S-sure, okay{sigh}"
  },
  {
   "id": "s09.1724",
@@ -1815,7 +1945,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "遥ちゃんも、苦労するなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Haruka-chan sure has it rough{sigh}"
+ },
+ {
+  "id": "s09.1744",
+  "at": [
+   5956
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.1758",
@@ -1827,7 +1969,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "そろそろ、クリスマスですね。{nl}",
-  "en": ""
+  "en": "It is almost Christmas."
  },
  {
   "id": "s09.1764",
@@ -1839,7 +1981,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "もうそんな時期だね。{nl}遥ちゃんは、クリスマスは{nl}どうするの？{nl}",
-  "en": ""
+  "en": "It's that time already, huh? What are you doing for Christmas, Haruka-chan?"
  },
  {
   "id": "s09.177C",
@@ -1851,7 +1993,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "まだ秘密です。{nl}",
-  "en": ""
+  "en": "It is still a secret."
+ },
+ {
+  "id": "s09.178C",
+  "at": [
+   6028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "では、遥は行くですね。{nl}",
+  "en": "Then Haruka will be going now."
  },
  {
   "id": "s09.1798",
@@ -1863,7 +2017,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "じゃあ、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
  },
  {
   "id": "s09.17B8",
@@ -1875,7 +2029,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}もうすぐ、今年も終りですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. This year is almost over."
  },
  {
   "id": "s09.17D4",
@@ -1887,7 +2041,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "来年も、よろしくです♪{nl}",
-  "en": ""
+  "en": "Please be good to Haruka next year too♪"
  },
  {
   "id": "s09.17E0",
@@ -1899,7 +2053,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、よろしくね。{nl}",
-  "en": ""
+  "en": "Yeah, thanks."
+ },
+ {
+  "id": "s09.1800",
+  "at": [
+   6144
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.1818",
@@ -1911,7 +2077,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "<name>は、毎年クリスマスは、{nl}何して過ごすですか？{nl}",
-  "en": ""
+  "en": "How do you spend Christmas every year, <name>?"
  },
  {
   "id": "s09.182C",
@@ -1923,7 +2089,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーん、特に決まってないなぁ。{nl}",
-  "en": ""
+  "en": "Hmm, nothing planned so far."
  },
  {
   "id": "s09.183C",
@@ -1935,7 +2101,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "去年は、どうしてたですか？{nl}",
-  "en": ""
+  "en": "What did you do last year?"
  },
  {
   "id": "s09.1848",
@@ -1947,7 +2113,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "去年か………{nl}四畳半の部屋で、先輩と二人、{nl}寂しくケーキを食べたなぁ………{nl}",
-  "en": ""
+  "en": "Last year, huh... I was in a tiny room with an older guy from school, just us two, sadly eating cake..."
  },
  {
   "id": "s09.1860",
@@ -1959,7 +2125,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "なんだか、すごくせつないです{sweat}{nl}",
-  "en": ""
+  "en": "That is somehow terribly heartrending{sweat}"
  },
  {
   "id": "s09.186C",
@@ -1971,7 +2137,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、悲しいクリスマスだったよ。{nl}",
-  "en": ""
+  "en": "Yeah, it was a sad Christmas."
+ },
+ {
+  "id": "s09.188C",
+  "at": [
+   6284
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.18A0",
@@ -1984,7 +2162,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、遥ちゃん。{nl}今日は寒いね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. Cold today, huh?"
  },
  {
   "id": "s09.18B4",
@@ -1996,7 +2174,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "はいですね。{nl}とっても寒いです。{nl}",
-  "en": ""
+  "en": "Yes, indeed. It is very cold."
  },
  {
   "id": "s09.18C8",
@@ -2008,7 +2186,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "でも、１２月だから仕方ないです。{nl}",
-  "en": ""
+  "en": "But it is December, after all."
+ },
+ {
+  "id": "s09.18D4",
+  "at": [
+   6356
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "まあね{sigh}{nl}",
+  "en": "Yeah, I guess{sigh}"
  },
  {
   "id": "s09.18E8",
@@ -2020,7 +2210,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、悦子さんからの秘密通信です。{nl}",
-  "en": ""
+  "en": "Oh! A secret transmission from Etsuko-san."
  },
  {
   "id": "s09.18F4",
@@ -2032,7 +2222,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ひ、秘密通信………？{nl}",
-  "en": ""
+  "en": "A s-secret transmission...?"
  },
  {
   "id": "s09.1900",
@@ -2044,7 +2234,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥は、もう行くです。{nl}ごめんなさいです{sigh}{nl}",
-  "en": ""
+  "en": "Haruka must go now. Haruka is very sorry{sigh}"
  },
  {
   "id": "s09.1918",
@@ -2056,7 +2246,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あ、怪しい…………{sweat}{nl}",
-  "en": ""
+  "en": "S-suspicious...{sweat}"
  },
  {
   "id": "s09.1938",
@@ -2068,7 +2258,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "遥ちゃん、こんにちは。{nl}",
-  "en": ""
+  "en": "Hi there, Haruka-chan."
+ },
+ {
+  "id": "s09.1948",
+  "at": [
+   6472
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 41,
+  "jp": "あ、<name>です。{nl}",
+  "en": "Ah, it is <name>."
  },
  {
   "id": "s09.1960",
@@ -2080,7 +2282,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥は、<name>に会えると、{nl}すごく元気になるです。{nl}",
-  "en": ""
+  "en": "Seeing <name> always cheers Haruka up a lot."
  },
  {
   "id": "s09.1978",
@@ -2092,7 +2294,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "俺も、遥ちゃんといると{nl}元気になるよ。{nl}",
-  "en": ""
+  "en": "Being with you cheers me up too, Haruka-chan."
  },
  {
   "id": "s09.198C",
@@ -2104,7 +2306,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥、照れちゃうです{heart}{nl}",
-  "en": ""
+  "en": "You are making Haruka blush{heart}"
  },
  {
   "id": "s09.19A0",
@@ -2116,22 +2318,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あれ、絵美ちゃんが呼んでるです。{nl}遥、そろそろ行くですね。{nl}",
-  "en": ""
+  "en": "Oh? Emi-chan is calling. Haruka should be going now."
  },
  {
   "id": "s09.19C4",
   "at": [
-   6596,
-   9136,
-   12180,
-   14032
+   6596
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、遥ちゃん{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan."
  },
  {
   "id": "s09.19D0",
@@ -2143,7 +2342,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、<name>。{nl}どうかしたですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Is something the matter?"
  },
  {
   "id": "s09.19E8",
@@ -2155,7 +2354,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "いや、たまたま通りがかったら、{nl}遥ちゃんがいたんで{sigh}{nl}ご挨拶をと、思ってね。{nl}",
-  "en": ""
+  "en": "No, I just happened to be passing by and saw you, Haruka-chan{sigh} So I thought I'd say hello."
  },
  {
   "id": "s09.19FC",
@@ -2167,7 +2366,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "それはごていねいに、{nl}ありがとうです{heart}{nl}",
-  "en": ""
+  "en": "How very courteous of you. Thank you{heart}"
  },
  {
   "id": "s09.1A20",
@@ -2179,7 +2378,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、<name>。{nl}もう、学校には慣れたですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Are you used to the school yet?"
  },
  {
   "id": "s09.1A38",
@@ -2191,7 +2390,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "う～ん、{nl}教室の場所とか{nl}まだよく、覚えてないけど……{nl}",
-  "en": ""
+  "en": "Hmm, I still don't really remember where the classrooms are and stuff..."
  },
  {
   "id": "s09.1A50",
@@ -2203,20 +2402,19 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "そうですか。{nl}でも、すぐに慣れるです。{nl}",
-  "en": ""
+  "en": "Is that so? But you will get used to it in no time."
  },
  {
   "id": "s09.1A60",
   "at": [
-   6752,
-   16032
+   6752
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、そうだね。{nl}",
-  "en": ""
+  "en": "Yeah, you're right."
  },
  {
   "id": "s09.1A80",
@@ -2228,7 +2426,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あっ、<name>。{nl}こんにちはです………{nl}",
-  "en": ""
+  "en": "Oh, <name>. Good afternoon..."
  },
  {
   "id": "s09.1A98",
@@ -2240,7 +2438,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、遥ちゃん。{nl}ちょっと元気がないけど、{nl}なにかあったの？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. You seem a little down. Did something happen?"
  },
  {
   "id": "s09.1AAC",
@@ -2252,7 +2450,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "今日は、英語のプリントを{nl}２００枚も渡されたです。{nl}",
-  "en": ""
+  "en": "Today Haruka was handed two hundred English worksheets."
  },
  {
   "id": "s09.1AC0",
@@ -2264,7 +2462,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "遥、英語は苦手です{sweat}{nl}",
-  "en": ""
+  "en": "Haruka is bad at English{sweat}"
  },
  {
   "id": "s09.1ACC",
@@ -2276,7 +2474,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "２００枚！？{nl}中等部は、そんなにたくさんの{nl}課題が出るの？{nl}",
-  "en": ""
+  "en": "Two hundred!? Does the middle school give out that much homework?"
  },
  {
   "id": "s09.1AE4",
@@ -2288,7 +2486,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "そうではないです。{nl}これは、遥だけの課題です。{nl}",
-  "en": ""
+  "en": "No, it does not. This assignment is only for Haruka."
  },
  {
   "id": "s09.1AF4",
@@ -2300,7 +2498,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そうなんだ………{nl}",
-  "en": ""
+  "en": "Oh, wow..."
  },
  {
   "id": "s09.1B04",
@@ -2312,7 +2510,7 @@
   "speaker": "",
   "scene": 41,
   "jp": "がんばってね",
-  "en": ""
+  "en": "Good luck with it"
  },
  {
   "id": "s09.1B08",
@@ -2324,7 +2522,7 @@
   "speaker": "",
   "scene": 41,
   "jp": "いくらなんでも多すぎるな{sigh}",
-  "en": ""
+  "en": "That's way too much{sigh}"
  },
  {
   "id": "s09.1B30",
@@ -2336,21 +2534,31 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}遥は頑張るです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka will do her best."
  },
  {
   "id": "s09.1B44",
   "at": [
-   6980,
-   7120,
-   9452
+   6980
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 42,
   "jp": "それでは、遥は行くですね。{nl}",
-  "en": ""
+  "en": "Then Haruka will be going now."
+ },
+ {
+  "id": "s09.1B50",
+  "at": [
+   6992
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、それじゃぁ。{nl}",
+  "en": "Okay, see you."
  },
  {
   "id": "s09.1B68",
@@ -2362,7 +2570,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "確かに多いです………{sweat}{nl}",
-  "en": ""
+  "en": "It certainly is a lot...{sweat}"
  },
  {
   "id": "s09.1B74",
@@ -2374,7 +2582,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "半分、手伝ってあげるよ。{nl}",
-  "en": ""
+  "en": "I'll help you with half of them."
  },
  {
   "id": "s09.1B84",
@@ -2386,7 +2594,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "それはだめです。{nl}",
-  "en": ""
+  "en": "That is not allowed."
  },
  {
   "id": "s09.1B94",
@@ -2398,7 +2606,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥が、自分でやらないと{nl}先生に怒られてしまうです{sweat}{nl}",
-  "en": ""
+  "en": "If Haruka does not do it herself, the teacher will be angry{sweat}"
  },
  {
   "id": "s09.1BA8",
@@ -2410,7 +2618,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "でも、遥を心配してくれるですね。{nl}遥はとっても嬉しいです。{nl}",
-  "en": ""
+  "en": "But you are worried about Haruka. That makes Haruka very happy."
  },
  {
   "id": "s09.1BBC",
@@ -2422,7 +2630,19 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "このくらい、すぐに終わらせちゃう{nl}ですよ♪{nl}",
-  "en": ""
+  "en": "Haruka will finish a pile like this in no time♪"
+ },
+ {
+  "id": "s09.1BD0",
+  "at": [
+   7120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "それでは、遥は行くですね。{nl}",
+  "en": "Then Haruka will be going now."
  },
  {
   "id": "s09.1BE4",
@@ -2434,7 +2654,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "遥ちゃんも、大変だなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Haruka-chan sure has a lot on her plate{sigh}"
  },
  {
   "id": "s09.1C04",
@@ -2446,7 +2666,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん。{nl}遥ちゃんって、頭がいいんだってね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. I hear you're really smart."
  },
  {
   "id": "s09.1C18",
@@ -2458,7 +2678,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "えへへへ{heart}{nl}そうでもないです。{nl}",
-  "en": ""
+  "en": "Ehehe{heart} Not really."
  },
  {
   "id": "s09.1C2C",
@@ -2470,7 +2690,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "でも遥は、運動が苦手です。{nl}",
-  "en": ""
+  "en": "But Haruka is bad at sports."
  },
  {
   "id": "s09.1C38",
@@ -2482,7 +2702,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "運動だったら、{nl}柊子に体を鍛えてもらったら？{nl}",
-  "en": ""
+  "en": "If it's sports, why not have Shuko get you into shape?"
  },
  {
   "id": "s09.1C4C",
@@ -2494,7 +2714,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "鍛える前に{nl}体を壊してしまうです{sweat}{nl}",
-  "en": ""
+  "en": "Haruka would wreck her body before getting in shape{sweat}"
  },
  {
   "id": "s09.1C5C",
@@ -2506,7 +2726,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あっ{sigh}　言えてるかも{sweat}{nl}",
-  "en": ""
+  "en": "Oh{sigh} You may have a point{sweat}"
+ },
+ {
+  "id": "s09.1C7C",
+  "at": [
+   7292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}",
+  "en": "Hey there, Haruka-chan."
  },
  {
   "id": "s09.1C84",
@@ -2518,7 +2750,7 @@
   "speaker": "",
   "scene": 42,
   "jp": "あっ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.1C9C",
@@ -2530,7 +2762,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>は、電家製品で{nl}なにか欲しいものはあるですか？{nl}",
-  "en": ""
+  "en": "<name>, are there any electronics you want?"
  },
  {
   "id": "s09.1CB0",
@@ -2542,7 +2774,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "う～ん………{nl}特にないけど……なんで？{nl}",
-  "en": ""
+  "en": "Hmm... Not really... Why?"
  },
  {
   "id": "s09.1CC4",
@@ -2554,7 +2786,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "だいたいのものなら、{nl}遥がつくってあげるです。{nl}",
-  "en": ""
+  "en": "Haruka can make you just about anything."
  },
  {
   "id": "s09.1CD4",
@@ -2566,7 +2798,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ＭＤコンポとかも？{nl}",
-  "en": ""
+  "en": "Even something like a MiniDisc stereo?"
  },
  {
   "id": "s09.1CE0",
@@ -2578,7 +2810,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "お茶の子さいさいです！{nl}",
-  "en": ""
+  "en": "That is a piece of cake!"
  },
  {
   "id": "s09.1CEC",
@@ -2590,7 +2822,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "すごいな………{nl}",
-  "en": ""
+  "en": "That's amazing..."
+ },
+ {
+  "id": "s09.1D0C",
+  "at": [
+   7436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、こんにちはです。{nl}",
+  "en": "Oh, good afternoon."
  },
  {
   "id": "s09.1D18",
@@ -2602,7 +2846,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、こんにちは。{nl}",
-  "en": ""
+  "en": "Hey there."
  },
  {
   "id": "s09.1D24",
@@ -2614,7 +2858,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "ねえ、<name>。{nl}<name>は、どうして{nl}勉強するですか？{nl}",
-  "en": ""
+  "en": "Say, <name>. Why do you study?"
  },
  {
   "id": "s09.1D44",
@@ -2626,7 +2870,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "そうだな………{nl}もうすぐ、テストだからかな{sigh}{nl}遥ちゃんは？{nl}",
-  "en": ""
+  "en": "Let's see... Because there's a test coming up, I guess{sigh} What about you, Haruka-chan?"
  },
  {
   "id": "s09.1D5C",
@@ -2638,7 +2882,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥は、みんなが認めてくれるから、{nl}勉強するです。{nl}",
-  "en": ""
+  "en": "Haruka studies because then everyone thinks well of Haruka."
  },
  {
   "id": "s09.1D74",
@@ -2650,7 +2894,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "それでいいんだろうか………？{nl}",
-  "en": ""
+  "en": "Is that really a good reason...?"
  },
  {
   "id": "s09.1D94",
@@ -2662,7 +2906,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "あ……<name>です。{nl}",
-  "en": ""
+  "en": "Oh... It is <name>."
  },
  {
   "id": "s09.1DA8",
@@ -2674,7 +2918,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "遥ちゃん……？{nl}ちょっと、疲れてない？{nl}",
-  "en": ""
+  "en": "Haruka-chan...? Aren't you a little tired?"
  },
  {
   "id": "s09.1DB8",
@@ -2686,7 +2930,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}テスト勉強と課題で、{nl}ちょっと疲れてたです。{nl}",
-  "en": ""
+  "en": "Yes, indeed. Haruka was a little tired from studying for tests and doing the assignment."
  },
  {
   "id": "s09.1DCC",
@@ -2698,7 +2942,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あまり、無理しちゃダメだよ。{nl}",
-  "en": ""
+  "en": "You shouldn't push yourself too hard."
+ },
+ {
+  "id": "s09.1DDC",
+  "at": [
+   7644
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "はいです。{nl}",
+  "en": "Yes, all right."
  },
  {
   "id": "s09.1DEC",
@@ -2710,7 +2966,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "心配してくれるですか？{nl}遥は、嬉しいです。{nl}",
-  "en": ""
+  "en": "Are you worried about Haruka? Haruka is happy."
  },
  {
   "id": "s09.1E04",
@@ -2722,28 +2978,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "大丈夫かなぁ{sigh}{nl}",
-  "en": ""
+  "en": "I hope she'll be all right{sigh}"
  },
  {
   "id": "s09.1E24",
   "at": [
-   7716,
-   8420,
-   8776,
-   9024,
-   10068,
-   10716,
-   11152,
-   13104,
-   14044,
-   14712
+   7716
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "遥",
   "scene": 42,
   "jp": "あっ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.1E3C",
@@ -2755,7 +3002,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>は、{nl}勉強できるですか？{nl}",
-  "en": ""
+  "en": "Are you good at studying, <name>?"
  },
  {
   "id": "s09.1E50",
@@ -2767,7 +3014,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "う～ん………{nl}そこそこ、できるほうなのかな？{nl}",
-  "en": ""
+  "en": "Hmm... I guess I'm reasonably good at it?"
  },
  {
   "id": "s09.1E64",
@@ -2779,7 +3026,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "それは、よかったです。{nl}今度、教えてもらいに行くです。{nl}",
-  "en": ""
+  "en": "That is good to hear. Haruka will come ask you to tutor her sometime."
  },
  {
   "id": "s09.1E74",
@@ -2791,7 +3038,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "え、ええ！！{nl}",
-  "en": ""
+  "en": "Wh-whaaat!?"
  },
  {
   "id": "s09.1E80",
@@ -2803,7 +3050,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "約束ですよ{heart}{nl}",
-  "en": ""
+  "en": "It is a promise{heart}"
  },
  {
   "id": "s09.1E94",
@@ -2815,7 +3062,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ヤバイ事を言ったような気がする{sweat}{nl}",
-  "en": ""
+  "en": "I get the feeling I just said something I'll regret{sweat}"
  },
  {
   "id": "s09.1EB4",
@@ -2827,7 +3074,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "あっ、<name>。{nl}なにをソワソワしてるですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. What are you so restless about?"
  },
  {
   "id": "s09.1ECC",
@@ -2839,7 +3086,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん、試験前だからね。{nl}ちょっとだけ、緊張してるのかなぁ。{nl}",
-  "en": ""
+  "en": "Well, exams are coming up. Maybe I'm just a little nervous."
  },
  {
   "id": "s09.1EE0",
@@ -2851,7 +3098,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "うらやましいです………{nl}",
-  "en": ""
+  "en": "Haruka is envious..."
  },
  {
   "id": "s09.1EEC",
@@ -2863,7 +3110,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "え、なんで？{nl}",
-  "en": ""
+  "en": "Huh? How come?"
  },
  {
   "id": "s09.1EF8",
@@ -2875,7 +3122,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "柊子お姉ちゃんは、{nl}緊張するどころか、{nl}勉強すらしないです。{nl}",
-  "en": ""
+  "en": "Far from being nervous, Shuko-oneechan does not even study."
  },
  {
   "id": "s09.1F0C",
@@ -2887,7 +3134,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "はははは、柊子らしいといえば、{nl}柊子らしいかな？{nl}",
-  "en": ""
+  "en": "Ha ha ha ha, well, I guess that's Shuko for you."
  },
  {
   "id": "s09.1F30",
@@ -2899,7 +3146,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん。{nl}遥ちゃんって、三人姉妹だから{nl}毎日が楽しそうでいいね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. It must be nice being one of three sisters. Every day sounds like fun."
  },
  {
   "id": "s09.1F48",
@@ -2911,7 +3158,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "確かに、退屈はしないです。{nl}",
-  "en": ""
+  "en": "It is certainly never boring."
  },
  {
   "id": "s09.1F58",
@@ -2923,7 +3170,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "そのかわり、毎日騒がしいです。{nl}",
-  "en": ""
+  "en": "On the other hand, it is noisy every day."
  },
  {
   "id": "s09.1F64",
@@ -2935,7 +3182,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ははは、そうかもね。{nl}",
-  "en": ""
+  "en": "Ha ha ha, I bet it is."
  },
  {
   "id": "s09.1F84",
@@ -2947,7 +3194,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "あっ、<name>。{nl}壊れた電家製品があったら{nl}遥に言ってください。{nl}",
-  "en": ""
+  "en": "Oh, <name>. If you have any broken electrical appliances, please tell Haruka."
  },
  {
   "id": "s09.1FA4",
@@ -2959,7 +3206,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥が、新しいのを、{nl}作ってあげるです。{nl}",
-  "en": ""
+  "en": "Haruka will make you a new one."
  },
  {
   "id": "s09.1FB4",
@@ -2971,7 +3218,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ありがとう。{nl}でも、今のところないな。{nl}",
-  "en": ""
+  "en": "Thanks. I don't have any at the moment, though."
  },
  {
   "id": "s09.1FC8",
@@ -2983,7 +3230,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "そうですか、{nl}遠慮なく言ってくださいです。{nl}",
-  "en": ""
+  "en": "Is that so? Please do not hesitate to ask."
  },
  {
   "id": "s09.1FD8",
@@ -2995,7 +3242,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん、ありがとう。{nl}",
-  "en": ""
+  "en": "Okay, thanks."
  },
  {
   "id": "s09.1FF8",
@@ -3007,7 +3254,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あっ、遥ちゃん。{nl}遥ちゃんって頭がいいから{nl}ロボットとか{nl}造れちゃうんじゃないの？{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. You're so smart, I bet you could even build a robot or something, couldn't you?"
  },
  {
   "id": "s09.2014",
@@ -3019,7 +3266,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "ええ！なんで知ってるですか？{nl}",
-  "en": ""
+  "en": "What!? How do you know about that?"
  },
  {
   "id": "s09.2024",
@@ -3031,7 +3278,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "実は今、制作中です。{nl}",
-  "en": ""
+  "en": "The truth is, one is under construction right now."
  },
  {
   "id": "s09.2030",
@@ -3043,7 +3290,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ほんとに？　すごいな。{nl}",
-  "en": ""
+  "en": "Seriously? That's amazing."
  },
  {
   "id": "s09.2040",
@@ -3055,7 +3302,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "でも、バランサーと、{nl}ＡＩのプログラムに{nl}まだ、問題があるです………{sweat}{nl}",
-  "en": ""
+  "en": "But there are still problems with the balancer and the AI program...{sweat}"
  },
  {
   "id": "s09.2054",
@@ -3067,7 +3314,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "う～ん、見てみたいな。{nl}",
-  "en": ""
+  "en": "Hmm, I'd love to see it."
+ },
+ {
+  "id": "s09.2074",
+  "at": [
+   8308
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、こんにちはです。{nl}",
+  "en": "Oh, good afternoon."
  },
  {
   "id": "s09.2080",
@@ -3079,7 +3338,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん。{nl}今日は、何をしてるの？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. What are you up to today?"
  },
  {
   "id": "s09.2094",
@@ -3091,7 +3350,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥は、のんびりと{nl}ブラブラしてたです♪{nl}",
-  "en": ""
+  "en": "Haruka was leisurely loafing around♪"
  },
  {
   "id": "s09.20A4",
@@ -3103,7 +3362,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "のんびりブラブラ………{sigh}{nl}",
-  "en": ""
+  "en": "Leisurely loafing around...{sigh}"
  },
  {
   "id": "s09.20B4",
@@ -3115,21 +3374,31 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}それでは、遥は行くですね。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Then Haruka will be going now."
  },
  {
   "id": "s09.20C4",
   "at": [
-   8388,
-   9564,
-   13544
+   8388
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
+ },
+ {
+  "id": "s09.20E4",
+  "at": [
+   8420
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.20FC",
@@ -3141,7 +3410,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "こんにちはです。{nl}",
-  "en": ""
+  "en": "Good afternoon."
  },
  {
   "id": "s09.2108",
@@ -3155,7 +3424,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. Hi there."
  },
  {
   "id": "s09.2118",
@@ -3167,7 +3436,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "今、遥はすごく忙しいですから、{nl}また後にするです。{nl}",
-  "en": ""
+  "en": "Haruka is very busy right now, so it will have to be later."
  },
  {
   "id": "s09.2130",
@@ -3179,7 +3448,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あれま……行っちゃった{sigh}{nl}",
-  "en": ""
+  "en": "Oh, man... There she goes{sigh}"
+ },
+ {
+  "id": "s09.2150",
+  "at": [
+   8528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "…………………{nl}",
+  "en": "..."
  },
  {
   "id": "s09.215C",
@@ -3191,7 +3472,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "何してるの？遥ちゃん。{nl}",
-  "en": ""
+  "en": "What are you doing, Haruka-chan?"
  },
  {
   "id": "s09.216C",
@@ -3203,7 +3484,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥は、アインシュタインの{nl}「相対性理論」について{nl}考えてるところです。{nl}",
-  "en": ""
+  "en": "Haruka is thinking about Einstein's \"Theory of Relativity\"."
  },
  {
   "id": "s09.2184",
@@ -3215,7 +3496,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "こんなことが理解できないようだと、{nl}中等部を卒業できないです。{nl}",
-  "en": ""
+  "en": "Anyone who cannot understand something like this cannot graduate from middle school."
  },
  {
   "id": "s09.2194",
@@ -3227,7 +3508,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "（わかんなくても、大丈夫だと{nl}　思うけど………{sweat}）{nl}",
-  "en": ""
+  "en": "(I'm pretty sure you'll be fine even if you don't get it...{sweat})"
  },
  {
   "id": "s09.21B8",
@@ -3239,7 +3520,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん。{nl}ところで、遥ちゃんって{nl}インターネットとかやってるの？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. By the way, do you use the Internet and stuff?"
  },
  {
   "id": "s09.21CC",
@@ -3251,7 +3532,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "やってるです。{nl}昔は、ホームページも{nl}やってたんです。{nl}",
-  "en": ""
+  "en": "Yes. Haruka used to have a home page, too."
  },
  {
   "id": "s09.21E4",
@@ -3263,7 +3544,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "でも、だれも見てくれないので{nl}やめちゃったです{sweat}{nl}",
-  "en": ""
+  "en": "But nobody ever looked at it, so Haruka took it down{sweat}"
  },
  {
   "id": "s09.21F4",
@@ -3275,7 +3556,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "どんなホームページだったの？{nl}",
-  "en": ""
+  "en": "What kind of home page was it?"
  },
  {
   "id": "s09.2204",
@@ -3287,7 +3568,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "理数系の専門ページです。{nl}",
-  "en": ""
+  "en": "A page specializing in science and mathematics."
  },
  {
   "id": "s09.2214",
@@ -3299,7 +3580,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "いろんな大学の、{nl}入学試験の問題を集めた、{nl}疑似入学試験がウリだったですよ。{nl}",
-  "en": ""
+  "en": "The main attraction was a mock entrance exam, with questions collected from the exams of many universities."
  },
  {
   "id": "s09.2228",
@@ -3311,7 +3592,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "たしかに……人を選ぶなぁ………{nl}",
-  "en": ""
+  "en": "Yeah... that's definitely not for everyone..."
+ },
+ {
+  "id": "s09.2248",
+  "at": [
+   8776
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.225C",
@@ -3323,7 +3616,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん{nl}なんだか、うれしそうだね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. You look kind of happy."
  },
  {
   "id": "s09.2270",
@@ -3335,7 +3628,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです！{nl}今日、通信販売で買った{nl}商品が、届くです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Something Haruka bought by mail order is arriving today."
  },
  {
   "id": "s09.2284",
@@ -3347,7 +3640,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "なにを買ったの？{nl}",
-  "en": ""
+  "en": "What did you buy?"
  },
  {
   "id": "s09.2294",
@@ -3359,7 +3652,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "一口飲めば３０センチ身長が伸びる！{nl}「ノビールＺスペシャル」です。{nl}",
-  "en": ""
+  "en": "One sip and you grow thirty centimeters taller! It is \"Grow-Tall Z Special\"."
  },
  {
   "id": "s09.22A8",
@@ -3371,7 +3664,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "これで、柊子お姉ちゃんに{nl}チビってバカにされずにすむです。{nl}",
-  "en": ""
+  "en": "Now Shuko-oneechan will not be able to make fun of Haruka for being a shrimp."
  },
  {
   "id": "s09.22B8",
@@ -3383,7 +3676,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "（なんか、怪しい商品だな………）{nl}",
-  "en": ""
+  "en": "(That sounds like a pretty shady product...)"
  },
  {
   "id": "s09.22D8",
@@ -3395,7 +3688,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん{nl}ところで、遥ちゃんの家って{nl}お菓子を作ってるんだって？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. By the way, I hear your family makes sweets?"
  },
  {
   "id": "s09.22EC",
@@ -3407,7 +3700,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "そうです。{nl}工場で製造してるです。{nl}",
-  "en": ""
+  "en": "That is right. They are made at a factory."
  },
  {
   "id": "s09.2300",
@@ -3419,7 +3712,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "できたての、クッキーは{nl}すっごく、おいしーです。{nl}",
-  "en": ""
+  "en": "The freshly baked cookies are sooo delicious."
  },
  {
   "id": "s09.2314",
@@ -3431,7 +3724,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "今度、食べさせてあげるですね。{nl}",
-  "en": ""
+  "en": "Haruka will let you try some sometime."
  },
  {
   "id": "s09.2320",
@@ -3443,7 +3736,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん、楽しみにしてるよ。{nl}",
-  "en": ""
+  "en": "Great, I'm looking forward to it."
+ },
+ {
+  "id": "s09.2340",
+  "at": [
+   9024
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.2358",
@@ -3455,20 +3760,19 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "聞いて下さいです。{nl}柊子お姉ちゃんたら、{nl}ずるいんです。{nl}",
-  "en": ""
+  "en": "Please listen to this. Shuko-oneechan is so sneaky!"
  },
  {
   "id": "s09.236C",
   "at": [
-   9068,
-   9160
+   9068
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 42,
   "jp": "どうしたの？{nl}",
-  "en": ""
+  "en": "What's wrong?"
  },
  {
   "id": "s09.2378",
@@ -3480,7 +3784,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥の能力テストをするって{nl}ウソをついて、{nl}自分の宿題、遥にやらせたです。{nl}",
-  "en": ""
+  "en": "She lied and said she was giving Haruka an aptitude test, then made Haruka do her homework."
  },
  {
   "id": "s09.238C",
@@ -3492,7 +3796,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "それは、ずるいね。{nl}（柊子のやつ……{sweat}）{nl}",
-  "en": ""
+  "en": "That's sneaky. (Shuko, you little...{sweat})"
+ },
+ {
+  "id": "s09.23B0",
+  "at": [
+   9136
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん{nl}",
+  "en": "Hey, Haruka-chan."
  },
  {
   "id": "s09.23BC",
@@ -3504,7 +3820,19 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥、困ったです………{nl}",
-  "en": ""
+  "en": "Haruka has a problem..."
+ },
+ {
+  "id": "s09.23C8",
+  "at": [
+   9160
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "どうしたの？{nl}",
+  "en": "What's wrong?"
  },
  {
   "id": "s09.23D8",
@@ -3516,7 +3844,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "柊子お姉ちゃんの提案で{nl}朝、家族でマラソンすることに{nl}なったです。{nl}",
-  "en": ""
+  "en": "Shuko-oneechan suggested that the whole family go running in the mornings, and now it is official."
  },
  {
   "id": "s09.23F0",
@@ -3528,7 +3856,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥、なんとかして、{nl}中止させるです！{nl}",
-  "en": ""
+  "en": "Haruka will put a stop to it, one way or another!"
  },
  {
   "id": "s09.2400",
@@ -3540,7 +3868,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "なんか、遥ちゃん怖い………{sigh}{nl}",
-  "en": ""
+  "en": "You're kind of scary, Haruka-chan...{sigh}"
  },
  {
   "id": "s09.2420",
@@ -3553,7 +3881,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "あっ、<name>。{nl}どうしたですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. What is the matter?"
  },
  {
   "id": "s09.2438",
@@ -3565,7 +3893,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "遥ちゃんって、柊子や恵さんと、{nl}年が離れているのに、{nl}すごく、仲がいいなぁと思って。{nl}",
-  "en": ""
+  "en": "I was just thinking how close you are to Shuko and Megumi-san, Haruka-chan, even with the age gap."
  },
  {
   "id": "s09.244C",
@@ -3577,7 +3905,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "そんなことないです。{nl}特に柊子お姉ちゃんとは、{nl}よくケンカするです。{nl}",
-  "en": ""
+  "en": "That is not true. Haruka fights a lot, especially with Shuko-oneechan."
  },
  {
   "id": "s09.2460",
@@ -3589,7 +3917,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "え？そうなの？{nl}",
-  "en": ""
+  "en": "Huh? You do?"
  },
  {
   "id": "s09.246C",
@@ -3601,7 +3929,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "でも、次の日には、{nl}元どうりになってるです。{nl}",
-  "en": ""
+  "en": "But by the next day, everything is back to normal."
  },
  {
   "id": "s09.247C",
@@ -3613,7 +3941,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ははは、ケンカするほど{nl}仲がいいってやつだね。{nl}",
-  "en": ""
+  "en": "Ha ha ha, so it's a case of \"the closer you are, the more you fight\"."
+ },
+ {
+  "id": "s09.24A0",
+  "at": [
+   9376
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>です。{nl}",
+  "en": "Oh, it is <name>."
  },
  {
   "id": "s09.24B8",
@@ -3625,7 +3965,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>は、文化祭の準備は{nl}しないですか？{nl}",
-  "en": ""
+  "en": "Are you not getting ready for the Culture Festival, <name>?"
  },
  {
   "id": "s09.24CC",
@@ -3637,7 +3977,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ああ、男子部は全員、見学だよ。{nl}",
-  "en": ""
+  "en": "Oh, everybody in the boys' division is just there to look around."
  },
  {
   "id": "s09.24DC",
@@ -3649,7 +3989,19 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "では、遥たちとおんなじです♪{nl}",
-  "en": ""
+  "en": "Then you are just the same as Haruka and the others♪"
+ },
+ {
+  "id": "s09.24EC",
+  "at": [
+   9452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "それでは、遥は行くですね。{nl}",
+  "en": "Then Haruka will be going now."
  },
  {
   "id": "s09.24F8",
@@ -3661,7 +4013,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん、それじゃあ、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
+ },
+ {
+  "id": "s09.2518",
+  "at": [
+   9496
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>です。{nl}",
+  "en": "Oh, it is <name>."
  },
  {
   "id": "s09.252C",
@@ -3673,7 +4037,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん。{nl}今日も元気だね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. You're full of energy again today."
  },
  {
   "id": "s09.253C",
@@ -3685,7 +4049,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}遥は、今日も元気です♪{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka is full of energy again today♪"
  },
  {
   "id": "s09.2550",
@@ -3697,7 +4061,19 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "それでは、そろそろ行くです。{nl}",
-  "en": ""
+  "en": "Then Haruka should be going now."
+ },
+ {
+  "id": "s09.255C",
+  "at": [
+   9564
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "うん、またね。{nl}",
+  "en": "Okay, see you later."
  },
  {
   "id": "s09.257C",
@@ -3709,7 +4085,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "やあ、遥ちゃん。{nl}文化祭は、楽しみだね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. The Culture Festival should be fun, huh?"
  },
  {
   "id": "s09.2590",
@@ -3721,7 +4097,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}遥は、すっごく楽しみです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka is looking forward to it sooo much."
  },
  {
   "id": "s09.25A4",
@@ -3733,7 +4109,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>も、{nl}楽しんでくださいね。{nl}",
-  "en": ""
+  "en": "Please enjoy it too, <name>."
  },
  {
   "id": "s09.25B8",
@@ -3745,7 +4121,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん、そうするよ。{nl}",
-  "en": ""
+  "en": "Yeah, I will."
  },
  {
   "id": "s09.25D8",
@@ -3757,7 +4133,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "あっ、<name>。{nl}なんか、とっても嬉しそうです。{nl}",
-  "en": ""
+  "en": "Oh, <name>. You look very happy about something."
  },
  {
   "id": "s09.25F0",
@@ -3769,7 +4145,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん、もうすぐ文化祭かと思うと{nl}楽しみでね。{nl}",
-  "en": ""
+  "en": "Yeah, the Culture Festival's almost here, and I can't wait."
  },
  {
   "id": "s09.2600",
@@ -3781,7 +4157,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥も楽しみです{heart}{nl}",
-  "en": ""
+  "en": "Haruka is looking forward to it too{heart}"
  },
  {
   "id": "s09.2610",
@@ -3793,7 +4169,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "柊子お姉ちゃんも、{nl}文化祭を楽しみにしてるみたいで、{nl}最近はその話題でもちきりです。{nl}",
-  "en": ""
+  "en": "Shuko-oneechan seems to be looking forward to the Culture Festival too. Lately it is all she talks about."
  },
  {
   "id": "s09.2624",
@@ -3805,7 +4181,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "楽しみだな。{nl}",
-  "en": ""
+  "en": "It's going to be fun."
  },
  {
   "id": "s09.2644",
@@ -3817,7 +4193,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あっ、遥ちゃん。{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. What's wrong?"
  },
  {
   "id": "s09.2658",
@@ -3829,7 +4205,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥が時間をかけて作ったプログラムが{nl}昨日、一瞬でパーになったです。{nl}",
-  "en": ""
+  "en": "Yesterday, a program Haruka spent a long time on was wiped out in an instant."
  },
  {
   "id": "s09.2668",
@@ -3841,7 +4217,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "どうして？{nl}",
-  "en": ""
+  "en": "How come?"
  },
  {
   "id": "s09.2678",
@@ -3853,7 +4229,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "ブレーカーが落ちたです。{nl}柊子お姉ちゃんが、掃除機つけたまま{nl}電子レンジを使うからです。{nl}",
-  "en": ""
+  "en": "The circuit breaker tripped. Shuko-oneechan used the microwave with the vacuum cleaner still on."
  },
  {
   "id": "s09.268C",
@@ -3865,7 +4241,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "それは、大変だったね{sigh}{nl}",
-  "en": ""
+  "en": "That must have been awful{sigh}"
  },
  {
   "id": "s09.26C4",
@@ -3877,7 +4253,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "いや、誰かいないかなって{nl}歩いていただけなんだけど。{nl}",
-  "en": ""
+  "en": "Oh, I was just walking around to see if anybody was here."
  },
  {
   "id": "s09.26D4",
@@ -3889,7 +4265,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "そうだったですか。{nl}恵お姉ちゃんと、柊子お姉ちゃんの{nl}居場所ならわかるです。{nl}",
-  "en": ""
+  "en": "Is that so? Haruka can tell you where Megumi-oneechan and Shuko-oneechan are."
  },
  {
   "id": "s09.26E8",
@@ -3901,7 +4277,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "え、どうやって？{nl}",
-  "en": ""
+  "en": "Huh? How?"
  },
  {
   "id": "s09.26F8",
@@ -3913,7 +4289,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "柊子お姉ちゃんと恵お姉ちゃんには{nl}発信器をつけてあるです。{nl}",
-  "en": ""
+  "en": "There are transmitters attached to Shuko-oneechan and Megumi-oneechan."
  },
  {
   "id": "s09.270C",
@@ -3925,7 +4301,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "レーダーで１０キロ以内なら{nl}探知できるです。{nl}",
-  "en": ""
+  "en": "Haruka can detect them by radar anywhere within ten kilometers."
  },
  {
   "id": "s09.2720",
@@ -3937,7 +4313,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "でも、柊子お姉ちゃんは、{nl}逃げる時はカラスにつけるですから、{nl}探すのが大変です。{nl}",
-  "en": ""
+  "en": "But when Shuko-oneechan runs away, she puts hers on a crow, so it is hard to find her."
  },
  {
   "id": "s09.2734",
@@ -3949,7 +4325,19 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "遥ちゃんってスパイみたい{sweat}{nl}",
-  "en": ""
+  "en": "You're like a spy, Haruka-chan{sweat}"
+ },
+ {
+  "id": "s09.2754",
+  "at": [
+   10068
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.276C",
@@ -3961,7 +4349,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>は修学旅行に{nl}行っちゃうですよね{sweat}{nl}",
-  "en": ""
+  "en": "You are going away on the school trip, are you not, <name>?{sweat}"
  },
  {
   "id": "s09.2780",
@@ -3973,7 +4361,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "うん……まぁね{sigh}{nl}",
-  "en": ""
+  "en": "Yeah... I guess I am{sigh}"
  },
  {
   "id": "s09.278C",
@@ -3985,7 +4373,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "柊子お姉ちゃんも、{nl}出かけちゃうです{sweat}{nl}",
-  "en": ""
+  "en": "Shuko-oneechan is going away too{sweat}"
  },
  {
   "id": "s09.279C",
@@ -3997,7 +4385,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "１週間で帰ってくるから、{nl}待っててね{sigh}{nl}",
-  "en": ""
+  "en": "We'll be back in a week, so wait for us, okay?{sigh}"
  },
  {
   "id": "s09.27AC",
@@ -4009,7 +4397,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}遥は、一日千秋の思いで{nl}待ってるです{sweat}{nl}",
-  "en": ""
+  "en": "Yes, indeed. Haruka will be waiting, and each day will feel like a thousand years{sweat}"
  },
  {
   "id": "s09.27C0",
@@ -4021,7 +4409,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "それは、大げさだよ{sigh}{nl}",
-  "en": ""
+  "en": "Now you're exaggerating{sigh}"
  },
  {
   "id": "s09.27E0",
@@ -4033,7 +4421,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "あっ、<name>。{nl}もう、旅行の支度は{nl}出来てるですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Are you all ready for the trip?"
  },
  {
   "id": "s09.27FC",
@@ -4045,7 +4433,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ああ、出来てるよ。{nl}",
-  "en": ""
+  "en": "Yeah, I'm all packed."
  },
  {
   "id": "s09.280C",
@@ -4057,7 +4445,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "柊子お姉ちゃんは、{nl}まだ出来てないです。{nl}",
-  "en": ""
+  "en": "Shuko-oneechan is not ready yet."
  },
  {
   "id": "s09.2820",
@@ -4069,7 +4457,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "だから、今日は遥が、{nl}柊子お姉ちゃんの支度をするです♪{nl}",
-  "en": ""
+  "en": "So today, Haruka is going to pack for Shuko-oneechan♪"
  },
  {
   "id": "s09.2830",
@@ -4081,7 +4469,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "はは……あまり変な物を入れちゃ、{nl}だめだよ{sigh}{nl}",
-  "en": ""
+  "en": "Ha ha... Just don't put anything too weird in there{sigh}"
  },
  {
   "id": "s09.2854",
@@ -4093,7 +4481,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あっ、<name>。{nl}<name>は、{nl}もうお出かけですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. You will be leaving soon, <name>."
  },
  {
   "id": "s09.2874",
@@ -4105,7 +4493,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "まだ、もう少しあるけどね{sigh}{nl}",
-  "en": ""
+  "en": "There's still a little while to go, though{sigh}"
  },
  {
   "id": "s09.2884",
@@ -4117,7 +4505,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "向こうで、知らない人に{nl}ついってっちゃ、だめですよ。{nl}",
-  "en": ""
+  "en": "You must not go off with any strangers while you are there."
  },
  {
   "id": "s09.2894",
@@ -4129,7 +4517,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "子供じゃないんだから、{nl}大丈夫だよ{sigh}{nl}",
-  "en": ""
+  "en": "I'm not a little kid. I'll be fine{sigh}"
  },
  {
   "id": "s09.28B8",
@@ -4141,7 +4529,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あれ、遥ちゃん………？{nl}",
-  "en": ""
+  "en": "Huh? Haruka-chan...?"
  },
  {
   "id": "s09.28C4",
@@ -4153,7 +4541,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>……遥は、心配です。{nl}",
-  "en": ""
+  "en": "<name>... Haruka is worried."
  },
  {
   "id": "s09.28D4",
@@ -4165,7 +4553,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "えっ、どうしたの？{nl}",
-  "en": ""
+  "en": "Huh? What's wrong?"
  },
  {
   "id": "s09.28E4",
@@ -4177,7 +4565,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "柊子お姉ちゃんを一人で{nl}旅行に出すのは、{nl}妹として、すごく心配です。{nl}",
-  "en": ""
+  "en": "As her little sister, Haruka is very worried about sending Shuko-oneechan on a trip alone."
  },
  {
   "id": "s09.28F8",
@@ -4189,7 +4577,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "でも、柊子も子供じゃないんだし{sigh}{nl}",
-  "en": ""
+  "en": "But Shuko's not a little kid either{sigh}"
  },
  {
   "id": "s09.2908",
@@ -4201,7 +4589,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "でも、柊子お姉ちゃんは、{nl}目を離すと、すぐにいなくなるです。{nl}",
-  "en": ""
+  "en": "But the moment you take your eyes off Shuko-oneechan, she disappears."
  },
  {
   "id": "s09.291C",
@@ -4213,7 +4601,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>、柊子お姉ちゃんを、{nl}よろしくお願いするですね{sigh}{nl}",
-  "en": ""
+  "en": "<name>, please take good care of Shuko-oneechan{sigh}"
  },
  {
   "id": "s09.2930",
@@ -4225,7 +4613,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "う、うん………わかったよ{sigh}{nl}",
-  "en": ""
+  "en": "O-okay... I will{sigh}"
  },
  {
   "id": "s09.2950",
@@ -4237,7 +4625,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あっ、遥ちゃん。{nl}修学旅行のお土産、楽しみにしてね。{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. I'll bring you a souvenir from the school trip, so look forward to it."
  },
  {
   "id": "s09.2960",
@@ -4249,7 +4637,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "ありがとうです。{nl}実は、<name>に{nl}お願いがあるです。{nl}",
-  "en": ""
+  "en": "Thank you very much. Actually, Haruka has a favor to ask you, <name>."
  },
  {
   "id": "s09.297C",
@@ -4261,7 +4649,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "なに？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s09.2988",
@@ -4273,7 +4661,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "修学旅行のお土産を{nl}絵美ちゃんの分も{nl}買ってきてほしいです。{nl}",
-  "en": ""
+  "en": "Haruka would like you to bring back a school trip souvenir for Emi-chan too."
  },
  {
   "id": "s09.299C",
@@ -4285,7 +4673,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "もちろん。{nl}優しいね遥ちゃんは。{nl}",
-  "en": ""
+  "en": "Of course. You're so sweet, Haruka-chan."
  },
  {
   "id": "s09.29B0",
@@ -4297,7 +4685,31 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "えへへへ。{nl}",
-  "en": ""
+  "en": "Ehehe."
+ },
+ {
+  "id": "s09.29D0",
+  "at": [
+   10704
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 42,
+  "jp": "やあ、遥ちゃん。{nl}",
+  "en": "Hey there, Haruka-chan."
+ },
+ {
+  "id": "s09.29DC",
+  "at": [
+   10716
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 42,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.29F4",
@@ -4309,7 +4721,7 @@
   "speaker": "まりあ",
   "scene": 42,
   "jp": "あら、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.2A08",
@@ -4321,7 +4733,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あれれ、まりあ先生。{nl}何してるんですか？{nl}",
-  "en": ""
+  "en": "Huh? Maria-sensei. What are you doing here?"
  },
  {
   "id": "s09.2A18",
@@ -4333,7 +4745,7 @@
   "speaker": "まりあ",
   "scene": 42,
   "jp": "少し、遥さんと話を{nl}していたんですよ。{nl}それでは、私はもう行きますから。{nl}",
-  "en": ""
+  "en": "I was having a little talk with Haruka-san. Now then, I will be on my way."
  },
  {
   "id": "s09.2A2C",
@@ -4345,7 +4757,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "ねえ、遥ちゃん。{nl}まりあ先生と、何の話をしてたの？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. What were you and Maria-sensei talking about?"
  },
  {
   "id": "s09.2A40",
@@ -4357,7 +4769,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "遥とまりあ先生は、{nl}遥の成績について、話してたです。{nl}",
-  "en": ""
+  "en": "Haruka and Maria-sensei were talking about Haruka's grades."
  },
  {
   "id": "s09.2A50",
@@ -4369,7 +4781,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "成績………落ちてるの？{nl}",
-  "en": ""
+  "en": "Your grades... Are they slipping?"
  },
  {
   "id": "s09.2A60",
@@ -4381,7 +4793,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "そんな事はないですよ。{nl}",
-  "en": ""
+  "en": "No, they are not."
  },
  {
   "id": "s09.2A70",
@@ -4393,7 +4805,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "ただ、無理をしてまで、{nl}勉強する必要はないって{nl}言われたです。{nl}",
-  "en": ""
+  "en": "It is just that she said there is no need for Haruka to study to the point of overdoing it."
  },
  {
   "id": "s09.2A84",
@@ -4405,7 +4817,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "<name>はどう思うですか？{nl}",
-  "en": ""
+  "en": "<name>, what do you think?"
  },
  {
   "id": "s09.2A98",
@@ -4417,7 +4829,7 @@
   "speaker": "",
   "scene": 42,
   "jp": "まりあ先生の言うとおりだよ",
-  "en": ""
+  "en": "Maria-sensei's right"
  },
  {
   "id": "s09.2A9C",
@@ -4429,7 +4841,7 @@
   "speaker": "",
   "scene": 42,
   "jp": "もっと勉強した方がいいな",
-  "en": ""
+  "en": "You should study more"
  },
  {
   "id": "s09.2ABC",
@@ -4441,7 +4853,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "そうなんですか？{nl}",
-  "en": ""
+  "en": "Is that so?"
  },
  {
   "id": "s09.2AC8",
@@ -4453,7 +4865,7 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "遥ちゃんは、まだ中学生なんだし、{nl}もっと、自由に遊んでも{nl}いいんじゃないかな？{nl}",
-  "en": ""
+  "en": "You're still in middle school, Haruka-chan. Don't you think you could play around a bit more?"
  },
  {
   "id": "s09.2AE0",
@@ -4465,7 +4877,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "はいです。{nl}では、遥はもっと遊ぶ事にするです♪{nl}",
-  "en": ""
+  "en": "Yes, indeed! Then Haruka will play more♪"
  },
  {
   "id": "s09.2AF4",
@@ -4477,7 +4889,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "<name>も、一緒に遊ぶですよ。{nl}",
-  "en": ""
+  "en": "<name>, you must come and play too."
  },
  {
   "id": "s09.2B04",
@@ -4489,7 +4901,19 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "うん、そうしよう。{nl}",
-  "en": ""
+  "en": "Yeah, let's do that."
+ },
+ {
+  "id": "s09.2B14",
+  "at": [
+   11028
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "では、遥は行くですね。{nl}",
+  "en": "Then Haruka will be going now."
  },
  {
   "id": "s09.2B20",
@@ -4501,7 +4925,7 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "それじゃぁ、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
  },
  {
   "id": "s09.2B38",
@@ -4513,7 +4937,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "そうですよね。{nl}",
-  "en": ""
+  "en": "Yes, of course."
  },
  {
   "id": "s09.2B44",
@@ -4525,7 +4949,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "遥は他に取り柄がないですから、{nl}勉強しなくなったら、{nl}誰も、遥の事を認めてくれないです。{nl}",
-  "en": ""
+  "en": "Haruka has no other strong points, so if Haruka stopped studying, nobody would think well of her."
  },
  {
   "id": "s09.2B60",
@@ -4537,7 +4961,31 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "そんな事はないよ、遥ちゃん。{nl}………もういないか{sigh}{nl}",
-  "en": ""
+  "en": "That's not true, Haruka-chan. ...And she's already gone{sigh}"
+ },
+ {
+  "id": "s09.2B84",
+  "at": [
+   11140
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 43,
+  "jp": "やあ、遥ちゃん。{nl}",
+  "en": "Hey there, Haruka-chan."
+ },
+ {
+  "id": "s09.2B90",
+  "at": [
+   11152
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 43,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.2BA8",
@@ -4549,7 +4997,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "遥も<name>と一緒に{nl}修学旅行に行きたかったです。{nl}",
-  "en": ""
+  "en": "Haruka wanted to go on the school trip with <name> too."
  },
  {
   "id": "s09.2BC0",
@@ -4561,7 +5009,7 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "そうだね。{nl}一緒に行けたら、よかったのに。{nl}",
-  "en": ""
+  "en": "Yeah. It would've been nice if we could've gone together."
  },
  {
   "id": "s09.2BD4",
@@ -4573,7 +5021,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "<name>もそう思うですか{heart}{nl}遥は、嬉しいです。{nl}",
-  "en": ""
+  "en": "Do you think so too, <name>?{heart} Haruka is happy."
  },
  {
   "id": "s09.2BE8",
@@ -4585,7 +5033,7 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "はは、それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Ha ha, okay, see you later."
  },
  {
   "id": "s09.2BF8",
@@ -4597,7 +5045,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "はい、またです。{nl}",
-  "en": ""
+  "en": "Yes, see you later."
  },
  {
   "id": "s09.2C18",
@@ -4609,7 +5057,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "あっ、<name>。{nl}ふふふふふ。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Hee hee hee hee hee."
  },
  {
   "id": "s09.2C30",
@@ -4621,7 +5069,7 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "え？どうしたの？{nl}なにか顔についてる？{nl}",
-  "en": ""
+  "en": "Huh? What is it? Is there something on my face?"
  },
  {
   "id": "s09.2C44",
@@ -4633,7 +5081,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "柊子お姉ちゃんに修学旅行の写真を{nl}見せてもらったです。{nl}",
-  "en": ""
+  "en": "Shuko-oneechan showed Haruka the photos from the school trip."
  },
  {
   "id": "s09.2C58",
@@ -4645,7 +5093,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "<name>、面白いです♪{nl}",
-  "en": ""
+  "en": "<name>, you are so funny♪"
  },
  {
   "id": "s09.2C68",
@@ -4657,7 +5105,7 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "え？え？え？{nl}なに？{nl}",
-  "en": ""
+  "en": "Huh? Huh? Huh? What?"
  },
  {
   "id": "s09.2C7C",
@@ -4669,7 +5117,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "遥、思い出しただけで、{nl}お腹よじれちゃうです{sigh}{nl}",
-  "en": ""
+  "en": "Just remembering it makes Haruka's sides split{sigh}"
  },
  {
   "id": "s09.2C8C",
@@ -4681,7 +5129,7 @@
   "speaker": "{first}",
   "scene": 43,
   "jp": "（いったい、{nl}　どんな写真なんだ！！）{nl}",
-  "en": ""
+  "en": "(What on earth is in those photos!?)"
  },
  {
   "id": "s09.2CC8",
@@ -4694,7 +5142,7 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "あっ、<name>。{nl}こんにちはです。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Good afternoon."
  },
  {
   "id": "s09.2CF0",
@@ -4706,7 +5154,7 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "もう、１１月も終わりですね。{nl}",
-  "en": ""
+  "en": "November is almost over already."
  },
  {
   "id": "s09.2CFC",
@@ -4718,7 +5166,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "そうだね。{nl}その前に、球技大会があるよ。{nl}",
-  "en": ""
+  "en": "Yeah. We've got the Ball Game Tournament before that, though."
  },
  {
   "id": "s09.2D30",
@@ -4730,7 +5178,7 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "あっ、<name>。{nl}遥、今はちょっと忙しいです{sigh}{nl}",
-  "en": ""
+  "en": "Oh, <name>. Haruka is a little busy right now{sigh}"
  },
  {
   "id": "s09.2D48",
@@ -4742,7 +5190,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれ、何か用事があるの？{nl}",
-  "en": ""
+  "en": "Oh, do you have something to do?"
  },
  {
   "id": "s09.2D70",
@@ -4754,7 +5202,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "もうすぐ球技大会があるですから、{nl}絵美ちゃんと一緒に、{nl}バレーの練習をするです。{nl}",
-  "en": ""
+  "en": "The Ball Game Tournament is coming soon, so Haruka is going to practice volleyball with Emi-chan."
  },
  {
   "id": "s09.2D8C",
@@ -4766,7 +5214,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "がんばってるなぁ。{nl}",
-  "en": ""
+  "en": "You're really working hard."
  },
  {
   "id": "s09.2DAC",
@@ -4778,7 +5226,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあっ、遥ちゃん。{nl}球技大会の日が近づいてきたね。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan! The Ball Game Tournament's getting close."
  },
  {
   "id": "s09.2DBC",
@@ -4790,7 +5238,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そうですね。{nl}柊子お姉ちゃんは、{nl}球技大会に向けて猛特訓中です。{nl}",
-  "en": ""
+  "en": "It certainly is. Shuko-oneechan is in intensive training for the Ball Game Tournament."
  },
  {
   "id": "s09.2DD0",
@@ -4802,7 +5250,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "猛特訓？{nl}",
-  "en": ""
+  "en": "Intensive training?"
+ },
+ {
+  "id": "s09.2DDC",
+  "at": [
+   11740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}",
+  "en": "Yes, indeed!"
  },
  {
   "id": "s09.2DEC",
@@ -4814,7 +5274,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥に時速３００キロが出る{nl}ピッチングマシーンを造らせて{nl}それで、毎日特訓してるです。{nl}",
-  "en": ""
+  "en": "She had Haruka build a pitching machine that throws at 300 kilometers an hour, and she trains with it every day."
  },
  {
   "id": "s09.2E00",
@@ -4826,7 +5286,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "時速３００キロの球なんて{nl}打てるのかな？{nl}",
-  "en": ""
+  "en": "Can anybody even hit a ball going 300 kilometers an hour?"
  },
  {
   "id": "s09.2E24",
@@ -4838,7 +5298,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あっ、遥ちゃん。{nl}遥ちゃんって球技は得意なの？{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. Are you good at ball games?"
  },
  {
   "id": "s09.2E38",
@@ -4850,7 +5310,19 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "苦手です{sigh}{nl}球技大会の日が近づいてくると{nl}遥の心は、辛くなるです{sweat}{nl}",
-  "en": ""
+  "en": "No, Haruka is bad at them{sigh} As the Ball Game Tournament gets closer, Haruka's heart grows heavy{sweat}"
+ },
+ {
+  "id": "s09.2E4C",
+  "at": [
+   11852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんだ。{nl}",
+  "en": "Oh, I see."
  },
  {
   "id": "s09.2E5C",
@@ -4862,7 +5334,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "<name>は、{nl}球技は得意なんですか？{nl}",
-  "en": ""
+  "en": "Are you good at ball games, <name>?"
  },
  {
   "id": "s09.2E70",
@@ -4874,7 +5346,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そんなに得意ってわけじゃないけど{nl}苦手ってわけでもないかな？{nl}",
-  "en": ""
+  "en": "I'm not all that good at them, but I guess I'm not bad at them either."
  },
  {
   "id": "s09.2E84",
@@ -4886,7 +5358,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そうですか………{nl}ちょっと、うらやましいです。{nl}",
-  "en": ""
+  "en": "Is that so...? Haruka is a little envious."
  },
  {
   "id": "s09.2EA8",
@@ -4898,20 +5370,19 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "うー………{sigh}{nl}",
-  "en": ""
+  "en": "Uuugh...{sigh}"
  },
  {
   "id": "s09.2EB4",
   "at": [
-   11956,
-   12472
+   11956
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "どうしたの遥ちゃん？{nl}",
-  "en": ""
+  "en": "What's wrong, Haruka-chan?"
  },
  {
   "id": "s09.2EC4",
@@ -4923,7 +5394,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "昨日、柊子お姉ちゃんと{nl}恵お姉ちゃんがご飯をつくったです。{nl}",
-  "en": ""
+  "en": "Yesterday, Shuko-oneechan and Megumi-oneechan made dinner."
  },
  {
   "id": "s09.2ED8",
@@ -4935,7 +5406,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "それを食べてから、{nl}体の調子が悪いです………{sigh}{nl}",
-  "en": ""
+  "en": "Haruka has been feeling unwell ever since eating it...{sigh}"
  },
  {
   "id": "s09.2EE8",
@@ -4947,7 +5418,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "お、お大事に………{nl}（何を食べさせられたんだろう？）{nl}",
-  "en": ""
+  "en": "G-get well soon... (What on earth did they feed her?)"
  },
  {
   "id": "s09.2F34",
@@ -4959,7 +5430,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ねえ、遥ちゃんって、{nl}童話にでてくる「親指姫」{nl}みたいだね。{nl}",
-  "en": ""
+  "en": "You know, Haruka-chan, you're like Thumbelina from the fairy tale."
  },
  {
   "id": "s09.2F4C",
@@ -4971,7 +5442,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "それは、{nl}遥がチビだってことですか！{nl}",
-  "en": ""
+  "en": "Are you saying that Haruka is a shrimp!?"
  },
  {
   "id": "s09.2F5C",
@@ -4983,7 +5454,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いや、親指姫みたく{nl}かわいいなって{sweat}………{nl}",
-  "en": ""
+  "en": "No, I mean you're cute, just like Thumbelina{sweat}..."
  },
  {
   "id": "s09.2F70",
@@ -4995,7 +5466,19 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そうですか、{nl}なら、いいです。{nl}",
-  "en": ""
+  "en": "Is that so? Then it is all right."
+ },
+ {
+  "id": "s09.2F94",
+  "at": [
+   12180
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、遥ちゃん{nl}",
+  "en": "Hey, Haruka-chan."
  },
  {
   "id": "s09.2FA0",
@@ -5007,7 +5490,19 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "…………{nl}",
-  "en": ""
+  "en": "..."
+ },
+ {
+  "id": "s09.2FAC",
+  "at": [
+   12204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "遥ちゃん？{nl}",
+  "en": "Haruka-chan?"
  },
  {
   "id": "s09.2FB8",
@@ -5019,7 +5514,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s09.2FC4",
@@ -5031,7 +5526,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "お～い、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Helloooo, Haruka-chan."
  },
  {
   "id": "s09.2FD4",
@@ -5043,7 +5538,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "わぁ！ビックリしたです{sweat}{nl}いつのまに、遥の前にいたですか？{nl}",
-  "en": ""
+  "en": "Waah! You surprised Haruka{sweat} When did you get in front of Haruka?"
  },
  {
   "id": "s09.2FE4",
@@ -5055,7 +5550,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "さっきからだよ。{nl}どうしたの、ボーとして。{nl}",
-  "en": ""
+  "en": "I've been here a while. What's up? You were totally spaced out."
  },
  {
   "id": "s09.2FF8",
@@ -5067,7 +5562,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "昨日、できなかった{nl}プログラムを考えていたです。{nl}",
-  "en": ""
+  "en": "Haruka was thinking about the program she could not finish yesterday."
  },
  {
   "id": "s09.3008",
@@ -5079,7 +5574,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうなんだ。{nl}でも、ボーっとしてたら、危ないよ。{nl}",
-  "en": ""
+  "en": "Ah, okay. But it's dangerous to walk around in a daze, you know."
  },
  {
   "id": "s09.3018",
@@ -5091,7 +5586,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです。{nl}これからは気をつけるです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka will be careful from now on."
  },
  {
   "id": "s09.303C",
@@ -5103,7 +5598,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ、<name>。{nl}遥も、恵お姉ちゃんみたいに{nl}いっぱい、食べれば{nl}胸とか大きくなるですか？{nl}",
-  "en": ""
+  "en": "Ah, <name>. If Haruka eats lots and lots like Megumi-oneechan, will Haruka look all grown-up like her too?"
  },
  {
   "id": "s09.305C",
@@ -5115,7 +5610,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "う～ん………{nl}そうゆうわけでもないような{nl}気がするけど………{nl}",
-  "en": ""
+  "en": "Hmm... I've got a feeling that's not quite how it works..."
  },
  {
   "id": "s09.3070",
@@ -5127,7 +5622,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "早く遥も、大きくなりたいです。{nl}",
-  "en": ""
+  "en": "Haruka wants to hurry and grow up."
  },
  {
   "id": "s09.3084",
@@ -5139,7 +5634,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "無理する事はないよ、{nl}遥ちゃん………{nl}",
-  "en": ""
+  "en": "No need to rush it, Haruka-chan..."
  },
  {
   "id": "s09.30A8",
@@ -5151,7 +5646,19 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "イタタタ………もう！{nl}右腕が痛くてたまらないです！{nl}",
-  "en": ""
+  "en": "Ow ow ow... Honestly! Haruka's right arm hurts so much she cannot stand it!"
+ },
+ {
+  "id": "s09.30B8",
+  "at": [
+   12472
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたの遥ちゃん？{nl}",
+  "en": "What's wrong, Haruka-chan?"
  },
  {
   "id": "s09.30C4",
@@ -5163,7 +5670,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "昨日、遥が嫌だっていったのに{nl}柊子お姉ちゃんに{nl}関節技をかけられたです。{nl}",
-  "en": ""
+  "en": "Yesterday, Shuko-oneechan put Haruka in a joint lock, even though Haruka said no."
  },
  {
   "id": "s09.30D8",
@@ -5175,7 +5682,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "それは、大変だったね。{nl}",
-  "en": ""
+  "en": "Sounds like you had a rough time."
  },
  {
   "id": "s09.30E8",
@@ -5187,7 +5694,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "後で、目にもの見せてやるです！{nl}",
-  "en": ""
+  "en": "Haruka will make her pay for it later!"
  },
  {
   "id": "s09.30F4",
@@ -5199,7 +5706,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "もっ、燃えてるね………遥ちゃん。{nl}",
-  "en": ""
+  "en": "Y-You're really fired up... Haruka-chan."
  },
  {
   "id": "s09.3114",
@@ -5211,7 +5718,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、遥ちゃん{nl}何か、いい香りがするね？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. Something smells nice."
  },
  {
   "id": "s09.3128",
@@ -5223,7 +5730,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "えへへ{nl}恵お姉ちゃんに香水を{nl}かけてもらったです。{nl}",
-  "en": ""
+  "en": "Ehehe. Megumi-oneechan let Haruka try some of her perfume."
  },
  {
   "id": "s09.313C",
@@ -5235,7 +5742,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "なんか、大人の女って感じだね。{nl}",
-  "en": ""
+  "en": "It makes you seem like a real grown-up lady."
  },
  {
   "id": "s09.3148",
@@ -5247,7 +5754,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "えへへ{heart}{nl}うれしいです{heart}{nl}",
-  "en": ""
+  "en": "Ehehe{heart} Haruka is happy{heart}"
  },
  {
   "id": "s09.316C",
@@ -5259,7 +5766,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "<name>、もう１２月です。{nl}今月は、期末試験があるですよ。{nl}",
-  "en": ""
+  "en": "<name>, it is December already. This month we have final exams."
  },
  {
   "id": "s09.3180",
@@ -5271,7 +5778,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "う………{sweat}　たしかに{sigh}{nl}",
-  "en": ""
+  "en": "Urk...{sweat} You're right about that{sigh}"
  },
  {
   "id": "s09.3190",
@@ -5283,7 +5790,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥は、今回こそ柊子お姉ちゃんに、{nl}平均点以上をとらせるです。{nl}",
-  "en": ""
+  "en": "This time, Haruka will make sure Shuko-oneechan scores above average."
  },
  {
   "id": "s09.31A4",
@@ -5295,7 +5802,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そのために、今回は色々と{nl}考えたですよ♪{nl}",
-  "en": ""
+  "en": "Haruka has thought up all sorts of plans for it this time♪"
  },
  {
   "id": "s09.31B4",
@@ -5307,7 +5814,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうなんだ{sigh}{nl}がんばってね。{nl}",
-  "en": ""
+  "en": "Have you, now{sigh} Well, good luck."
  },
  {
   "id": "s09.31C4",
@@ -5319,7 +5826,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです。{nl}遥は、頑張るです♪{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka will do her best♪"
  },
  {
   "id": "s09.31F8",
@@ -5331,7 +5838,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そうですね。{nl}冬は寒いのが、いやですけど{nl}雪が降るから好きです{heart}{nl}",
-  "en": ""
+  "en": "It is. Haruka does not like the cold in winter, but it snows, so Haruka loves it{heart}"
  },
  {
   "id": "s09.320C",
@@ -5343,7 +5850,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうだね、雪が積もったら{nl}雪ダルマでも作ろうか？{nl}",
-  "en": ""
+  "en": "Yeah. If it piles up, want to build a snowman or something?"
  },
  {
   "id": "s09.3220",
@@ -5355,7 +5862,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はい、楽しみです{heart}{nl}",
-  "en": ""
+  "en": "Yes, Haruka cannot wait{heart}"
  },
  {
   "id": "s09.3240",
@@ -5367,7 +5874,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あっ、遥ちゃん。{nl}今日も寒いね。{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. Cold again today, huh?"
  },
  {
   "id": "s09.3254",
@@ -5379,7 +5886,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "ほんとです。{nl}こんな日は、暖かい飲み物で{nl}体を暖めるにかぎるです。{nl}",
-  "en": ""
+  "en": "It really is. On a day like this, nothing beats warming up with a hot drink."
  },
  {
   "id": "s09.3268",
@@ -5391,7 +5898,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうだね。{nl}俺、ココアとか{nl}飲みたくなっちゃった。{nl}",
-  "en": ""
+  "en": "True. Now I'm in the mood for some hot cocoa."
  },
  {
   "id": "s09.3280",
@@ -5403,7 +5910,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はい！　遥もです。{nl}あれを飲むと、体が元気になるです。{nl}",
-  "en": ""
+  "en": "Yes! Haruka is too. Drinking that fills your whole body with energy."
  },
  {
   "id": "s09.32A4",
@@ -5415,7 +5922,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ、<name>。{nl}<name>は、{nl}冬休みの予定とかあるですか？{nl}",
-  "en": ""
+  "en": "Ah, <name>. Do you have any plans for winter vacation?"
  },
  {
   "id": "s09.32C4",
@@ -5427,7 +5934,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "う～ん。{nl}まだ、冬休みの予定は考えてないな。{nl}",
-  "en": ""
+  "en": "Hmm. I haven't really thought about winter vacation yet."
  },
  {
   "id": "s09.32D4",
@@ -5439,7 +5946,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そうですか。{nl}遥は毎年、家族で{nl}スキーに行ってるです。{nl}",
-  "en": ""
+  "en": "Is that so? Haruka goes skiing with the family every year."
  },
  {
   "id": "s09.32E8",
@@ -5451,7 +5958,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へ～、いいね。{nl}じゃ、遥ちゃんはスキー上手なんだ。{nl}",
-  "en": ""
+  "en": "Ooh, nice. So you must be a good skier, Haruka-chan."
  },
  {
   "id": "s09.32FC",
@@ -5463,7 +5970,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "…………………{sweat}{nl}",
-  "en": ""
+  "en": "...{sweat}"
  },
  {
   "id": "s09.3310",
@@ -5475,7 +5982,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あっ、遥ちゃん{sweat}{nl}",
-  "en": ""
+  "en": "Ah, Haruka-chan{sweat}"
+ },
+ {
+  "id": "s09.3330",
+  "at": [
+   13104
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.3348",
@@ -5487,7 +6006,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥、柊子お姉ちゃんのために、{nl}いい物を作ったです♪{nl}",
-  "en": ""
+  "en": "Haruka has made something good for Shuko-oneechan♪"
  },
  {
   "id": "s09.3358",
@@ -5499,7 +6018,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いい物？{nl}",
-  "en": ""
+  "en": "Something good?"
  },
  {
   "id": "s09.3364",
@@ -5511,7 +6030,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "記憶力増強ヘルメットです。{nl}頭に電気ショックをあたえて、{nl}脳細ぼうを活発化させるです♪{nl}",
-  "en": ""
+  "en": "A memory-boosting helmet. It gives the head an electric shock and wakes up the brain cells♪"
  },
  {
   "id": "s09.337C",
@@ -5523,7 +6042,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "これで、柊子お姉ちゃんの{nl}記憶力も良くなるですよ。{nl}",
-  "en": ""
+  "en": "Now Shuko-oneechan's memory will get better too."
  },
  {
   "id": "s09.338C",
@@ -5535,7 +6054,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へぇ………すごいな。{nl}まてよ………電気ショック？{nl}ねえ、遥ちゃん。{nl}それって、何を改造して作ったの？{nl}",
-  "en": ""
+  "en": "Huh... That's amazing. Wait... electric shock? Say, Haruka-chan, what exactly did you modify to make that?"
  },
  {
   "id": "s09.33A8",
@@ -5547,7 +6066,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "スタンガンです♪{nl}",
-  "en": ""
+  "en": "A stun gun♪"
  },
  {
   "id": "s09.33B4",
@@ -5559,7 +6078,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "柊子が死んじゃうから、{nl}止めなさい{sweat}{nl}",
-  "en": ""
+  "en": "You'll kill Shuko, so stop that{sweat}"
+ },
+ {
+  "id": "s09.33D8",
+  "at": [
+   13272
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>です。{nl}",
+  "en": "Oh, it is <name>."
  },
  {
   "id": "s09.33EC",
@@ -5571,7 +6102,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、遥ちゃん。{nl}………ねえ、何を持ってるの？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. ...Say, what's that you're holding?"
  },
  {
   "id": "s09.3400",
@@ -5583,7 +6114,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "これは、ショックガンです。{nl}",
-  "en": ""
+  "en": "This is a shock gun."
  },
  {
   "id": "s09.340C",
@@ -5595,7 +6126,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "（あの、有効射程の長い{nl}　スタンガンか………{sweat}）{nl}",
-  "en": ""
+  "en": "(You mean one of those long-range stun guns...{sweat})"
  },
  {
   "id": "s09.3420",
@@ -5607,7 +6138,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "これで、柊子お姉ちゃんを{nl}捕まえるです♪{nl}",
-  "en": ""
+  "en": "Haruka will capture Shuko-oneechan with this♪"
  },
  {
   "id": "s09.3438",
@@ -5619,7 +6150,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "柊子は猛獣か………{sigh}{nl}",
-  "en": ""
+  "en": "What is Shuko, a wild beast...{sigh}"
  },
  {
   "id": "s09.3458",
@@ -5631,7 +6162,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ、<name>。{nl}柊子お姉ちゃんを知らないですか？{nl}",
-  "en": ""
+  "en": "Ah, <name>. Have you seen Shuko-oneechan?"
  },
  {
   "id": "s09.3470",
@@ -5643,7 +6174,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ああ、知らないけど………{nl}遥ちゃんのテスト勉強は、{nl}大丈夫なの？{nl}",
-  "en": ""
+  "en": "No, I haven't... But what about your own test prep, Haruka-chan? Is that going okay?"
  },
  {
   "id": "s09.3488",
@@ -5655,7 +6186,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "心配してくれるですか？{nl}",
-  "en": ""
+  "en": "Are you worried about Haruka?"
  },
  {
   "id": "s09.3494",
@@ -5667,7 +6198,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "うん……まあね{sigh}{nl}",
-  "en": ""
+  "en": "Yeah... I guess so{sigh}"
  },
  {
   "id": "s09.34A4",
@@ -5679,7 +6210,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥は大丈夫です♪{nl}もう、予習も復習も、{nl}全部完了してるですよ。{nl}",
-  "en": ""
+  "en": "Haruka is fine♪ All the preparation and all the review are already complete."
  },
  {
   "id": "s09.34B8",
@@ -5691,7 +6222,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうなんだ。{nl}なら、安心だね。{nl}",
-  "en": ""
+  "en": "Oh yeah? Then there's nothing to worry about."
+ },
+ {
+  "id": "s09.34C8",
+  "at": [
+   13512
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}",
+  "en": "Yes, indeed!"
  },
  {
   "id": "s09.34D8",
@@ -5703,7 +6246,19 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "それでは遥は、柊子お姉ちゃんを{nl}探すですね。{nl}",
-  "en": ""
+  "en": "Well then, Haruka is going to look for Shuko-oneechan now."
+ },
+ {
+  "id": "s09.34E8",
+  "at": [
+   13544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "うん、またね。{nl}",
+  "en": "Okay, see you later."
  },
  {
   "id": "s09.3508",
@@ -5715,7 +6270,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ、<name>。{nl}ちゃんと、勉強してるですか？{nl}",
-  "en": ""
+  "en": "Ah, <name>. Are you studying properly?"
  },
  {
   "id": "s09.3520",
@@ -5727,7 +6282,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "う～ん。{nl}まぁ、そこそこは………{nl}",
-  "en": ""
+  "en": "Hmm. Well, so-so, I guess..."
  },
  {
   "id": "s09.3534",
@@ -5739,7 +6294,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そこそこじゃ、ダメです！{nl}",
-  "en": ""
+  "en": "So-so is not good enough!"
  },
  {
   "id": "s09.3540",
@@ -5751,7 +6306,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そ、そうだね{sigh}{nl}でも、遥ちゃん同じ学年なら{nl}わからない問題とか{nl}教えてもらえたのにね。{nl}",
-  "en": ""
+  "en": "Y-Yeah, you're right{sigh} If only we were in the same year, Haruka-chan. You could've taught me the stuff I don't get."
  },
  {
   "id": "s09.355C",
@@ -5763,7 +6318,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "エヘヘ{heart}{nl}遥が毎日、勉強を{nl}教えてあげられたです{heart}{nl}",
-  "en": ""
+  "en": "Ehehe{heart} Haruka could have helped you study every single day{heart}"
  },
  {
   "id": "s09.3570",
@@ -5775,7 +6330,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "（毎日か………{nl}　それも困るな………）{nl}",
-  "en": ""
+  "en": "(Every day, huh... That'd be a problem of its own...)"
  },
  {
   "id": "s09.3594",
@@ -5787,7 +6342,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれれ、遥ちゃん？{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Huh, Haruka-chan? What's the matter?"
  },
  {
   "id": "s09.35A4",
@@ -5799,7 +6354,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "今年の冬休みに、柊子お姉ちゃんと{nl}スキーに行く予定だったですが、{nl}柊子お姉ちゃんは、{nl}補習が確定してしまったです。{nl}",
-  "en": ""
+  "en": "Haruka was going to go skiing with Shuko-oneechan this winter vacation, but now it is certain that she has make-up classes."
  },
  {
   "id": "s09.35C4",
@@ -5811,7 +6366,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "気の毒に………{sweat}{nl}",
-  "en": ""
+  "en": "Poor thing...{sweat}"
  },
  {
   "id": "s09.35E4",
@@ -5823,7 +6378,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ、<name>です。{nl}<name>は、冬休みの予定は、{nl}",
-  "en": ""
+  "en": "Ah, it is <name>. About your plans for winter vacation..."
  },
  {
   "id": "s09.3604",
@@ -5835,7 +6390,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "もう決まってるですか？{nl}",
-  "en": ""
+  "en": "Are they already set?"
  },
  {
   "id": "s09.3610",
@@ -5847,7 +6402,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いや、別に決まってないよ。{nl}",
-  "en": ""
+  "en": "No, I haven't decided anything yet."
  },
  {
   "id": "s09.3620",
@@ -5859,7 +6414,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "では、冬休みは、{nl}遥と遊びに行くです♪{nl}",
-  "en": ""
+  "en": "Then this winter vacation, you will go out and have fun with Haruka♪"
  },
  {
   "id": "s09.3630",
@@ -5871,7 +6426,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうだね、楽しみにしてるよ。{nl}",
-  "en": ""
+  "en": "Sure, I'm looking forward to it."
+ },
+ {
+  "id": "s09.363C",
+  "at": [
+   13884
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}",
+  "en": "Yes, indeed!"
  },
  {
   "id": "s09.365C",
@@ -5883,7 +6450,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "むー………むむむ………{nl}",
-  "en": ""
+  "en": "Mmm... Mmmmmm..."
  },
  {
   "id": "s09.3668",
@@ -5895,7 +6462,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "どうしたの遥ちゃん{nl}",
-  "en": ""
+  "en": "What's wrong, Haruka-chan?"
  },
  {
   "id": "s09.3674",
@@ -5907,7 +6474,19 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "コンピュータのメモリーを買おうか{nl}クマさんのスクリーンセイバーを{nl}買おうか、悩んでるところです。{nl}",
-  "en": ""
+  "en": "Haruka is trying to decide whether to buy more computer memory or a teddy bear screensaver."
+ },
+ {
+  "id": "s09.3688",
+  "at": [
+   13960
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんだ{sigh}{nl}",
+  "en": "Oh, I see{sigh}"
  },
  {
   "id": "s09.3694",
@@ -5919,7 +6498,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "むむむー………むー……{nl}",
-  "en": ""
+  "en": "Mmmmmm... Mmm..."
  },
  {
   "id": "s09.36A8",
@@ -5931,7 +6510,31 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれれ………{nl}悩みながら行ってしまった{sigh}{nl}大丈夫かな{sigh}{nl}",
-  "en": ""
+  "en": "Uh-oh... She walked off still agonizing over it{sigh} Will she be okay?{sigh}"
+ },
+ {
+  "id": "s09.36D0",
+  "at": [
+   14032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、遥ちゃん{nl}",
+  "en": "Hey, Haruka-chan."
+ },
+ {
+  "id": "s09.36DC",
+  "at": [
+   14044
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.36F4",
@@ -5943,7 +6546,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ！！　思い出したです！{nl}電気製品４０％ＯＦＦバーゲン{nl}の日だったです！{nl}",
-  "en": ""
+  "en": "Ah!! Haruka just remembered! Today was the 40% off sale on electronics!"
  },
  {
   "id": "s09.3708",
@@ -5955,7 +6558,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうだったけ？{nl}俺は知らなかった………{nl}",
-  "en": ""
+  "en": "Was it? I had no idea..."
  },
  {
   "id": "s09.371C",
@@ -5967,7 +6570,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "過ぎたことはしかたないです。{nl}あきらめるです。{sweat}{nl}",
-  "en": ""
+  "en": "What is done is done. Haruka will give up on it{sweat}"
  },
  {
   "id": "s09.3740",
@@ -5979,7 +6582,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "<name>、聞いて下さい。{nl}昨日、柊子お姉ちゃんが{nl}テレビ壊しちゃったです。{nl}",
-  "en": ""
+  "en": "<name>, please listen. Yesterday Shuko-oneechan broke the TV."
  },
  {
   "id": "s09.3758",
@@ -5991,7 +6594,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "なんでまた。{nl}",
-  "en": ""
+  "en": "How'd she manage that?"
  },
  {
   "id": "s09.3768",
@@ -6003,7 +6606,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "プロレス見ていて、白熱して、{nl}テレビにかかと蹴りしたです。{nl}困ったものです{sweat}{nl}",
-  "en": ""
+  "en": "She was watching pro wrestling, got too excited and gave the TV a heel drop. What a handful{sweat}"
  },
  {
   "id": "s09.377C",
@@ -6015,7 +6618,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "じゃあ、当分の間、{nl}テレビ見れないんだ。{nl}",
-  "en": ""
+  "en": "So you can't watch TV for a while, huh?"
  },
  {
   "id": "s09.3790",
@@ -6027,7 +6630,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "テレビなら、{nl}昨日のうちに遥が直したです。{nl}",
-  "en": ""
+  "en": "If you mean the TV, Haruka already fixed it yesterday."
  },
  {
   "id": "s09.37A0",
@@ -6039,7 +6642,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "え！遥ちゃんが？{nl}",
-  "en": ""
+  "en": "What!? You did, Haruka-chan?"
  },
  {
   "id": "s09.37AC",
@@ -6051,7 +6654,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "そうです。電家製品が壊れたら{nl}全て遥が直すです。{nl}",
-  "en": ""
+  "en": "That is right. When an appliance breaks, Haruka is the one who fixes it, every time."
  },
  {
   "id": "s09.37C4",
@@ -6063,7 +6666,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "改めて遥ちゃんの{nl}すごさを知ったな。{nl}",
-  "en": ""
+  "en": "That's a fresh reminder of how amazing Haruka-chan is."
  },
  {
   "id": "s09.37E8",
@@ -6075,7 +6678,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "えへへ、{nl}やったーです。{nl}",
-  "en": ""
+  "en": "Ehehe, hooray!"
  },
  {
   "id": "s09.37F8",
@@ -6087,7 +6690,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "どうしたの？遥ちゃん？{nl}",
-  "en": ""
+  "en": "What's up, Haruka-chan?"
  },
  {
   "id": "s09.3808",
@@ -6099,7 +6702,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "先月より身長が、{nl}５ｍｍも伸びたです。{nl}",
-  "en": ""
+  "en": "Haruka is a whole 5 mm taller than last month!"
  },
  {
   "id": "s09.3818",
@@ -6111,7 +6714,31 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そ、それは、よかったね{sigh}{nl}",
-  "en": ""
+  "en": "W-Well, good for you{sigh}"
+ },
+ {
+  "id": "s09.3828",
+  "at": [
+   14376
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}",
+  "en": "Yes, indeed!"
+ },
+ {
+  "id": "s09.3848",
+  "at": [
+   14408
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "…………………{nl}",
+  "en": "..."
  },
  {
   "id": "s09.3854",
@@ -6123,7 +6750,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "どうしたの？　遥ちゃん？{nl}",
-  "en": ""
+  "en": "What's wrong, Haruka-chan?"
  },
  {
   "id": "s09.3864",
@@ -6135,7 +6762,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥がいない間に、{nl}お父さんのお土産のケーキを{nl}柊子お姉ちゃんが食べちゃったです。{nl}",
-  "en": ""
+  "en": "While Haruka was out, Shuko-oneechan ate the cake that Father brought home."
  },
  {
   "id": "s09.3878",
@@ -6147,7 +6774,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ははははは、{nl}柊子らしいね。{nl}",
-  "en": ""
+  "en": "Hahahaha, that's Shuko for you."
  },
  {
   "id": "s09.388C",
@@ -6159,7 +6786,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "もう………{nl}笑いごとじゃないです{sweat}{nl}",
-  "en": ""
+  "en": "Honestly... It is not a laughing matter{sweat}"
  },
  {
   "id": "s09.38B0",
@@ -6171,7 +6798,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "むむむ………{nl}",
-  "en": ""
+  "en": "Mmmmmm..."
  },
  {
   "id": "s09.38BC",
@@ -6183,7 +6810,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、遥ちゃん{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Huh? Haruka-chan, what's the matter?"
  },
  {
   "id": "s09.38CC",
@@ -6195,7 +6822,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "柊子お姉ちゃんに出された{nl}問題が全然、解けないです。{nl}",
-  "en": ""
+  "en": "Haruka cannot solve the problem Shuko-oneechan gave her at all."
  },
  {
   "id": "s09.38E0",
@@ -6207,7 +6834,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "<name>も、{nl}一緒に考えてほしいです。{nl}",
-  "en": ""
+  "en": "Haruka would like <name> to think about it too."
  },
  {
   "id": "s09.38F4",
@@ -6219,7 +6846,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "遥ちゃんにわからないものを{nl}俺がわかるかな………{nl}",
-  "en": ""
+  "en": "If you can't figure it out, Haruka-chan, I doubt I can..."
  },
  {
   "id": "s09.3904",
@@ -6231,7 +6858,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "カメが、いつも持ち歩いてる{nl}飲み物ってなんですか？{nl}",
-  "en": ""
+  "en": "What drink does a turtle always carry around with it?"
  },
  {
   "id": "s09.3914",
@@ -6243,7 +6870,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "それって、なぞなぞじゃないの？{nl}答えは、コーラ（甲羅）だよ。{nl}",
-  "en": ""
+  "en": "Isn't that just a riddle? The answer's seltzer. You know, \"shell-tzer.\""
+ },
+ {
+  "id": "s09.3924",
+  "at": [
+   14628
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "…………………{nl}",
+  "en": "..."
  },
  {
   "id": "s09.3930",
@@ -6255,7 +6894,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s09.3940",
@@ -6267,7 +6906,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "柊子お姉ちゃんは、{nl}問題集１０００ページの刑です。{nl}",
-  "en": ""
+  "en": "Shuko-oneechan is hereby sentenced to 1,000 pages of workbook problems."
  },
  {
   "id": "s09.3958",
@@ -6279,7 +6918,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "真面目に考えてたのか………{sigh}{nl}",
-  "en": ""
+  "en": "She was taking it seriously...{sigh}"
+ },
+ {
+  "id": "s09.3978",
+  "at": [
+   14712
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.398C",
@@ -6291,7 +6942,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、遥ちゃん。{nl}ところで、遥ちゃんって{nl}テレビゲームとかやるの？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. By the way, do you ever play video games?"
  },
  {
   "id": "s09.39A0",
@@ -6303,7 +6954,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです。{nl}でも、最近は自分で作ってるです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! But lately Haruka has been making her own."
  },
  {
   "id": "s09.39B0",
@@ -6315,7 +6966,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へぇ～……今度やらせてね。{nl}",
-  "en": ""
+  "en": "Whoa... Let me play one sometime."
  },
  {
   "id": "s09.39C0",
@@ -6327,7 +6978,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです。{nl}楽しみにして、待っててほしいです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Please look forward to it!"
  },
  {
   "id": "s09.39E4",
@@ -6339,7 +6990,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ、<name>♪{nl}",
-  "en": ""
+  "en": "Ah, <name>♪"
  },
  {
   "id": "s09.39F8",
@@ -6351,7 +7002,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、遥ちゃん。{nl}なんかうれしそうだね{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. You look happy about something."
  },
  {
   "id": "s09.3A0C",
@@ -6363,7 +7014,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "昨日、柊子お姉ちゃんと{nl}ボウリングに行ったです。{nl}",
-  "en": ""
+  "en": "Yesterday, Haruka went bowling with Shuko-oneechan."
  },
  {
   "id": "s09.3A20",
@@ -6375,7 +7026,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥、柊子お姉ちゃんに{nl}勝っちゃったですよ。{nl}",
-  "en": ""
+  "en": "And Haruka beat Shuko-oneechan!"
  },
  {
   "id": "s09.3A30",
@@ -6387,7 +7038,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "えっ！　柊子に勝ったの？{nl}",
-  "en": ""
+  "en": "What!? You beat Shuko?"
  },
  {
   "id": "s09.3A3C",
@@ -6399,7 +7050,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです。{nl}遥は、運動は苦手ですが、{nl}ボウリングは得意です。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka is bad at sports, but good at bowling."
  },
  {
   "id": "s09.3A54",
@@ -6411,7 +7062,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "投げるポイントを割り出せば{nl}簡単です。{nl}",
-  "en": ""
+  "en": "Once you calculate the right point to throw at, it is easy."
  },
  {
   "id": "s09.3A64",
@@ -6423,7 +7074,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "なんにしてもすごいな………{nl}おめでとう。{nl}",
-  "en": ""
+  "en": "That's incredible either way... Congratulations."
+ },
+ {
+  "id": "s09.3A78",
+  "at": [
+   14968
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}",
+  "en": "Yes, indeed!"
  },
  {
   "id": "s09.3A98",
@@ -6435,7 +7098,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、遥ちゃん。{nl}今度、なにかして遊ぼうか？{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan. Want to play something together sometime?"
  },
  {
   "id": "s09.3AAC",
@@ -6447,7 +7110,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "なにして、遊ぶですか？{nl}",
-  "en": ""
+  "en": "What would we play?"
  },
  {
   "id": "s09.3AB8",
@@ -6459,7 +7122,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "え？　そうだな………{nl}トランプとか、どう？{nl}",
-  "en": ""
+  "en": "Huh? Let's see... How about cards or something?"
  },
  {
   "id": "s09.3ACC",
@@ -6471,7 +7134,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "ホントですか！？{nl}",
-  "en": ""
+  "en": "Really!?"
  },
  {
   "id": "s09.3ADC",
@@ -6483,7 +7146,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "お姉ちゃん達は、{nl}遥とはゲームしてくれないから{nl}すっごく、うれしいです。{nl}",
-  "en": ""
+  "en": "Haruka's sisters will not play games with Haruka, so this makes Haruka very, very happy."
  },
  {
   "id": "s09.3AF0",
@@ -6495,7 +7158,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "なんで？{nl}",
-  "en": ""
+  "en": "How come?"
  },
  {
   "id": "s09.3B00",
@@ -6507,7 +7170,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥は、カードの位置を、{nl}全部、記憶するですから、{nl}トランプでは絶対負けないです。{nl}",
-  "en": ""
+  "en": "Haruka memorizes the position of every single card, so at cards Haruka never loses."
  },
  {
   "id": "s09.3B14",
@@ -6519,7 +7182,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "すごい、記憶力だな………{nl}",
-  "en": ""
+  "en": "That's some memory..."
  },
  {
   "id": "s09.3B34",
@@ -6531,7 +7194,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あっ、<name>。{nl}<name>は、パソコンに、{nl}何かこだわってるですか？{nl}",
-  "en": ""
+  "en": "Ah, <name>. Is there anything you are particular about with your computer?"
  },
  {
   "id": "s09.3B54",
@@ -6543,7 +7206,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "う～ん………{nl}これといっては………{nl}",
-  "en": ""
+  "en": "Hmm... Nothing special, really..."
  },
  {
   "id": "s09.3B64",
@@ -6555,7 +7218,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥は、壁紙もマウスパッドも{nl}み～んな、クマさんにしてるです。{nl}",
-  "en": ""
+  "en": "Haruka's wallpaper and mouse pad and eeeverything else are all teddy bears."
  },
  {
   "id": "s09.3B74",
@@ -6567,7 +7230,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ははは{sigh}{nl}いいね、かわいくって。{nl}",
-  "en": ""
+  "en": "Hahaha{sigh} That's nice. Sounds cute."
  },
  {
   "id": "s09.3B88",
@@ -6579,7 +7242,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです。{nl}すっごく、かわいいですよ。{nl}",
-  "en": ""
+  "en": "Yes, indeed! They are very, very cute."
  },
  {
   "id": "s09.3BAC",
@@ -6591,7 +7254,7 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "………これはもうダメだね。{nl}新しいやつ、買ってもらわないと。{nl}",
-  "en": ""
+  "en": "...Yep, this one's a goner. We've gotta get Dad to buy a new one."
  },
  {
   "id": "s09.3BBC",
@@ -6603,7 +7266,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "お姉ちゃんも、そう思うですか。{nl}遥も、修理できなかったです。{nl}",
-  "en": ""
+  "en": "So you think so too. Even Haruka could not repair it."
  },
  {
   "id": "s09.3BCC",
@@ -6615,7 +7278,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ねえ、どうしたの？{nl}",
-  "en": ""
+  "en": "Hey, what's going on?"
+ },
+ {
+  "id": "s09.3BDC",
+  "at": [
+   15324
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.3BF4",
@@ -6627,7 +7302,7 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "うん、大した事じゃないんだけどね。{nl}",
-  "en": ""
+  "en": "Oh, it's no big deal, really."
  },
  {
   "id": "s09.3C04",
@@ -6639,7 +7314,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥のスタンガンが、{nl}壊れてしまったです{sweat}{nl}",
-  "en": ""
+  "en": "Haruka's stun gun is broken{sweat}"
  },
  {
   "id": "s09.3C14",
@@ -6651,7 +7326,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "スタンガン…………{nl}",
-  "en": ""
+  "en": "Stun gun..."
  },
  {
   "id": "s09.3C20",
@@ -6663,7 +7338,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "護身用にって、{nl}お父さんが買ってくれたです。{nl}",
-  "en": ""
+  "en": "Father bought it for Haruka, for self-defense."
  },
  {
   "id": "s09.3C34",
@@ -6675,7 +7350,7 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "それが壊れちゃってさ{sigh}{nl}今度、新しいのを買わないと。{nl}",
-  "en": ""
+  "en": "And now it's busted{sigh} So we've gotta buy a new one soon."
  },
  {
   "id": "s09.3C44",
@@ -6687,7 +7362,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうだったんだ。{nl}",
-  "en": ""
+  "en": "So that's what it was."
  },
  {
   "id": "s09.3C54",
@@ -6699,7 +7374,7 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "それじゃ、そろそろ行くね。{nl}",
-  "en": ""
+  "en": "Well, I'd better get going!"
  },
  {
   "id": "s09.3C60",
@@ -6711,7 +7386,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "遥も行くです。{nl}",
-  "en": ""
+  "en": "Haruka is going too."
  },
  {
   "id": "s09.3C74",
@@ -6723,21 +7398,31 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "スタンガンか………{nl}物騒な物を持ってるなぁ{sweat}{nl}",
-  "en": ""
+  "en": "A stun gun... That's a pretty dangerous thing to carry around{sweat}"
+ },
+ {
+  "id": "s09.3C98",
+  "at": [
+   15512
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.3CB0",
   "at": [
-   15536,
-   16232,
-   16400
+   15536
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "絵美",
   "scene": 45,
   "jp": "こんにちは。{nl}",
-  "en": ""
+  "en": "Hello."
  },
  {
   "id": "s09.3CBC",
@@ -6749,7 +7434,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やぁ、遥ちゃん、絵美ちゃん。{nl}今日も一緒なんだ。{nl}",
-  "en": ""
+  "en": "Hey, Haruka-chan, Emi-chan. Together again today, I see."
  },
  {
   "id": "s09.3CD0",
@@ -6761,7 +7446,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです！{nl}絵美ちゃんとは、いつも一緒です♪{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka is always together with Emi-chan♪"
  },
  {
   "id": "s09.3CE0",
@@ -6773,7 +7458,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そういえば、二人はいつ頃に{nl}知り合ったの？{nl}",
-  "en": ""
+  "en": "Come to think of it, when did you two meet?"
  },
  {
   "id": "s09.3CF4",
@@ -6785,7 +7470,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "小学校の、１年からです。{nl}",
-  "en": ""
+  "en": "In first grade, in elementary school."
  },
  {
   "id": "s09.3D00",
@@ -6797,7 +7482,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へえ、かなり長いんだね。{nl}",
-  "en": ""
+  "en": "Wow, you go back a long way."
  },
  {
   "id": "s09.3D0C",
@@ -6809,7 +7494,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "ええ。{nl}",
-  "en": ""
+  "en": "Yes, we do."
  },
  {
   "id": "s09.3D1C",
@@ -6821,7 +7506,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "これからも、ずっと一緒です♪{nl}",
-  "en": ""
+  "en": "And we will always be together from now on too♪"
  },
  {
   "id": "s09.3D2C",
@@ -6833,7 +7518,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "そろそろ、私たち行きますね。{nl}",
-  "en": ""
+  "en": "We should be going now."
  },
  {
   "id": "s09.3D3C",
@@ -6845,7 +7530,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "じゃあ、またです。{nl}",
-  "en": ""
+  "en": "See you again, then."
  },
  {
   "id": "s09.3D5C",
@@ -6857,7 +7542,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あ、<name>。{nl}絵美ちゃんを知らないですか？{nl}",
-  "en": ""
+  "en": "Ah, <name>. Have you seen Emi-chan?"
  },
  {
   "id": "s09.3D74",
@@ -6869,7 +7554,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "絵美ちゃん？{nl}",
-  "en": ""
+  "en": "Emi-chan?"
  },
  {
   "id": "s09.3D84",
@@ -6881,7 +7566,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "さっきまで一緒にいたですけど、{nl}いなくなっちゃったです。{nl}",
-  "en": ""
+  "en": "She was with Haruka until just now, but she has disappeared."
  },
  {
   "id": "s09.3D94",
@@ -6893,7 +7578,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "一緒に探してあげるよ。{nl}",
-  "en": ""
+  "en": "I'll help you look for her."
+ },
+ {
+  "id": "s09.3DA4",
+  "at": [
+   15780
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "はいです。{nl}",
+  "en": "Yes, please!"
  },
  {
   "id": "s09.3DB4",
@@ -6905,7 +7602,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "あ、遥ちゃん。{nl}ここにいたのね{sigh}{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. So this is where you were{sigh}"
  },
  {
   "id": "s09.3DC4",
@@ -6917,7 +7614,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、絵美ちゃん。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s09.3DD0",
@@ -6929,7 +7626,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s09.3DE8",
@@ -6941,7 +7638,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "良かったです。{nl}絵美ちゃんが見つかったです♪{nl}",
-  "en": ""
+  "en": "What a relief. We have found Emi-chan♪"
  },
  {
   "id": "s09.3DFC",
@@ -6953,7 +7650,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "それでは、遥たちは行くですね。{nl}",
-  "en": ""
+  "en": "Well then, Haruka and Emi-chan are going now."
  },
  {
   "id": "s09.3E0C",
@@ -6965,7 +7662,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "失礼します。{nl}",
-  "en": ""
+  "en": "Excuse us."
  },
  {
   "id": "s09.3E20",
@@ -6977,7 +7674,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "仲が良いなぁ。{nl}",
-  "en": ""
+  "en": "Those two sure are close."
+ },
+ {
+  "id": "s09.3E40",
+  "at": [
+   15936
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.3E58",
@@ -6989,7 +7698,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "<name>、こんにちは。{nl}",
-  "en": ""
+  "en": "<name>, hello."
  },
  {
   "id": "s09.3E68",
@@ -7001,7 +7710,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、今日も一緒だね。{nl}",
-  "en": ""
+  "en": "Hey, you're together again today."
  },
  {
   "id": "s09.3E78",
@@ -7013,7 +7722,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです♪{nl}遥は、絵美ちゃんと一緒です。{nl}",
-  "en": ""
+  "en": "Yes, indeed♪ Haruka is with Emi-chan."
  },
  {
   "id": "s09.3E8C",
@@ -7025,7 +7734,31 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "今、お花の話をしていたんです。{nl}<name>も、どうですか？{nl}",
-  "en": ""
+  "en": "We were just talking about flowers. Would you like to join us, <name>?"
+ },
+ {
+  "id": "s09.3EA0",
+  "at": [
+   16032
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "うん、そうだね。{nl}",
+  "en": "Yeah, sounds good."
+ },
+ {
+  "id": "s09.3EC0",
+  "at": [
+   16064
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}",
+  "en": "Ah, <name>."
  },
  {
   "id": "s09.3ED8",
@@ -7037,7 +7770,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、どうしたんだい？{nl}",
-  "en": ""
+  "en": "Well now, what's the matter?"
  },
  {
   "id": "s09.3EE4",
@@ -7049,7 +7782,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれれ、悦子さん？{nl}どうして遥ちゃんと一緒にいるの？{nl}",
-  "en": ""
+  "en": "Huh, Etsuko-san? What are you doing with Haruka-chan?"
  },
  {
   "id": "s09.3EF4",
@@ -7061,7 +7794,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いや、なにね。{nl}細かいパーツを、ちょっとね。{nl}",
-  "en": ""
+  "en": "Oh, nothin' much. Just needed some little parts, y'see."
  },
  {
   "id": "s09.3F04",
@@ -7073,7 +7806,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "パーツ？{nl}",
-  "en": ""
+  "en": "Parts?"
  },
  {
   "id": "s09.3F10",
@@ -7085,7 +7818,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それじゃ、あたしゃもう行くよ。{nl}じゃあね。{nl}",
-  "en": ""
+  "en": "Well, I'll be off now. So long, hon."
  },
  {
   "id": "s09.3F24",
@@ -7097,7 +7830,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "それでは、またです。{nl}",
-  "en": ""
+  "en": "Well then, see you again."
  },
  {
   "id": "s09.3F38",
@@ -7109,7 +7842,31 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "なにやら、怪しいことをしてるなぁ{sweat}{nl}",
-  "en": ""
+  "en": "Those two are up to something fishy{sweat}"
+ },
+ {
+  "id": "s09.3F58",
+  "at": [
+   16216
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、こんにちはです。{nl}",
+  "en": "Oh, good afternoon."
+ },
+ {
+  "id": "s09.3F68",
+  "at": [
+   16232
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "こんにちは。{nl}",
+  "en": "Hello."
  },
  {
   "id": "s09.3F74",
@@ -7121,7 +7878,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やあ、二人で何をしてたの？{nl}",
-  "en": ""
+  "en": "Hey, what were you two doing?"
  },
  {
   "id": "s09.3F84",
@@ -7133,7 +7890,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "絵美ちゃんのサーモスタットを、{nl}遥が修理したです。{nl}",
-  "en": ""
+  "en": "Haruka repaired Emi-chan's thermostat."
  },
  {
   "id": "s09.3F94",
@@ -7145,7 +7902,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "サーモスタット？{nl}",
-  "en": ""
+  "en": "Thermostat?"
  },
  {
   "id": "s09.3FA4",
@@ -7157,7 +7914,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "水槽の温度を、一定に保つ機械です。{nl}調子が悪かったので、{nl}遥ちゃんに修理をお願いしたんです。{nl}",
-  "en": ""
+  "en": "It keeps the water in a fish tank at a steady temperature. Mine was acting up, so I asked Haruka-chan to fix it."
  },
  {
   "id": "s09.3FB8",
@@ -7169,7 +7926,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "なるほど。{nl}",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "s09.3FC8",
@@ -7181,7 +7938,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "では、遥たちは行くです。{nl}",
-  "en": ""
+  "en": "Well then, Haruka and Emi-chan are going."
  },
  {
   "id": "s09.3FD8",
@@ -7193,7 +7950,31 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "では、これで失礼しますね。{nl}",
-  "en": ""
+  "en": "Well, excuse us, then."
+ },
+ {
+  "id": "s09.3FF8",
+  "at": [
+   16376
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "遥",
+  "scene": 45,
+  "jp": "あ、<name>です。{nl}",
+  "en": "Ah, it is <name>."
+ },
+ {
+  "id": "s09.4010",
+  "at": [
+   16400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 45,
+  "jp": "こんにちは。{nl}",
+  "en": "Hello."
  },
  {
   "id": "s09.401C",
@@ -7205,7 +7986,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、遥ちゃんと絵美ちゃん。{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan and Emi-chan."
  },
  {
   "id": "s09.4028",
@@ -7217,7 +7998,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "今、<name>の話を{nl}していたんですよ。{nl}",
-  "en": ""
+  "en": "We were just talking about you, <name>."
  },
  {
   "id": "s09.4040",
@@ -7229,7 +8010,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "俺の？{nl}",
-  "en": ""
+  "en": "About me?"
  },
  {
   "id": "s09.404C",
@@ -7241,7 +8022,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "ええ。{nl}",
-  "en": ""
+  "en": "Yes."
  },
  {
   "id": "s09.4058",
@@ -7253,7 +8034,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "どんな話？{nl}",
-  "en": ""
+  "en": "What were you saying?"
  },
  {
   "id": "s09.4068",
@@ -7265,7 +8046,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "それは……………{nl}",
-  "en": ""
+  "en": "Well, that's..."
  },
  {
   "id": "s09.4080",
@@ -7277,7 +8058,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "あ、絵美ちゃん{sigh}{nl}",
-  "en": ""
+  "en": "Ah, Emi-chan{sigh}"
  },
  {
   "id": "s09.4094",
@@ -7289,6 +8070,6 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれれ………？{nl}",
-  "en": ""
+  "en": "Huh...?"
  }
 ]

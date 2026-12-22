@@ -86,8 +86,7 @@
  {
   "id": "s03.0A98",
   "at": [
-   2712,
-   2764
+   2712
   ],
   "n": 1,
   "box": "dialogue",
@@ -131,6 +130,18 @@
   "scene": 37,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s03.0ACC",
+  "at": [
+   2764
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 37,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s03.0ADC",
@@ -226,7 +237,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "や、<name>。{nl}ボクになにか用事？{nl}",
-  "en": ""
+  "en": "Hey, <name>! You need me for something?"
  },
  {
   "id": "s03.0B54",
@@ -238,7 +249,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、特に用ってわけじゃ{nl}ないんだけどね{sigh}{nl}",
-  "en": ""
+  "en": "No, it's not like I need anything in particular{sigh}"
  },
  {
   "id": "s03.0B64",
@@ -250,7 +261,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうなの？{nl}",
-  "en": ""
+  "en": "You don't?"
  },
  {
   "id": "s03.0B74",
@@ -262,20 +273,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "まっ、いいや。{nl}ねえ、前の学校のこととか、{nl}色々聞かせてよ♪{nl}",
-  "en": ""
+  "en": "Eh, whatever! Hey, tell me all about your old school and stuff♪"
  },
  {
   "id": "s03.0B88",
   "at": [
-   2952,
-   7528
+   2952
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、いいよ。{nl}",
-  "en": ""
+  "en": "Sure, okay."
  },
  {
   "id": "s03.0BA0",
@@ -287,7 +297,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "面白そうな学校だったんだね。{nl}ボクも行ってみたかったな。{nl}",
-  "en": ""
+  "en": "Sounds like it was a fun school! I wish I could've gone there, too."
  },
  {
   "id": "s03.0BB0",
@@ -299,7 +309,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、止めたほうがいいよ{sweat}{nl}",
-  "en": ""
+  "en": "No, trust me, you're better off not going{sweat}"
  },
  {
   "id": "s03.0BBC",
@@ -311,7 +321,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あはは♪{nl}それじゃね。{nl}",
-  "en": ""
+  "en": "Ahaha♪ Well, see ya!"
  },
  {
   "id": "s03.0BE0",
@@ -323,7 +333,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、どうしたの？{nl}",
-  "en": ""
+  "en": "Hey, what's up?"
  },
  {
   "id": "s03.0BEC",
@@ -335,7 +345,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、学校のこととか、{nl}色々と聞きたくってさ。{nl}",
-  "en": ""
+  "en": "Well, I wanted to ask you some things about the school and all."
  },
  {
   "id": "s03.0C00",
@@ -347,7 +357,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん、いいよ。{nl}なんでも聞いて。{nl}",
-  "en": ""
+  "en": "Sure, you bet! Ask me anything."
  },
  {
   "id": "s03.0C20",
@@ -359,7 +369,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "こんなとこかな？{nl}",
-  "en": ""
+  "en": "That about covers it, I guess?"
  },
  {
   "id": "s03.0C2C",
@@ -371,7 +381,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、参考になったよ。{nl}",
-  "en": ""
+  "en": "Yeah, that was a big help."
  },
  {
   "id": "s03.0C38",
@@ -383,7 +393,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "また、いつでも聞きに来てよ。{nl}それじゃぁね。{nl}",
-  "en": ""
+  "en": "Come and ask me again anytime! Well, see ya."
  },
  {
   "id": "s03.0C5C",
@@ -395,7 +405,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "や、今日も元気かな？{nl}",
-  "en": ""
+  "en": "Hey, feeling good today, too?"
  },
  {
   "id": "s03.0C68",
@@ -407,7 +417,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "はは、柊子はいつも元気だね。{nl}そうだ、遥ちゃんって、{nl}柊子の妹だよね。{nl}",
-  "en": ""
+  "en": "Haha, you're always full of energy, Shuko. Oh, right. Haruka-chan's your little sister, isn't she?"
  },
  {
   "id": "s03.0C7C",
@@ -419,7 +429,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん、そうだよ。{nl}遥がどうかした？{nl}",
-  "en": ""
+  "en": "Yep, that's right! What about Haruka?"
  },
  {
   "id": "s03.0C8C",
@@ -431,7 +441,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、すごく頭がいいって{nl}聞いたから。{nl}",
-  "en": ""
+  "en": "Oh, I just heard she's really smart."
  },
  {
   "id": "s03.0C9C",
@@ -443,7 +453,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうだよ、すっごく頭がいいんだ。{nl}テストの点なんかも、{nl}ボクより全然上だし。{nl}",
-  "en": ""
+  "en": "She sure is, she's super smart! Even her test scores are way higher than mine."
  },
  {
   "id": "s03.0CB0",
@@ -455,7 +465,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ははは、でも、高校と中学じゃあ、{nl}比べてもしょうがないよ。{nl}",
-  "en": ""
+  "en": "Hahaha, but there's no point comparing high school with middle school."
  },
  {
   "id": "s03.0CC4",
@@ -467,7 +477,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ううん、おんなじ高校のテスト{sweat}{nl}",
-  "en": ""
+  "en": "Nuh-uh. On the same high school test{sweat}"
  },
  {
   "id": "s03.0CD0",
@@ -479,7 +489,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "それは、きついな{sweat}{nl}（俺より頭がよかったりして{sigh}）{nl}",
-  "en": ""
+  "en": "Now that's rough{sweat} (She might even be smarter than me{sigh})"
  },
  {
   "id": "s03.0CF4",
@@ -491,7 +501,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あっ、柊子。{nl}",
-  "en": ""
+  "en": "Oh, Shuko."
  },
  {
   "id": "s03.0D00",
@@ -503,7 +513,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あれ、<name>。{nl}どうかしたの？{nl}",
-  "en": ""
+  "en": "Huh? <name>! What's up?"
  },
  {
   "id": "s03.0D18",
@@ -515,7 +525,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あのさ、恵さんって、{nl}柊子のお姉さんでしょ？{nl}",
-  "en": ""
+  "en": "Say, Shuko, Megumi-san's your older sister, right?"
  },
  {
   "id": "s03.0D28",
@@ -527,7 +537,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん。{nl}あまり、似てないでしょ？{nl}",
-  "en": ""
+  "en": "Yep! We don't look much alike, do we?"
  },
  {
   "id": "s03.0D38",
@@ -539,7 +549,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーん、たしかに{sigh}{nl}",
-  "en": ""
+  "en": "Hmm, no, you sure don't{sigh}"
  },
  {
   "id": "s03.0D44",
@@ -551,7 +561,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "でも、性格は、{nl}けっこうボクに近いんだよ。{nl}",
-  "en": ""
+  "en": "But personality-wise, she's actually a lot like me!"
  },
  {
   "id": "s03.0D54",
@@ -563,7 +573,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "へぇ………意外だ{sigh}{nl}",
-  "en": ""
+  "en": "Huh... That's a surprise{sigh}"
  },
  {
   "id": "s03.0D64",
@@ -575,7 +585,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "それは、どういう意味かな？{nl}",
-  "en": ""
+  "en": "And just what's that supposed to mean?"
  },
  {
   "id": "s03.0D70",
@@ -587,7 +597,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、なんでもないよ{sigh}{nl}",
-  "en": ""
+  "en": "Oh, nothing, nothing{sigh}"
  },
  {
   "id": "s03.0D90",
@@ -599,7 +609,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、もうじき、体育祭だね♪{nl}",
-  "en": ""
+  "en": "Hey, it's almost time for the Sports Festival♪"
  },
  {
   "id": "s03.0DA0",
@@ -611,7 +621,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "<name>にとっては、{nl}はじめての学校行事でしょ？{nl}",
-  "en": ""
+  "en": "It's your very first school event here, right, <name>?"
  },
  {
   "id": "s03.0DB8",
@@ -623,7 +633,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "お互い、がんばろうね♪{nl}",
-  "en": ""
+  "en": "Let's both give it all we've got♪"
  },
  {
   "id": "s03.0DD8",
@@ -635,7 +645,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}あのさ、<name>は、何に出るの？{nl}",
-  "en": ""
+  "en": "Oh, <name>! So, what event are you gonna be in?"
  },
  {
   "id": "s03.0DF8",
@@ -647,7 +657,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "何って……何が？{nl}",
-  "en": ""
+  "en": "In? In what?"
  },
  {
   "id": "s03.0E08",
@@ -659,7 +669,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "体育祭だよ。{nl}もしかして、決まってないの？{nl}",
-  "en": ""
+  "en": "The Sports Festival! Don't tell me you haven't picked yet?"
  },
  {
   "id": "s03.0E18",
@@ -671,7 +681,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、たしか１５００ｍだったかな？{nl}",
-  "en": ""
+  "en": "No, I think it was the 1,500 meters?"
  },
  {
   "id": "s03.0E24",
@@ -683,7 +693,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "へえ、長距離が得意なんだ。{nl}",
-  "en": ""
+  "en": "Whoa, so you're good at long distance!"
  },
  {
   "id": "s03.0E30",
@@ -695,7 +705,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そういうわけでもないよ{sigh}{nl}",
-  "en": ""
+  "en": "I wouldn't go that far{sigh}"
  },
  {
   "id": "s03.0E40",
@@ -707,7 +717,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "応援してるから、がんばってね♪{nl}",
-  "en": ""
+  "en": "I'll be cheering for you, so go for it♪"
  },
  {
   "id": "s03.0E4C",
@@ -719,7 +729,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、がんばるよ。{nl}",
-  "en": ""
+  "en": "Thanks, I'll do my best."
  },
  {
   "id": "s03.0E6C",
@@ -731,7 +741,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、ボクに用事？{nl}",
-  "en": ""
+  "en": "Hey, you looking for me?"
  },
  {
   "id": "s03.0E78",
@@ -743,7 +753,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うん、ちょっと聞きたくて。{nl}柊子は、いつ頃から朱美や智恵と{nl}付き合ってるの？{nl}",
-  "en": ""
+  "en": "Yeah, just a quick question. How long have you been friends with Akemi and Tomoe, Shuko?"
  },
  {
   "id": "s03.0E8C",
@@ -755,7 +765,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うーん………エフィカス学園に{nl}入ってからだから、４年くらいかな？{nl}",
-  "en": ""
+  "en": "Hmmm... Since I started at Efficus Academy, so about four years, I guess?"
  },
  {
   "id": "s03.0E9C",
@@ -767,7 +777,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "結構、長いんだね。{nl}昔から、あんな感じなの？{nl}",
-  "en": ""
+  "en": "That's a pretty long time. Were they always like that?"
  },
  {
   "id": "s03.0EB0",
@@ -779,7 +789,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん、そうだよ。{nl}ずーっと、こんな調子なんだ♪{nl}",
-  "en": ""
+  "en": "Yep, sure were! We've been like this the whooole time♪"
  },
  {
   "id": "s03.0ED4",
@@ -791,20 +801,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}もう秋だよね。{nl}",
-  "en": ""
+  "en": "Oh, <name>! It's fall already, huh?"
  },
  {
   "id": "s03.0EEC",
   "at": [
-   3820,
-   5476
+   3820
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだね。{nl}",
-  "en": ""
+  "en": "Sure is."
  },
  {
   "id": "s03.0EFC",
@@ -816,7 +825,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "秋といえばスポーツの秋と、{nl}食欲の秋だよね♪{nl}",
-  "en": ""
+  "en": "And fall is the season for sports, and the season for eating♪"
  },
  {
   "id": "s03.0F0C",
@@ -828,7 +837,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "読書の秋ってのもあるよ。{nl}",
-  "en": ""
+  "en": "They call it the season for reading, too, you know."
  },
  {
   "id": "s03.0F1C",
@@ -840,7 +849,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そういうのはパス。{nl}",
-  "en": ""
+  "en": "I'll pass on that one."
  },
  {
   "id": "s03.0F2C",
@@ -852,7 +861,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "智恵とかは、似合うんだけどね。{nl}",
-  "en": ""
+  "en": "It suits somebody like Tomoe, though."
  },
  {
   "id": "s03.0F4C",
@@ -864,7 +873,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}ねえ、スポーツとかさ、{nl}体を動かすのは好き？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Hey, do you like sports and stuff? Y'know, moving around?"
  },
  {
   "id": "s03.0F68",
@@ -876,7 +885,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "けっこう好きかな。{nl}",
-  "en": ""
+  "en": "Yeah, I like it quite a bit."
  },
  {
   "id": "s03.0F78",
@@ -888,7 +897,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "じゃあさ、今度一緒に、走ろうよ。{nl}",
-  "en": ""
+  "en": "Then let's go running together sometime!"
  },
  {
   "id": "s03.0F88",
@@ -900,7 +909,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "３０ｋｍくらい。{nl}いい運動になるよ♪{nl}",
-  "en": ""
+  "en": "About 30 kilometers. It's a great workout♪"
  },
  {
   "id": "s03.0F98",
@@ -912,7 +921,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーん、考えとく{sigh}{nl}",
-  "en": ""
+  "en": "Uhhh, I'll think about it{sigh}"
  },
  {
   "id": "s03.0FB8",
@@ -924,7 +933,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれあれ？{nl}どうしたんだ？{nl}",
-  "en": ""
+  "en": "Whoa, hey. What's the matter?"
  },
  {
   "id": "s03.0FC8",
@@ -936,20 +945,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}もうじきテストだね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. It's almost test time, huh..."
  },
  {
   "id": "s03.0FE0",
   "at": [
-   4064,
-   9080
+   4064
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "あ、ああ………{nl}",
-  "en": ""
+  "en": "Y-Yeah..."
  },
  {
   "id": "s03.0FEC",
@@ -961,7 +969,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うちは、点数が低いと{nl}怒られるんだよ{sweat}{nl}また怒られちゃうなぁ………{nl}",
-  "en": ""
+  "en": "I get yelled at when my scores are low{sweat} I'm gonna get yelled at again..."
  },
  {
   "id": "s03.1000",
@@ -973,7 +981,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そう思ったら、勉強しなさい{sigh}{nl}",
-  "en": ""
+  "en": "If you know that, then go study{sigh}"
  },
  {
   "id": "s03.100C",
@@ -985,7 +993,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "それも嫌だなー{sweat}{nl}",
-  "en": ""
+  "en": "I don't wanna do that, eitherrr{sweat}"
  },
  {
   "id": "s03.102C",
@@ -997,7 +1005,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "やあ、柊子。{nl}ブルーだね…………{sweat}{nl}",
-  "en": ""
+  "en": "Hey, Shuko. You look down...{sweat}"
  },
  {
   "id": "s03.103C",
@@ -1009,7 +1017,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "もうすぐテストだよ～{sweat}{nl}怒られるよ～{sweat}{nl}",
-  "en": ""
+  "en": "It's almost test tiiime{sweat} I'm gonna get yelled aaat{sweat}"
  },
  {
   "id": "s03.104C",
@@ -1021,7 +1029,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そんなに、親が厳しいの？{nl}",
-  "en": ""
+  "en": "Are your parents that strict?"
  },
  {
   "id": "s03.1058",
@@ -1033,7 +1041,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ううん………{nl}智恵と、まりあ先生が怒るの………{sweat}{nl}",
-  "en": ""
+  "en": "Nuh-uh... It's Tomoe and Maria-sensei who yell at me...{sweat}"
  },
  {
   "id": "s03.1068",
@@ -1045,37 +1053,31 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーむ………それは大変だ{sigh}{nl}",
-  "en": ""
+  "en": "Hmm... That does sound rough{sigh}"
  },
  {
   "id": "s03.1088",
   "at": [
-   4232,
-   5024,
-   5552,
-   6316,
-   7664,
-   15736
+   4232
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s03.10A0",
   "at": [
-   4256,
-   15760
+   4256
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "まりあ",
   "scene": 40,
   "jp": "どうかしましたか？{nl}",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "s03.10AC",
@@ -1088,7 +1090,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あ…………{nl}何があったんですか？{nl}",
-  "en": ""
+  "en": "Oh... Did something happen here?"
  },
  {
   "id": "s03.10BC",
@@ -1101,7 +1103,7 @@
   "speaker": "まりあ",
   "scene": 40,
   "jp": "深見さんが、また補習を{nl}サボったので、お説教中です。{nl}",
-  "en": ""
+  "en": "Fukami-san has skipped her make-up class yet again, so I am in the middle of lecturing her."
  },
  {
   "id": "s03.10D0",
@@ -1114,7 +1116,7 @@
   "speaker": "まりあ",
   "scene": 40,
   "jp": "あなたこそ、何をしているのですか？{nl}",
-  "en": ""
+  "en": "And you? What are you doing here?"
  },
  {
   "id": "s03.10DC",
@@ -1127,7 +1129,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "し、失礼しました{sigh}{nl}",
-  "en": ""
+  "en": "S-Sorry to interrupt{sigh}"
  },
  {
   "id": "s03.10FC",
@@ -1139,7 +1141,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、最近、寒くなってきたね。{nl}",
-  "en": ""
+  "en": "Hey, it's been getting cold lately, huh?"
  },
  {
   "id": "s03.1108",
@@ -1151,7 +1153,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ。{nl}でも、柊子は相変わらず元気だね。{nl}",
-  "en": ""
+  "en": "Yeah. You're as lively as ever, though, Shuko."
  },
  {
   "id": "s03.111C",
@@ -1163,7 +1165,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そりゃそうだよ。{nl}ボクは寒いのは好きだもん♪{nl}",
-  "en": ""
+  "en": "Well, sure I am! I like the cold♪"
  },
  {
   "id": "s03.112C",
@@ -1175,7 +1177,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "なるほどね。{nl}",
-  "en": ""
+  "en": "That explains it."
  },
  {
   "id": "s03.114C",
@@ -1187,7 +1189,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ、<name>。{nl}ちゃんと、遅刻しないで{nl}学校に来てる？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Are you getting to school on time like you should?"
  },
  {
   "id": "s03.1168",
@@ -1199,7 +1201,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、大丈夫。{nl}",
-  "en": ""
+  "en": "Yeah, no problem."
  },
  {
   "id": "s03.1174",
@@ -1211,20 +1213,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "よかった。{nl}",
-  "en": ""
+  "en": "Oh, good."
  },
  {
   "id": "s03.1180",
   "at": [
-   4480,
-   7164
+   4480
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "どうかしたの？{nl}",
-  "en": ""
+  "en": "Why do you ask?"
  },
  {
   "id": "s03.118C",
@@ -1236,7 +1237,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "エフィカスって特殊な環境でしょ？{nl}だから、入学していきなり{nl}辞めちゃった人もいるの。{nl}",
-  "en": ""
+  "en": "Well, Efficus is kind of an unusual place, right? So some people start here and then quit right away."
  },
  {
   "id": "s03.11A0",
@@ -1248,7 +1249,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "えっ！？{nl}もったいない{sigh}{nl}",
-  "en": ""
+  "en": "What!? What a waste{sigh}"
  },
  {
   "id": "s03.11B0",
@@ -1260,7 +1261,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "だよねー{sigh}{nl}せっかく苦しい受験して{nl}入ったのにね。{nl}",
-  "en": ""
+  "en": "I know, right{sigh} After they went through those awful entrance exams to get in and all."
  },
  {
   "id": "s03.11C4",
@@ -1272,21 +1273,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "（ちょっと意味は違うけど……{sigh}）{nl}",
-  "en": ""
+  "en": "(That's not quite the waste I had in mind...{sigh})"
  },
  {
   "id": "s03.11E4",
   "at": [
-   4580,
-   5400,
-   8344
+   4580
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "やぁ、柊子。{nl}",
-  "en": ""
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.11F4",
@@ -1298,7 +1297,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー♪{nl}今日も元気そうだね。{nl}",
-  "en": ""
+  "en": "Heya♪ You look full of pep today, too!"
  },
  {
   "id": "s03.1204",
@@ -1310,7 +1309,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そう？{nl}",
-  "en": ""
+  "en": "I do?"
  },
  {
   "id": "s03.1214",
@@ -1322,7 +1321,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん、いつも元気に、{nl}動き回ってるじゃない。{nl}",
-  "en": ""
+  "en": "Yep! You're always running around, full of energy."
  },
  {
   "id": "s03.1228",
@@ -1334,7 +1333,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "<name>は、絶対に{nl}病気はしそうに無いね♪{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "I bet you never, ever get sick, <name>♪ Well, see ya!"
  },
  {
   "id": "s03.1248",
@@ -1346,26 +1345,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーむ……誉められたのかな？{nl}",
-  "en": ""
+  "en": "Hmm... Was that a compliment?"
  },
  {
   "id": "s03.1268",
   "at": [
-   4712,
-   7804,
-   8504,
-   8576,
-   9220,
-   10520,
-   11308,
-   13036
+   4712
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー、<name>。{nl}",
-  "en": ""
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.127C",
@@ -1377,7 +1369,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "やぁ、柊子。{nl}そういえば、遥ちゃんと柊子って、{nl}あんまり似てないね。{nl}",
-  "en": ""
+  "en": "Hey, Shuko. You know, you and Haruka-chan don't look much alike."
  },
  {
   "id": "s03.1294",
@@ -1389,7 +1381,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あははっ、遥は小さいでしょ？{nl}",
-  "en": ""
+  "en": "Ahaha! 'Cause Haruka's so little, right?"
  },
  {
   "id": "s03.12A4",
@@ -1401,7 +1393,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "でも、ボクも中学の頃は、{nl}小さかったんだよ。{nl}",
-  "en": ""
+  "en": "But I was little in middle school, too, y'know."
  },
  {
   "id": "s03.12B4",
@@ -1413,7 +1405,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうなの？{nl}",
-  "en": ""
+  "en": "You were?"
  },
  {
   "id": "s03.12C0",
@@ -1425,7 +1417,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん。{nl}だから、遥もすぐに大きくなるよ。{nl}",
-  "en": ""
+  "en": "Yep! So Haruka's gonna shoot up in no time."
  },
  {
   "id": "s03.12D8",
@@ -1437,7 +1429,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "大きくなった遥ちゃんか………{nl}ちょっと、想像できないな{sigh}{nl}",
-  "en": ""
+  "en": "A big, tall Haruka-chan, huh... I can't really picture it{sigh}"
  },
  {
   "id": "s03.12FC",
@@ -1449,7 +1441,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、<name>。{nl}何か用？{nl}",
-  "en": ""
+  "en": "Hey, <name>! Need something?"
  },
  {
   "id": "s03.1314",
@@ -1461,7 +1453,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、ちょっとね。{nl}柊子って、どんな所が好き？{nl}",
-  "en": ""
+  "en": "Yeah, kind of. What sort of places do you like, Shuko?"
  },
  {
   "id": "s03.1324",
@@ -1473,7 +1465,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボク？　そうだなぁ…………{nl}",
-  "en": ""
+  "en": "Me? Lemme see..."
  },
  {
   "id": "s03.1334",
@@ -1485,7 +1477,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "食べ物屋さんと、{nl}運動できるところが好き♪{nl}",
-  "en": ""
+  "en": "I like places to eat, and places where you can play sports♪"
  },
  {
   "id": "s03.1344",
@@ -1497,7 +1489,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "（……わかりやすいなぁ{sigh}）{nl}",
-  "en": ""
+  "en": "(...She's an open book{sigh})"
  },
  {
   "id": "s03.1364",
@@ -1509,7 +1501,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、そろそろ文化祭だね♪{nl}",
-  "en": ""
+  "en": "Hey, it's almost time for the Culture Festival♪"
  },
  {
   "id": "s03.1370",
@@ -1521,7 +1513,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うれしそうだね。{nl}",
-  "en": ""
+  "en": "You look happy about it."
  },
  {
   "id": "s03.137C",
@@ -1533,25 +1525,31 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "授業がないだけでも、最高だよ♪{nl}早く、文化祭の日にならないかな。{nl}",
-  "en": ""
+  "en": "No classes! That alone makes it the best♪ I wish the Culture Festival would hurry up and get here!"
+ },
+ {
+  "id": "s03.13A0",
+  "at": [
+   5024
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s03.13B4",
   "at": [
-   5044,
-   5540,
-   7652,
-   10364,
-   10712,
-   14652,
-   15444
+   5044
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "やあ、柊子。{nl}",
-  "en": ""
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.13C0",
@@ -1563,7 +1561,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "<name>が転校して来てから、{nl}もう１ヶ月以上たったね。{nl}",
-  "en": ""
+  "en": "It's been over a month since you transferred here, huh, <name>?"
  },
  {
   "id": "s03.13D8",
@@ -1575,7 +1573,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "どお？{nl}もうすっかり、なれたんじゃない？{nl}",
-  "en": ""
+  "en": "So? I bet you're totally used to it by now, right?"
  },
  {
   "id": "s03.13E8",
@@ -1587,7 +1585,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだね。{nl}すっかりなれたかな。{nl}",
-  "en": ""
+  "en": "Yeah. I guess I'm completely used to it."
  },
  {
   "id": "s03.13F8",
@@ -1599,7 +1597,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうだよね。{nl}すっかりなじんでるもんね♪{nl}",
-  "en": ""
+  "en": "Thought so! You fit right in♪"
  },
  {
   "id": "s03.140C",
@@ -1611,20 +1609,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "じゃ、そろそろボクは行くね。{nl}",
-  "en": ""
+  "en": "Well, I'd better get going!"
  },
  {
   "id": "s03.1418",
   "at": [
-   5144,
-   8012
+   5144
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、またね。{nl}",
-  "en": ""
+  "en": "Yeah, see you."
  },
  {
   "id": "s03.1438",
@@ -1636,7 +1633,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ふうー…………{sweat}{nl}",
-  "en": ""
+  "en": "Haaah...{sweat}"
  },
  {
   "id": "s03.1444",
@@ -1648,7 +1645,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれ、どうかしたの？{nl}もしかして、変なものでも食べた？{nl}",
-  "en": ""
+  "en": "Huh? What's the matter? Did you eat something weird?"
  },
  {
   "id": "s03.1458",
@@ -1660,7 +1657,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "違うよぉ………{nl}昨夜、遥の部屋で遊んでるときにさ、{nl}",
-  "en": ""
+  "en": "Nooo... Last night, I was messing around in Haruka's room, and, well..."
  },
  {
   "id": "s03.146C",
@@ -1672,7 +1669,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ついついパソコンを蹴っちゃって{sweat}{nl}いろいろやったんだけど、{nl}動かないんだよぉ～………{nl}",
-  "en": ""
+  "en": "I went and kicked her computer{sweat} I tried all kinds of stuff, but it won't wooork..."
  },
  {
   "id": "s03.1480",
@@ -1684,7 +1681,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "げげ！{nl}",
-  "en": ""
+  "en": "Yikes!"
  },
  {
   "id": "s03.148C",
@@ -1696,7 +1693,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "遥、怒ってるだろうなぁ………{sweat}{nl}",
-  "en": ""
+  "en": "Haruka's gonna be so mad at me...{sweat}"
  },
  {
   "id": "s03.14A0",
@@ -1708,7 +1705,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "それは、壮絶に怒られるだろう{sweat}{nl}ご愁傷さま{sigh}{nl}",
-  "en": ""
+  "en": "Oh, she'll be mad, all right. On an epic scale{sweat} My condolences{sigh}"
  },
  {
   "id": "s03.14C4",
@@ -1720,7 +1717,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー♪{nl}もうすぐ、修学旅行だね。{nl}",
-  "en": ""
+  "en": "Heya♪ It's almost time for the school trip!"
  },
  {
   "id": "s03.14D4",
@@ -1732,7 +1729,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、楽しみだね。{nl}",
-  "en": ""
+  "en": "Yeah, I'm looking forward to it."
  },
  {
   "id": "s03.14E4",
@@ -1744,7 +1741,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん♪{nl}すっごく楽しみだよ。{nl}",
-  "en": ""
+  "en": "Me too♪ I can't wait!"
  },
  {
   "id": "s03.14F8",
@@ -1756,7 +1753,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "じゃ、またねー。{nl}",
-  "en": ""
+  "en": "Well, see yaaa!"
+ },
+ {
+  "id": "s03.1518",
+  "at": [
+   5400
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "やぁ、柊子。{nl}",
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.1524",
@@ -1768,7 +1777,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}そういえばさ、<name>は、{nl}旅行とかに、よく行くの？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Say, do you go on trips and stuff a lot?"
  },
  {
   "id": "s03.1548",
@@ -1780,7 +1789,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、そうでもないよ。{nl}",
-  "en": ""
+  "en": "No, not that much."
  },
  {
   "id": "s03.1558",
@@ -1792,7 +1801,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "じゃあ、修学旅行は楽しみじゃない？{nl}",
-  "en": ""
+  "en": "Then aren't you excited about the school trip?"
+ },
+ {
+  "id": "s03.1564",
+  "at": [
+   5476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "そうだね。{nl}",
+  "en": "Yeah, I am."
  },
  {
   "id": "s03.1574",
@@ -1804,7 +1825,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボクはもうドキドキしちゃって。{nl}",
-  "en": ""
+  "en": "My heart's already going a mile a minute!"
  },
  {
   "id": "s03.1584",
@@ -1816,33 +1837,55 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "早く、１６日にならないかな♪{nl}",
-  "en": ""
+  "en": "I wish the 16th would hurry up and get here♪"
+ },
+ {
+  "id": "s03.15A4",
+  "at": [
+   5540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "やあ、柊子。{nl}",
+  "en": "Hey, Shuko."
+ },
+ {
+  "id": "s03.15B0",
+  "at": [
+   5552
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s03.15C8",
   "at": [
-   5576,
-   7688
+   5576
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、今年は雪、降るかな？{nl}",
-  "en": ""
+  "en": "Hey, you think it'll snow this year?"
  },
  {
   "id": "s03.15D4",
   "at": [
-   5588,
-   7700
+   5588
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "どうかな？{nl}",
-  "en": ""
+  "en": "Who knows?"
  },
  {
   "id": "s03.15E0",
@@ -1855,20 +1898,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボクね、雪って大好きなんだ♪{nl}たくさん降らないかなー。{nl}",
-  "en": ""
+  "en": "I just love snow♪ I hope we get tons of it!"
  },
  {
   "id": "s03.15F0",
   "at": [
-   5616,
-   7728
+   5616
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 40,
   "jp": "積もるくらいに？{nl}",
-  "en": ""
+  "en": "Enough to pile up?"
  },
  {
   "id": "s03.1600",
@@ -1880,7 +1922,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん♪{nl}",
-  "en": ""
+  "en": "Yep♪"
  },
  {
   "id": "s03.1610",
@@ -1893,7 +1935,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "２ｍくらい積もると、{nl}すごく嬉しいな。{nl}",
-  "en": ""
+  "en": "If it piled up about two meters, I'd be super happy!"
  },
  {
   "id": "s03.1620",
@@ -1906,7 +1948,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そりゃあ、無理だろぅ{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, that's not gonna happen{sigh}"
  },
  {
   "id": "s03.1640",
@@ -1918,7 +1960,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー、<name>♪{nl}もう鍋の季節だね。{nl}",
-  "en": ""
+  "en": "Heya, <name>♪ It's hot pot season already!"
  },
  {
   "id": "s03.1658",
@@ -1930,7 +1972,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだなぁ………{nl}もうそんな時期か。{nl}",
-  "en": ""
+  "en": "Yeah, I guess so... That time of year already, huh?"
  },
  {
   "id": "s03.166C",
@@ -1942,7 +1984,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "今年は、活きのいいタコを{nl}入れるんだ。{nl}楽しみだなー♪{nl}",
-  "en": ""
+  "en": "This year, we're putting in a real lively octopus! I can't wait♪"
  },
  {
   "id": "s03.1688",
@@ -1954,7 +1996,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "………タコ鍋？{nl}",
-  "en": ""
+  "en": "...Octopus hot pot?"
  },
  {
   "id": "s03.16A8",
@@ -1966,7 +2008,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "よっ！{nl}楽しんで生きてる？{nl}",
-  "en": ""
+  "en": "Yo! Are you living life to the fullest?"
  },
  {
   "id": "s03.16B8",
@@ -1978,7 +2020,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ずいぶんテンションが高いな{sigh}{nl}なにかあったの？{nl}",
-  "en": ""
+  "en": "You're awfully hyped up{sigh} Did something happen?"
  },
  {
   "id": "s03.16CC",
@@ -1990,7 +2032,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "これからあるんだよ。{nl}",
-  "en": ""
+  "en": "Not yet, but it's going to!"
  },
  {
   "id": "s03.16DC",
@@ -2002,7 +2044,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "たっのしみだなー♪{nl}",
-  "en": ""
+  "en": "I can't waaait♪"
  },
  {
   "id": "s03.16F0",
@@ -2014,7 +2056,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "はて……………？{nl}ああ、もうじき、球技大会だ{sigh}{nl}",
-  "en": ""
+  "en": "What could it be...? Oh, right, the Ball Game Tournament's coming up{sigh}"
  },
  {
   "id": "s03.1714",
@@ -2026,7 +2068,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、ちょうどよかった。{nl}少し、聞きたい事があるんだけど。{nl}",
-  "en": ""
+  "en": "Oh, perfect timing! There's something I wanna ask you."
  },
  {
   "id": "s03.1724",
@@ -2038,7 +2080,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "何かな？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s03.1730",
@@ -2050,7 +2092,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "女の子って、どんな物をプレゼント{nl}されると喜ぶかな？{nl}",
-  "en": ""
+  "en": "What kind of present makes a girl happy?"
  },
  {
   "id": "s03.1740",
@@ -2062,7 +2104,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "…………なんだって？{nl}",
-  "en": ""
+  "en": "...Come again?"
  },
  {
   "id": "s03.174C",
@@ -2074,7 +2116,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ほら、<name>って、{nl}こういう事に詳しそうだから。{nl}",
-  "en": ""
+  "en": "Well, you just seem like you'd know all about this stuff, <name>."
  },
  {
   "id": "s03.1764",
@@ -2086,7 +2128,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、それは………{nl}相手によるんじゃないかな？{nl}",
-  "en": ""
+  "en": "Well, I mean... doesn't that depend on who it's for?"
  },
  {
   "id": "s03.1774",
@@ -2098,7 +2140,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "相手は遥なんだけどね。{nl}もうじき、遥の誕生日なんだよ。{nl}",
-  "en": ""
+  "en": "It's for Haruka. Her birthday's coming up!"
  },
  {
   "id": "s03.1784",
@@ -2110,7 +2152,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、なるほど。{nl}そういう事なら、柊子らしいものを{nl}あげたほうが喜ぶんじゃないかな？{nl}",
-  "en": ""
+  "en": "Oh, I get it. In that case, wouldn't she be happiest with something that's very you, Shuko?"
  },
  {
   "id": "s03.1798",
@@ -2122,7 +2164,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボクらしいものか………{nl}",
-  "en": ""
+  "en": "Something that's very me, huh..."
  },
  {
   "id": "s03.17A8",
@@ -2134,7 +2176,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん、わかった。{nl}もうちょっと考えてみるね♪{nl}",
-  "en": ""
+  "en": "Okay, got it! I'll think about it some more♪"
  },
  {
   "id": "s03.17CC",
@@ -2146,7 +2188,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "や、<name>。{nl}もう、秋も終わりだね。{nl}",
-  "en": ""
+  "en": "Hey, <name>. Fall's just about over, huh?"
  },
  {
   "id": "s03.17E4",
@@ -2158,7 +2200,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "寂しい？{nl}",
-  "en": ""
+  "en": "Does that make you sad?"
  },
  {
   "id": "s03.17F0",
@@ -2170,7 +2212,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうだね。{nl}もう、柿や栗の季節は{nl}終わっちゃうんだよね。{nl}",
-  "en": ""
+  "en": "Yeah. It means persimmon and chestnut season is over, too."
  },
  {
   "id": "s03.1804",
@@ -2182,25 +2224,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "おいおい{sigh}{nl}",
-  "en": ""
+  "en": "Oh, come on{sigh}"
  },
  {
   "id": "s03.1824",
   "at": [
-   6180,
-   8152,
-   10444,
-   11064,
-   11480,
-   11908,
-   13308
+   6180
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、<name>。{nl}",
-  "en": ""
+  "en": "Hey, <name>!"
  },
  {
   "id": "s03.1838",
@@ -2212,7 +2248,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、<name>は、{nl}男子部に友達はいないの？{nl}",
-  "en": ""
+  "en": "Say, <name>, don't you have any friends in the boys' division?"
  },
  {
   "id": "s03.1850",
@@ -2224,7 +2260,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "なんで？{nl}",
-  "en": ""
+  "en": "Why do you ask?"
  },
  {
   "id": "s03.185C",
@@ -2236,7 +2272,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "普段、男の子と一緒のところを{nl}見ないからさ。{nl}",
-  "en": ""
+  "en": "'Cause I never really see you with other guys."
  },
  {
   "id": "s03.186C",
@@ -2248,7 +2284,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、ちゃんといるよ。{nl}一緒に行動は、しないけどね{sigh}{nl}",
-  "en": ""
+  "en": "No, I've got friends, all right. We just don't hang out much{sigh}"
  },
  {
   "id": "s03.187C",
@@ -2260,7 +2296,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "なら、いいんだけどさ。{nl}",
-  "en": ""
+  "en": "Well, okay, if you say so."
  },
  {
   "id": "s03.188C",
@@ -2272,7 +2308,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "じゃぁ、またね♪{nl}",
-  "en": ""
+  "en": "Well, see ya♪"
+ },
+ {
+  "id": "s03.18AC",
+  "at": [
+   6316
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s03.18C4",
@@ -2284,7 +2332,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、お願いがあるんだけど。{nl}",
-  "en": ""
+  "en": "Hey, I've got a favor to ask."
  },
  {
   "id": "s03.18D0",
@@ -2296,7 +2344,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "なんだい？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s03.18DC",
@@ -2308,7 +2356,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "今度さ、間接技、かけていい？{nl}",
-  "en": ""
+  "en": "Can I put you in a joint lock sometime?"
  },
  {
   "id": "s03.18E8",
@@ -2320,7 +2368,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s03.18F4",
@@ -2332,7 +2380,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボクね、どうしても間接技が{nl}苦手なんだよ。{nl}それでね……………{nl}",
-  "en": ""
+  "en": "See, I'm just hopeless at joint locks, no matter what I do. So, well..."
  },
  {
   "id": "s03.1908",
@@ -2344,7 +2392,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "練習台になれと………{sweat}{nl}",
-  "en": ""
+  "en": "So you want me to be your practice dummy...{sweat}"
  },
  {
   "id": "s03.1914",
@@ -2356,7 +2404,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "だめ…………？{nl}",
-  "en": ""
+  "en": "No good...?"
  },
  {
   "id": "s03.1920",
@@ -2368,7 +2416,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "………まあ、少しくらいなら{sweat}{nl}",
-  "en": ""
+  "en": "...Well, I guess a little would be okay{sweat}"
  },
  {
   "id": "s03.1930",
@@ -2380,7 +2428,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ほんとに！？{nl}やったぁ！　ありがとう♪{nl}今度、楽しみにしてるね♪{nl}",
-  "en": ""
+  "en": "Really!? All riiight! Thank you♪ I'm looking forward to it♪"
  },
  {
   "id": "s03.194C",
@@ -2392,7 +2440,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "無ぼうな事を言ってしまったかも{sigh}{nl}",
-  "en": ""
+  "en": "I may have just agreed to something very reckless{sigh}"
  },
  {
   "id": "s03.196C",
@@ -2404,7 +2452,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}今日は冷えるね。{nl}",
-  "en": ""
+  "en": "Oh, <name>! Chilly today, huh?"
  },
  {
   "id": "s03.1984",
@@ -2416,7 +2464,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そういえば、柊子は夏と冬と、{nl}どっちが好き？{nl}",
-  "en": ""
+  "en": "Say, Shuko, which do you like better, summer or winter?"
  },
  {
   "id": "s03.1998",
@@ -2428,7 +2476,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボクはどっちも好きだよ♪{nl}",
-  "en": ""
+  "en": "I like 'em both♪"
  },
  {
   "id": "s03.19A4",
@@ -2440,7 +2488,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "はは、柊子らしいや。{nl}",
-  "en": ""
+  "en": "Haha, that's just like you, Shuko."
  },
  {
   "id": "s03.19C4",
@@ -2452,7 +2500,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "やっ、柊子。{nl}",
-  "en": ""
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.19D4",
@@ -2464,7 +2512,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>。{nl}やほー♪{nl}",
-  "en": ""
+  "en": "Oh, <name>! Heya♪"
  },
  {
   "id": "s03.19EC",
@@ -2476,7 +2524,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえねえ、今度、遊びに行こうよ。{nl}",
-  "en": ""
+  "en": "Hey, hey, let's go hang out somewhere sometime!"
  },
  {
   "id": "s03.19F8",
@@ -2488,7 +2536,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あ、ああ………{nl}いつがいい？{nl}",
-  "en": ""
+  "en": "S-Sure... When's good for you?"
  },
  {
   "id": "s03.1A0C",
@@ -2500,7 +2548,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うーん………{nl}",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "s03.1A1C",
@@ -2512,7 +2560,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "特に考えてないや{sigh}{nl}",
-  "en": ""
+  "en": "I didn't really think that far{sigh}"
  },
  {
   "id": "s03.1A2C",
@@ -2524,7 +2572,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "決まったら、教えてね。{nl}",
-  "en": ""
+  "en": "Let me know when you've picked a day!"
  },
  {
   "id": "s03.1A40",
@@ -2536,7 +2584,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あ……行っちゃった{sweat}{nl}",
-  "en": ""
+  "en": "Oh... And she's gone{sweat}"
  },
  {
   "id": "s03.1A60",
@@ -2548,7 +2596,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やぁ、<name>。{nl}もう１２月だよ。{nl}月日の経つのは早いね。{nl}",
-  "en": ""
+  "en": "Hey, <name>! It's December already. Time sure flies!"
  },
  {
   "id": "s03.1A7C",
@@ -2560,7 +2608,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだよなぁ………{nl}エフィカスに来て、{nl}もう２ヶ月が過ぎたのか。{nl}",
-  "en": ""
+  "en": "It really does... It's been two months already since I came to Efficus, huh?"
  },
  {
   "id": "s03.1A94",
@@ -2572,7 +2620,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "この調子なら、夏もすぐだよね♪{nl}楽しみだなっと。{nl}",
-  "en": ""
+  "en": "At this rate, it'll be summer in no time♪ Can't wait!"
  },
  {
   "id": "s03.1AAC",
@@ -2584,7 +2632,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "春を忘れているぞ………{sweat}{nl}",
-  "en": ""
+  "en": "You're forgetting about spring...{sweat}"
  },
  {
   "id": "s03.1ACC",
@@ -2596,7 +2644,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あ、<name>{sweat}{nl}",
-  "en": ""
+  "en": "Oh, <name>{sweat}"
  },
  {
   "id": "s03.1AE0",
@@ -2608,7 +2656,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれ、元気が無いね。{nl}変なものでも食べたの？{nl}",
-  "en": ""
+  "en": "Huh, you don't look so good. Did you eat something weird?"
  },
  {
   "id": "s03.1AF0",
@@ -2620,7 +2668,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "よくわかったね…………{nl}毎年恒例なんだけど、{nl}朱美と智恵で闇鍋を食べたの。{nl}",
-  "en": ""
+  "en": "How'd you know...? We do it every year. Akemi, Tomoe and I had a mystery hot pot in the dark."
  },
  {
   "id": "s03.1B04",
@@ -2632,7 +2680,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "闇鍋…………{sweat}{nl}",
-  "en": ""
+  "en": "A mystery hot pot...{sweat}"
  },
  {
   "id": "s03.1B10",
@@ -2644,7 +2692,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "まさか、イカの中にワサビが{nl}詰まってるなんて………{sweat}{nl}",
-  "en": ""
+  "en": "Who'd have thought the squid would be stuffed with wasabi...{sweat}"
  },
  {
   "id": "s03.1B28",
@@ -2656,7 +2704,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "恐ろしいことをやってるなぁ{sweat}{nl}",
-  "en": ""
+  "en": "You girls do some terrifying things{sweat}"
  },
  {
   "id": "s03.1B48",
@@ -2668,7 +2716,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれ、柊子？{nl}",
-  "en": ""
+  "en": "Huh? Shuko?"
  },
  {
   "id": "s03.1B54",
@@ -2680,7 +2728,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ザリガニは反則だよぅ………{nl}",
-  "en": ""
+  "en": "Crayfish are against the ruuules..."
  },
  {
   "id": "s03.1B68",
@@ -2692,7 +2740,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "何かをつぶやきながら{nl}行ってしまった{sweat}{nl}",
-  "en": ""
+  "en": "She wandered off, mumbling something{sweat}"
  },
  {
   "id": "s03.1B8C",
@@ -2704,7 +2752,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "むーーーーーー………{sweat}{nl}",
-  "en": ""
+  "en": "Mrrrrrrgh...{sweat}"
  },
  {
   "id": "s03.1B98",
@@ -2716,7 +2764,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "相変わらずというか、何というか{sigh}{nl}もうじき、期末試験だね。{nl}",
-  "en": ""
+  "en": "Same as ever, I guess you could say{sigh} It's almost time for finals, huh?"
  },
  {
   "id": "s03.1BA8",
@@ -2728,7 +2776,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "お願い、言わないで………{sweat}{nl}",
-  "en": ""
+  "en": "Please, don't say it...{sweat}"
  },
  {
   "id": "s03.1BC8",
@@ -2740,7 +2788,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、<name>。{nl}<name>って、頭いいの？{nl}",
-  "en": ""
+  "en": "Hey, <name>. Are you smart?"
  },
  {
   "id": "s03.1BE4",
@@ -2752,7 +2800,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "普通じゃないかな？{nl}",
-  "en": ""
+  "en": "About average, I'd say."
  },
  {
   "id": "s03.1BF0",
@@ -2764,7 +2812,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そっかー。{nl}",
-  "en": ""
+  "en": "Oh, okaaay."
+ },
+ {
+  "id": "s03.1BFC",
+  "at": [
+   7164
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "どうかしたの？{nl}",
+  "en": "Why do you ask?"
  },
  {
   "id": "s03.1C08",
@@ -2776,7 +2836,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ほら、テストの時期になっても、{nl}いつもと変わらないから、{nl}余裕なのかなって思って。{nl}",
-  "en": ""
+  "en": "Well, it's test time and you're still the same as always, so I figured you had it in the bag."
  },
  {
   "id": "s03.1C1C",
@@ -2788,7 +2848,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ははは………{nl}考えないようにしてるだけだよ。{nl}",
-  "en": ""
+  "en": "Hahaha... I'm just trying not to think about it."
  },
  {
   "id": "s03.1C30",
@@ -2800,7 +2860,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あは♪{nl}ボクと同じだね。{nl}",
-  "en": ""
+  "en": "Aha♪ Same as me, then!"
  },
  {
   "id": "s03.1C54",
@@ -2812,7 +2872,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、もうすぐクリスマスだね♪{nl}<name>は、何か予定あるの？{nl}",
-  "en": ""
+  "en": "Hey, it's almost Christmas♪ You got any plans, <name>?"
  },
  {
   "id": "s03.1C68",
@@ -2824,7 +2884,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーん、あるような無いような……{nl}",
-  "en": ""
+  "en": "Hmm, I sort of do, and I sort of don't..."
  },
  {
   "id": "s03.1C78",
@@ -2836,7 +2896,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ふうーん。{nl}",
-  "en": ""
+  "en": "Hmmm."
  },
  {
   "id": "s03.1C88",
@@ -2848,7 +2908,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "要するに、無いってことだね♪{nl}",
-  "en": ""
+  "en": "So basically, you don't♪"
  },
  {
   "id": "s03.1C94",
@@ -2860,7 +2920,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そんな感じかな{sigh}{nl}",
-  "en": ""
+  "en": "That's about the size of it{sigh}"
  },
  {
   "id": "s03.1CB4",
@@ -2872,7 +2932,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえねえ、<name>は、{nl}クリスマスは祝うの？{nl}",
-  "en": ""
+  "en": "Hey, hey, do you celebrate Christmas, <name>?"
  },
  {
   "id": "s03.1CCC",
@@ -2884,7 +2944,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ツリーとか飾ったりして？{nl}",
-  "en": ""
+  "en": "You mean like putting up a tree and all that?"
  },
  {
   "id": "s03.1CD8",
@@ -2896,7 +2956,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうそう。{nl}",
-  "en": ""
+  "en": "Yeah, yeah!"
  },
  {
   "id": "s03.1CE4",
@@ -2908,7 +2968,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーん、特にそういう事は{nl}しないなぁ。{nl}",
-  "en": ""
+  "en": "Hmm, no, I don't really do that kind of thing."
  },
  {
   "id": "s03.1CF4",
@@ -2920,7 +2980,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "へえー、そうなんだ。{nl}",
-  "en": ""
+  "en": "Huh, you don't? Okay!"
  },
  {
   "id": "s03.1D14",
@@ -2932,7 +2992,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "寒いねー♪{nl}もう完全に冬だよ。{nl}",
-  "en": ""
+  "en": "Brrr, it's cold♪ It's totally winter now!"
  },
  {
   "id": "s03.1D24",
@@ -2944,7 +3004,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、ほんとに。{nl}",
-  "en": ""
+  "en": "Yeah, it really is."
  },
  {
   "id": "s03.1D34",
@@ -2956,7 +3016,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "<name>も、{nl}寒いのは平気みたいだね。{nl}",
-  "en": ""
+  "en": "Looks like the cold doesn't bother you either, <name>!"
  },
  {
   "id": "s03.1D48",
@@ -2968,7 +3028,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだな………けっこう平気かな？{nl}",
-  "en": ""
+  "en": "Let's see... I guess I handle it pretty well."
  },
  {
   "id": "s03.1D58",
@@ -2980,7 +3040,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "雪が降ったら、{nl}一緒に雪合戦しようね♪{nl}",
-  "en": ""
+  "en": "When it snows, let's have a snowball fight♪"
+ },
+ {
+  "id": "s03.1D68",
+  "at": [
+   7528
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "ああ、いいよ。{nl}",
+  "en": "Sure, okay."
  },
  {
   "id": "s03.1D74",
@@ -2992,7 +3064,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やったね。{nl}約束だよ♪{nl}",
-  "en": ""
+  "en": "All right! It's a promise♪"
  },
  {
   "id": "s03.1D98",
@@ -3004,7 +3076,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー、<name>。{nl}今月で、今年も終わりだね。{nl}",
-  "en": ""
+  "en": "Heya, <name>! Last month of the year already, huh?"
  },
  {
   "id": "s03.1DB0",
@@ -3016,7 +3088,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだね。{nl}来年も、よろしく。{nl}",
-  "en": ""
+  "en": "Yeah. Here's to next year, too."
  },
  {
   "id": "s03.1DC4",
@@ -3028,7 +3100,67 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あはは、よろしくね♪{nl}",
-  "en": ""
+  "en": "Ahaha, same to you♪"
+ },
+ {
+  "id": "s03.1DE4",
+  "at": [
+   7652
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "やあ、柊子。{nl}",
+  "en": "Hey, Shuko."
+ },
+ {
+  "id": "s03.1DF0",
+  "at": [
+   7664
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
+ },
+ {
+  "id": "s03.1E08",
+  "at": [
+   7688
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "ねえ、今年は雪、降るかな？{nl}",
+  "en": "Hey, you think it'll snow this year?"
+ },
+ {
+  "id": "s03.1E14",
+  "at": [
+   7700
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "どうかな？{nl}",
+  "en": "Who knows?"
+ },
+ {
+  "id": "s03.1E30",
+  "at": [
+   7728
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "積もるくらいに？{nl}",
+  "en": "Enough to pile up?"
  },
  {
   "id": "s03.1E3C",
@@ -3040,7 +3172,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん♪{nl}",
-  "en": ""
+  "en": "Yep♪"
+ },
+ {
+  "id": "s03.1E7C",
+  "at": [
+   7804
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やほー、<name>。{nl}",
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.1E94",
@@ -3052,7 +3196,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、前の学校では、{nl}何か部活に入ってたの？{nl}",
-  "en": ""
+  "en": "Hey, were you in any clubs at your old school?"
  },
  {
   "id": "s03.1EA4",
@@ -3064,20 +3208,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、入ってなかったなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Nah, I wasn't in any{sigh}"
  },
  {
   "id": "s03.1EB0",
   "at": [
-   7856,
-   8204
+   7856
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうなんだ。{nl}",
-  "en": ""
+  "en": "Oh, you weren't?"
  },
  {
   "id": "s03.1EC0",
@@ -3089,7 +3232,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "この学校は、面白い部活が多いから、{nl}きっと気にいる所もあると思うよ♪{nl}",
-  "en": ""
+  "en": "This school's got loads of fun clubs, so I bet you'll find one you like♪"
  },
  {
   "id": "s03.1ED0",
@@ -3101,7 +3244,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだね。{nl}色々と見てみるよ。{nl}",
-  "en": ""
+  "en": "Good point. I'll take a look around."
  },
  {
   "id": "s03.1EE4",
@@ -3113,7 +3256,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん、それじゃーねー。{nl}",
-  "en": ""
+  "en": "Great! Well, see yaaa!"
  },
  {
   "id": "s03.1F04",
@@ -3125,7 +3268,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ、<name>。{nl}ねえ、朱美を知らない？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Hey, have you seen Akemi?"
  },
  {
   "id": "s03.1F1C",
@@ -3137,7 +3280,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、知らないけど？{nl}",
-  "en": ""
+  "en": "No, I haven't. Why?"
  },
  {
   "id": "s03.1F2C",
@@ -3149,7 +3292,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "さっきまで一緒にいたのになぁ………{nl}はぐれちゃった{sigh}{nl}",
-  "en": ""
+  "en": "She was with me just a minute ago... I lost her{sigh}"
  },
  {
   "id": "s03.1F40",
@@ -3161,7 +3304,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "それじゃ、ボクは朱美を探すから。{nl}",
-  "en": ""
+  "en": "Well, I'm gonna go look for Akemi!"
+ },
+ {
+  "id": "s03.1F4C",
+  "at": [
+   8012
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "ああ、またね。{nl}",
+  "en": "Yeah, see you."
  },
  {
   "id": "s03.1F6C",
@@ -3173,7 +3328,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー、<name>。{nl}元気してる？{nl}",
-  "en": ""
+  "en": "Heya, <name>! Doing well?"
  },
  {
   "id": "s03.1F84",
@@ -3185,7 +3340,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ{sigh}　元気だよ。{nl}",
-  "en": ""
+  "en": "Yeah{sigh} I'm fine."
  },
  {
   "id": "s03.1F94",
@@ -3197,7 +3352,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "だよね。{nl}",
-  "en": ""
+  "en": "Figured!"
  },
  {
   "id": "s03.1FA4",
@@ -3209,7 +3364,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "いつも、元気に歩き回ってるもんね♪{nl}",
-  "en": ""
+  "en": "You're always walking around, full of pep♪"
  },
  {
   "id": "s03.1FB8",
@@ -3221,7 +3376,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "………柊子も元気だなぁ{sigh}{nl}",
-  "en": ""
+  "en": "...You're pretty peppy yourself, Shuko{sigh}"
+ },
+ {
+  "id": "s03.1FD8",
+  "at": [
+   8152
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やっ、<name>。{nl}",
+  "en": "Hey, <name>!"
  },
  {
   "id": "s03.1FF0",
@@ -3233,7 +3400,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そういえば、体力には自信ある？{nl}",
-  "en": ""
+  "en": "Say, are you confident in your stamina?"
  },
  {
   "id": "s03.1FFC",
@@ -3245,7 +3412,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "自信があるってほどじゃないけど、{nl}前の学校では随分と鍛えられたかな{sigh}{nl}",
-  "en": ""
+  "en": "I wouldn't say confident, but they sure put me through the wringer at my old school{sigh}"
+ },
+ {
+  "id": "s03.200C",
+  "at": [
+   8204
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "そうなんだ。{nl}",
+  "en": "Oh, I see!"
  },
  {
   "id": "s03.201C",
@@ -3257,7 +3436,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "今月は体育祭があるから、{nl}いいとこ見せなくちゃね♪{nl}",
-  "en": ""
+  "en": "The Sports Festival's this month, so you've gotta show us what you've got♪"
  },
  {
   "id": "s03.2034",
@@ -3269,7 +3448,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーん………長距離走なら、{nl}何とかなるかな。{nl}",
-  "en": ""
+  "en": "Hmm... If it's a long-distance race, I might just manage."
  },
  {
   "id": "s03.2058",
@@ -3281,7 +3460,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー、<name>。{nl}体育祭は、頑張ろうね♪{nl}",
-  "en": ""
+  "en": "Heya, <name>! Let's give it our all at the Sports Festival♪"
  },
  {
   "id": "s03.2078",
@@ -3293,7 +3472,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれま………走り去ってしまった{sigh}{nl}",
-  "en": ""
+  "en": "Oh boy... There she goes, off at a run{sigh}"
+ },
+ {
+  "id": "s03.2098",
+  "at": [
+   8344
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "やぁ、柊子。{nl}",
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.20A4",
@@ -3305,7 +3496,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>!"
  },
  {
   "id": "s03.20BC",
@@ -3317,7 +3508,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "体育祭では、応援してね♪{nl}",
-  "en": ""
+  "en": "Cheer for me at the Sports Festival, okay♪"
  },
  {
   "id": "s03.20C8",
@@ -3329,7 +3520,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "はは、そうするよ。{nl}",
-  "en": ""
+  "en": "Haha, will do."
  },
  {
   "id": "s03.20D4",
@@ -3341,7 +3532,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "約束だよ。{nl}じゃーねー♪{nl}",
-  "en": ""
+  "en": "It's a promise! See yaaa♪"
  },
  {
   "id": "s03.20F8",
@@ -3353,7 +3544,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー、<name>。{nl}早く９日になるといいね♪{nl}",
-  "en": ""
+  "en": "Heya, <name>! I wish the 9th would hurry up and get here♪"
  },
  {
   "id": "s03.2118",
@@ -3365,7 +3556,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "元気だなぁ……{sigh}{nl}",
-  "en": ""
+  "en": "She's sure got energy...{sigh}"
+ },
+ {
+  "id": "s03.2138",
+  "at": [
+   8504
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やほー、<name>。{nl}",
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.214C",
@@ -3377,7 +3580,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "やあ、柊子………{nl}",
-  "en": ""
+  "en": "Hey, Shuko..."
  },
  {
   "id": "s03.2160",
@@ -3389,7 +3592,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "おーい………{sweat}{nl}",
-  "en": ""
+  "en": "Hellooo...?{sweat}"
+ },
+ {
+  "id": "s03.2180",
+  "at": [
+   8576
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やほー、<name>。{nl}",
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.2198",
@@ -3401,7 +3616,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、この前ね、{nl}ラーメン１０杯食べたら、{nl}１万円くれるお店に行ったんだ。{nl}",
-  "en": ""
+  "en": "Hey, so the other day I went to this place that gives you 10,000 yen if you eat ten bowls of ramen!"
  },
  {
   "id": "s03.21AC",
@@ -3413,7 +3628,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "それで、全部食べたの？{nl}",
-  "en": ""
+  "en": "And did you eat them all?"
  },
  {
   "id": "s03.21BC",
@@ -3425,7 +3640,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん、もちろん♪{nl}",
-  "en": ""
+  "en": "Yep, you bet♪"
  },
  {
   "id": "s03.21CC",
@@ -3437,7 +3652,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "今度、<name>も、{nl}一緒に行かない？{nl}",
-  "en": ""
+  "en": "Wanna come along next time, <name>?"
  },
  {
   "id": "s03.21E4",
@@ -3449,7 +3664,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、遠慮しておく………{nl}",
-  "en": ""
+  "en": "No, I think I'll pass..."
  },
  {
   "id": "s03.2204",
@@ -3461,7 +3676,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ、<name>。{nl}ねえ、お腹すかない？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Hey, aren't you hungry?"
  },
  {
   "id": "s03.2220",
@@ -3473,7 +3688,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ファミリーレストランに、{nl}ゴハン食べに行こうよ。{nl}",
-  "en": ""
+  "en": "Let's go grab a bite at a family restaurant!"
  },
  {
   "id": "s03.2230",
@@ -3485,7 +3700,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "そうだね、そうしようか。{nl}",
-  "en": ""
+  "en": "Yeah, sure, let's do that."
  },
  {
   "id": "s03.2240",
@@ -3497,7 +3712,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "それじゃぁ早速………{nl}",
-  "en": ""
+  "en": "Okay, then let's get right to..."
  },
  {
   "id": "s03.2250",
@@ -3509,7 +3724,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ{sigh}　やばい{sigh}{nl}",
-  "en": ""
+  "en": "Ah{sigh} Uh-oh{sigh}"
  },
  {
   "id": "s03.2264",
@@ -3521,7 +3736,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれ………柊子？{nl}",
-  "en": ""
+  "en": "Huh...? Shuko?"
  },
  {
   "id": "s03.2274",
@@ -3533,7 +3748,7 @@
   "speaker": "智恵",
   "scene": 40,
   "jp": "あっ、<name>。{nl}ねえ、今ここに、柊子がいなかった？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Tell me, wasn't Shuko here just now?"
  },
  {
   "id": "s03.228C",
@@ -3545,7 +3760,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "今さっきまでいたけど？{nl}",
-  "en": ""
+  "en": "She was here until a second ago. Why?"
  },
  {
   "id": "s03.229C",
@@ -3557,7 +3772,7 @@
   "speaker": "智恵",
   "scene": 40,
   "jp": "家で勉強会をしてたんだけど、{nl}柊子ったら、脱走したのよ。{nl}",
-  "en": ""
+  "en": "We were having a study session at my house, and Shuko, honestly, made a break for it."
  },
  {
   "id": "s03.22B0",
@@ -3569,7 +3784,7 @@
   "speaker": "智恵",
   "scene": 40,
   "jp": "見つけたら、捕まえておいてね。{nl}",
-  "en": ""
+  "en": "If you find her, please catch her for me."
  },
  {
   "id": "s03.22C4",
@@ -3581,7 +3796,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "捕まえてって言われてもなぁ{sweat}{nl}",
-  "en": ""
+  "en": "Catch her, she says. Easier said than done{sweat}"
  },
  {
   "id": "s03.22E4",
@@ -3593,7 +3808,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "………おーい{sigh}{nl}",
-  "en": ""
+  "en": "...Hellooo{sigh}"
  },
  {
   "id": "s03.22F0",
@@ -3605,7 +3820,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "<name>？{nl}ねえ………そこに、遥も、{nl}まりあ先生も、いないよね？{nl}",
-  "en": ""
+  "en": "<name>? Hey... Haruka and Maria-sensei aren't over there, are they?"
  },
  {
   "id": "s03.2308",
@@ -3617,7 +3832,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、いないけど{sigh}{nl}何をコソコソと隠れてるんだ？{nl}",
-  "en": ""
+  "en": "No, they're not{sigh} What are you sneaking around and hiding for?"
  },
  {
   "id": "s03.231C",
@@ -3629,7 +3844,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "よかったー♪{nl}",
-  "en": ""
+  "en": "Phewww♪"
  },
  {
   "id": "s03.232C",
@@ -3641,7 +3856,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "みんなね、テスト前になると、{nl}ボクを捕まえようとするんだよ。{nl}",
-  "en": ""
+  "en": "Whenever a test's coming up, everybody tries to catch me!"
  },
  {
   "id": "s03.2340",
@@ -3653,7 +3868,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ひどいと思わない？{nl}",
-  "en": ""
+  "en": "Don't you think that's mean?"
  },
  {
   "id": "s03.234C",
@@ -3665,7 +3880,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "うーむ……どうだろう{sigh}{nl}",
-  "en": ""
+  "en": "Hmm... I wonder{sigh}"
  },
  {
   "id": "s03.235C",
@@ -3677,7 +3892,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "それじゃ、そろそろボクは逃げるね。{nl}",
-  "en": ""
+  "en": "Well, time for me to make my getaway!"
  },
  {
   "id": "s03.236C",
@@ -3689,7 +3904,19 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "まったねー。{nl}",
-  "en": ""
+  "en": "See yaaa!"
+ },
+ {
+  "id": "s03.2378",
+  "at": [
+   9080
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "あ、ああ………{nl}",
+  "en": "Y-Yeah..."
  },
  {
   "id": "s03.2398",
@@ -3701,7 +3928,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ、<name>。{nl}ねえねえ、学校の勉強なんて、{nl}社会に出たら、役に立たないよね？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Hey, hey, schoolwork's no use once you're out in the real world, right?"
  },
  {
   "id": "s03.23B4",
@@ -3713,7 +3940,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ええっ……どうだろう？{nl}",
-  "en": ""
+  "en": "Uhh... I'm not so sure about that."
  },
  {
   "id": "s03.23C4",
@@ -3725,7 +3952,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ～、無駄だって言ってよ～{sweat}{nl}",
-  "en": ""
+  "en": "Come ooon, tell me it's pointless!{sweat}"
  },
  {
   "id": "s03.23D4",
@@ -3737,7 +3964,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "無駄だってわかれば、{nl}気兼ねなく遊べるじゃん♪{nl}",
-  "en": ""
+  "en": "If I knew it was pointless, I could goof off with a clear conscience♪"
  },
  {
   "id": "s03.23E4",
@@ -3749,7 +3976,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "こらこら………{sweat}{nl}",
-  "en": ""
+  "en": "Now, now...{sweat}"
+ },
+ {
+  "id": "s03.2404",
+  "at": [
+   9220
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やほー、<name>。{nl}",
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.2418",
@@ -3761,7 +4000,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうだ、この間ね、{nl}<name>がバイトしてる{nl}ピザ屋さんに行ったよ。{nl}",
-  "en": ""
+  "en": "Oh yeah! The other day, I went to that pizza shop where you work, <name>."
  },
  {
   "id": "s03.2430",
@@ -3773,7 +4012,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれ、そうなの？{nl}どうだった？{nl}",
-  "en": ""
+  "en": "Oh, you did? How was it?"
  },
  {
   "id": "s03.2444",
@@ -3785,7 +4024,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うーん……なんでかは知らないけど、{nl}住所とか電話番号を聞かれたよ{sigh}{nl}",
-  "en": ""
+  "en": "Hmmm... I dunno why, but they asked me for my address and phone number and stuff{sigh}"
  },
  {
   "id": "s03.2458",
@@ -3797,7 +4036,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "どうして？{nl}",
-  "en": ""
+  "en": "How come?"
  },
  {
   "id": "s03.2464",
@@ -3809,7 +4048,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "どうしてって聞かれてもなぁ………{sigh}{nl}俺も知らん{sigh}{nl}",
-  "en": ""
+  "en": "Don't ask me how come...{sigh} I've got no idea, either{sigh}"
  },
  {
   "id": "s03.2488",
@@ -3821,7 +4060,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほ～、<name>。{nl}元気してるかな？{nl}",
-  "en": ""
+  "en": "Heyaaa, <name>! Doing well?"
  },
  {
   "id": "s03.24A0",
@@ -3833,7 +4072,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あぁ、なんとかね{sigh}{nl}（ハハハ………柊子はいつでも{nl}　ホントに元気だなぁ）{nl}",
-  "en": ""
+  "en": "Yeah, more or less{sigh} (Hahaha... Shuko really is full of energy, all the time.)"
  },
  {
   "id": "s03.24B8",
@@ -3845,7 +4084,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ん………？{nl}今、何か言った？！{nl}",
-  "en": ""
+  "en": "Hm...? Did you say something just now!?"
  },
  {
   "id": "s03.24C8",
@@ -3857,7 +4096,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "い、いや、{nl}柊子はいつも元気だって………{nl}",
-  "en": ""
+  "en": "N-No, just that you're always so full of energy, Shuko..."
  },
  {
   "id": "s03.24DC",
@@ -3869,7 +4108,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "なんだ、{nl}元気な事ならボクにまかしてよ！{nl}",
-  "en": ""
+  "en": "Oh, is that all? When it comes to energy, leave it to me!"
  },
  {
   "id": "s03.24F0",
@@ -3881,7 +4120,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "元気にしていないと{nl}幸せが逃げちゃうもんね♪{nl}",
-  "en": ""
+  "en": "If you don't keep your spirits up, happiness'll run away from you♪"
  },
  {
   "id": "s03.2504",
@@ -3893,7 +4132,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "それじゃ、<name>も、{nl}暗い顔してちゃダメだぞ！{nl}",
-  "en": ""
+  "en": "So no going around with a gloomy face, <name>, got it?"
  },
  {
   "id": "s03.2524",
@@ -3905,7 +4144,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "本当に元気だなぁ………{nl}",
-  "en": ""
+  "en": "She really is full of energy..."
  },
  {
   "id": "s03.2544",
@@ -3917,7 +4156,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれ、柊子がいたと思ったのに………{nl}",
-  "en": ""
+  "en": "Huh, I could've sworn Shuko was here..."
  },
  {
   "id": "s03.2550",
@@ -3929,7 +4168,7 @@
   "speaker": "？？？",
   "scene": 40,
   "jp": "わぁっっっっっ！！！{nl}",
-  "en": ""
+  "en": "BOO!!!"
  },
  {
   "id": "s03.2560",
@@ -3941,7 +4180,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "おわぁっ！{nl}",
-  "en": ""
+  "en": "Whoa!"
  },
  {
   "id": "s03.2570",
@@ -3953,7 +4192,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あはははは♪{nl}",
-  "en": ""
+  "en": "Ahahahaha♪"
  },
  {
   "id": "s03.2580",
@@ -3965,7 +4204,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ね？ね？{nl}ビックリした？{nl}",
-  "en": ""
+  "en": "Well? Well? Did I scare ya?"
  },
  {
   "id": "s03.2590",
@@ -3977,7 +4216,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "び、びっくりした{sigh}{nl}",
-  "en": ""
+  "en": "Y-You scared me, all right{sigh}"
  },
  {
   "id": "s03.25A0",
@@ -3989,7 +4228,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あはは♪{nl}じゃあね～♪{nl}",
-  "en": ""
+  "en": "Ahaha♪ See ya♪"
  },
  {
   "id": "s03.25B8",
@@ -4001,7 +4240,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "柊子のヤツ………{sigh}{nl}",
-  "en": ""
+  "en": "That Shuko...{sigh}"
  },
  {
   "id": "s03.25D8",
@@ -4013,7 +4252,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やっ、<name>。{nl}こんな所でどうしたの？{nl}",
-  "en": ""
+  "en": "Hiya, <name>! What're you doing out here?"
  },
  {
   "id": "s03.25F0",
@@ -4025,7 +4264,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、柊子に会いたくて、{nl}いないかと思って探してたんだ。{nl}",
-  "en": ""
+  "en": "Well, I wanted to see you, Shuko. I was looking around in case you were here."
  },
  {
   "id": "s03.2604",
@@ -4037,7 +4276,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "え！？　え！？{nl}な、なによぉ{sigh}{nl}からかわないでよ………{nl}",
-  "en": ""
+  "en": "Huh!? Wha--!? C-cut it out!{sigh} Don't tease me like that..."
  },
  {
   "id": "s03.2620",
@@ -4049,7 +4288,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あれ……行っちゃった？{nl}",
-  "en": ""
+  "en": "Huh... Did she just leave?"
  },
  {
   "id": "s03.2640",
@@ -4061,7 +4300,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あちょお～！{nl}",
-  "en": ""
+  "en": "Hwa-chaaa!"
  },
  {
   "id": "s03.2654",
@@ -4073,7 +4312,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "お、おわぁっ！{nl}",
-  "en": ""
+  "en": "Wh-whoa!"
  },
  {
   "id": "s03.2664",
@@ -4085,7 +4324,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "このブルーツ・イーの怒りの鉄拳を{nl}受けてみよっ！{nl}",
-  "en": ""
+  "en": "Taste Bruise Lee's iron fist of fury!"
  },
  {
   "id": "s03.2678",
@@ -4097,7 +4336,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あちょお～！！{nl}",
-  "en": ""
+  "en": "Hwa-chaaa!!"
  },
  {
   "id": "s03.268C",
@@ -4109,7 +4348,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "昨日の夜にやってた{nl}カンフー映画をみたんだな{sigh}{nl}",
-  "en": ""
+  "en": "She must have watched that kung fu movie on TV last night{sigh}"
  },
  {
   "id": "s03.26B0",
@@ -4121,7 +4360,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ、<name>、やほ～。{nl}",
-  "en": ""
+  "en": "Oh, <name>! Heya!"
  },
  {
   "id": "s03.26C4",
@@ -4133,7 +4372,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "やあ、柊子。{nl}（あれ？なんか、甘い香りがする？）{nl}ねえ、何か香水をつけてるの？{nl}",
-  "en": ""
+  "en": "Hey, Shuko. (Huh? What's that sweet smell?) Say, are you wearing perfume or something?"
  },
  {
   "id": "s03.26D8",
@@ -4145,7 +4384,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "え？　なんにもつけてないよ。{nl}",
-  "en": ""
+  "en": "Huh? I'm not wearing anything like that."
  },
  {
   "id": "s03.26E8",
@@ -4157,7 +4396,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ……何か匂うの？{nl}",
-  "en": ""
+  "en": "Hey... do I smell like something?"
  },
  {
   "id": "s03.26F4",
@@ -4169,7 +4408,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "いや、女の子らしい香りが………{nl}",
-  "en": ""
+  "en": "No, it's just a nice, girlish sort of scent..."
  },
  {
   "id": "s03.270C",
@@ -4181,7 +4420,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "もう！<name>はＨだなっ！{nl}",
-  "en": ""
+  "en": "Jeez! Get your mind out of the gutter, <name>!"
  },
  {
   "id": "s03.2728",
@@ -4193,7 +4432,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "い、意味が違うんだけど………{nl}",
-  "en": ""
+  "en": "Th-that's not how I meant it..."
  },
  {
   "id": "s03.2748",
@@ -4205,7 +4444,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "<name>、やほ～！！{nl}",
-  "en": ""
+  "en": "<name>, heyaaa!!"
  },
  {
   "id": "s03.2758",
@@ -4217,7 +4456,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "や、やあ、柊子、{nl}またずいぶんテンション高いね{sigh}{nl}",
-  "en": ""
+  "en": "H-hey, Shuko. You're even more pumped up than usual{sigh}"
  },
  {
   "id": "s03.276C",
@@ -4229,7 +4468,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あははは、そうかな？{nl}",
-  "en": ""
+  "en": "Ahahaha, you think so?"
  },
  {
   "id": "s03.2778",
@@ -4241,7 +4480,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "何か、いい事でもあったの？{nl}",
-  "en": ""
+  "en": "Did something good happen?"
  },
  {
   "id": "s03.2788",
@@ -4253,7 +4492,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "さっきねぇ………{nl}",
-  "en": ""
+  "en": "Well, just now..."
  },
  {
   "id": "s03.2798",
@@ -4265,7 +4504,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "………………やっぱり、秘密{sigh}{nl}",
-  "en": ""
+  "en": "...Nah, it's a secret!{sigh}"
  },
  {
   "id": "s03.27AC",
@@ -4277,21 +4516,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "………何だろうか？{nl}",
-  "en": ""
+  "en": "...Wonder what it was."
  },
  {
   "id": "s03.27CC",
   "at": [
-   10188,
-   15428,
-   15608
+   10188
   ],
   "n": 2,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 40,
   "jp": "<name>、やほ～。{nl}",
-  "en": ""
+  "en": "<name>, heya!"
  },
  {
   "id": "s03.27DC",
@@ -4303,7 +4540,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "やあ、柊子。{nl}そういえばさ、柊子はプロレス以外の{nl}格闘技には興味ないの？{nl}",
-  "en": ""
+  "en": "Hey, Shuko. Come to think of it, are you into any martial arts besides pro wrestling?"
  },
  {
   "id": "s03.27F0",
@@ -4315,7 +4552,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ふっふっふっ！{nl}子供のころに、{nl}少しだけ空手を習ってたんだ♪{nl}",
-  "en": ""
+  "en": "Heh heh heh! I'll have you know I took a little karate as a kid♪"
  },
  {
   "id": "s03.2808",
@@ -4327,7 +4564,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "お～すっ！！{nl}",
-  "en": ""
+  "en": "Oooosu!!"
  },
  {
   "id": "s03.281C",
@@ -4339,7 +4576,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "お～い………{sweat}{nl}",
-  "en": ""
+  "en": "Helloooo...?{sweat}"
  },
  {
   "id": "s03.282C",
@@ -4351,7 +4588,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ…{nl}………ごっ、ごめんね{sweat}{nl}",
-  "en": ""
+  "en": "Oh... S-sorry about that!{sweat}"
  },
  {
   "id": "s03.2844",
@@ -4363,20 +4600,31 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "う～ん、あのパンチの破壊力には、{nl}そんな秘密があったのか。{nl}",
-  "en": ""
+  "en": "Hmm. So that's the secret behind the destructive power of that punch."
  },
  {
   "id": "s03.2868",
   "at": [
-   10344,
-   14632
+   10344
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほ～、<name>。{nl}",
-  "en": ""
+  "en": "Heya, <name>!"
+ },
+ {
+  "id": "s03.287C",
+  "at": [
+   10364
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "やあ、柊子。{nl}",
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.288C",
@@ -4388,7 +4636,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "さっきさ、１００ｍのタイムを{nl}計ったら自己記録を更新してたんだ♪{nl}エへへ、うれしいな。{nl}",
-  "en": ""
+  "en": "I just timed myself in the 100 meters and beat my personal best♪ Ehehe, I'm so happy!"
  },
  {
   "id": "s03.28A8",
@@ -4400,7 +4648,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "う～ん………{nl}一体、何処で計ったんだろう？{nl}",
-  "en": ""
+  "en": "Hmm... Where on earth did she run it?"
+ },
+ {
+  "id": "s03.28CC",
+  "at": [
+   10444
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やっ、<name>。{nl}",
+  "en": "Hey, <name>!"
  },
  {
   "id": "s03.28E4",
@@ -4412,7 +4672,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "文化祭、楽しみだね。{nl}",
-  "en": ""
+  "en": "I can't wait for the Culture Festival!"
  },
  {
   "id": "s03.28F8",
@@ -4424,7 +4684,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "返事も聞かずに、行ってしまった{sweat}{nl}",
-  "en": ""
+  "en": "And off she went, without even waiting for an answer{sweat}"
+ },
+ {
+  "id": "s03.2918",
+  "at": [
+   10520
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やほー、<name>。{nl}",
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.2930",
@@ -4436,7 +4708,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、１１月は、いい月だよね。{nl}",
-  "en": ""
+  "en": "Hey, November's a great month, isn't it?"
  },
  {
   "id": "s03.293C",
@@ -4448,7 +4720,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "なんで……？{nl}",
-  "en": ""
+  "en": "How come...?"
  },
  {
   "id": "s03.294C",
@@ -4460,7 +4732,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "だって、試験がないじゃない♪{nl}",
-  "en": ""
+  "en": "'Cause there aren't any exams♪"
  },
  {
   "id": "s03.2960",
@@ -4472,7 +4744,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "よっぽど、試験が嫌いなんだなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Boy, she really does hate exams{sigh}"
  },
  {
   "id": "s03.2980",
@@ -4484,7 +4756,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねぇ、朱美を知らない？{nl}",
-  "en": ""
+  "en": "Hey, have you seen Akemi?"
  },
  {
   "id": "s03.298C",
@@ -4496,7 +4768,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "さっきまで、{nl}あっちにいたと思うけど………{nl}",
-  "en": ""
+  "en": "I think she was over that way a minute ago..."
  },
  {
   "id": "s03.29A0",
@@ -4508,7 +4780,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ホント？{nl}サンキュー♪{nl}",
-  "en": ""
+  "en": "Really? Thanks♪"
  },
  {
   "id": "s03.29B8",
@@ -4520,7 +4792,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "さて、俺は誰の所に行こうかな。{nl}",
-  "en": ""
+  "en": "Now then, who should I go see?"
+ },
+ {
+  "id": "s03.29D8",
+  "at": [
+   10712
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 40,
+  "jp": "やあ、柊子。{nl}",
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.29E4",
@@ -4532,7 +4816,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ、<name>。{nl}ねえ、文化祭、楽しみ？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Hey, are you looking forward to the Culture Festival?"
  },
  {
   "id": "s03.29FC",
@@ -4544,7 +4828,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "ああ、楽しみだよ。{nl}",
-  "en": ""
+  "en": "Yeah, I am."
  },
  {
   "id": "s03.2A0C",
@@ -4556,7 +4840,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボクも、すっごく楽しみ♪{nl}早く、文化祭の日になるといいね。{nl}",
-  "en": ""
+  "en": "Me too, so much♪ I wish it'd hurry up and be Culture Festival day already!"
  },
  {
   "id": "s03.2A1C",
@@ -4568,7 +4852,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "はは、もうすぐだよ{sigh}{nl}",
-  "en": ""
+  "en": "Haha, it's almost here{sigh}"
  },
  {
   "id": "s03.2A2C",
@@ -4580,7 +4864,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "うん♪　早く当日になるといいね。{nl}",
-  "en": ""
+  "en": "Yep♪ Hope the big day gets here soon!"
  },
  {
   "id": "s03.2A4C",
@@ -4592,7 +4876,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ねえ、<name>は、{nl}お祭りって、好き？{nl}",
-  "en": ""
+  "en": "Hey, <name>, do you like festivals?"
  },
  {
   "id": "s03.2A64",
@@ -4604,7 +4888,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "けっこう好きだよ。{nl}",
-  "en": ""
+  "en": "Yeah, quite a bit."
  },
  {
   "id": "s03.2A74",
@@ -4616,7 +4900,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "ボクも、お祭りは大好きなんだ♪{nl}にぎやかなのって、いいよね♪{nl}",
-  "en": ""
+  "en": "I love 'em too♪ It's great when everything's all loud and lively♪"
  },
  {
   "id": "s03.2A8C",
@@ -4628,7 +4912,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "わかる気がする………{nl}",
-  "en": ""
+  "en": "I think I know what you mean..."
  },
  {
   "id": "s03.2AAC",
@@ -4640,7 +4924,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "あっ{sigh}　ちょ、ちょっとどいて！{nl}",
-  "en": ""
+  "en": "Ah!{sigh} M-move, move, coming through!"
  },
  {
   "id": "s03.2AC4",
@@ -4652,7 +4936,7 @@
   "speaker": "智恵",
   "scene": 40,
   "jp": "待ちなさいっ！　柊子！！{nl}",
-  "en": ""
+  "en": "Stop right there, Shuko!!"
  },
  {
   "id": "s03.2AD8",
@@ -4664,7 +4948,7 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "あらら………{sweat}{nl}",
-  "en": ""
+  "en": "Uh-oh...{sweat}"
  },
  {
   "id": "s03.2AF8",
@@ -4676,7 +4960,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "やほー、<name>。{nl}旅行、楽しみだねー♪{nl}",
-  "en": ""
+  "en": "Heya, <name>! I'm so pumped for the trip♪"
  },
  {
   "id": "s03.2B18",
@@ -4688,7 +4972,19 @@
   "speaker": "{first}",
   "scene": 40,
   "jp": "全身で、喜びを表してるなぁ………{sweat}{nl}",
-  "en": ""
+  "en": "Her whole body's practically beaming with excitement...{sweat}"
+ },
+ {
+  "id": "s03.2B38",
+  "at": [
+   11064
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 40,
+  "jp": "やっ、<name>。{nl}",
+  "en": "Hey, <name>!"
  },
  {
   "id": "s03.2B50",
@@ -4700,7 +4996,7 @@
   "speaker": "柊子",
   "scene": 40,
   "jp": "そうだ、旅行中、{nl}ボク達のグループにきなよ。{nl}",
-  "en": ""
+  "en": "Oh, I know! Come hang out with our group during the trip!"
  },
  {
   "id": "s03.2B7C",
@@ -4712,7 +5008,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "きっと、楽しいよ。{nl}",
-  "en": ""
+  "en": "It'll be a blast, I bet!"
  },
  {
   "id": "s03.2B88",
@@ -4724,7 +5020,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そりゃ、楽しいとは思うけど、{nl}まりあ先生に見つかったら、{nl}カミナリが落ちるぞ。{nl}",
-  "en": ""
+  "en": "I'm sure it would be, but if Maria-sensei catches us, she'll bring the thunder down on us."
  },
  {
   "id": "s03.2BA0",
@@ -4736,7 +5032,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そっかぁ………残念。{nl}一緒のクラスだったら、{nl}良かったのにね{sigh}{nl}",
-  "en": ""
+  "en": "Oh, right... Bummer. If only we were in the same class, huh?{sigh}"
  },
  {
   "id": "s03.2BBC",
@@ -4748,7 +5044,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "まったくだ………{sweat}{nl}",
-  "en": ""
+  "en": "You said it...{sweat}"
  },
  {
   "id": "s03.2BDC",
@@ -4760,7 +5056,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、柊子。{nl}もう、旅行の支度は終わった？{nl}",
-  "en": ""
+  "en": "Hey, Shuko. All packed for the trip?"
  },
  {
   "id": "s03.2BF0",
@@ -4772,7 +5068,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あっ、全然出来てない………{sweat}{nl}",
-  "en": ""
+  "en": "Ack, I haven't even started...{sweat}"
  },
  {
   "id": "s03.2BFC",
@@ -4784,7 +5080,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おーい………{sweat}{nl}当日、遅刻だけはしないでね{sigh}{nl}",
-  "en": ""
+  "en": "Oh, come on...{sweat} Just don't be late the day we leave, okay?{sigh}"
  },
  {
   "id": "s03.2C0C",
@@ -4796,7 +5092,19 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "うん、わかった{sigh}{nl}",
-  "en": ""
+  "en": "Okay, got it{sigh}"
+ },
+ {
+  "id": "s03.2C2C",
+  "at": [
+   11308
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "やほー、<name>。{nl}",
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.2C44",
@@ -4808,7 +5116,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえねえ、京都は、{nl}野菜が美味しいってホント？{nl}",
-  "en": ""
+  "en": "Hey, hey, is it true the vegetables are really yummy in Kyoto?"
  },
  {
   "id": "s03.2C54",
@@ -4820,7 +5128,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "確かに聞いたことはあるけど、{nl}どうなんだろうね。{nl}",
-  "en": ""
+  "en": "I've heard that, too, though who knows?"
  },
  {
   "id": "s03.2C68",
@@ -4832,7 +5140,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "きっと、美味しいよ♪{nl}楽しみだなー♪{nl}",
-  "en": ""
+  "en": "I bet they're delicious♪ I can't wait♪"
  },
  {
   "id": "s03.2C80",
@@ -4844,7 +5152,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "楽しみなのは、食べ物だけか？{nl}",
-  "en": ""
+  "en": "Is the food all you're looking forward to?"
  },
  {
   "id": "s03.2CA0",
@@ -4856,7 +5164,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "やほー、元気が一番だね♪{nl}",
-  "en": ""
+  "en": "Heya! Nothing beats being full of energy, right♪"
  },
  {
   "id": "s03.2CB4",
@@ -4868,7 +5176,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "…………………{nl}………おーい{sigh}{nl}",
-  "en": ""
+  "en": "...Um, hello?{sigh}"
+ },
+ {
+  "id": "s03.2CD8",
+  "at": [
+   11480
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "やっ、<name>。{nl}",
+  "en": "Hey, <name>!"
  },
  {
   "id": "s03.2CF0",
@@ -4880,7 +5200,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "あら、<name>。{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Is something the matter?"
  },
  {
   "id": "s03.2D08",
@@ -4892,7 +5212,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ああ、ちょっとね{sigh}{nl}二人は、何をしてるの？{nl}",
-  "en": ""
+  "en": "Oh, nothing much{sigh} What are you two up to?"
  },
  {
   "id": "s03.2D1C",
@@ -4904,7 +5224,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "もうじき、球技大会でしょ。{nl}",
-  "en": ""
+  "en": "The Ball Game Tournament's coming up, right?"
  },
  {
   "id": "s03.2D2C",
@@ -4916,7 +5236,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "ちょっと二人で練習しようと思って。{nl}",
-  "en": ""
+  "en": "We thought the two of us might get in a little practice."
  },
  {
   "id": "s03.2D38",
@@ -4928,7 +5248,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そうなんだ、がんばってね。{nl}",
-  "en": ""
+  "en": "Oh yeah? Well, good luck."
  },
  {
   "id": "s03.2D44",
@@ -4940,7 +5260,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "ええ。{nl}",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "s03.2D54",
@@ -4952,7 +5272,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "それじゃ、ボク達は練習に行くね。{nl}",
-  "en": ""
+  "en": "Okay, we're off to practice!"
  },
  {
   "id": "s03.2D60",
@@ -4964,7 +5284,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ああ、それじゃあ。{nl}",
-  "en": ""
+  "en": "Sure, see you."
  },
  {
   "id": "s03.2D80",
@@ -4976,7 +5296,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれれ、柊子。{nl}何をやってるの？{nl}",
-  "en": ""
+  "en": "Oh, hey, Shuko. What are you doing?"
  },
  {
   "id": "s03.2D94",
@@ -4988,7 +5308,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "もうすぐ球技大会だからね。{nl}ランニングをしてたんだ♪{nl}",
-  "en": ""
+  "en": "The Ball Game Tournament's almost here, so I was out for a run♪"
  },
  {
   "id": "s03.2DA8",
@@ -5000,7 +5320,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Okay, catch you later!"
  },
  {
   "id": "s03.2DB4",
@@ -5012,7 +5332,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ああ、それじゃ{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, see you{sigh}"
  },
  {
   "id": "s03.2DD4",
@@ -5024,7 +5344,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、柊子。{nl}そういえば、この間、まりあ先生が{nl}柊子の事を探していたよ。{nl}",
-  "en": ""
+  "en": "Hey, Shuko. By the way, Maria-sensei was looking for you the other day."
  },
  {
   "id": "s03.2DEC",
@@ -5036,7 +5356,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "…………………はい？{nl}",
-  "en": ""
+  "en": "...Come again?"
  },
  {
   "id": "s03.2DF8",
@@ -5048,7 +5368,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "この前、校長先生の胸像にペンキで{nl}落書きしたのがばれたんじゃない？{nl}",
-  "en": ""
+  "en": "Maybe she found out you're the one who painted graffiti on the principal's bust?"
  },
  {
   "id": "s03.2E08",
@@ -5060,7 +5380,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "………いや、ヒゲがあった方が、{nl}かんろく付くかなぁ、と思って………{nl}",
-  "en": ""
+  "en": "...I-I just thought he'd look more dignified with a mustache..."
  },
  {
   "id": "s03.2E18",
@@ -5072,7 +5392,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "それとも校内の廊下で１００ｍ大会を{nl}開いたのが噂になったのかな？{nl}",
-  "en": ""
+  "en": "Or did she hear about the 100-meter dash you held in the school hallway?"
  },
  {
   "id": "s03.2E2C",
@@ -5084,7 +5404,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "………まりあ先生も体を動かすのは{nl}いいことだって………{nl}",
-  "en": ""
+  "en": "...B-but Maria-sensei says exercise is good for you..."
  },
  {
   "id": "s03.2E3C",
@@ -5096,7 +5416,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "まあ、諦めておナワについた方が{nl}いいんじゃない？{nl}",
-  "en": ""
+  "en": "Why don't you just give up and turn yourself in?"
  },
  {
   "id": "s03.2E50",
@@ -5108,7 +5428,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "いっやで～す♪{nl}",
-  "en": ""
+  "en": "Nooo way♪"
  },
  {
   "id": "s03.2E64",
@@ -5120,7 +5440,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あっ、逃げた………{sweat}{nl}",
-  "en": ""
+  "en": "Ah, she bolted...{sweat}"
+ },
+ {
+  "id": "s03.2E84",
+  "at": [
+   11908
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "やっ、<name>。{nl}",
+  "en": "Hey, <name>!"
  },
  {
   "id": "s03.2E98",
@@ -5132,7 +5464,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、柊子。{nl}この間のプロレスのＴＶ放送観たよ。{nl}",
-  "en": ""
+  "en": "Hey, Shuko. I watched that pro wrestling broadcast on TV the other day."
  },
  {
   "id": "s03.2EAC",
@@ -5144,7 +5476,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "本当！？{nl}凄かったよね！{nl}マスク・ド・スガオが王座に初挑戦！{nl}",
-  "en": ""
+  "en": "Really!? Wasn't it awesome!? Mask de Bareface's very first shot at the title!"
  },
  {
   "id": "s03.2EC4",
@@ -5156,7 +5488,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "フルタイム引き分けで、{nl}ベルト奪取はならなかったけど………{nl}",
-  "en": ""
+  "en": "It went the full time limit and ended in a draw, so he didn't win the belt, but still..."
  },
  {
   "id": "s03.2ED4",
@@ -5168,7 +5500,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おしかったよね{sigh}{nl}",
-  "en": ""
+  "en": "He came so close, too{sigh}"
  },
  {
   "id": "s03.2EE4",
@@ -5180,7 +5512,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "エヘヘ♪{nl}プロレスの話題で盛り上がれるのって{nl}<name>とだけなんだよね。{nl}",
-  "en": ""
+  "en": "Ehehe♪ You're the only one I can really geek out about wrestling with, <name>."
  },
  {
   "id": "s03.2F00",
@@ -5192,7 +5524,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "朱美達はあんまり好きじゃない{nl}みたいだし………{nl}",
-  "en": ""
+  "en": "Akemi and the others don't seem to like it all that much..."
  },
  {
   "id": "s03.2F14",
@@ -5204,7 +5536,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ちょっと、うれしいな。{nl}",
-  "en": ""
+  "en": "So this makes me kinda happy."
  },
  {
   "id": "s03.2F34",
@@ -5216,7 +5548,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれ、柊子。{nl}なんだか機嫌が悪いね？{nl}",
-  "en": ""
+  "en": "Huh, Shuko? You seem to be in a bad mood."
  },
  {
   "id": "s03.2F44",
@@ -5228,7 +5560,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あったりまえだよ！{nl}",
-  "en": ""
+  "en": "You bet I am!"
  },
  {
   "id": "s03.2F54",
@@ -5240,7 +5572,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "昨日のメインの試合で{nl}マスク・ド・スガオの偽物が{nl}スガオに挑戦してきたんだよ！！{nl}",
-  "en": ""
+  "en": "In yesterday's main event, a fake Mask de Bareface came out and challenged Bareface!!"
  },
  {
   "id": "s03.2F68",
@@ -5252,7 +5584,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ははは、そりゃあまた………{nl}",
-  "en": ""
+  "en": "Hahaha, well, that's certainly..."
  },
  {
   "id": "s03.2F78",
@@ -5264,7 +5596,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あんな奴、スガオに挑戦するなんて{nl}十年早いよっ！{nl}",
-  "en": ""
+  "en": "That jerk's ten years too early to be challenging Bareface!"
  },
  {
   "id": "s03.2F88",
@@ -5276,7 +5608,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "相手はなんて言うレスラーなの？{nl}",
-  "en": ""
+  "en": "What's this wrestler's name?"
  },
  {
   "id": "s03.2F98",
@@ -5288,7 +5620,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "スガオ・ガ・マスクってゆうんだ、{nl}その偽物………{nl}",
-  "en": ""
+  "en": "He calls himself Bareface the Mask, the big phony..."
  },
  {
   "id": "s03.2FB0",
@@ -5300,7 +5632,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ふ、ふざけた名前だな………{nl}柊子が怒るわけだ。{nl}",
-  "en": ""
+  "en": "Th-that's one ridiculous name... No wonder you're mad, Shuko."
  },
  {
   "id": "s03.2FD4",
@@ -5312,7 +5644,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あっ、<name>、やほ～♪{nl}",
-  "en": ""
+  "en": "Oh, <name>! Heya♪"
  },
  {
   "id": "s03.2FE8",
@@ -5324,7 +5656,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、柊子。{nl}これから寒くなってくるけど{nl}柊子は夏と冬の、どっちが好き？{nl}",
-  "en": ""
+  "en": "Hey, Shuko. It's going to start getting cold. Which do you like better, summer or winter?"
  },
  {
   "id": "s03.3000",
@@ -5336,7 +5668,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そうだなぁ………{nl}冬はお鍋が美味しいし……{nl}",
-  "en": ""
+  "en": "Let's see... In winter, hot pot tastes so good..."
  },
  {
   "id": "s03.3014",
@@ -5348,7 +5680,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "でも、暑い日のカキ氷は、{nl}ボクが生きてゆく上で{nl}欠かせないし………{nl}",
-  "en": ""
+  "en": "But I couldn't go on living without shaved ice on a hot day..."
  },
  {
   "id": "s03.302C",
@@ -5360,7 +5692,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "………う～ん、{nl}む、難しい問題だぁ{sweat}{nl}",
-  "en": ""
+  "en": "...Hmmm, th-that's a tough one!{sweat}"
  },
  {
   "id": "s03.303C",
@@ -5372,7 +5704,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "つまりどっちも好きなんだね？{nl}",
-  "en": ""
+  "en": "So basically, you like both?"
  },
  {
   "id": "s03.304C",
@@ -5384,7 +5716,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そう！その通りだよ！{nl}さっすが<name>だね♪{nl}",
-  "en": ""
+  "en": "Yep! That's it exactly! You really get me, <name>♪"
  },
  {
   "id": "s03.306C",
@@ -5396,7 +5728,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "柊子には、重大な問題なんだろうな{sigh}{nl}",
-  "en": ""
+  "en": "I guess for Shuko, that's a very serious question{sigh}"
  },
  {
   "id": "s03.308C",
@@ -5408,7 +5740,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "やほ～、<name>………{nl}",
-  "en": ""
+  "en": "Heya, <name>..."
  },
  {
   "id": "s03.30A0",
@@ -5420,7 +5752,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あ、あれ、なんだか元気がないな。{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Huh? You don't sound too lively. What's wrong?"
  },
  {
   "id": "s03.30B4",
@@ -5432,7 +5764,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "さっき、ばったりまりあ先生に{nl}会っちゃってさ………{nl}",
-  "en": ""
+  "en": "I ran smack into Maria-sensei just now..."
  },
  {
   "id": "s03.30C8",
@@ -5444,7 +5776,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "朱美と二人でこってり絞られ{nl}ちゃったよ………{nl}",
-  "en": ""
+  "en": "She chewed me and Akemi out big time..."
  },
  {
   "id": "s03.30D8",
@@ -5456,7 +5788,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ははは、まりあ先生は神出鬼没だから{nl}気を付けないとね{sigh}{nl}",
-  "en": ""
+  "en": "Hahaha, you have to watch out. Maria-sensei can pop up anywhere{sigh}"
  },
  {
   "id": "s03.30E8",
@@ -5468,7 +5800,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "うん………{nl}",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "s03.30F8",
@@ -5480,7 +5812,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そうだ！遥に頼んで{nl}「まりあ先生探知装置」{nl}を作ってもらおうっ！{nl}",
-  "en": ""
+  "en": "I know! I'll get Haruka to build me a \"Maria-sensei Detector\"!"
  },
  {
   "id": "s03.3114",
@@ -5492,7 +5824,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "…………………{nl}いくら遥ちゃんでも、{nl}それは無理なんじゃないか？{nl}",
-  "en": ""
+  "en": "...I don't think even Haruka-chan could pull that off."
  },
  {
   "id": "s03.313C",
@@ -5504,7 +5836,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "（フフフ、今日は俺が{nl}　柊子を驚かせてやるんだ………）{nl}ゴソ、ゴソ………{nl}（あ、あれ？）{nl}",
-  "en": ""
+  "en": "(Heh heh heh, today I'm the one who's going to surprise Shuko...) Rustle, rustle... (H-huh?)"
  },
  {
   "id": "s03.3154",
@@ -5516,7 +5848,7 @@
   "speaker": "？？？",
   "scene": 41,
   "jp": "わぁっっっっ！！！{nl}",
-  "en": ""
+  "en": "BOO!!!"
  },
  {
   "id": "s03.3164",
@@ -5528,7 +5860,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おわぁっっ{sigh}{nl}",
-  "en": ""
+  "en": "Waaagh!!{sigh}"
  },
  {
   "id": "s03.3174",
@@ -5540,7 +5872,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あはははは、{nl}十年はや～いっ！！！{nl}",
-  "en": ""
+  "en": "Ahahahaha, you're ten years too early!!!"
  },
  {
   "id": "s03.318C",
@@ -5552,7 +5884,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "く、悔しいっ{sweat}{nl}",
-  "en": ""
+  "en": "D-darn it!{sweat}"
  },
  {
   "id": "s03.31AC",
@@ -5564,7 +5896,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ういぃぃぃい～！！{nl}",
-  "en": ""
+  "en": "Wooooooo!!"
  },
  {
   "id": "s03.31C0",
@@ -5576,7 +5908,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "う、うわっ！{nl}",
-  "en": ""
+  "en": "Wh-whoa!"
  },
  {
   "id": "s03.31D0",
@@ -5588,7 +5920,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "必殺！{nl}イースタンラリアット！！{nl}",
-  "en": ""
+  "en": "Finishing move! Eastern Lariat!!"
  },
  {
   "id": "s03.31E0",
@@ -5600,7 +5932,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "い、痛いっ{sigh}　マジで………{nl}",
-  "en": ""
+  "en": "Ow, ow!{sigh} That really hurt..."
  },
  {
   "id": "s03.31F0",
@@ -5612,7 +5944,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あははは、<name>、{nl}そんなんじゃボクの相手は{nl}つとまらないぞ♪{nl}",
-  "en": ""
+  "en": "Ahahaha! You'll never be a match for me like that, <name>♪"
  },
  {
   "id": "s03.3214",
@@ -5624,7 +5956,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おいおい………{sigh}{nl}",
-  "en": ""
+  "en": "Oh, come on...{sigh}"
  },
  {
   "id": "s03.3234",
@@ -5636,7 +5968,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "（あ、や、やばい………{nl}　機嫌が悪いみたいだ………）{nl}や、やあ、柊子…{nl}",
-  "en": ""
+  "en": "(Uh-oh, this is bad... She looks like she's in a foul mood...) H-hey, Shuko..."
  },
  {
   "id": "s03.324C",
@@ -5648,7 +5980,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえ、<name>聞いてよ！{nl}朱美ったらひどいよ。{nl}",
-  "en": ""
+  "en": "Hey, <name>, listen to this! Akemi's so mean!"
  },
  {
   "id": "s03.3268",
@@ -5660,7 +5992,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ボクが作ったプロレスの衣装が{nl}可愛く無いって言うんだ！{nl}それにさぁ………{nl}",
-  "en": ""
+  "en": "She said the wrestling costume I made isn't cute! And on top of that..."
  },
  {
   "id": "s03.327C",
@@ -5672,7 +6004,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "（ぷっ{sigh}）{nl}柊子と朱美はホントに仲がいいよね。{nl}",
-  "en": ""
+  "en": "(Pfft!{sigh}) You and Akemi really are good friends, Shuko."
  },
  {
   "id": "s03.3290",
@@ -5684,7 +6016,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "えっ！？{nl}う、うん、それはそうだけど………{nl}",
-  "en": ""
+  "en": "Huh!? W-well, yeah, we are, but..."
  },
  {
   "id": "s03.32A0",
@@ -5696,7 +6028,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あはは、喧嘩するほど仲がいいって{nl}言うもんね。{nl}",
-  "en": ""
+  "en": "Ahaha, they do say the closer the friends, the more they fight."
  },
  {
   "id": "s03.32B4",
@@ -5708,7 +6040,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "も、もう{sigh}{nl}怒る勢いをそがれちゃったよ{sigh}{nl}",
-  "en": ""
+  "en": "J-jeez!{sigh} Now I've lost all my steam for being mad!{sigh}"
  },
  {
   "id": "s03.32CC",
@@ -5720,7 +6052,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あはは、俺も行くとしようかな。{nl}",
-  "en": ""
+  "en": "Ahaha. Guess I'll get going, too."
+ },
+ {
+  "id": "s03.32EC",
+  "at": [
+   13036
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "やほー、<name>。{nl}",
+  "en": "Heya, <name>!"
  },
  {
   "id": "s03.3304",
@@ -5732,7 +6076,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえねえ、この間ね、<name>が{nl}バイトしてるピザ屋さんに、{nl}恵姉さんと遥とで行ったんだよ。{nl}",
-  "en": ""
+  "en": "Hey, hey, <name>! The other day I went to that pizza place you work at, with Megumi-neesan and Haruka!"
  },
  {
   "id": "s03.3320",
@@ -5744,7 +6088,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれれ……いつの間に{sigh}{nl}",
-  "en": ""
+  "en": "Huh... When did that happen?{sigh}"
  },
  {
   "id": "s03.3330",
@@ -5756,7 +6100,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そこでね、中村さんって人に、{nl}ピザをおごってもらっちゃった♪{nl}",
-  "en": ""
+  "en": "And this guy named Nakamura-san treated us to a pizza♪"
  },
  {
   "id": "s03.3344",
@@ -5768,7 +6112,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "中村さんって、いい人だね。{nl}",
-  "en": ""
+  "en": "Nakamura-san's a really nice guy, huh?"
  },
  {
   "id": "s03.3358",
@@ -5780,7 +6124,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "食べ物に釣られてはイカンよ{sigh}{nl}",
-  "en": ""
+  "en": "Don't let people win you over with food{sigh}"
  },
  {
   "id": "s03.3378",
@@ -5792,7 +6136,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえねえ、遥を見なかった？{nl}",
-  "en": ""
+  "en": "Hey, hey, have you seen Haruka?"
  },
  {
   "id": "s03.3384",
@@ -5804,7 +6148,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "いや………{nl}それにしても、柊子が遥ちゃんを{nl}探すなんて、珍しいね。{nl}",
-  "en": ""
+  "en": "No... It's not often you go looking for Haruka-chan, though, Shuko."
  },
  {
   "id": "s03.339C",
@@ -5816,7 +6160,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "実はさ、英語の教科書を{nl}忘れちゃって{sweat}{nl}遥に借りようと思ったんだ。{nl}",
-  "en": ""
+  "en": "The thing is, I forgot my English textbook,{sweat} so I was gonna borrow Haruka's."
  },
  {
   "id": "s03.33B0",
@@ -5828,7 +6172,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "遥ちゃんは、中学生では………{sigh}{nl}",
-  "en": ""
+  "en": "Isn't Haruka-chan in middle school...?{sigh}"
  },
  {
   "id": "s03.33C0",
@@ -5840,7 +6184,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そうだけどさ。{nl}遥は、高校の教科書も{nl}持ち歩いてるんだよ。{nl}",
-  "en": ""
+  "en": "Well, yeah, but Haruka carries high school textbooks around with her, too!"
  },
  {
   "id": "s03.33DC",
@@ -5852,7 +6196,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "………それは知らなかった{sigh}{nl}",
-  "en": ""
+  "en": "...That's news to me{sigh}"
+ },
+ {
+  "id": "s03.33FC",
+  "at": [
+   13308
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "やっ、<name>。{nl}",
+  "en": "Hey, <name>!"
  },
  {
   "id": "s03.3414",
@@ -5864,7 +6220,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ボクね、いい事を思い付いちゃった♪{nl}",
-  "en": ""
+  "en": "Hey, I just came up with a great idea♪"
  },
  {
   "id": "s03.3420",
@@ -5876,7 +6232,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "いい事？{nl}",
-  "en": ""
+  "en": "A great idea?"
  },
  {
   "id": "s03.3430",
@@ -5888,7 +6244,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "これからね、山にこもって、{nl}プロレスの修行をするんだよ。{nl}",
-  "en": ""
+  "en": "I'm gonna hole up in the mountains and train for wrestling!"
  },
  {
   "id": "s03.3444",
@@ -5900,7 +6256,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "帰ってきた時には、{nl}ボクは強くなってるし、{nl}テストも終わってるし♪{nl}",
-  "en": ""
+  "en": "By the time I get back, I'll be stronger, and the tests will be over♪"
  },
  {
   "id": "s03.345C",
@@ -5912,7 +6268,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねっ、いい考えでしょ？{nl}",
-  "en": ""
+  "en": "See? Great idea, right?"
  },
  {
   "id": "s03.3468",
@@ -5924,7 +6280,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "それで、補習が確定すると………{nl}",
-  "en": ""
+  "en": "And then you're guaranteed make-up classes..."
  },
  {
   "id": "s03.3478",
@@ -5936,7 +6292,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "うっ………やっぱりそうなの？{nl}",
-  "en": ""
+  "en": "Urk... You really think so?"
  },
  {
   "id": "s03.3484",
@@ -5948,7 +6304,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "当たり前だ{sigh}{nl}",
-  "en": ""
+  "en": "Obviously{sigh}"
  },
  {
   "id": "s03.34A4",
@@ -5960,7 +6316,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねぇ、<name>。{nl}補習って、嫌だよね{sweat}{nl}",
-  "en": ""
+  "en": "Hey, <name>. Don't you just hate make-up classes?{sweat}"
  },
  {
   "id": "s03.34BC",
@@ -5972,7 +6328,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おーい………{nl}まだテスト前だぞ{sigh}{nl}",
-  "en": ""
+  "en": "Hello...? We haven't even had the tests yet{sigh}"
  },
  {
   "id": "s03.34CC",
@@ -5984,7 +6340,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "だって………もう確定してるもん{sweat}{nl}",
-  "en": ""
+  "en": "But... mine are already a sure thing!{sweat}"
  },
  {
   "id": "s03.34E0",
@@ -5996,7 +6352,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "諦めちゃダメだよ{sigh}{nl}",
-  "en": ""
+  "en": "You can't just give up!{sigh}"
  },
  {
   "id": "s03.3500",
@@ -6008,7 +6364,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねぇ、遥を見かけなかった？{nl}",
-  "en": ""
+  "en": "Hey, did you see Haruka anywhere?"
  },
  {
   "id": "s03.350C",
@@ -6020,7 +6376,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "さっき、向こうにいたような気が{nl}するけど。{nl}探してるの？{nl}",
-  "en": ""
+  "en": "I think she was over that way a little while ago. Are you looking for her?"
  },
  {
   "id": "s03.3520",
@@ -6032,7 +6388,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ううん、逃げてるの。{nl}",
-  "en": ""
+  "en": "Nope, I'm running from her."
  },
  {
   "id": "s03.3530",
@@ -6044,7 +6400,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "じゃね♪{nl}",
-  "en": ""
+  "en": "Later♪"
  },
  {
   "id": "s03.3544",
@@ -6056,7 +6412,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "どのみち、家に帰ったら{nl}捕まりそうだが{sweat}{nl}",
-  "en": ""
+  "en": "She'll get caught as soon as she goes home anyway{sweat}"
  },
  {
   "id": "s03.3568",
@@ -6068,7 +6424,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえ、<name>。{nl}今日、<name>の家に、{nl}とまってもいいかな？{nl}",
-  "en": ""
+  "en": "Hey, <name>, could I stay over at your place tonight?"
  },
  {
   "id": "s03.358C",
@@ -6080,7 +6436,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ど、どうしたの、一体？{nl}",
-  "en": ""
+  "en": "Wh-where did that come from?"
  },
  {
   "id": "s03.359C",
@@ -6092,7 +6448,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あのね、家に帰るとね、{nl}怖ーい智恵と遥が、{nl}大量の問題集と一緒に待ってるの{sigh}{nl}",
-  "en": ""
+  "en": "See, if I go home, super-scary Tomoe and Haruka will be waiting with a mountain of workbooks{sigh}"
  },
  {
   "id": "s03.35B0",
@@ -6104,7 +6460,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "なんだ、そういう事か{sigh}{nl}",
-  "en": ""
+  "en": "Oh, so that's what this is about{sigh}"
  },
  {
   "id": "s03.35C0",
@@ -6116,7 +6472,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねっ、いいでしょ？{nl}",
-  "en": ""
+  "en": "Come on, please?"
  },
  {
   "id": "s03.35CC",
@@ -6128,7 +6484,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーん…………{nl}",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "s03.35DC",
@@ -6140,7 +6496,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あっ{sigh}　やばいっ！！{nl}",
-  "en": ""
+  "en": "Ah!{sigh} Uh-oh!!"
  },
  {
   "id": "s03.35F0",
@@ -6152,7 +6508,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれ………何処に行った？{nl}",
-  "en": ""
+  "en": "Huh...? Where did she go?"
  },
  {
   "id": "s03.3600",
@@ -6164,7 +6520,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "ねえ！{nl}",
-  "en": ""
+  "en": "Excuse me!"
  },
  {
   "id": "s03.360C",
@@ -6176,7 +6532,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うわぁ！　と、智恵{sigh}{nl}",
-  "en": ""
+  "en": "Waah! T-Tomoe!{sigh}"
  },
  {
   "id": "s03.3618",
@@ -6188,7 +6544,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "今、柊子がいたでしょ！？{nl}",
-  "en": ""
+  "en": "Shuko was here just now, wasn't she!?"
  },
  {
   "id": "s03.3624",
@@ -6200,7 +6556,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "は、はい{sigh}{nl}",
-  "en": ""
+  "en": "Y-yes!{sigh}"
  },
  {
   "id": "s03.3630",
@@ -6212,7 +6568,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "どっちに逃げたの！！{nl}",
-  "en": ""
+  "en": "Which way did she run!?"
  },
  {
   "id": "s03.363C",
@@ -6224,7 +6580,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "む、向こう………{sweat}{nl}",
-  "en": ""
+  "en": "Th-that way...{sweat}"
  },
  {
   "id": "s03.3650",
@@ -6236,7 +6592,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "す、すまん、柊子{sweat}{nl}",
-  "en": ""
+  "en": "S-sorry, Shuko{sweat}"
  },
  {
   "id": "s03.3670",
@@ -6248,7 +6604,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえ、もうすぐ冬休みだね。{nl}",
-  "en": ""
+  "en": "Hey, it's almost winter break!"
  },
  {
   "id": "s03.3680",
@@ -6260,7 +6616,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "冬休みは、思いっきり遊ぶんだ♪{nl}",
-  "en": ""
+  "en": "I'm gonna have a blast all winter break♪"
  },
  {
   "id": "s03.368C",
@@ -6272,7 +6628,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "その前に期末試験が………{nl}",
-  "en": ""
+  "en": "You've got final exams before that..."
  },
  {
   "id": "s03.369C",
@@ -6284,7 +6640,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "う～………そんなの知らない{sweat}{nl}",
-  "en": ""
+  "en": "Ugh... Never heard of 'em{sweat}"
  },
  {
   "id": "s03.36B0",
@@ -6296,7 +6652,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "冬休み補習だけは、{nl}カンベンしてくれよ{sigh}{nl}",
-  "en": ""
+  "en": "Just please don't end up in make-up classes over winter break{sigh}"
  },
  {
   "id": "s03.36D4",
@@ -6308,7 +6664,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "やほー、<name>。{nl}いま、暇なの？{nl}",
-  "en": ""
+  "en": "Heya, <name>! You free right now?"
  },
  {
   "id": "s03.36EC",
@@ -6320,7 +6676,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ああ、そうだけど。{nl}",
-  "en": ""
+  "en": "Yeah, I am."
  },
  {
   "id": "s03.36FC",
@@ -6332,7 +6688,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "だったらさ、遊びに行こうよ。{nl}",
-  "en": ""
+  "en": "Then let's go have some fun!"
  },
  {
   "id": "s03.3708",
@@ -6344,7 +6700,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーん……もうすぐ期末試験だぞ。{nl}智恵に見つかったら、{nl}ヤバイんじゃないか？{nl}",
-  "en": ""
+  "en": "Hmm... Final exams are coming up. Won't you be in trouble if Tomoe finds you?"
  },
  {
   "id": "s03.3720",
@@ -6356,7 +6712,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そんなの、気にしちゃダメだってば{sigh}{nl}",
-  "en": ""
+  "en": "Aw, you can't let that stuff bother you!{sigh}"
  },
  {
   "id": "s03.3730",
@@ -6368,7 +6724,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "若いんだしさ、思いっきり、{nl}遊ぼーよ♪{nl}",
-  "en": ""
+  "en": "We're only young once! Let's go all out and have fun♪"
  },
  {
   "id": "s03.3744",
@@ -6380,7 +6736,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "言い残すことは、それだけ？{nl}",
-  "en": ""
+  "en": "Are those your last words?"
  },
  {
   "id": "s03.3754",
@@ -6392,7 +6748,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "と、智恵………{sweat}{nl}",
-  "en": ""
+  "en": "T-Tomoe...{sweat}"
  },
  {
   "id": "s03.376C",
@@ -6404,7 +6760,7 @@
   "speaker": "智恵",
   "scene": 41,
   "jp": "待ちなさい！　柊子！！！{nl}",
-  "en": ""
+  "en": "Come back here, Shuko!!!"
  },
  {
   "id": "s03.3780",
@@ -6416,7 +6772,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "もはや、恒例行事だな………{sweat}{nl}",
-  "en": ""
+  "en": "This is practically a regular routine by now...{sweat}"
  },
  {
   "id": "s03.37A0",
@@ -6428,7 +6784,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "補習なんて嫌いだ………{sweat}{nl}",
-  "en": ""
+  "en": "I hate make-up classes...{sweat}"
  },
  {
   "id": "s03.37AC",
@@ -6440,7 +6796,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "柊子？？？{nl}",
-  "en": ""
+  "en": "Shuko???"
  },
  {
   "id": "s03.37BC",
@@ -6452,7 +6808,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ボクの冬休みが………{sweat}{nl}",
-  "en": ""
+  "en": "My winter break...{sweat}"
  },
  {
   "id": "s03.37D0",
@@ -6464,7 +6820,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーん………{nl}やっぱりこうなったか{sweat}{nl}",
-  "en": ""
+  "en": "Hmm... So it did come to this{sweat}"
  },
  {
   "id": "s03.37F4",
@@ -6476,7 +6832,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえ、<name>。{nl}冬休みは、スキーに行こうね♪{nl}",
-  "en": ""
+  "en": "Hey, <name>, let's go skiing over winter break♪"
  },
  {
   "id": "s03.380C",
@@ -6488,7 +6844,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "それはいいけど、補習は？{nl}",
-  "en": ""
+  "en": "Fine by me, but what about your make-up classes?"
  },
  {
   "id": "s03.381C",
@@ -6500,7 +6856,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そんなの、知らないもん♪{nl}",
-  "en": ""
+  "en": "Never heard of 'em♪"
  },
  {
   "id": "s03.3828",
@@ -6512,7 +6868,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おいおい………{sigh}{nl}あっ、智恵だ！！{nl}",
-  "en": ""
+  "en": "Oh, come on...{sigh} Ah, it's Tomoe!!"
  },
  {
   "id": "s03.3840",
@@ -6524,7 +6880,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "おーい………{nl}冗談だってば………{sweat}{nl}",
-  "en": ""
+  "en": "Hellooo...? I was only kidding...{sweat}"
  },
  {
   "id": "s03.3864",
@@ -6536,7 +6892,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "はぁ～ぁ………{nl}",
-  "en": ""
+  "en": "Haaah..."
  },
  {
   "id": "s03.3870",
@@ -6548,7 +6904,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、柊子。{nl}疲れてるね{sigh}{nl}",
-  "en": ""
+  "en": "Hey, Shuko. You look beat{sigh}"
  },
  {
   "id": "s03.3880",
@@ -6560,7 +6916,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あっ{sigh}　<name>。{nl}あのね、遥が怒るんだよ。{nl}",
-  "en": ""
+  "en": "Oh!{sigh} <name>! Listen, Haruka keeps getting mad at me!"
  },
  {
   "id": "s03.3898",
@@ -6572,7 +6928,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "期末の結果、悪かったの？{nl}",
-  "en": ""
+  "en": "Did your finals go badly?"
  },
  {
   "id": "s03.38A4",
@@ -6584,7 +6940,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "うん……全滅{sweat}{nl}",
-  "en": ""
+  "en": "Yeah... Total wipeout{sweat}"
  },
  {
   "id": "s03.38B8",
@@ -6596,7 +6952,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そこまで悪かったのか……{sweat}{nl}",
-  "en": ""
+  "en": "They were that bad...?{sweat}"
  },
  {
   "id": "s03.38D8",
@@ -6608,7 +6964,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "やっ、<name>。{nl}ねえ……最近、智恵が元気ないの。{nl}何が原因かな？{nl}",
-  "en": ""
+  "en": "Hiya, <name>! Hey... Tomoe's been kinda down lately. What do you think's causing it?"
  },
  {
   "id": "s03.38F4",
@@ -6620,7 +6976,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "柊子の、成績じゃない？{nl}",
-  "en": ""
+  "en": "Maybe it's your grades, Shuko?"
  },
  {
   "id": "s03.3904",
@@ -6632,7 +6988,31 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "う～………やっぱりそう思う？{nl}困ったなぁ………{sweat}{nl}",
-  "en": ""
+  "en": "Ugh... You think so too, huh? Oh, man...{sweat}"
+ },
+ {
+  "id": "s03.3928",
+  "at": [
+   14632
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "やほ～、<name>。{nl}",
+  "en": "Heya, <name>!"
+ },
+ {
+  "id": "s03.393C",
+  "at": [
+   14652
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、柊子。{nl}",
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.394C",
@@ -6644,7 +7024,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえ、前から聞こうと思ってたん{nl}だけど………{nl}",
-  "en": ""
+  "en": "Hey, there's something I've been meaning to ask you..."
  },
  {
   "id": "s03.395C",
@@ -6656,7 +7036,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "なに？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s03.396C",
@@ -6668,7 +7048,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "うちの学校に転校してきて、良かった{nl}と思ってるかな？{nl}",
-  "en": ""
+  "en": "Are you glad you transferred to our school?"
  },
  {
   "id": "s03.397C",
@@ -6680,7 +7060,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、柊子達がいるからね。{nl}",
-  "en": ""
+  "en": "Yeah, since you and the others are here."
  },
  {
   "id": "s03.398C",
@@ -6692,7 +7072,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "そうだよね～♪{nl}こんな可愛い女の子達に囲まれて、{nl}嬉しくないはずないよね。{nl}",
-  "en": ""
+  "en": "I knew it♪ Who wouldn't be happy, surrounded by cute girls like us?"
  },
  {
   "id": "s03.39A4",
@@ -6704,7 +7084,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "安心したよ、じゃね。{nl}",
-  "en": ""
+  "en": "That's a relief! See ya!"
  },
  {
   "id": "s03.39B0",
@@ -6716,7 +7096,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ああ、それじゃね。{nl}",
-  "en": ""
+  "en": "Yeah, see you."
  },
  {
   "id": "s03.39D0",
@@ -6728,20 +7108,19 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あいたたたた………{nl}",
-  "en": ""
+  "en": "Ow, ow, ow, ow..."
  },
  {
   "id": "s03.39DC",
   "at": [
-   14812,
-   15104
+   14812
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれ、柊子、どうしたの？{nl}",
-  "en": ""
+  "en": "Huh? Shuko, what's wrong?"
  },
  {
   "id": "s03.39E8",
@@ -6753,7 +7132,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "うん、さっきベンチプレスで、{nl}肩を痛めちゃったみたいなんだ{sweat}{nl}",
-  "en": ""
+  "en": "I think I hurt my shoulder doing bench presses just now{sweat}"
  },
  {
   "id": "s03.39F8",
@@ -6765,7 +7144,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そんな、無理しちゃダメだろ{sigh}{nl}",
-  "en": ""
+  "en": "Hey, you shouldn't push yourself like that!{sigh}"
  },
  {
   "id": "s03.3A08",
@@ -6777,7 +7156,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "う、うん………{nl}",
-  "en": ""
+  "en": "Y-yeah..."
  },
  {
   "id": "s03.3A18",
@@ -6789,7 +7168,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ごめんね、心配かけて{sigh}{nl}",
-  "en": ""
+  "en": "Sorry I made you worry{sigh}"
  },
  {
   "id": "s03.3A2C",
@@ -6801,7 +7180,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "柊子はすぐ無理しちゃうから、{nl}心配だよな。{nl}",
-  "en": ""
+  "en": "You're always so quick to overdo it, Shuko. Of course I worry."
  },
  {
   "id": "s03.3A50",
@@ -6813,7 +7192,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あっ、<name>！{nl}ねえ、ねえ、さっきのヤツ見た！？{nl}",
-  "en": ""
+  "en": "Oh, <name>! Hey, hey, did you see that thing just now!?"
  },
  {
   "id": "s03.3A68",
@@ -6825,7 +7204,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "はい？　何か見つけたの？{nl}",
-  "en": ""
+  "en": "Huh? Did you spot something?"
  },
  {
   "id": "s03.3A78",
@@ -6837,7 +7216,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "なんだ、<name>も見て{nl}ないのか………{nl}",
-  "en": ""
+  "en": "Aw, so you didn't see it either, <name>..."
  },
  {
   "id": "s03.3A94",
@@ -6849,7 +7228,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "さっきね、空に大きなハマキ型の{nl}光る物が浮かんでたんだっ！{nl}",
-  "en": ""
+  "en": "Just now there was this big, glowing, cigar-shaped thing floating in the sky!"
  },
  {
   "id": "s03.3AA8",
@@ -6861,7 +7240,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あれは絶対ＵＦＯだよ！{nl}",
-  "en": ""
+  "en": "It had to be a UFO!"
  },
  {
   "id": "s03.3AB8",
@@ -6873,7 +7252,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "でも、智恵達は笑ってて、{nl}全然信じてくれないんだよぅ………{nl}",
-  "en": ""
+  "en": "But Tomoe and the others just laughed. They won't believe me at all..."
  },
  {
   "id": "s03.3AD0",
@@ -6885,7 +7264,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "俺は信じてるよ。{nl}………なんてね{sigh}{nl}",
-  "en": ""
+  "en": "I believe you. ...Just kidding{sigh}"
  },
  {
   "id": "s03.3AF4",
@@ -6897,7 +7276,19 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "う～ん………………{nl}",
-  "en": ""
+  "en": "Hmmmm..."
+ },
+ {
+  "id": "s03.3B00",
+  "at": [
+   15104
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "あれ、柊子、どうしたの？{nl}",
+  "en": "Huh? Shuko, what's wrong?"
  },
  {
   "id": "s03.3B0C",
@@ -6909,7 +7300,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "智恵ってさ、恋愛小説とかが{nl}好きなのに、なんで映画は、{nl}ああゆうのを観たがるんだろぅ………{nl}",
-  "en": ""
+  "en": "Tomoe likes romance novels and stuff, right? So why does she always wanna see movies like that...?"
  },
  {
   "id": "s03.3B20",
@@ -6921,7 +7312,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "ああいうの………？{nl}",
-  "en": ""
+  "en": "Like what...?"
  },
  {
   "id": "s03.3B2C",
@@ -6933,7 +7324,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "うん………変なの{sigh}{nl}",
-  "en": ""
+  "en": "Yeah... It's just weird{sigh}"
  },
  {
   "id": "s03.3B40",
@@ -6945,7 +7336,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あれれ………フラフラと、{nl}行ってしまった{sigh}{nl}",
-  "en": ""
+  "en": "Uh... And there she goes, wandering off in a daze{sigh}"
  },
  {
   "id": "s03.3B64",
@@ -6957,7 +7348,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "やほ～、<name>！{nl}元気してるかな？{nl}",
-  "en": ""
+  "en": "Heya, <name>! Doing well?"
  },
  {
   "id": "s03.3B7C",
@@ -6969,7 +7360,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "や、やあ、柊子。{nl}相変わらず元気だね。{nl}",
-  "en": ""
+  "en": "H-hey, Shuko. You're as energetic as ever."
  },
  {
   "id": "s03.3B90",
@@ -6981,7 +7372,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "なんだ、元気がないなぁ。{nl}",
-  "en": ""
+  "en": "Aw, you're looking low on energy!"
  },
  {
   "id": "s03.3BA0",
@@ -6993,7 +7384,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ボクの元気を分けてあげるよ！{nl}じゃね～！！{nl}",
-  "en": ""
+  "en": "Here, I'll share some of mine! See yaaa!!"
  },
  {
   "id": "s03.3BB8",
@@ -7005,7 +7396,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "う～ん、ホントに元気だなぁ{sigh}{nl}",
-  "en": ""
+  "en": "Boy, she really is full of energy{sigh}"
  },
  {
   "id": "s03.3BD8",
@@ -7017,7 +7408,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あっ！{nl}",
-  "en": ""
+  "en": "Ah!"
  },
  {
   "id": "s03.3BE4",
@@ -7029,7 +7420,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "（な、なんだ？！）{nl}",
-  "en": ""
+  "en": "(Wh-what now?!)"
  },
  {
   "id": "s03.3BF4",
@@ -7041,7 +7432,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "<name>の顔を見たら、{nl}思い出した！{nl}朱美と約束があったんだ{sigh}{nl}",
-  "en": ""
+  "en": "Seeing your face just reminded me, <name>! I'm supposed to meet Akemi!{sigh}"
  },
  {
   "id": "s03.3C10",
@@ -7053,7 +7444,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ありがと、じゃね～♪{nl}",
-  "en": ""
+  "en": "Thanks! See ya♪"
  },
  {
   "id": "s03.3C24",
@@ -7065,7 +7456,31 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "う～ん、喜んでいいんだろうか………{nl}",
-  "en": ""
+  "en": "Hmm, should I be happy about that...?"
+ },
+ {
+  "id": "s03.3C44",
+  "at": [
+   15428
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "<name>、やほ～。{nl}",
+  "en": "<name>, heya!"
+ },
+ {
+  "id": "s03.3C54",
+  "at": [
+   15444
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 41,
+  "jp": "やあ、柊子。{nl}",
+  "en": "Hey, Shuko."
  },
  {
   "id": "s03.3C64",
@@ -7077,7 +7492,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "エヘヘ、そろそろお鍋の美味しい{nl}季節になってきたね。{nl}",
-  "en": ""
+  "en": "Ehehe, it's getting to be hot pot season!"
  },
  {
   "id": "s03.3C74",
@@ -7089,7 +7504,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "そういえばそうだね。{nl}（鍋といえば前の学校でも先輩と{nl}　一緒にやったなぁ………闇鍋{sigh}）{nl}",
-  "en": ""
+  "en": "Now that you mention it, yeah. (Hot pot... We did that with the older guys at my old school. Mystery hot pot...{sigh})"
  },
  {
   "id": "s03.3C8C",
@@ -7101,7 +7516,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ねえ、今度うちにお鍋食べに来る？{nl}",
-  "en": ""
+  "en": "Hey, wanna come over to our place for hot pot sometime?"
  },
  {
   "id": "s03.3C98",
@@ -7113,7 +7528,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "（闇鍋って言っても普通の物とは{nl}　ワケが違うんだ………）{nl}",
-  "en": ""
+  "en": "(And I don't mean your ordinary mystery hot pot. Ours was in a whole other league...)"
  },
  {
   "id": "s03.3CAC",
@@ -7125,7 +7540,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ね、ねえ？{nl}",
-  "en": ""
+  "en": "H-hey, hello?"
  },
  {
   "id": "s03.3CBC",
@@ -7137,7 +7552,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "もう、聞いてないなっ！！{nl}",
-  "en": ""
+  "en": "Jeez, you're not even listening!!"
  },
  {
   "id": "s03.3CD8",
@@ -7149,7 +7564,19 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "あ、あれ、柊子？{nl}",
-  "en": ""
+  "en": "H-huh? Shuko?"
+ },
+ {
+  "id": "s03.3CF8",
+  "at": [
+   15608
+  ],
+  "n": 2,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "<name>、やほ～。{nl}",
+  "en": "<name>, heya!"
  },
  {
   "id": "s03.3D08",
@@ -7161,7 +7588,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "やあ、柊子。{nl}ははは、冬になっても元気だね。{nl}",
-  "en": ""
+  "en": "Hey, Shuko. Haha, even winter doesn't slow you down."
  },
  {
   "id": "s03.3D1C",
@@ -7173,7 +7600,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "あったり前だよ♪{nl}",
-  "en": ""
+  "en": "You bet it doesn't♪"
  },
  {
   "id": "s03.3D2C",
@@ -7185,7 +7612,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "こんな北風なんかに負けて{nl}らんないよね！{nl}",
-  "en": ""
+  "en": "No way am I gonna lose to some little north wind!"
  },
  {
   "id": "s03.3D40",
@@ -7197,7 +7624,7 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "ときどき寒いかなぁ……って思う時も{nl}あるけど{sigh}{nl}",
-  "en": ""
+  "en": "I mean, sometimes I do think it's kinda cold...{sigh}"
  },
  {
   "id": "s03.3D54",
@@ -7209,6 +7636,30 @@
   "speaker": "柊子",
   "scene": 41,
   "jp": "女子コーセーは風の子だもんっ！{nl}じゃね～♪{nl}",
-  "en": ""
+  "en": "But high school girls are children of the wind! See ya♪"
+ },
+ {
+  "id": "s03.3D78",
+  "at": [
+   15736
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "柊子",
+  "scene": 41,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
+ },
+ {
+  "id": "s03.3D90",
+  "at": [
+   15760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "まりあ",
+  "scene": 41,
+  "jp": "どうかしましたか？{nl}",
+  "en": "Is something the matter?"
  }
 ]

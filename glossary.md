@@ -63,7 +63,7 @@ The default player name is Genki Dota, nickname Genki-kun; in dialogue 元気 is
 | 後期テスト / 期末テスト / 期末試験 | final / Final | | | |
 | 終業式 | Closing Ceremony / closing ceremony | | end of term | |
 | クリスマスイブ / クリスマスイヴ | Christmas Eve | | | |
-| 補習 | make-up | | make-up class | |
+| 補習 | make-up / supplementary | | make-up class; Haruka's are extra lessons, "supplementary" | |
 | 用務員 | janitor / Janitor | | Janitor's Room | |
 | 恵お姉ちゃん | Megumi-oneechan | | Haruka's word | |
 | 柊子お姉ちゃん | Shuko-oneechan | | Haruka's word | |
@@ -80,6 +80,28 @@ The default player name is Genki Dota, nickname Genki-kun; in dialogue 元気 is
 | 帰宅部 | Going-Home Club / going-home club | | | |
 | マスク・ド・スガオ | Mask de Bareface | | masked wrestler, Shuko's hero; 素顔 = bare face, a joke | |
 | スガオ・ガ・マスク | Bareface the Mask | | the impostor | |
+| スガオ・ドライバー / スガオドライバー | Bareface Driver | | his finishing move | |
+| スガオボンバー / スガオ・ボンバー | Bareface Bomber | | his other move | |
+| 猪鹿野 | Ikano | | wrestler | |
+| 王道 | Odo | | wrestler | |
+| 低橋 | Hikuhashi | | wrestler ("Low-hashi", a pun on Takahashi) | |
+| 闇鍋 | mystery hot pot / Mystery hot pot / Mystery Hot Pot | | eaten in the dark, everyone throws something in | |
+| ブルーツ・イー | Bruise Lee | | Bruce Lee parody | |
+| イースタンラリアット | Eastern Lariat | | Shuko's move | |
+| まりあ先生探知装置 | Maria-sensei Detector | | | |
+| 図書委員 | library committee / Library Committee | | | |
+| 園芸部 | Gardening Club / gardening club | | | |
+| 記憶力増強ヘルメット | memory-boosting helmet / Memory-Boosting Helmet | | Haruka's invention | |
+| ボイスガン | Voice Gun | | Haruka's invention | |
+| ノビールＺスペシャル | Grow-Tall Z Special | | Haruka's invention | |
+| 購買 | school store / School Store | | | |
+| 応援合戦 | cheering contest / Cheering contest | | | |
+| テニス部 | tennis team | | high school (テニスサークル = tennis club) | |
+| 初もうで / 初詣 | shrine visit | | first shrine visit of the year | |
+| 運動公園 | Sports Park / sports park | | | |
+| ミラーハウス | Mirror House / mirror house | | | |
+| 観覧車 | Ferris wheel | | | |
+| 射的 | shooting gallery / Shooting gallery | | | |
 | ブラックガンダー | Black Gunder | | wrestler | |
 | ヘル・メッセンジャー | Hell Messenger | | wrestler | |
 | ジャリダー | Jarider | | Space Cop Jarider, hero show | |
@@ -102,5 +124,12 @@ The default player name is Genki Dota, nickname Genki-kun; in dialogue 元気 is
 | エフィカスブリッジ | Efficus Bridge | | sunset spot | |
 | 変質者 | prowler | | | |
 | ロリコン | lolicon | | a put-down | |
+| トレビの泉 | Trevi Fountain | | not Izumi | |
+| 成人式 | Coming-of-Age ceremony / Coming-of-Age Ceremony | | | |
+| ジャージャー麺 | zhajiang noodles | | | |
+| 大吉 | Great Luck | | fortune slip | |
+| 大凶 | Terrible Luck | | fortune slip | |
+| 平家物語 | Tale of the Heike | | | |
+| 朱美お姉ちゃん | Akemi-oneechan | | Haruka's word | |
 
 ## Decisions from earlier batches

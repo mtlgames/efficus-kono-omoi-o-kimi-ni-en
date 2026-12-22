@@ -7,9 +7,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "こんばんは。{last}ですけど。",
-  "en": "",
+  "en": "Good evening, {last} speaking.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -20,9 +20,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "（デートに誘ってみよう）",
-  "en": "",
+  "en": "(I'll ask her out on a date.)",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -33,9 +33,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "（いつがいいかな？）",
-  "en": "",
+  "en": "(What day would be good?)",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -59,9 +59,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "港南駅で会いましょう。",
-  "en": "",
+  "en": "let's meet at Konan Station.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -72,9 +72,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "港南駅でどうかな？",
-  "en": "",
+  "en": "how does Konan Station sound?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -85,9 +85,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "港南駅でどう？",
-  "en": "",
+  "en": "how about Konan Station?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -98,9 +98,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "港南駅でいい？",
-  "en": "",
+  "en": "is Konan Station okay?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -124,9 +124,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "とデートだ♪",
-  "en": "",
+  "en": "It's a date♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -137,9 +137,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "楽しみだなっと♪",
-  "en": "",
+  "en": "I can't wait♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -163,9 +163,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遅れないようにしなくちゃね。",
-  "en": "",
+  "en": "I'd better not be late.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -176,9 +176,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うーむ、残念・・・{sweat}",
-  "en": "",
+  "en": "Hmm, too bad...{sweat}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -202,9 +202,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、深見です。",
-  "en": "",
+  "en": "Hello, Fukami residence.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -215,9 +215,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、ボクボク。",
-  "en": "",
+  "en": "Oh, it's me, it's me!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -228,9 +228,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ねぇ、遊びに行こうよ。",
-  "en": "",
+  "en": "Hey, let's go hang out!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -254,9 +254,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、ボクだよ。",
-  "en": "",
+  "en": "Oh, it's me!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -267,9 +267,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's up?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -293,9 +293,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "なんだ、",
-  "en": "",
+  "en": "Oh, it's just you.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -306,9 +306,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "で、なにか用かな。",
-  "en": "",
+  "en": "So, did you want something?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -319,9 +319,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "電話かけてほしくないな。",
-  "en": "",
+  "en": "I wish you wouldn't call me.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -332,9 +332,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それじゃ。",
-  "en": "",
+  "en": "Bye.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -358,9 +358,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うん、わかった。",
-  "en": "",
+  "en": "Yep, got it!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -371,9 +371,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃあ、よろしくね。",
-  "en": "",
+  "en": "Okay, see you then!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -384,9 +384,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "もちろんだよ。",
-  "en": "",
+  "en": "You bet!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -397,9 +397,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "今から楽しみだよね。",
-  "en": "",
+  "en": "I'm looking forward to it already!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -410,9 +410,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それじゃあ、ね。",
-  "en": "",
+  "en": "Okay, see ya!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -436,9 +436,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・あ、ごめん。",
-  "en": "",
+  "en": "...Oh, sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -449,9 +449,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日はちょっと、ダメなんだ。",
-  "en": "",
+  "en": "That day's no good for me.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -462,9 +462,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ホント、ごめんね。",
-  "en": "",
+  "en": "I'm really sorry, okay?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -488,9 +488,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うん、それじゃあね。",
-  "en": "",
+  "en": "Yep, see ya!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -514,9 +514,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、深見です。",
-  "en": "",
+  "en": "Hello, Fukami residence.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -527,9 +527,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "私です。恵です。",
-  "en": "",
+  "en": "It's me, Megumi.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -540,9 +540,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "Is something the matter?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -566,9 +566,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、恵です。",
-  "en": "",
+  "en": "Oh, this is Megumi.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -579,9 +579,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "Is something the matter?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -605,9 +605,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、なにかご用？",
-  "en": "",
+  "en": "Oh, did you need something?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -631,9 +631,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんなさい。",
-  "en": "",
+  "en": "I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -644,9 +644,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "とくに話すことないから。",
-  "en": "",
+  "en": "I have nothing much to say.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -657,9 +657,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それじゃ。",
-  "en": "",
+  "en": "Goodbye, then.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -670,9 +670,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "そうね、その日なら。",
-  "en": "",
+  "en": "I suppose that day would be fine.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -683,9 +683,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃあ、待っているわね。",
-  "en": "",
+  "en": "Then I'll be waiting for you.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -696,9 +696,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ふふ、いいわよ。",
-  "en": "",
+  "en": "Hehe, I'd be glad to.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -709,9 +709,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遅刻しちゃだめよ。",
-  "en": "",
+  "en": "Now, you mustn't be late.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -722,9 +722,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃあ、その日に待っているわ。",
-  "en": "",
+  "en": "Then I'll be waiting that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -748,9 +748,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんなさいね。",
-  "en": "",
+  "en": "I'm so sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -761,9 +761,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日はダメなの。",
-  "en": "",
+  "en": "I'm afraid that day won't do.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -774,9 +774,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "本当にごめんなさいね。",
-  "en": "",
+  "en": "I really am terribly sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -800,9 +800,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、お休みなさい。",
-  "en": "",
+  "en": "Yes, good night.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -826,9 +826,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、深見です。",
-  "en": "",
+  "en": "Hello, Fukami residence.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -839,9 +839,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、遥です{heart}",
-  "en": "",
+  "en": "Oh, this is Haruka{heart}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -852,9 +852,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "また遊びに誘ってくれるですか？",
-  "en": "",
+  "en": "Will you ask Haruka out again?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -878,9 +878,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遥です。",
-  "en": "",
+  "en": "This is Haruka.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -891,9 +891,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたですか？",
-  "en": "",
+  "en": "What is the matter?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -917,9 +917,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遥です。",
-  "en": "",
+  "en": "This is Haruka.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -930,9 +930,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたですか？",
-  "en": "",
+  "en": "What is the matter?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -943,9 +943,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "べ～だ！もう！",
-  "en": "",
+  "en": "Bleeeh! Honestly!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -956,9 +956,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "話すことなんかないです。",
-  "en": "",
+  "en": "Haruka has nothing to say to you.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -982,9 +982,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はいです。",
-  "en": "",
+  "en": "Yes, indeed!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -995,9 +995,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃあ、その日は遊びに行くです。",
-  "en": "",
+  "en": "Then Haruka will go out that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1008,9 +1008,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "えへへ、もちろんはいです。",
-  "en": "",
+  "en": "Ehehe, of course! Yes, indeed!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1021,9 +1021,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遥、嬉しいです。",
-  "en": "",
+  "en": "Haruka is happy.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1034,9 +1034,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "この日はマルを付けておくです。",
-  "en": "",
+  "en": "Haruka will circle that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1060,9 +1060,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんなさいです。",
-  "en": "",
+  "en": "Haruka is sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1073,9 +1073,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日は遥は忙しいです。",
-  "en": "",
+  "en": "Haruka is busy that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1086,9 +1086,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "すごく残念です。",
-  "en": "",
+  "en": "It is such a shame.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1112,9 +1112,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃあ、切るですね。",
-  "en": "",
+  "en": "Haruka will hang up now, then.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1138,9 +1138,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、青木です。",
-  "en": "",
+  "en": "Hello, Aoki residence.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1151,9 +1151,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、え～と、",
-  "en": "",
+  "en": "Oh, ummm...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1164,9 +1164,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "なにか用かな？",
-  "en": "",
+  "en": "Did you need something?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1190,9 +1190,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ああ、{first}じゃん。",
-  "en": "",
+  "en": "Oh, hey, it's {first}!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1203,9 +1203,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたの。",
-  "en": "",
+  "en": "What's up?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1229,9 +1229,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "なんだ、で、なに？",
-  "en": "",
+  "en": "Oh, it's you. So, what?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1255,9 +1255,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "なにも話すことないね。",
-  "en": "",
+  "en": "I've got nothing to say to you.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1268,9 +1268,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それじゃ。",
-  "en": "",
+  "en": "Later.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1294,9 +1294,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ＯＫ♪",
-  "en": "",
+  "en": "OK♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1307,9 +1307,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃあ、そういうことで。",
-  "en": "",
+  "en": "Okay, it's a plan, then.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1320,9 +1320,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うん、いいよ。やったね。",
-  "en": "",
+  "en": "Yeah, sure! Score!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1333,9 +1333,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、いや、こっちの話し。",
-  "en": "",
+  "en": "Oh, uh, just talking to myself.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1346,9 +1346,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あはは、それじゃね。",
-  "en": "",
+  "en": "Ahaha, okay, see ya!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1372,9 +1372,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あっちゃ～。",
-  "en": "",
+  "en": "Oh, maaan.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1385,9 +1385,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日だめなんだ。",
-  "en": "",
+  "en": "I can't make it that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1424,9 +1424,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃね～。",
-  "en": "",
+  "en": "See yaaa!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1450,9 +1450,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、岡田です。",
-  "en": "",
+  "en": "Hello, Okada residence.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1463,9 +1463,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、あの、{last}さんですか？",
-  "en": "",
+  "en": "Oh, um, is this {last}-san?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1476,9 +1476,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "私です。智恵です。",
-  "en": "",
+  "en": "It's me, Tomoe.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1489,9 +1489,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "なにか、御用ですか？",
-  "en": "",
+  "en": "Can I help you with something?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1502,9 +1502,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "{last}さんですね。",
-  "en": "",
+  "en": "{last}-san, isn't it?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1515,9 +1515,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたんですか？",
-  "en": "",
+  "en": "Is something the matter?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1541,9 +1541,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "{last}さんですか。",
-  "en": "",
+  "en": "Oh, it's {last}-san.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1554,9 +1554,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "私になにか？",
-  "en": "",
+  "en": "Did you want me for something?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1567,9 +1567,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "すみません。",
-  "en": "",
+  "en": "I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1580,9 +1580,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "お話しできる気分じゃないんです。",
-  "en": "",
+  "en": "I'm not in the mood to talk.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1593,9 +1593,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "電話、切りますね。",
-  "en": "",
+  "en": "I'm going to hang up now.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1606,9 +1606,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、良いですよ。",
-  "en": "",
+  "en": "Yes, I'd be glad to.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1619,9 +1619,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "時間通りにお願いしますね{heart}",
-  "en": "",
+  "en": "Please be on time, all right?{heart}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1632,9 +1632,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "は、はい。",
-  "en": "",
+  "en": "Y-yes.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1645,9 +1645,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "嬉しいです、誘っていただいて。",
-  "en": "",
+  "en": "I'm so happy you asked me.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1658,9 +1658,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "今から楽しみです。",
-  "en": "",
+  "en": "I'm looking forward to it already.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1684,9 +1684,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "すみません。",
-  "en": "",
+  "en": "I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1697,9 +1697,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日は予定があって・・・。",
-  "en": "",
+  "en": "I'm afraid I have plans that day...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1710,9 +1710,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ほんとうにごめんなさい。",
-  "en": "",
+  "en": "I really am sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1736,9 +1736,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それでは、また。",
-  "en": "",
+  "en": "Well then, until next time.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1762,9 +1762,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、五百蔵です。",
-  "en": "",
+  "en": "Hello, Ioroi residence.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1775,9 +1775,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、夏樹だよ。",
-  "en": "",
+  "en": "Oh, it's me, Natsuki.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1788,9 +1788,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うふふ、嬉しいな♪",
-  "en": "",
+  "en": "Hee hee, I'm so glad♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1814,9 +1814,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "夏樹です。",
-  "en": "",
+  "en": "This is Natsuki.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1827,9 +1827,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What is it?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1853,9 +1853,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・私に用ですか？",
-  "en": "",
+  "en": "...Did you want me for something?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1879,9 +1879,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・",
-  "en": "",
+  "en": "...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1892,9 +1892,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんなさい。",
-  "en": "",
+  "en": "I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1918,9 +1918,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うん、誘ってくれてありがとう。",
-  "en": "",
+  "en": "Mm-hm. Thank you for asking me.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1944,9 +1944,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うん、もちろん。",
-  "en": "",
+  "en": "Mm-hm, of course.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1957,9 +1957,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うふ、どんな服を着て行こうかな♪",
-  "en": "",
+  "en": "Hee hee, what should I wear?♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1970,9 +1970,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "楽しみだね。",
-  "en": "",
+  "en": "I can't wait.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1996,9 +1996,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんなさい。",
-  "en": "",
+  "en": "I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2009,9 +2009,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日は出かける用事があるの。",
-  "en": "",
+  "en": "I have to go somewhere that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2022,9 +2022,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "本当にごめんなさい。",
-  "en": "",
+  "en": "I'm really sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2048,9 +2048,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それじゃ、お休みなさい。",
-  "en": "",
+  "en": "Well, good night.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2074,9 +2074,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい酒井です。",
-  "en": "",
+  "en": "Hello, Sakai speaking.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2087,9 +2087,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、どうしたのかな～？",
-  "en": "",
+  "en": "Oh? And what's on your mind?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2100,9 +2100,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "もしかして、私に合いたくなった？",
-  "en": "",
+  "en": "Could it be you were missing me?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2113,9 +2113,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ふふ、冗談よ。",
-  "en": "",
+  "en": "Hee hee, just kidding!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2126,9 +2126,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あら、{last}じゃない。",
-  "en": "",
+  "en": "Well, if it isn't {last}!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2139,9 +2139,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたの？",
-  "en": "",
+  "en": "What's up?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2165,9 +2165,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ああ、{first}君ね。",
-  "en": "",
+  "en": "Oh, it's you, {first}-kun.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2191,9 +2191,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんね、私、今忙しいから。",
-  "en": "",
+  "en": "Sorry, I'm busy right now.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2204,9 +2204,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それじゃあね。",
-  "en": "",
+  "en": "Bye, then.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2230,9 +2230,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "いいわよ。",
-  "en": "",
+  "en": "Sure.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2243,9 +2243,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "じゃあ、遅れないようにね。",
-  "en": "",
+  "en": "Just don't be late, okay?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2256,9 +2256,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ＯＫ、ＯＫ♪",
-  "en": "",
+  "en": "Okay, okay♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2269,9 +2269,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "いいわよ～。",
-  "en": "",
+  "en": "Suuure!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2282,9 +2282,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遅れたら承知しないゾ{heart}",
-  "en": "",
+  "en": "Be late and you're in trouble, you hear?{heart}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2308,9 +2308,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "うーん、ごめんね。",
-  "en": "",
+  "en": "Hmm, sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2321,9 +2321,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ちょっとその日はダメみたい。",
-  "en": "",
+  "en": "That day's no good for me.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2334,9 +2334,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "また、今度、ね{heart}",
-  "en": "",
+  "en": "Some other time, okay?{heart}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2360,9 +2360,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、それじゃあね。",
-  "en": "",
+  "en": "Okay, bye now.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2386,9 +2386,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、水木です。",
-  "en": "",
+  "en": "Hello, this is Mizuki.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2399,9 +2399,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、あの、なにか",
-  "en": "",
+  "en": "U-um, is there something",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2412,9 +2412,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ご用ですか？",
-  "en": "",
+  "en": "you needed?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2438,9 +2438,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、{last}さんですか。",
-  "en": "",
+  "en": "Oh, it's you, {last}-san.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2477,9 +2477,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "先輩ですか・・・。",
-  "en": "",
+  "en": "It's you, Senpai...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2503,9 +2503,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・ごめんなさい。",
-  "en": "",
+  "en": "...I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2542,9 +2542,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、いいですよ♪",
-  "en": "",
+  "en": "Yes, I'd love to♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2555,9 +2555,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "すごく楽しみです。",
-  "en": "",
+  "en": "I'm really looking forward to it.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2568,9 +2568,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "は、はい{sigh}",
-  "en": "",
+  "en": "Y-yes{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2581,9 +2581,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、あの、その…、嬉しいです。",
-  "en": "",
+  "en": "U-um, well... I'm so happy.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2594,9 +2594,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2620,9 +2620,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "す、すみません。",
-  "en": "",
+  "en": "I-I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2633,9 +2633,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日はダメなんです。",
-  "en": "",
+  "en": "I can't make it that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2646,9 +2646,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんなさい{sigh}",
-  "en": "",
+  "en": "I'm so sorry{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2672,9 +2672,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい。",
-  "en": "",
+  "en": "Okay.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2685,9 +2685,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それでは、また。",
-  "en": "",
+  "en": "Well, goodbye for now.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2698,9 +2698,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、水木です。",
-  "en": "",
+  "en": "Hello, this is Mizuki.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2711,9 +2711,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、あの、なにか",
-  "en": "",
+  "en": "U-um, is there something",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2724,9 +2724,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ご用ですか？",
-  "en": "",
+  "en": "you needed?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2750,9 +2750,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、お兄ちゃん。",
-  "en": "",
+  "en": "Oh, Onii-chan!",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2789,9 +2789,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、お兄ちゃんですか。",
-  "en": "",
+  "en": "Oh, it's you, Onii-chan.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2815,9 +2815,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・ごめんなさい。",
-  "en": "",
+  "en": "...I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2854,9 +2854,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、いいですよ♪",
-  "en": "",
+  "en": "Yes, I'd love to♪",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2867,9 +2867,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "すごく楽しみです。",
-  "en": "",
+  "en": "I'm really looking forward to it.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2880,9 +2880,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "は、はい{sigh}",
-  "en": "",
+  "en": "Y-yes{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2893,9 +2893,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あ、あの、その…、嬉しいです。",
-  "en": "",
+  "en": "U-um, well... I'm so happy.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2906,9 +2906,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ありがとうございます。",
-  "en": "",
+  "en": "Thank you very much.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2932,9 +2932,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "す、すみません。",
-  "en": "",
+  "en": "I-I'm sorry.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2945,9 +2945,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "その日はダメなんです。",
-  "en": "",
+  "en": "I can't make it that day.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2958,9 +2958,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ごめんなさい{sigh}",
-  "en": "",
+  "en": "I'm so sorry{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2984,9 +2984,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい。",
-  "en": "",
+  "en": "Okay.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -2997,9 +2997,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それでは、また。",
-  "en": "",
+  "en": "Well, goodbye for now.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3010,9 +3010,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はいよ、悦子さんだよ。",
-  "en": "",
+  "en": "Yep, Etsuko-san here.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3023,9 +3023,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "現在出かけているから、",
-  "en": "",
+  "en": "I'm out right now,",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3036,9 +3036,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "用があるなら・・・。",
-  "en": "",
+  "en": "so if you need somethin'...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3049,9 +3049,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "いないのか・・・。",
-  "en": "",
+  "en": "Not home, huh...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3062,9 +3062,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、倉田です。",
-  "en": "",
+  "en": "Hello, Kurata speaking.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3075,9 +3075,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "こんばんは。{last}ですけど。",
-  "en": "",
+  "en": "Good evening. This is {last}.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3088,9 +3088,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "{last}君ね。",
-  "en": "",
+  "en": "Oh, {last}-kun.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3101,9 +3101,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "いったいどうしたの。",
-  "en": "",
+  "en": "What in the world is it?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3140,9 +3140,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "いえ、これといった訳じゃ",
-  "en": "",
+  "en": "Oh, no, it's nothing",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3153,9 +3153,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "ないんですが。",
-  "en": "",
+  "en": "in particular...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3166,9 +3166,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "もう、しょうがないわね。",
-  "en": "",
+  "en": "Honestly, what am I to do with you?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3179,9 +3179,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "宿題はちゃんとやっていますか？",
-  "en": "",
+  "en": "Are you doing your homework?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3192,9 +3192,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遊んでばかりいてはダメですよ。",
-  "en": "",
+  "en": "You must not spend all day playing.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3270,9 +3270,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "は、はい{sigh}",
-  "en": "",
+  "en": "Y-yes, Sensei{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3283,9 +3283,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "そ、それでは{sigh}",
-  "en": "",
+  "en": "W-well, goodbye{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3309,9 +3309,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "{last}君ね。",
-  "en": "",
+  "en": "Oh, {last}-kun.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3322,9 +3322,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "どうしたのかしら。",
-  "en": "",
+  "en": "What's on your mind?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3335,9 +3335,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "わからない問題とかあれば",
-  "en": "",
+  "en": "If there's a problem you're stuck",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3348,9 +3348,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "聞いてもいいのよ。",
-  "en": "",
+  "en": "on, you're welcome to ask me.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3361,9 +3361,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "えっとですね、",
-  "en": "",
+  "en": "Well, you see,",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3374,9 +3374,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "実はこの問題なんですが・・・。",
-  "en": "",
+  "en": "it's actually this problem here...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3387,9 +3387,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "そうね、そこはですね・・・。",
-  "en": "",
+  "en": "Let's see. For that one, you...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3426,9 +3426,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・。",
-  "en": "",
+  "en": "...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3439,9 +3439,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・。",
-  "en": "",
+  "en": "...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3452,9 +3452,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "・・・。",
-  "en": "",
+  "en": "...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3465,9 +3465,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "と、いうふうになるのよ。",
-  "en": "",
+  "en": "...and that's how it works out.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3478,9 +3478,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "わかったかしら。",
-  "en": "",
+  "en": "Does that make sense?",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3491,9 +3491,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "なるほど。",
-  "en": "",
+  "en": "Oh, now I get it.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3504,9 +3504,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "わかりました。",
-  "en": "",
+  "en": "I understand.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3530,9 +3530,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "またわからないことがあったら、",
-  "en": "",
+  "en": "If you get stuck again,",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3543,9 +3543,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "遠慮しないで聞いてきてね。",
-  "en": "",
+  "en": "don't hesitate to ask me.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3556,9 +3556,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "それでは、切りますよ。",
-  "en": "",
+  "en": "Well, I'll hang up now.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3569,9 +3569,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "あまり無理しないように、",
-  "en": "",
+  "en": "Don't push yourself too hard,",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3582,9 +3582,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "頑張りなさい。",
-  "en": "",
+  "en": "and do your best.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3595,9 +3595,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "は、はい{sigh}",
-  "en": "",
+  "en": "Y-yes, Sensei{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3608,9 +3608,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "そ、それでは{sigh}",
-  "en": "",
+  "en": "W-well, goodbye{sigh}",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3621,9 +3621,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "はい、倉田です。",
-  "en": "",
+  "en": "Hello, Kurata speaking.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3634,9 +3634,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "現在出かけておりますので、",
-  "en": "",
+  "en": "I am not at home at the moment.",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3647,9 +3647,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "御用の方は・・・",
-  "en": "",
+  "en": "If you wish to reach me...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -3660,9 +3660,9 @@
   "slot_len": 36,
   "group": "phone_call",
   "jp": "いないのか・・・。",
-  "en": "",
+  "en": "Not home, huh...",
   "max": 35,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {

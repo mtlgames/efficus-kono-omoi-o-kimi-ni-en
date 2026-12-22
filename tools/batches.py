@@ -32,6 +32,7 @@ import re
 import sys
 import unicodedata
 from collections import Counter
+from itertools import groupby
 from pathlib import Path
 
 import dialogue
@@ -138,14 +139,21 @@ def entry_key(entry):
 def limit_label(entry):
     """Letters a fixed field takes: its bytes, or its box at a safe 7 px a letter. Script boxes: blank, or their lines."""
     if "n" in entry:
-        most = entry["jp"].count(NEWLINE)
-        return "35" if entry["box"] == "choice" else f"{most} lines" if most > dialogue.LINES else ""
+        most, names = entry["jp"].count(NEWLINE), entry["jp"].count("<name>")
+        few = f"{entry['n']} pieces" if names and entry["n"] < 2 * names + 1 else ""
+        return "35" if entry["box"] == "choice" else ", ".join(
+            x for x in (f"{most} lines" if most > dialogue.LINES else "", few) if x)
     return str(min(entry.get("slot_len", 999) - 1, LIMITS[entry["group"]] // 7))
 
 
 def twin(entry):
     """The same words by the same speaker, long enough to need no context, share one translation."""
-    return (entry["box"], entry["speaker"], entry["jp"]) if "n" in entry and len(entry["jp"]) >= dialogue.SHARE_FROM else None
+    return (entry["box"], entry["speaker"], entry["jp"]) if "n" in entry and dialogue.shared(entry["jp"]) else None
+
+
+def flow(entries):
+    """[(offset, entry)] in script order, a repeated box at each of its places; tables: as listed."""
+    return sorted(((at, e) for n, e in enumerate(entries) for at in e.get("at", [n])), key=lambda x: x[0])
 
 
 def lines(en):
@@ -256,7 +264,7 @@ def problems(entry, en, terms):
     padded = [TOKEN.sub(lambda m: " " if m[0] in PADS else m[0], t) for t in (jp, en)]
     # PADS count only as leading: a centring pad code; trailing pads of a fixed-width field are the build's job
     for side, cut, (j, e) in (("leading", str.lstrip, padded), ("trailing", str.rstrip, (jp, en))):
-        if "n" not in entry and entry.get("group") != "profile_value" and cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
+        if "n" not in entry and entry.get("group") not in ("profile_value", "exe_default_name") and cut(j, BLANK) != j and cut(e, BLANK) == e:  # a pad the layout needs was lost; an added one centres
             out.append(f"{side} blank differs from the JP")
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
@@ -275,8 +283,15 @@ def problems(entry, en, terms):
     jp_plain = TOKEN.sub("", jp if "n" in entry else re.sub("[＿\u3000]", "", jp))  # tables space out their names
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     en_terms = unicodedata.normalize("NFKC", en_terms)  # full-width memory-card titles
+    present = [j for jps, _, _ in terms for j in jps if j and j in jp_plain]
     for jps, ens, avoid in terms:
-        hit = any(has_term(jp_plain, j) for j in jps)
+        hit = False
+        for j in jps:
+            rest = jp_plain
+            for longer in present:  # トレビの泉 has its own row: its 泉 is not Izumi
+                if j in longer and j != longer:
+                    rest = rest.replace(longer, "\n")
+            hit = hit or has_term(rest, j)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)
@@ -351,12 +366,19 @@ def split(size):
     n = max((int(p.stem[1:]) for p in existing()), default=0)
     groups = {}
     seen = {twin(e) for _, _, entries in docs() for e in entries if entry_key(e) in taken} - {None}
+    before = {}  # entry key -> boxes shown just before it that are translated elsewhere
     for _, _, entries in docs():
-        for e in entries:
-            if needs_english(e) and entry_key(e) not in taken and (key := twin(e)) not in seen:
+        menu, elsewhere = None, []
+        for at, e in flow(entries):
+            menu = (menu or entry_key(e)) if e.get("box") == "choice" else None  # a menu stays in one batch
+            first = "at" not in e or at == e["at"][0]
+            if first and needs_english(e) and entry_key(e) not in taken and (key := twin(e)) not in seen:
                 if key:
                     seen.add(key)  # merge copies the English to the others
-                groups.setdefault(group_of(e), []).append(e)
+                groups.setdefault(menu or group_of(e), []).append(e)
+                before[entry_key(e)], elsewhere = elsewhere[-8:], []
+            elif "at" in e:
+                elsewhere.append(e)
     batches, cur, chars = [], [], 0
     for group in groups.values():
         c = sum(len(TOKEN.sub("", e["jp"])) for e in group)
@@ -379,6 +401,9 @@ def split(size):
             if (now := (e["id"][:3], e.get("scene"))) != scene:
                 scene = now
                 rows.append(f"# script {now[0]}, scene {now[1]}")
+            for x in before[entry_key(e)]:
+                said = "PLAYER" if x["speaker"] == "{first}" else x["speaker"] or x["box"]
+                rows.append(f"# elsewhere: {said}: {shown(x['jp'])}" + (f" = {x['en']}" if x["en"] else ""))
             form = {"dialogue": "", None: e.get("group")}.get(e.get("box"), e.get("box"))
             who = "PLAYER" if e.get("speaker") == "{first}" else e.get("speaker", "")
             rows.append(f"{entry_key(e)}\t{who}\t{form}\t{limit_label(e)}\t{shown(e['jp'])}")
@@ -521,8 +546,8 @@ def pairs(names, out, lang2=None):
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
     # the English each reviewed line had, so `fix --since` won't put a fix over a line edited after the review
-    shown = {k: new.get(k, entries_by_key.get(k, "")) for k in want}
-    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(shown.items())),
+    english = {k: new.get(k, entries_by_key.get(k, "")) for k in want}
+    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(english.items())),
                                                    encoding="utf-8", newline="\n")
     print(f"{len(want)} entries to {out}")
     return 0
@@ -536,16 +561,22 @@ def chapters(synopsis, out):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
         path = out / f"{n:02d}_{slug}.txt"
         rows, scene = [], None
-        for e in entries:
+        told = set()
+        for _, e in (x for _, part in groupby(entries, lambda e: e["id"][:3] if "at" in e else "") for x in flow(list(part))):
+            if entry_key(e) in told:
+                rows.append(f"   (again) {e['speaker'] or e['box']} | {shown(e['jp'])}\n   {e['en']}\n")
+                continue
+            told.add(entry_key(e))
             if e.get("scene") != scene:  # scenes of one script are often alternatives, not a sequence
                 scene = e.get("scene")
                 rows.append(f"# scene {scene}\n")
-            rows.append(f">> {entry_key(e)} | {e.get('speaker') or e.get('box') or e['group']} | {shown(e['jp'])}\n   {e.get('en', '')}\n")
+            who = dialogue.SPEAKERS.get(entry_key(e)) or e.get("speaker") or e.get("box") or e["group"]
+            rows.append(f">> {entry_key(e)} | {who} |{shown(e['jp'])}\n   {e.get('en', '')}\n")
         path.write_text("".join(rows) + f"## END - {sum(r[0] == '>' for r in rows)} entries\n", encoding="utf-8",
                         newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    lost = [k for k, e in index().items() if e.get("jp") and k not in placed]
+    lost = [k for k, e in index().items() if e.get("jp") and k not in placed and e.get("group") != "speaker"]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")
     if stray:
@@ -564,7 +595,10 @@ def fit(text, box=None, key=None):
     for line in lines(text):
         print(f"{width(line, entry):5}  {line}")
     bad = problems(entry, text, glossary()) if key else width_problems(entry, text) + stub(text)
-    print(f"limit {entry.get('max') or 'none'}: " + ("; ".join(bad) or "OK"))
+    limit = f"{dialogue.BOX_PX[entry['box']]} px a line" if "n" in entry else f"{LIMITS[entry['group']]} px" if entry else "none"
+    if "n" in entry:
+        print("wraps to: " + " / ".join(dialogue.wrap(text, dialogue.BOX_PX[entry["box"]])))
+    print(f"limit {limit}{', ' * bool(limit_label(entry)) + limit_label(entry) if 'n' in entry else ''}: " + ("; ".join(bad) or "OK"))
     return 1 if bad else 0
 
 

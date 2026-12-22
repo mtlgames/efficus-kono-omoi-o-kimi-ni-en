@@ -839,9 +839,9 @@
   "slot_len": 10,
   "group": "profile_date",
   "jp": "？月？日",
-  "en": "",
+  "en": "?/?",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -852,9 +852,9 @@
   "slot_len": 9,
   "group": "profile_date",
   "jp": "＿月＿日",
-  "en": "",
+  "en": "    /",
   "max": null,
-  "status": "todo",
+  "status": "done",
   "notes": ""
  },
  {
@@ -1099,7 +1099,7 @@
   "slot_len": 32,
   "group": "exe_talk",
   "jp": "・・・誰も出てくれないなぁ{sweat}",
-  "en": "...Nobody's picking up.{sweat}",
+  "en": "...Nobody's picking up{sweat}",
   "max": null,
   "status": "done",
   "notes": ""

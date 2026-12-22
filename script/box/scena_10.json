@@ -86,8 +86,7 @@
  {
   "id": "s10.0950",
   "at": [
-   2384,
-   2436
+   2384
   ],
   "n": 1,
   "box": "dialogue",
@@ -131,6 +130,18 @@
   "scene": 41,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s10.0984",
+  "at": [
+   2436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 41,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s10.0994",
@@ -230,7 +241,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Hello."
  },
  {
   "id": "s10.0A04",
@@ -242,20 +253,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、あの……こんにちは。{nl}あの、すみません。{nl}用事があるので………{nl}",
-  "en": ""
+  "en": "U-um... Hello. Um, I'm sorry. There's something I have to do..."
  },
  {
   "id": "s10.0A18",
   "at": [
-   2584,
-   3460
+   2584
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、それじゃあ、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
  },
  {
   "id": "s10.0A24",
@@ -267,7 +277,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "は、はい。{nl}",
-  "en": ""
+  "en": "Y-Yes."
  },
  {
   "id": "s10.0A44",
@@ -279,7 +289,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あ、絵美ちゃん。{nl}何してるの？{nl}",
-  "en": ""
+  "en": "Oh, Emi-chan. What are you doing?"
  },
  {
   "id": "s10.0A58",
@@ -291,7 +301,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、あの………{nl}すみません{sigh}{nl}今ちょっと…………{nl}",
-  "en": ""
+  "en": "U-um... I'm sorry{sigh} I can't right now..."
  },
  {
   "id": "s10.0A74",
@@ -303,7 +313,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれま、行ってしまった{sigh}{nl}",
-  "en": ""
+  "en": "Oh, well. There she goes{sigh}"
  },
  {
   "id": "s10.0A94",
@@ -315,32 +325,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、こ、こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, h-hello."
  },
  {
   "id": "s10.0AA0",
   "at": [
-   2720,
-   2804,
-   3844,
-   4024,
-   4692,
-   4996,
-   5088,
-   5532,
-   6864,
-   6984,
-   7056,
-   7268,
-   8544,
-   11516
+   2720
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.0AB0",
@@ -352,7 +349,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの…………{nl}",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "s10.0AC0",
@@ -364,7 +361,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、呼んでる{sigh}{nl}",
-  "en": ""
+  "en": "Oh, someone's calling me{sigh}"
  },
  {
   "id": "s10.0AD4",
@@ -376,7 +373,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "おーい………{sweat}{nl}",
-  "en": ""
+  "en": "Hellooo...?{sweat}"
+ },
+ {
+  "id": "s10.0AF4",
+  "at": [
+   2804
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.0B00",
@@ -388,7 +397,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}ごめんなさい。{nl}私、買い物に行かなくちゃ……{nl}",
-  "en": ""
+  "en": "Oh, <name>. I'm sorry. I have to go shopping..."
  },
  {
   "id": "s10.0B24",
@@ -400,7 +409,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "行ってしまった………{nl}",
-  "en": ""
+  "en": "And she's gone..."
  },
  {
   "id": "s10.0B54",
@@ -412,7 +421,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの……こんにちは{sigh}{nl}",
-  "en": ""
+  "en": "Um... Hello{sigh}"
  },
  {
   "id": "s10.0B68",
@@ -424,7 +433,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "おーい{sigh}{nl}",
-  "en": ""
+  "en": "Heeey{sigh}"
  },
  {
   "id": "s10.0B88",
@@ -437,7 +446,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}もうすぐ、体育祭だね。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. The Sports Festival's almost here."
  },
  {
   "id": "s10.0B98",
@@ -449,7 +458,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "は、はい。{nl}そうですね。{nl}",
-  "en": ""
+  "en": "Y-Yes. So it is."
  },
  {
   "id": "s10.0BB0",
@@ -461,7 +470,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うーむ………{nl}どうも、会話がうまく行かない{sigh}{nl}",
-  "en": ""
+  "en": "Hmm... I just can't seem to get a conversation going with her{sigh}"
  },
  {
   "id": "s10.0BD8",
@@ -473,7 +482,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれれ、もういないや{sigh}{nl}",
-  "en": ""
+  "en": "Huh, she's gone already{sigh}"
  },
  {
   "id": "s10.0BF8",
@@ -485,7 +494,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あ、絵美ちゃん。{nl}そういえば、{nl}絵美ちゃんは何年生なの？{nl}",
-  "en": ""
+  "en": "Oh, Emi-chan. Come to think of it, what year are you in?"
  },
  {
   "id": "s10.0C0C",
@@ -497,7 +506,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "私は………２年生です。{nl}あの……失礼しますね。{nl}",
-  "en": ""
+  "en": "I'm... in my second year. Um... please excuse me."
  },
  {
   "id": "s10.0C24",
@@ -509,7 +518,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "２年生か……遥ちゃんと一緒だな。{nl}",
-  "en": ""
+  "en": "Second year, huh... Same as Haruka-chan."
  },
  {
   "id": "s10.0C44",
@@ -521,7 +530,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ……、こんにちは{sigh}{nl}",
-  "en": ""
+  "en": "Oh... Hello{sigh}"
  },
  {
   "id": "s10.0C50",
@@ -533,7 +542,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やぁ、絵美ちゃん。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.0C5C",
@@ -545,7 +554,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、<name>は、{nl}男子部の方ですよね。{nl}",
-  "en": ""
+  "en": "Um, you're from the boys' division, aren't you, <name>?"
  },
  {
   "id": "s10.0C74",
@@ -557,7 +566,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "そりゃ、女子部ではないよ{sigh}{nl}",
-  "en": ""
+  "en": "Well, I'm sure not from the girls' division{sigh}"
  },
  {
   "id": "s10.0C80",
@@ -569,21 +578,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そ、そうですよね{sigh}{nl}失礼します。{nl}",
-  "en": ""
+  "en": "R-Right, of course{sigh} Please excuse me."
  },
  {
   "id": "s10.0CA4",
   "at": [
-   3236,
-   4140,
-   4372
+   3236
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "や、絵美ちゃん。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.0CB0",
@@ -595,20 +602,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}あの……高等部は、{nl}もうじき中間試験ですよね？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Um... the high school has its midterms soon, doesn't it?"
  },
  {
   "id": "s10.0CCC",
   "at": [
-   3276,
-   6896
+   3276
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、そうだよ。{nl}",
-  "en": ""
+  "en": "Yeah, it does."
  },
  {
   "id": "s10.0CDC",
@@ -620,7 +626,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、がんばってくださいね{sigh}{nl}",
-  "en": ""
+  "en": "Um, please do your best{sigh}"
  },
  {
   "id": "s10.0CF0",
@@ -632,7 +638,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あ、ああ………がんばるよ。{nl}",
-  "en": ""
+  "en": "Y-Yeah... I will."
  },
  {
   "id": "s10.0D10",
@@ -644,7 +650,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、こんにちは。{nl}あの………{nl}試験、がんばってください{sigh}{nl}",
-  "en": ""
+  "en": "Oh, hello. Um... good luck on your exams{sigh}"
  },
  {
   "id": "s10.0D2C",
@@ -656,7 +662,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれ………絵美ちゃん？{nl}",
-  "en": ""
+  "en": "Huh...? Emi-chan?"
  },
  {
   "id": "s10.0D4C",
@@ -670,7 +676,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Hello."
  },
  {
   "id": "s10.0D74",
@@ -682,25 +688,31 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、私、花壇の手入れを{nl}するので………{nl}",
-  "en": ""
+  "en": "Um, I have to go and take care of the flower bed, so..."
+ },
+ {
+  "id": "s10.0D84",
+  "at": [
+   3460
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "うん、それじゃあ、またね。{nl}",
+  "en": "Okay, see you later."
  },
  {
   "id": "s10.0DA4",
   "at": [
-   3492,
-   4808,
-   5376,
-   5668,
-   5888,
-   11420,
-   11868
+   3492
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.0DB8",
@@ -712,7 +724,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "ねえ、絵美ちゃんは、{nl}花が好きなんだよね。{nl}",
-  "en": ""
+  "en": "Say, you like flowers, don't you, Emi-chan?"
  },
  {
   "id": "s10.0DC8",
@@ -724,7 +736,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、すごく好きです。{nl}奇麗だし、心が和むんです。{nl}",
-  "en": ""
+  "en": "Yes, I love them. They're pretty, and they make me feel calm inside."
  },
  {
   "id": "s10.0DD8",
@@ -736,7 +748,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "なるほどね。{nl}",
-  "en": ""
+  "en": "Makes sense."
  },
  {
   "id": "s10.0DE4",
@@ -748,21 +760,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、そろそろ失礼しますね。{nl}",
-  "en": ""
+  "en": "Um, I should be going now."
  },
  {
   "id": "s10.0DF0",
   "at": [
-   3568,
-   7480,
-   8944
+   3568
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、それじゃあ。{nl}",
-  "en": ""
+  "en": "Okay, see you."
  },
  {
   "id": "s10.0E10",
@@ -774,7 +784,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ……、こんにちは。{nl}",
-  "en": ""
+  "en": "Oh... Hello."
  },
  {
   "id": "s10.0E1C",
@@ -786,7 +796,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}絵美ちゃんは、どんな花が好き？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. What kind of flowers do you like?"
  },
  {
   "id": "s10.0E2C",
@@ -798,20 +808,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "私………ですか？{nl}",
-  "en": ""
+  "en": "Me...?"
  },
  {
   "id": "s10.0E3C",
   "at": [
-   3644,
-   4432
+   3644
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "絵美",
   "scene": 44,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s10.0E4C",
@@ -823,7 +832,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "私、お花はみんな好きです。{nl}",
-  "en": ""
+  "en": "I like all flowers."
  },
  {
   "id": "s10.0E58",
@@ -835,7 +844,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "ユリとか？{nl}",
-  "en": ""
+  "en": "Like lilies?"
  },
  {
   "id": "s10.0E64",
@@ -847,7 +856,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい、好きです。{nl}",
-  "en": ""
+  "en": "Yes, I like them."
  },
  {
   "id": "s10.0E70",
@@ -859,7 +868,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "バラとか？{nl}",
-  "en": ""
+  "en": "Like roses?"
  },
  {
   "id": "s10.0E7C",
@@ -871,7 +880,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい、それも好きです。{nl}",
-  "en": ""
+  "en": "Yes, I like those too."
  },
  {
   "id": "s10.0E88",
@@ -883,7 +892,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "ウツボカズラとか？{nl}",
-  "en": ""
+  "en": "Like carnivorous pitcher plants?"
  },
  {
   "id": "s10.0E94",
@@ -895,7 +904,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい、かわいくて好きです。{nl}",
-  "en": ""
+  "en": "Yes, they're cute. I like them."
  },
  {
   "id": "s10.0EA0",
@@ -907,7 +916,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s10.0EAC",
@@ -919,7 +928,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そ、そろそろ失礼します。{nl}",
-  "en": ""
+  "en": "I-I should be going now."
  },
  {
   "id": "s10.0EC0",
@@ -931,7 +940,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "ほんとに、全部好きなんだなぁ。{nl}",
-  "en": ""
+  "en": "She really does like all of them, huh."
  },
  {
   "id": "s10.0EE4",
@@ -943,7 +952,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "す、すばやい………{sweat}{nl}",
-  "en": ""
+  "en": "Sh-She's fast...{sweat}"
+ },
+ {
+  "id": "s10.0F04",
+  "at": [
+   3844
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.0F10",
@@ -955,7 +976,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、あの………{nl}どうかしたんですか？{nl}",
-  "en": ""
+  "en": "Oh, um... Is something the matter?"
  },
  {
   "id": "s10.0F20",
@@ -968,7 +989,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "いや、絵美ちゃんの姿が{nl}見えたから。{nl}",
-  "en": ""
+  "en": "No, I just happened to spot you, Emi-chan."
  },
  {
   "id": "s10.0F30",
@@ -980,7 +1001,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そうなんですか？{nl}あの………急いでますので{sigh}{nl}",
-  "en": ""
+  "en": "Oh, did you? Um... I'm in a hurry, so...{sigh}"
  },
  {
   "id": "s10.0F48",
@@ -992,7 +1013,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "忙しかったのか………残念。{nl}",
-  "en": ""
+  "en": "So she was busy... Too bad."
  },
  {
   "id": "s10.0F68",
@@ -1004,7 +1025,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, hello."
  },
  {
   "id": "s10.0F74",
@@ -1016,7 +1037,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "や、絵美ちゃん。{nl}もうじき、文化祭だね。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. It's almost time for the Culture Festival."
  },
  {
   "id": "s10.0F88",
@@ -1028,7 +1049,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、楽しみです。{nl}",
-  "en": ""
+  "en": "Yes, I'm looking forward to it."
  },
  {
   "id": "s10.0F98",
@@ -1040,7 +1061,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "では、もう行きますね。{nl}",
-  "en": ""
+  "en": "Well, I'll be going now."
+ },
+ {
+  "id": "s10.0FB8",
+  "at": [
+   4024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.0FC4",
@@ -1052,7 +1085,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "どうかしたんですか？{nl}",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "s10.0FE0",
@@ -1064,7 +1097,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そうなんですか。{nl}何か、ご用ですか？{nl}",
-  "en": ""
+  "en": "Oh, I see. Did you need something?"
  },
  {
   "id": "s10.0FF0",
@@ -1076,7 +1109,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "いや、用ってほどじゃなくて{sigh}{nl}",
-  "en": ""
+  "en": "No, nothing in particular{sigh}"
  },
  {
   "id": "s10.0FFC",
@@ -1088,7 +1121,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "…………………？{nl}あの、そろそろ行きますね{sigh}{nl}",
-  "en": ""
+  "en": "...? Um, I should get going now{sigh}"
  },
  {
   "id": "s10.100C",
@@ -1100,7 +1133,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、それじゃあ{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, see you{sigh}"
+ },
+ {
+  "id": "s10.102C",
+  "at": [
+   4140
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "や、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1038",
@@ -1112,7 +1157,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}こんにちは。{nl}今日は、どうしたんですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Hello. What brings you here today?"
  },
  {
   "id": "s10.1054",
@@ -1124,7 +1169,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、今度、何処かへ{nl}遊びに行かない？{nl}",
-  "en": ""
+  "en": "Well, do you want to go out somewhere sometime?"
  },
  {
   "id": "s10.1064",
@@ -1136,7 +1181,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、いいですよ。{nl}何処へ行くんですか？{nl}",
-  "en": ""
+  "en": "Yes, I'd like that. Where are we going?"
  },
  {
   "id": "s10.1074",
@@ -1148,7 +1193,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "えーと……{nl}まだ決めてないや{sigh}{nl}",
-  "en": ""
+  "en": "Uh... I haven't decided yet{sigh}"
  },
  {
   "id": "s10.1084",
@@ -1160,7 +1205,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "決まったら、{nl}電話で教えてくださいね。{nl}",
-  "en": ""
+  "en": "Once you've decided, please call and let me know."
  },
  {
   "id": "s10.1094",
@@ -1172,7 +1217,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、そうするよ。{nl}",
-  "en": ""
+  "en": "Yeah, I will."
  },
  {
   "id": "s10.10B4",
@@ -1184,7 +1229,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}もうじき、修学旅行ですね。{nl}あの、気を付けてくださいね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Your school trip is coming up soon, isn't it? Um, please take care."
  },
  {
   "id": "s10.10D0",
@@ -1196,7 +1241,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、大丈夫だよ。{nl}お土産、楽しみにしててね。{nl}",
-  "en": ""
+  "en": "Sure, I'll be fine. Look forward to your souvenir."
  },
  {
   "id": "s10.10E4",
@@ -1208,7 +1253,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい。{nl}それでは、そろそろ行きますね。{nl}",
-  "en": ""
+  "en": "I will. Well, I should be going now."
  },
  {
   "id": "s10.10F4",
@@ -1220,7 +1265,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "それじゃ。{nl}",
-  "en": ""
+  "en": "See you."
+ },
+ {
+  "id": "s10.1114",
+  "at": [
+   4372
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "や、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1120",
@@ -1232,7 +1289,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}そうだ、修学旅行は、{nl}京都ですよね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. That's right, your school trip is to Kyoto, isn't it?"
  },
  {
   "id": "s10.113C",
@@ -1244,7 +1301,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん。{nl}お土産は、何がいい？{nl}",
-  "en": ""
+  "en": "Yeah. What would you like for a souvenir?"
+ },
+ {
+  "id": "s10.1150",
+  "at": [
+   4432
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "…………………{nl}",
+  "en": "..."
  },
  {
   "id": "s10.1160",
@@ -1256,7 +1325,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "お任せします{sigh}{nl}私、京都って、行ったこと無いから{sigh}{nl}",
-  "en": ""
+  "en": "I'll leave it up to you{sigh} I've never been to Kyoto, you see{sigh}"
  },
  {
   "id": "s10.1170",
@@ -1268,7 +1337,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "はは、じゃあ、良さそうなのを{nl}買ってくるよ。{nl}",
-  "en": ""
+  "en": "Haha, then I'll pick out something that looks good."
  },
  {
   "id": "s10.1180",
@@ -1280,7 +1349,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい。{nl}",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "s10.11A0",
@@ -1292,7 +1361,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}外は寒いですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. It's cold outside, isn't it?"
  },
  {
   "id": "s10.11B8",
@@ -1304,7 +1373,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "もうこんな季節だからね。{nl}",
-  "en": ""
+  "en": "Well, it's that time of year already."
  },
  {
   "id": "s10.11C4",
@@ -1316,7 +1385,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "早く家に帰って、{nl}コタツに入らなくっちゃ。{nl}では、私はこれで………{nl}",
-  "en": ""
+  "en": "I have to hurry home and get under the kotatsu. Well, if you'll excuse me..."
  },
  {
   "id": "s10.11D8",
@@ -1328,7 +1397,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、それじゃ。{nl}",
-  "en": ""
+  "en": "Okay, see you."
  },
  {
   "id": "s10.11F8",
@@ -1340,7 +1409,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}そろそろ、球技大会だね。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. The Ball Game Tournament's coming up."
  },
  {
   "id": "s10.1208",
@@ -1352,7 +1421,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ。でも、まだ何に出るかは{nl}決まっていないんです。{nl}",
-  "en": ""
+  "en": "Yes. But I haven't decided which event I'll be in yet."
  },
  {
   "id": "s10.1218",
@@ -1364,7 +1433,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "はは、俺もまだ決まってないんだ。{nl}絵美ちゃんは、どの種目が得意なの？{nl}",
-  "en": ""
+  "en": "Haha, me neither. Which event are you good at, Emi-chan?"
  },
  {
   "id": "s10.122C",
@@ -1376,7 +1445,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "私は、スポーツは苦手なんです{sigh}{nl}だから、遥ちゃんと一緒の{nl}競技だったら、何でもいいです。{nl}",
-  "en": ""
+  "en": "I'm not good at sports{sigh} So as long as I'm in the same event as Haruka-chan, anything is fine."
+ },
+ {
+  "id": "s10.1254",
+  "at": [
+   4692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1260",
@@ -1388,7 +1469,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、こんにちは。{nl}もうすぐ、球技大会ですね。{nl}",
-  "en": ""
+  "en": "Oh, hello. The Ball Game Tournament is almost here, isn't it?"
  },
  {
   "id": "s10.1274",
@@ -1400,7 +1481,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "私、遥ちゃんと一緒に、{nl}バレーボールに出るんですよ。{nl}",
-  "en": ""
+  "en": "I'm going to be in volleyball, together with Haruka-chan."
  },
  {
   "id": "s10.1288",
@@ -1412,7 +1493,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "補欠ですけど………{sigh}{nl}",
-  "en": ""
+  "en": "Only as a substitute, though...{sigh}"
  },
  {
   "id": "s10.1294",
@@ -1424,7 +1505,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "はは、お互い、がんばろうね。{nl}",
-  "en": ""
+  "en": "Haha, let's both do our best."
  },
  {
   "id": "s10.12A4",
@@ -1436,7 +1517,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ。{nl}では、そろそろ行きますね。{nl}",
-  "en": ""
+  "en": "Yes. Well, I should be going now."
+ },
+ {
+  "id": "s10.12C8",
+  "at": [
+   4808
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.12DC",
@@ -1448,7 +1541,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ絵美ちゃん。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Hello."
  },
  {
   "id": "s10.12F0",
@@ -1460,7 +1553,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの……<name>は、{nl}本当に恐くないんですね。{nl}",
-  "en": ""
+  "en": "Um... You really aren't scary at all, are you, <name>?"
  },
  {
   "id": "s10.1310",
@@ -1472,7 +1565,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "そんなに恐そうに{nl}見えてたのかな{sigh}{nl}",
-  "en": ""
+  "en": "Did I really look that scary...?{sigh}"
  },
  {
   "id": "s10.1334",
@@ -1484,7 +1577,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}どうしたんですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. What is it?"
  },
  {
   "id": "s10.134C",
@@ -1496,7 +1589,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}また今度、何処かに遊びに{nl}行こうよ。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Let's go out somewhere again sometime."
  },
  {
   "id": "s10.1360",
@@ -1508,7 +1601,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、いいですよ。{nl}また、行きましょうね。{nl}",
-  "en": ""
+  "en": "Yes, I'd like that. Let's go again."
+ },
+ {
+  "id": "s10.1384",
+  "at": [
+   4996
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1390",
@@ -1520,7 +1625,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}段々、寒くなってきましたね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. It's getting colder and colder, isn't it?"
  },
  {
   "id": "s10.13A8",
@@ -1532,7 +1637,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "ほんとに{sigh}{nl}",
-  "en": ""
+  "en": "It sure is{sigh}"
  },
  {
   "id": "s10.13B4",
@@ -1544,7 +1649,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "風邪とか、ひかないでくださいね。{nl}",
-  "en": ""
+  "en": "Please don't catch a cold or anything."
  },
  {
   "id": "s10.13C0",
@@ -1556,7 +1661,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、気を付けるよ。{nl}",
-  "en": ""
+  "en": "I won't. I'll be careful."
+ },
+ {
+  "id": "s10.13E0",
+  "at": [
+   5088
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.13EC",
@@ -1568,7 +1685,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "<name>。{nl}",
-  "en": ""
+  "en": "<name>."
  },
  {
   "id": "s10.1400",
@@ -1580,7 +1697,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、ごめんなさい。{nl}遥ちゃんが呼んでるから………{sigh}{nl}",
-  "en": ""
+  "en": "Oh, I'm sorry. Haruka-chan is calling me, so...{sigh}"
  },
  {
   "id": "s10.1410",
@@ -1592,7 +1709,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、またね{sigh}{nl}",
-  "en": ""
+  "en": "Sure, see you later{sigh}"
  },
  {
   "id": "s10.141C",
@@ -1604,7 +1721,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい、それでは。{nl}",
-  "en": ""
+  "en": "Yes. Goodbye, then."
  },
  {
   "id": "s10.143C",
@@ -1616,7 +1733,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}もうすぐ、期末試験ですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Final exams are coming up soon, aren't they?"
  },
  {
   "id": "s10.1454",
@@ -1628,7 +1745,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "中学は、高校と同じ日程なの？{nl}",
-  "en": ""
+  "en": "Does the middle school have the same schedule as the high school?"
  },
  {
   "id": "s10.1460",
@@ -1640,7 +1757,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、中間試験の日程は{nl}違ったんですけど。{nl}",
-  "en": ""
+  "en": "Yes, though our midterm schedule was different."
  },
  {
   "id": "s10.1470",
@@ -1652,7 +1769,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "じゃあ、絵美ちゃんもがんばってね。{nl}",
-  "en": ""
+  "en": "Good luck to you too then, Emi-chan."
  },
  {
   "id": "s10.147C",
@@ -1664,7 +1781,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい。{nl}",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "s10.149C",
@@ -1676,7 +1793,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}遥ちゃんが、心配してましたよ。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Haruka-chan was worried about you, you know."
  },
  {
   "id": "s10.14B4",
@@ -1688,7 +1805,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "え、何を？{nl}",
-  "en": ""
+  "en": "Huh? About what?"
  },
  {
   "id": "s10.14C0",
@@ -1700,7 +1817,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ちゃんと、試験勉強は{nl}やっているかなって。{nl}",
-  "en": ""
+  "en": "About whether you're really studying for your exams."
  },
  {
   "id": "s10.14D0",
@@ -1712,7 +1829,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "はは、頑張るって、{nl}伝えといて{sigh}{nl}",
-  "en": ""
+  "en": "Haha, tell her I'll do my best{sigh}"
  },
  {
   "id": "s10.14E0",
@@ -1724,7 +1841,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい。{nl}",
-  "en": ""
+  "en": "I will."
+ },
+ {
+  "id": "s10.1500",
+  "at": [
+   5376
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.1514",
@@ -1736,7 +1865,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}絵美ちゃんは、{nl}クリスマスは予定あるの？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Do you have any plans for Christmas?"
  },
  {
   "id": "s10.1528",
@@ -1748,22 +1877,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "特に決まってはいないんですけど、{nl}遥ちゃんの家に行くか、{nl}家族で過ごすと思います。{nl}",
-  "en": ""
+  "en": "Nothing's definite yet, but I think I'll go to Haruka-chan's house or spend it with my family."
  },
  {
   "id": "s10.153C",
   "at": [
-   5436,
-   7448,
-   7652,
-   9888
+   5436
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "そうなんだ。{nl}",
-  "en": ""
+  "en": "Oh, I see."
  },
  {
   "id": "s10.1548",
@@ -1775,7 +1901,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "<name>は？{nl}",
-  "en": ""
+  "en": "<name>, what about you?"
  },
  {
   "id": "s10.1558",
@@ -1787,7 +1913,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "俺は………まだ決まってないんだ{sigh}{nl}",
-  "en": ""
+  "en": "Me...? I don't have any plans yet{sigh}"
  },
  {
   "id": "s10.1564",
@@ -1799,7 +1925,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "早く、決まるといいですね。{nl}",
-  "en": ""
+  "en": "I hope you find some plans soon."
  },
  {
   "id": "s10.1578",
@@ -1811,7 +1937,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "絵美ちゃんと過ごすのも{nl}良いなぁ………{nl}",
-  "en": ""
+  "en": "Spending it with Emi-chan would be nice too..."
+ },
+ {
+  "id": "s10.159C",
+  "at": [
+   5532
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.15A8",
@@ -1823,7 +1961,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}あの、不思議ですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Um, isn't it strange?"
  },
  {
   "id": "s10.15C0",
@@ -1835,7 +1973,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "何が？{nl}",
-  "en": ""
+  "en": "What is?"
  },
  {
   "id": "s10.15CC",
@@ -1847,7 +1985,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "私、<name>と知り合ってから、{nl}まだ３ヶ月なんですよね。{nl}",
-  "en": ""
+  "en": "It's only been three months since I met you, <name>."
  },
  {
   "id": "s10.15E8",
@@ -1859,7 +1997,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "もっと、ずっと前から知っていた{nl}ような気がします。{nl}",
-  "en": ""
+  "en": "But I feel as if I've known you for much, much longer."
  },
  {
   "id": "s10.1600",
@@ -1871,7 +2009,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "俺もだよ………って、{nl}もういないや{sigh}{nl}",
-  "en": ""
+  "en": "Same here... Wait, she's already gone{sigh}"
+ },
+ {
+  "id": "s10.1624",
+  "at": [
+   5668
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.1638",
@@ -1883,7 +2033,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}お出かけ？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Going out?"
  },
  {
   "id": "s10.1648",
@@ -1895,7 +2045,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "いえ、遥ちゃんの家に行って、{nl}今、帰るところなんです。{nl}<name>は、{nl}何をしているんですか？{nl}",
-  "en": ""
+  "en": "No, I went to Haruka-chan's house and I'm just on my way home. What are you doing, <name>?"
  },
  {
   "id": "s10.1664",
@@ -1907,7 +2057,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "俺は………ちょっとぶらぶらと{sigh}{nl}",
-  "en": ""
+  "en": "Me...? Oh, just wandering around{sigh}"
  },
  {
   "id": "s10.1670",
@@ -1919,7 +2069,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "では、<name>も、{nl}気を付けて帰ってくださいね。{nl}",
-  "en": ""
+  "en": "Well then, please get home safely too, <name>."
  },
  {
   "id": "s10.169C",
@@ -1931,7 +2081,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ………<name>…………{nl}",
-  "en": ""
+  "en": "Oh... <name>..."
  },
  {
   "id": "s10.16B0",
@@ -1943,7 +2093,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれ、絵美ちゃん。{nl}元気がないね。{nl}",
-  "en": ""
+  "en": "Huh, Emi-chan. You don't look too lively."
  },
  {
   "id": "s10.16C0",
@@ -1955,7 +2105,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、寒くって……{sweat}{nl}私、寒いとだめなんです{sigh}{nl}早く帰って、{nl}コタツに入らなくちゃ……{nl}",
-  "en": ""
+  "en": "No, it's so cold...{sweat} I'm no good with the cold{sigh} I have to hurry home and get under the kotatsu..."
  },
  {
   "id": "s10.16E0",
@@ -1967,7 +2117,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "無事に帰れるだろうか………{sigh}{nl}",
-  "en": ""
+  "en": "Is she going to make it home in one piece...?{sigh}"
+ },
+ {
+  "id": "s10.1700",
+  "at": [
+   5888
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.1714",
@@ -1979,7 +2141,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "お出かけですか？{nl}",
-  "en": ""
+  "en": "Are you going out?"
  },
  {
   "id": "s10.1720",
@@ -1991,7 +2153,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、ちょっとね。{nl}",
-  "en": ""
+  "en": "Yeah, just for a bit."
  },
  {
   "id": "s10.172C",
@@ -2003,7 +2165,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "車には、気を付けてくださいね。{nl}では、また。{nl}",
-  "en": ""
+  "en": "Please watch out for cars. Well, see you again."
  },
  {
   "id": "s10.1744",
@@ -2015,7 +2177,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "子供じゃないんだから、{nl}大丈夫だよ{sigh}{nl}",
-  "en": ""
+  "en": "I'm not a little kid. I'll be fine{sigh}"
  },
  {
   "id": "s10.1768",
@@ -2027,7 +2189,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、<name>。{nl}もう、１２月なんですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. It's December already, isn't it?"
  },
  {
   "id": "s10.1780",
@@ -2039,7 +2201,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "今月で１年の終りか。{nl}来年もよろしくね。{nl}",
-  "en": ""
+  "en": "So the year ends this month, huh. Let's keep being friends next year too."
  },
  {
   "id": "s10.1794",
@@ -2051,7 +2213,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい、よろしくお願いします。{nl}",
-  "en": ""
+  "en": "Yes, I'd like that very much."
  },
  {
   "id": "s10.17C4",
@@ -2063,7 +2225,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの……私………{nl}走るのは苦手だから………{sigh}{nl}",
-  "en": ""
+  "en": "Um... I'm... not very good at running, so...{sigh}"
  },
  {
   "id": "s10.17DC",
@@ -2075,7 +2237,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うーん……十分早いと思うが{sigh}{nl}",
-  "en": ""
+  "en": "Hmm... Looks plenty fast to me{sigh}"
  },
  {
   "id": "s10.17FC",
@@ -2087,7 +2249,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ………{nl}",
-  "en": ""
+  "en": "Oh..."
  },
  {
   "id": "s10.1808",
@@ -2099,7 +2261,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}体育祭の練習？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Practicing for the Sports Festival?"
  },
  {
   "id": "s10.1818",
@@ -2111,7 +2273,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "え、ええ………{nl}",
-  "en": ""
+  "en": "Y-Yes..."
  },
  {
   "id": "s10.182C",
@@ -2123,7 +2285,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あっ………行っちゃった。{nl}練習の邪魔をしちゃったのかな？{nl}",
-  "en": ""
+  "en": "Ah... She's gone. Did I get in the way of her practice?"
  },
  {
   "id": "s10.1854",
@@ -2135,7 +2297,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うーむ………見失ったか{sweat}{nl}",
-  "en": ""
+  "en": "Hmm... Lost sight of her, huh{sweat}"
  },
  {
   "id": "s10.1878",
@@ -2147,7 +2309,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "もういなくなってる………{sweat}{nl}何だか、狩人になった気分だ{sigh}{nl}",
-  "en": ""
+  "en": "She's gone already...{sweat} I'm starting to feel like a hunter{sigh}"
  },
  {
   "id": "s10.189C",
@@ -2159,20 +2321,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うーん………いない{sweat}{nl}",
-  "en": ""
+  "en": "Hmm... Not here{sweat}"
  },
  {
   "id": "s10.18AC",
   "at": [
-   6316,
-   7176
+   6316
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの………{nl}",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "s10.18B8",
@@ -2184,7 +2345,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれれ……絵美ちゃん{sigh}{nl}",
-  "en": ""
+  "en": "Huh...? Emi-chan{sigh}"
  },
  {
   "id": "s10.18C8",
@@ -2196,7 +2357,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "こ、こんにちは{sigh}{nl}<name>だったんですね{sigh}{nl}",
-  "en": ""
+  "en": "H-Hello{sigh} So it was you, <name>{sigh}"
  },
  {
   "id": "s10.18DC",
@@ -2208,7 +2369,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "どうして、そんな所に隠れてたの？{nl}",
-  "en": ""
+  "en": "Why were you hiding in a place like that?"
  },
  {
   "id": "s10.18E8",
@@ -2220,7 +2381,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの……いきなり男の人が{nl}近づいてきたから。{nl}",
-  "en": ""
+  "en": "Um... A man was suddenly coming toward me, so..."
  },
  {
   "id": "s10.18F8",
@@ -2232,7 +2393,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "（うーむ………{sweat}）{nl}",
-  "en": ""
+  "en": "(Hmm...{sweat})"
  },
  {
   "id": "s10.1904",
@@ -2244,7 +2405,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "い、以後は、気をつけますね{sigh}{nl}",
-  "en": ""
+  "en": "I-I'll be more careful from now on{sigh}"
  },
  {
   "id": "s10.1918",
@@ -2256,7 +2417,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "大丈夫かなぁ………{sweat}{nl}",
-  "en": ""
+  "en": "I wonder if she'll be okay...{sweat}"
  },
  {
   "id": "s10.1948",
@@ -2268,7 +2429,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "<name>。{nl}こ、こんにちは{sigh}{nl}あの……<name>は、{nl}成績は優秀なんですよね。{nl}",
-  "en": ""
+  "en": "<name>. H-Hello{sigh} Um... Your grades are excellent, aren't they?"
  },
  {
   "id": "s10.196C",
@@ -2280,7 +2441,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "えっ？{nl}そんな事はないと思うよ{sigh}{nl}誰から聞いたの？{nl}",
-  "en": ""
+  "en": "Huh? I wouldn't say that{sigh} Who told you?"
  },
  {
   "id": "s10.1980",
@@ -2292,7 +2453,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "その………失礼します{sigh}{nl}",
-  "en": ""
+  "en": "Um... please excuse me{sigh}"
  },
  {
   "id": "s10.1994",
@@ -2304,7 +2465,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "いったい、誰からそんなことを{nl}聞いたんだろう？{nl}",
-  "en": ""
+  "en": "Who on earth told her a thing like that?"
  },
  {
   "id": "s10.19B8",
@@ -2316,7 +2477,7 @@
   "speaker": "まりあ",
   "scene": 44,
   "jp": "あら、どうかしましたか？{nl}",
-  "en": ""
+  "en": "Oh? Is something the matter?"
  },
  {
   "id": "s10.19C4",
@@ -2328,7 +2489,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "ええぇっ{sigh}{nl}どうしてまりあ先生が？{nl}",
-  "en": ""
+  "en": "Whaaat!?{sigh} Why are you here, Maria-sensei?"
  },
  {
   "id": "s10.19D8",
@@ -2340,7 +2501,7 @@
   "speaker": "まりあ",
   "scene": 44,
   "jp": "どうして………？{nl}",
-  "en": ""
+  "en": "Why...?"
  },
  {
   "id": "s10.19E8",
@@ -2352,7 +2513,7 @@
   "speaker": "まりあ",
   "scene": 44,
   "jp": "もうじき中間試験だというのに、{nl}一体何を考えているんですか！{nl}",
-  "en": ""
+  "en": "Midterm exams are almost upon us. What on earth are you thinking!?"
  },
  {
   "id": "s10.19F8",
@@ -2364,7 +2525,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "（あぁっ、絵美ちゃんが{nl}　向こうに走って行く………{sweat}）{nl}",
-  "en": ""
+  "en": "(Aah, Emi-chan's running off over there...{sweat})"
  },
  {
   "id": "s10.1A08",
@@ -2376,7 +2537,7 @@
   "speaker": "まりあ",
   "scene": 44,
   "jp": "人の話は、ちゃんと聞きなさい！{nl}",
-  "en": ""
+  "en": "Listen properly when someone is speaking to you!"
  },
  {
   "id": "s10.1A14",
@@ -2388,7 +2549,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "す、すみません、まりあ先生{sigh}{nl}失礼します{sigh}{nl}",
-  "en": ""
+  "en": "S-Sorry, Maria-sensei{sigh} Please excuse me{sigh}"
  },
  {
   "id": "s10.1A38",
@@ -2400,7 +2561,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あっ、絵美ちゃん。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, Emi-chan. Hello."
  },
  {
   "id": "s10.1A48",
@@ -2412,7 +2573,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ……<name>。{nl}あの……いいんですか？{nl}",
-  "en": ""
+  "en": "Oh... <name>. Um... Is this all right?"
  },
  {
   "id": "s10.1A60",
@@ -2424,7 +2585,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "へ？　何が？{nl}",
-  "en": ""
+  "en": "Huh? What do you mean?"
  },
  {
   "id": "s10.1A70",
@@ -2436,7 +2597,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "もうじき、中間試験ですよね。{nl}",
-  "en": ""
+  "en": "Your midterms are coming up soon, aren't they?"
  },
  {
   "id": "s10.1A7C",
@@ -2448,7 +2609,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "まあ……ね{sigh}{nl}",
-  "en": ""
+  "en": "Well... yeah{sigh}"
  },
  {
   "id": "s10.1A88",
@@ -2460,7 +2621,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、がんばってくださいね。{nl}",
-  "en": ""
+  "en": "Um, please do your best."
  },
  {
   "id": "s10.1A9C",
@@ -2472,20 +2633,31 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "さて、試験勉強でもするかな……{sigh}",
-  "en": ""
+  "en": "Right, guess I'll go study for those exams...{sigh}"
  },
  {
   "id": "s10.1ABC",
   "at": [
-   6844,
-   10096
+   6844
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ……<name>。{nl}",
-  "en": ""
+  "en": "Oh... <name>."
+ },
+ {
+  "id": "s10.1AD0",
+  "at": [
+   6864
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1AE0",
@@ -2497,7 +2669,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、高等部は、男子部と女子部に{nl}別れているんですよね。{nl}",
-  "en": ""
+  "en": "Um, the high school is split into a boys' division and a girls' division, isn't it?"
+ },
+ {
+  "id": "s10.1AF0",
+  "at": [
+   6896
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "うん、そうだよ。{nl}",
+  "en": "Yeah, it is."
  },
  {
   "id": "s10.1AFC",
@@ -2509,7 +2693,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そうですよね………{nl}私、高等部がうらやましいです{sweat}{nl}",
-  "en": ""
+  "en": "I thought so... I envy the high school{sweat}"
  },
  {
   "id": "s10.1B14",
@@ -2521,26 +2705,31 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "俺は中等部の方がうらやましいぞ{sigh}{nl}",
-  "en": ""
+  "en": "I'm the one who envies the middle school{sigh}"
  },
  {
   "id": "s10.1B34",
   "at": [
-   6964,
-   7368,
-   8404,
-   8812,
-   9320,
-   9444,
-   9720,
-   9952
+   6964
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
+ },
+ {
+  "id": "s10.1B48",
+  "at": [
+   6984
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1B54",
@@ -2552,7 +2741,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、今日、とっても奇麗な{nl}サフランが咲いていました{sigh}{nl}",
-  "en": ""
+  "en": "Um, there was a very, very pretty saffron crocus blooming today{sigh}"
  },
  {
   "id": "s10.1B6C",
@@ -2564,7 +2753,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あっ、絵美ちゃん{sigh}{nl}………花の話がしたかったのかな？{nl}",
-  "en": ""
+  "en": "Ah, Emi-chan{sigh} ...Did she want to talk about flowers?"
+ },
+ {
+  "id": "s10.1B90",
+  "at": [
+   7056
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1B9C",
@@ -2576,7 +2777,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、<name>。{nl}あ、あの…………{nl}",
-  "en": ""
+  "en": "Oh, <name>. U-um..."
  },
  {
   "id": "s10.1BB4",
@@ -2588,7 +2789,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "何かな？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s10.1BC0",
@@ -2600,7 +2801,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ま、また今度にします{sigh}{nl}",
-  "en": ""
+  "en": "M-Maybe some other time{sigh}"
  },
  {
   "id": "s10.1BD4",
@@ -2612,7 +2813,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "寂しいなぁ………{sigh}{nl}",
-  "en": ""
+  "en": "Aw, that's a little lonely...{sigh}"
  },
  {
   "id": "s10.1BF4",
@@ -2624,7 +2825,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれれ……いなくなってる{sigh}{nl}おかしいなぁ………{nl}",
-  "en": ""
+  "en": "Huh...? She's gone{sigh} That's odd..."
+ },
+ {
+  "id": "s10.1C08",
+  "at": [
+   7176
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あの………{nl}",
+  "en": "Um..."
  },
  {
   "id": "s10.1C14",
@@ -2636,7 +2849,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うわっと！！！{nl}",
-  "en": ""
+  "en": "Whoa!!!"
  },
  {
   "id": "s10.1C20",
@@ -2648,7 +2861,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、どうかしたんですか？{nl}",
-  "en": ""
+  "en": "Um, is something the matter?"
  },
  {
   "id": "s10.1C2C",
@@ -2660,7 +2873,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "い、いや……何でもないよ{sigh}{nl}",
-  "en": ""
+  "en": "N-No... It's nothing{sigh}"
  },
  {
   "id": "s10.1C38",
@@ -2672,7 +2885,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "では、私は行きますね。{nl}",
-  "en": ""
+  "en": "Well, I'll be going now."
  },
  {
   "id": "s10.1C44",
@@ -2684,7 +2897,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "う、うん、またね{sigh}{nl}",
-  "en": ""
+  "en": "S-Sure, see you{sigh}"
+ },
+ {
+  "id": "s10.1C64",
+  "at": [
+   7268
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1C70",
@@ -2696,7 +2921,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、<name>。{nl}あの……文化祭の準備は、{nl}大丈夫なんですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Um... Are your preparations for the Culture Festival going all right?"
  },
  {
   "id": "s10.1C8C",
@@ -2708,7 +2933,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、男子部は何もしないから{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, the boys' division isn't doing anything{sigh}"
  },
  {
   "id": "s10.1C98",
@@ -2720,22 +2945,31 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そうなんですか………{nl}あの、そろそろ行きますね。{nl}",
-  "en": ""
+  "en": "Oh, is that so... Um, I should be going now."
  },
  {
   "id": "s10.1CA8",
   "at": [
-   7336,
-   7580,
-   7696,
-   11972
+   7336
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
+ },
+ {
+  "id": "s10.1CC8",
+  "at": [
+   7368
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.1CDC",
@@ -2747,7 +2981,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}絵美ちゃんは、{nl}文化祭の準備はしないの？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Aren't you getting ready for the Culture Festival?"
  },
  {
   "id": "s10.1CF0",
@@ -2759,7 +2993,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ。{nl}私たちのクラスも、園芸部も、{nl}何も準備はしないんです。{nl}",
-  "en": ""
+  "en": "No. Neither our class nor the Gardening Club is preparing anything."
  },
  {
   "id": "s10.1D08",
@@ -2771,7 +3005,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "だから、今年も遥ちゃんと一緒に、{nl}見学するんです。{nl}",
-  "en": ""
+  "en": "So Haruka-chan and I will just go around and look at everything again this year."
+ },
+ {
+  "id": "s10.1D18",
+  "at": [
+   7448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "そうなんだ。{nl}",
+  "en": "Oh, I see."
  },
  {
   "id": "s10.1D28",
@@ -2783,7 +3029,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ。{nl}それでは、そろそろ行きますね。{nl}",
-  "en": ""
+  "en": "Yes. Well, I should be going now."
+ },
+ {
+  "id": "s10.1D38",
+  "at": [
+   7480
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "うん、それじゃあ。{nl}",
+  "en": "Okay, see you."
  },
  {
   "id": "s10.1D58",
@@ -2795,7 +3053,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あの、遥ちゃんを{nl}見かけませんでした？{nl}",
-  "en": ""
+  "en": "Um, have you seen Haruka-chan?"
  },
  {
   "id": "s10.1D68",
@@ -2807,7 +3065,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "遥ちゃんか………何処だろう？{nl}",
-  "en": ""
+  "en": "Haruka-chan, huh... Where could she be?"
  },
  {
   "id": "s10.1D78",
@@ -2819,7 +3077,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "文化祭の予定を決めようと{nl}思ったのに{sweat}{nl}",
-  "en": ""
+  "en": "I wanted to decide on our plans for the Culture Festival...{sweat}"
  },
  {
   "id": "s10.1D8C",
@@ -2831,20 +3089,31 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "それでは、私は遥ちゃんを{nl}探すので………{nl}",
-  "en": ""
+  "en": "Well, I'm going to go and look for Haruka-chan, so..."
+ },
+ {
+  "id": "s10.1D9C",
+  "at": [
+   7580
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "うん、またね。{nl}",
+  "en": "Okay, see you later."
  },
  {
   "id": "s10.1DBC",
   "at": [
-   7612,
-   7912
+   7612
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, hello."
  },
  {
   "id": "s10.1DCC",
@@ -2856,7 +3125,19 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "<name>、遥たちは、{nl}これからグランドで{nl}ソフトボールをするです。{nl}",
-  "en": ""
+  "en": "<name>, Haruka and everyone are going to the field to play softball now."
+ },
+ {
+  "id": "s10.1DE4",
+  "at": [
+   7652
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "そうなんだ。{nl}",
+  "en": "Oh, I see."
  },
  {
   "id": "s10.1DF4",
@@ -2868,7 +3149,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "それでは、みんな待ってますから。{nl}",
-  "en": ""
+  "en": "Well, everyone is waiting for us."
  },
  {
   "id": "s10.1E04",
@@ -2880,7 +3161,19 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "また後で、お話するです。{nl}",
-  "en": ""
+  "en": "We will talk to you again later."
+ },
+ {
+  "id": "s10.1E10",
+  "at": [
+   7696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "うん、またね。{nl}",
+  "en": "Okay, see you later."
  },
  {
   "id": "s10.1E30",
@@ -2892,7 +3185,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、<name>。{nl}あの、遥ちゃんが、{nl}遊園地に行きたがってましたよ。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Um, Haruka-chan was saying she wants to go to the amusement park."
  },
  {
   "id": "s10.1E4C",
@@ -2904,7 +3197,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "そうなんだ……{nl}ねえ、絵美ちゃんは何処に行きたい？{nl}",
-  "en": ""
+  "en": "Is that right... Say, where do you want to go, Emi-chan?"
  },
  {
   "id": "s10.1E5C",
@@ -2916,7 +3209,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "遥ちゃんと一緒なら、{nl}私は何処でもいいです。{nl}",
-  "en": ""
+  "en": "As long as I'm with Haruka-chan, anywhere is fine with me."
  },
  {
   "id": "s10.1E74",
@@ -2928,20 +3221,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "いや……絵美ちゃんと二人で{nl}行きたかったんだけどなぁ。{nl}",
-  "en": ""
+  "en": "Well... I was hoping to go with just you, Emi-chan."
  },
  {
   "id": "s10.1E98",
   "at": [
-   7832,
-   8672
+   7832
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、こんにちは。{nl}",
-  "en": ""
+  "en": "Hey there."
  },
  {
   "id": "s10.1EA4",
@@ -2953,7 +3245,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、こんにちは。{nl}旅行の支度は、出来ているんですか？{nl}",
-  "en": ""
+  "en": "Oh, hello. Are you all packed for the trip?"
  },
  {
   "id": "s10.1EB4",
@@ -2965,7 +3257,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、もうほとんど出来てるよ。{nl}",
-  "en": ""
+  "en": "Yeah, I'm pretty much done."
  },
  {
   "id": "s10.1EC4",
@@ -2977,7 +3269,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "それでは、気をつけて行ってきて{nl}くださいね。{nl}",
-  "en": ""
+  "en": "Well then, please have a safe trip."
+ },
+ {
+  "id": "s10.1EE8",
+  "at": [
+   7912
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あっ、こんにちは。{nl}",
+  "en": "Oh, hello."
  },
  {
   "id": "s10.1EF4",
@@ -2989,7 +3293,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、こんにちは。{nl}そういえば、中等部って、{nl}修学旅行はどこなの？{nl}",
-  "en": ""
+  "en": "Hey, hello. By the way, where does the middle school go for its school trip?"
  },
  {
   "id": "s10.1F08",
@@ -3001,7 +3305,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "九州ですよ。{nl}",
-  "en": ""
+  "en": "We go to Kyushu."
  },
  {
   "id": "s10.1F14",
@@ -3013,7 +3317,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "（なぜ、中等部の方が{nl}　遠くへ行くんだ{sigh}）{nl}",
-  "en": ""
+  "en": "(Why does the middle school get to go farther than we do?{sigh})"
  },
  {
   "id": "s10.1F24",
@@ -3025,7 +3329,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "それでは、失礼しますね。{nl}",
-  "en": ""
+  "en": "Well then, please excuse me."
  },
  {
   "id": "s10.1F30",
@@ -3037,7 +3341,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "う、うん。またね{sigh}{nl}",
-  "en": ""
+  "en": "S-Sure. See you{sigh}"
  },
  {
   "id": "s10.1F50",
@@ -3049,7 +3353,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、<name>。{nl}あの、くれぐれも、{nl}体には気をつけてくださいね{sigh}{nl}",
-  "en": ""
+  "en": "Oh, <name>. Um, please, please take good care of yourself{sigh}"
  },
  {
   "id": "s10.1F6C",
@@ -3061,7 +3365,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、気をつけるよ。{nl}それじゃあ、またね。{nl}",
-  "en": ""
+  "en": "Yeah, I'll be careful. Well, see you later."
  },
  {
   "id": "s10.1F7C",
@@ -3073,7 +3377,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、行ってらっしゃい。{nl}",
-  "en": ""
+  "en": "Yes. Have a good trip."
  },
  {
   "id": "s10.1F9C",
@@ -3085,7 +3389,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.1FA8",
@@ -3097,7 +3401,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "<name>。{nl}いいんですか？{nl}もうじき、修学旅行でしょ？{nl}",
-  "en": ""
+  "en": "<name>. Is this all right? Your school trip is coming up soon, isn't it?"
  },
  {
   "id": "s10.1FC0",
@@ -3109,7 +3413,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、もう支度は出来てるし、{nl}後は、当日を待つだけだよ。{nl}",
-  "en": ""
+  "en": "Yeah, I'm already packed. All that's left is to wait for the day."
  },
  {
   "id": "s10.1FD4",
@@ -3121,7 +3425,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "そうですか……よかった。{nl}",
-  "en": ""
+  "en": "Is that so... I'm glad."
  },
  {
   "id": "s10.1FE0",
@@ -3133,7 +3437,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "気をつけて行ってきてくださいね。{nl}",
-  "en": ""
+  "en": "Please take care on your trip."
  },
  {
   "id": "s10.1FEC",
@@ -3145,7 +3449,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "うん、大丈夫だよ。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "Sure, I'll be fine. See you, then."
  },
  {
   "id": "s10.1FFC",
@@ -3157,7 +3461,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ。{nl}私、<name>の帰りを、{nl}待ってますから。{nl}",
-  "en": ""
+  "en": "Yes. I'll be waiting for you to come back, <name>."
  },
  {
   "id": "s10.202C",
@@ -3169,7 +3473,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれ、絵美ちゃん。{nl}何を悩んでるの？{nl}",
-  "en": ""
+  "en": "Huh, Emi-chan. What's bothering you?"
  },
  {
   "id": "s10.2040",
@@ -3181,7 +3485,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、<name>。{nl}遥ちゃんに、護身用にって{nl}スタンガンのお古を{nl}もらったんですけど、{nl}",
-  "en": ""
+  "en": "Oh, <name>. Haruka-chan gave me her old stun gun to protect myself with, but..."
  },
  {
   "id": "s10.2064",
@@ -3193,7 +3497,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "使い方が分からなくって{sigh}{nl}",
-  "en": ""
+  "en": "I can't figure out how to use it{sigh}"
  },
  {
   "id": "s10.2074",
@@ -3205,7 +3509,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "どれどれ…………{nl}えっと……このボタンを押して。{nl}",
-  "en": ""
+  "en": "Let's have a look... Umm... You press this button."
  },
  {
   "id": "s10.2084",
@@ -3217,7 +3521,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "はい。{nl}",
-  "en": ""
+  "en": "Okay."
  },
  {
   "id": "s10.2098",
@@ -3229,7 +3533,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "ぐぎゃぁぁぁぁぁぁぁぁ！！！{nl}",
-  "en": ""
+  "en": "GYAAAAAAAAAAAAGH!!!"
  },
  {
   "id": "s10.20A8",
@@ -3241,7 +3545,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、出来ました！{nl}",
-  "en": ""
+  "en": "Oh, I did it!"
  },
  {
   "id": "s10.20B4",
@@ -3253,7 +3557,19 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "お、おめでとう………{sweat}{nl}",
-  "en": ""
+  "en": "C-Congratulations...{sweat}"
+ },
+ {
+  "id": "s10.20D4",
+  "at": [
+   8404
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 44,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.20EC",
@@ -3265,7 +3581,7 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "こんにちはです。{nl}",
-  "en": ""
+  "en": "Good afternoon."
  },
  {
   "id": "s10.20F8",
@@ -3277,7 +3593,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃんと遥ちゃん。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan and Haruka-chan. Hello."
  },
  {
   "id": "s10.210C",
@@ -3289,7 +3605,7 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "遥たちは、これから遊びにいくです。{nl}",
-  "en": ""
+  "en": "Haruka and Emi-chan are going out to play now."
  },
  {
   "id": "s10.211C",
@@ -3301,7 +3617,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "グランドで、バレーボールを{nl}するんです。{nl}",
-  "en": ""
+  "en": "We're going to play volleyball out on the field."
  },
  {
   "id": "s10.212C",
@@ -3313,7 +3629,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "そうなんだ。{nl}それじゃあ、また今度ね。{nl}",
-  "en": ""
+  "en": "I see. Okay, catch you later, then."
  },
  {
   "id": "s10.2140",
@@ -3325,7 +3641,19 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、それでは失礼しますね。{nl}",
-  "en": ""
+  "en": "Yes. Well then, please excuse us."
+ },
+ {
+  "id": "s10.2160",
+  "at": [
+   8544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 44,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.216C",
@@ -3337,7 +3665,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あっ、<name>。{nl}今日は遥ちゃんと約束があるから、{nl}失礼しますね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. I promised to meet Haruka-chan today, so please excuse me."
  },
  {
   "id": "s10.2190",
@@ -3349,7 +3677,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "行ってしまった{sigh}{nl}",
-  "en": ""
+  "en": "There she goes{sigh}"
  },
  {
   "id": "s10.21C8",
@@ -3362,7 +3690,19 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "あっ、<name>。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Hello."
+ },
+ {
+  "id": "s10.21E0",
+  "at": [
+   8672
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "やあ、こんにちは。{nl}",
+  "en": "Hey there."
  },
  {
   "id": "s10.21EC",
@@ -3374,7 +3714,7 @@
   "speaker": "絵美",
   "scene": 45,
   "jp": "あの、私、今から遥ちゃんと、{nl}バレーの練習をするんです{sigh}{nl}",
-  "en": ""
+  "en": "Um, I'm on my way to practice volleyball with Haruka-chan{sigh}"
  },
  {
   "id": "s10.21FC",
@@ -3386,7 +3726,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ああ、そうなんだ{sigh}{nl}がんばってね。{nl}",
-  "en": ""
+  "en": "Ah, okay{sigh} Good luck."
  },
  {
   "id": "s10.2234",
@@ -3398,7 +3738,19 @@
   "speaker": "絵美",
   "scene": 46,
   "jp": "はい、頑張ります。{nl}",
-  "en": ""
+  "en": "Thank you, I'll do my best."
+ },
+ {
+  "id": "s10.226C",
+  "at": [
+   8812
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 47,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.2280",
@@ -3410,7 +3762,7 @@
   "speaker": "絵美",
   "scene": 47,
   "jp": "今月も、球技大会で終わりですね。{nl}",
-  "en": ""
+  "en": "Once the Ball Game Tournament is over, that's it for this month, isn't it?"
  },
  {
   "id": "s10.228C",
@@ -3422,7 +3774,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "うん、これが最後の行事だね。{nl}がんばろうね。{nl}",
-  "en": ""
+  "en": "Yeah, it's the last event. Let's give it our best."
  },
  {
   "id": "s10.229C",
@@ -3434,7 +3786,7 @@
   "speaker": "絵美",
   "scene": 47,
   "jp": "ええ……がんばりましょう。{nl}",
-  "en": ""
+  "en": "Yes... Let's do our best."
  },
  {
   "id": "s10.22BC",
@@ -3446,7 +3798,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "やあ、絵美ちゃん。{nl}球技大会の練習？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Practicing for the Ball Game Tournament?"
  },
  {
   "id": "s10.22D0",
@@ -3458,7 +3810,7 @@
   "speaker": "絵美",
   "scene": 47,
   "jp": "ええ、そうですよ。{nl}遥ちゃんと一緒に、練習するんです。{nl}",
-  "en": ""
+  "en": "Yes, that's right. I'm going to practice with Haruka-chan."
  },
  {
   "id": "s10.22E4",
@@ -3471,7 +3823,19 @@
   "speaker": "絵美",
   "scene": 47,
   "jp": "それでは、そろそろ行きますね。{nl}",
-  "en": ""
+  "en": "Well, I should be going now."
+ },
+ {
+  "id": "s10.22F0",
+  "at": [
+   8944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 47,
+  "jp": "うん、それじゃあ。{nl}",
+  "en": "Okay, see you."
  },
  {
   "id": "s10.2310",
@@ -3483,7 +3847,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "やあ、絵美ちゃん。{nl}今日は、いい香りがするね。{nl}香水とか、つけてるの？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. You smell nice today. Are you wearing perfume or something?"
  },
  {
   "id": "s10.2324",
@@ -3495,7 +3859,7 @@
   "speaker": "絵美",
   "scene": 47,
   "jp": "いいえ。{nl}キンモクセイの世話をしていたので、{nl}その香りが移ったんだと思います。{nl}",
-  "en": ""
+  "en": "No. I was taking care of the fragrant olive trees, so I think their scent rubbed off on me."
  },
  {
   "id": "s10.2338",
@@ -3507,7 +3871,7 @@
   "speaker": "{first}",
   "scene": 47,
   "jp": "なるほど、花の香りか……{nl}",
-  "en": ""
+  "en": "I see, the scent of flowers..."
  },
  {
   "id": "s10.2348",
@@ -3519,7 +3883,7 @@
   "speaker": "",
   "scene": 47,
   "jp": "絵美ちゃんに、香水はいらないね",
-  "en": ""
+  "en": "You don't need perfume, Emi-chan"
  },
  {
   "id": "s10.234C",
@@ -3531,7 +3895,7 @@
   "speaker": "",
   "scene": 47,
   "jp": "やさしい香りだね",
-  "en": ""
+  "en": "It's a gentle scent"
  },
  {
   "id": "s10.2374",
@@ -3543,7 +3907,7 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "……そうですか？{nl}私も一度くらい、素敵な香水を{nl}つけてみたいです。{nl}",
-  "en": ""
+  "en": "...Do you think so? I'd like to try wearing a lovely perfume too, just once."
  },
  {
   "id": "s10.2390",
@@ -3555,7 +3919,7 @@
   "speaker": "{first}",
   "scene": 48,
   "jp": "うーむ………{nl}絵美ちゃんも、女の子だなぁ……{sigh}{nl}",
-  "en": ""
+  "en": "Hmm... So even Emi-chan has her girly side...{sigh}"
  },
  {
   "id": "s10.23AC",
@@ -3567,7 +3931,7 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "あ、ありがとうございます{sigh}{nl}",
-  "en": ""
+  "en": "Th-Thank you very much{sigh}"
  },
  {
   "id": "s10.23BC",
@@ -3579,7 +3943,7 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "私も、この香りが大好きなんです。{nl}",
-  "en": ""
+  "en": "I love this scent too."
  },
  {
   "id": "s10.23D0",
@@ -3591,7 +3955,7 @@
   "speaker": "{first}",
   "scene": 48,
   "jp": "花の香りを残して、{nl}絵美ちゃんは行ってしまった……{nl}",
-  "en": ""
+  "en": "Leaving the scent of flowers behind her, Emi-chan went on her way..."
  },
  {
   "id": "s10.23F4",
@@ -3603,7 +3967,7 @@
   "speaker": "{first}",
   "scene": 48,
   "jp": "やあ、絵美ちゃん。{nl}そういえば、この時期は、{nl}花壇の手入れも大変じゃない？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Come to think of it, isn't it hard work looking after the flower bed this time of year?"
  },
  {
   "id": "s10.2408",
@@ -3615,7 +3979,7 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "そうですね。{nl}でも、お花は好きですから、{nl}そんなに大変ではないですよ。{nl}",
-  "en": ""
+  "en": "It is. But I like flowers, so it doesn't feel like very hard work."
  },
  {
   "id": "s10.241C",
@@ -3627,7 +3991,7 @@
   "speaker": "{first}",
   "scene": 48,
   "jp": "そうなんだ……{nl}",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "s10.2428",
@@ -3639,7 +4003,7 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "今度、一緒に花壇の世話を{nl}しましょうね。{nl}",
-  "en": ""
+  "en": "Let's take care of the flower bed together sometime."
  },
  {
   "id": "s10.2438",
@@ -3651,7 +4015,7 @@
   "speaker": "{first}",
   "scene": 48,
   "jp": "うん、また今度ね。{nl}",
-  "en": ""
+  "en": "Sure, sometime soon."
  },
  {
   "id": "s10.2444",
@@ -3663,7 +4027,19 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "ええ。{nl}それでは、失礼しますね。{nl}",
-  "en": ""
+  "en": "Yes. Well then, please excuse me."
+ },
+ {
+  "id": "s10.2468",
+  "at": [
+   9320
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 48,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.247C",
@@ -3675,7 +4051,7 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "そうだ、遥ちゃんって、{nl}<name>の事を、色々と{nl}話すんですよ。{nl}",
-  "en": ""
+  "en": "Oh, that's right. Haruka-chan tells me all sorts of things about you, <name>."
  },
  {
   "id": "s10.2494",
@@ -3687,7 +4063,7 @@
   "speaker": "{first}",
   "scene": 48,
   "jp": "そ、そうなんだ{sigh}{nl}",
-  "en": ""
+  "en": "D-Does she, now{sigh}"
  },
  {
   "id": "s10.24B0",
@@ -3699,7 +4075,7 @@
   "speaker": "絵美",
   "scene": 49,
   "jp": "とっても、仲が良いんですね。{nl}",
-  "en": ""
+  "en": "You two are very close, aren't you?"
  },
  {
   "id": "s10.24C4",
@@ -3711,7 +4087,19 @@
   "speaker": "{first}",
   "scene": 49,
   "jp": "………そうなのかな？{nl}",
-  "en": ""
+  "en": "...I wonder if we are."
+ },
+ {
+  "id": "s10.24E4",
+  "at": [
+   9444
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 49,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.24F8",
@@ -3723,7 +4111,7 @@
   "speaker": "{first}",
   "scene": 49,
   "jp": "やあ、絵美ちゃん。{nl}あれ………土の匂いがする？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Huh... Do I smell soil?"
  },
  {
   "id": "s10.2508",
@@ -3735,7 +4123,7 @@
   "speaker": "絵美",
   "scene": 49,
   "jp": "えっ、やっぱり匂いますか{sigh}{nl}",
-  "en": ""
+  "en": "Oh, so you can smell it{sigh}"
  },
  {
   "id": "s10.2518",
@@ -3747,7 +4135,7 @@
   "speaker": "絵美",
   "scene": 49,
   "jp": "今日、とってもいい腐葉土を{nl}もらったので、早速、使って{nl}みたんです{sigh}{nl}",
-  "en": ""
+  "en": "I was given some very good leaf mold today, so I tried using it right away{sigh}"
  },
  {
   "id": "s10.2530",
@@ -3759,7 +4147,7 @@
   "speaker": "絵美",
   "scene": 49,
   "jp": "臭い……ですか？{nl}",
-  "en": ""
+  "en": "Does it... stink?"
  },
  {
   "id": "s10.2540",
@@ -3771,7 +4159,7 @@
   "speaker": "",
   "scene": 49,
   "jp": "嫌いじゃないよ{sigh}",
-  "en": ""
+  "en": "I don't mind it{sigh}"
  },
  {
   "id": "s10.2544",
@@ -3783,7 +4171,7 @@
   "speaker": "",
   "scene": 49,
   "jp": "死ぬほど臭い{sweat}",
-  "en": ""
+  "en": "It stinks to high heaven{sweat}"
  },
  {
   "id": "s10.256C",
@@ -3795,7 +4183,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "ほ、本当ですか？{nl}",
-  "en": ""
+  "en": "R-Really?"
  },
  {
   "id": "s10.2578",
@@ -3807,7 +4195,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "うん、土の匂いは好きだし。{nl}",
-  "en": ""
+  "en": "Yeah, I like the smell of soil."
  },
  {
   "id": "s10.2588",
@@ -3819,7 +4207,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "良かった………{sigh}{nl}",
-  "en": ""
+  "en": "I'm so glad...{sigh}"
  },
  {
   "id": "s10.25A4",
@@ -3831,7 +4219,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "それじゃぁ、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
  },
  {
   "id": "s10.25C0",
@@ -3843,7 +4231,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "そ、そうですか………{nl}やっぱり………{sweat}{nl}",
-  "en": ""
+  "en": "O-Oh... I knew it...{sweat}"
  },
  {
   "id": "s10.25D8",
@@ -3855,7 +4243,19 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "慌てて去って行ってしまった{sweat}{nl}",
-  "en": ""
+  "en": "She went off in a big hurry{sweat}"
+ },
+ {
+  "id": "s10.25F8",
+  "at": [
+   9720
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 50,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.2610",
@@ -3867,7 +4267,7 @@
   "speaker": "遥",
   "scene": 50,
   "jp": "<name>、どうしたですか？{nl}",
-  "en": ""
+  "en": "<name>, what is the matter?"
  },
  {
   "id": "s10.2620",
@@ -3879,7 +4279,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "やあ、二人とも。{nl}何をしてたの？{nl}",
-  "en": ""
+  "en": "Hey, you two. What were you up to?"
  },
  {
   "id": "s10.2634",
@@ -3891,7 +4291,7 @@
   "speaker": "遥",
   "scene": 50,
   "jp": "遥たちは、クラスのみんなと{nl}ドッジボールをしてたです。{nl}",
-  "en": ""
+  "en": "Haruka and Emi-chan were playing dodgeball with everyone in class."
  },
  {
   "id": "s10.2648",
@@ -3903,7 +4303,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "今、ちょっと休憩中なんです。{nl}",
-  "en": ""
+  "en": "We're just taking a little break right now."
  },
  {
   "id": "s10.2658",
@@ -3915,7 +4315,7 @@
   "speaker": "遥",
   "scene": 50,
   "jp": "それでは、遥たちはもういくですね。{nl}",
-  "en": ""
+  "en": "Well then, Haruka and Emi-chan are going back now."
  },
  {
   "id": "s10.2664",
@@ -3927,7 +4327,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "うん、それじゃあね。{nl}",
-  "en": ""
+  "en": "Okay, see you."
  },
  {
   "id": "s10.2684",
@@ -3939,7 +4339,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "やあ、絵美ちゃん。{nl}今は、一人？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Are you alone right now?"
  },
  {
   "id": "s10.2694",
@@ -3951,7 +4351,19 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "ええ、そうですよ。{nl}",
-  "en": ""
+  "en": "Yes, I am."
+ },
+ {
+  "id": "s10.26A0",
+  "at": [
+   9888
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 50,
+  "jp": "そうなんだ。{nl}",
+  "en": "Oh, I see."
  },
  {
   "id": "s10.26B0",
@@ -3963,7 +4375,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "あっ{sigh}　遥ちゃんが呼んでる。{nl}あの、私、行きますね。{nl}",
-  "en": ""
+  "en": "Oh{sigh} Haruka-chan is calling me. Um, I'll be going now."
  },
  {
   "id": "s10.26C0",
@@ -3975,7 +4387,19 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "う、うん……またね{sigh}{nl}",
-  "en": ""
+  "en": "S-Sure... See you{sigh}"
+ },
+ {
+  "id": "s10.26E0",
+  "at": [
+   9952
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 50,
+  "jp": "あっ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.26F4",
@@ -3987,7 +4411,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "やあ、絵美ちゃん。{nl}あのさ………{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. You know..."
  },
  {
   "id": "s10.2708",
@@ -3999,7 +4423,7 @@
   "speaker": "遥",
   "scene": 50,
   "jp": "あっ、絵美ちゃんと{nl}<name>です。{nl}何をしていたですか？{nl}",
-  "en": ""
+  "en": "Ah, it is Emi-chan and <name>. What were you doing?"
  },
  {
   "id": "s10.2724",
@@ -4011,7 +4435,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "ちょっと、お話してたの。{nl}",
-  "en": ""
+  "en": "We were just talking a little."
  },
  {
   "id": "s10.2734",
@@ -4023,7 +4447,7 @@
   "speaker": "遥",
   "scene": 50,
   "jp": "そうなんですか。{nl}",
-  "en": ""
+  "en": "Is that so?"
  },
  {
   "id": "s10.2744",
@@ -4035,7 +4459,7 @@
   "speaker": "遥",
   "scene": 50,
   "jp": "それでは、遥も一緒に話すです。{nl}",
-  "en": ""
+  "en": "Then Haruka will talk with you too."
  },
  {
   "id": "s10.2750",
@@ -4047,7 +4471,19 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "そうだね{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, sure{sigh}"
+ },
+ {
+  "id": "s10.2770",
+  "at": [
+   10096
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 50,
+  "jp": "あ……<name>。{nl}",
+  "en": "Oh... <name>."
  },
  {
   "id": "s10.2784",
@@ -4059,7 +4495,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "やあ、絵美ちゃん。{nl}元気がないね……どうかしたの？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. You seem down... Is something wrong?"
  },
  {
   "id": "s10.2798",
@@ -4071,7 +4507,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "あの……寒くって………{sweat}{nl}",
-  "en": ""
+  "en": "Um... It's so cold...{sweat}"
  },
  {
   "id": "s10.27AC",
@@ -4083,7 +4519,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "あれ………行っちゃった{sigh}{nl}",
-  "en": ""
+  "en": "Oh... There she goes{sigh}"
  },
  {
   "id": "s10.27CC",
@@ -4095,7 +4531,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "あの、大丈夫なんですか？{nl}",
-  "en": ""
+  "en": "Um, are you going to be all right?"
  },
  {
   "id": "s10.27D8",
@@ -4107,7 +4543,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "えっ{sigh}　何が………？{nl}",
-  "en": ""
+  "en": "Huh?{sigh} With what...?"
  },
  {
   "id": "s10.27E8",
@@ -4119,7 +4555,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "補習から逃げ回ってて、{nl}全然勉強してくれないって、{nl}遥ちゃんが悲しんでました。{nl}",
-  "en": ""
+  "en": "Haruka-chan was sad. She said you keep running away from make-up classes and won't study at all."
  },
  {
   "id": "s10.27FC",
@@ -4131,7 +4567,7 @@
   "speaker": "{first}",
   "scene": 50,
   "jp": "それは柊子の事だよ{sigh}{nl}",
-  "en": ""
+  "en": "That's Shuko she's talking about{sigh}"
  },
  {
   "id": "s10.2818",
@@ -4143,7 +4579,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "あっ、やっぱり……そうですよね{sigh}{nl}あの……その………{nl}",
-  "en": ""
+  "en": "Oh, I thought... Yes, of course{sigh} Um... I mean..."
  },
  {
   "id": "s10.2830",
@@ -4155,7 +4591,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "俺もちょっと心配になってきたな。{nl}少しは、真面目に勉強しよっと{sigh}{nl}",
-  "en": ""
+  "en": "Now I'm getting a little worried myself. Guess I'd better study a bit more seriously{sigh}"
  },
  {
   "id": "s10.2854",
@@ -4167,7 +4603,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "あっ、<name>。{nl}あの、遥ちゃんを見ませんでしたか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Um, have you seen Haruka-chan?"
  },
  {
   "id": "s10.286C",
@@ -4179,7 +4615,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "遥ちゃんなら、{nl}柊子の所じゃないかな？{nl}",
-  "en": ""
+  "en": "If it's Haruka-chan you want, she's probably with Shuko."
  },
  {
   "id": "s10.2880",
@@ -4191,7 +4627,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "やっぱり、そうですよね。{nl}試験期間中ですし………{nl}",
-  "en": ""
+  "en": "I thought so. It's exam season, after all..."
  },
  {
   "id": "s10.2898",
@@ -4203,7 +4639,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "この時期は、みんな大変だなぁ………{nl}",
-  "en": ""
+  "en": "Everyone has it rough this time of year..."
  },
  {
   "id": "s10.28B8",
@@ -4215,7 +4651,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "やあ、絵美ちゃん。{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. What's the matter?"
  },
  {
   "id": "s10.28CC",
@@ -4227,7 +4663,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "あ……<name>。{nl}もうすぐ期末試験なんですけど、{nl}どうしてもわからない所があって{sweat}{nl}",
-  "en": ""
+  "en": "Oh... <name>. Finals are coming up, and there's a part I just can't understand{sweat}"
  },
  {
   "id": "s10.28E8",
@@ -4239,7 +4675,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "俺でわかる範囲なら、教えようか？{nl}",
-  "en": ""
+  "en": "If it's something I know, want me to teach you?"
  },
  {
   "id": "s10.28F8",
@@ -4251,7 +4687,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "ホントですか？{nl}ありがとうございます。{nl}",
-  "en": ""
+  "en": "Really? Thank you very much."
  },
  {
   "id": "s10.290C",
@@ -4263,7 +4699,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "あの……ここなんですけど。{nl}",
-  "en": ""
+  "en": "Um... It's this part here."
  },
  {
   "id": "s10.2928",
@@ -4275,7 +4711,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "こんな感じかな。{nl}",
-  "en": ""
+  "en": "That's about how it goes."
  },
  {
   "id": "s10.2938",
@@ -4287,7 +4723,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "ありがとうございました。{nl}",
-  "en": ""
+  "en": "Thank you very much for your help."
  },
  {
   "id": "s10.2948",
@@ -4299,7 +4735,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "やっぱり、高校は進んでますね。{nl}",
-  "en": ""
+  "en": "High school really is a lot more advanced."
  },
  {
   "id": "s10.2954",
@@ -4311,7 +4747,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "また、わからないことがあったら、{nl}いつでも聞いてね。{nl}",
-  "en": ""
+  "en": "If there's anything else you don't get, just ask me anytime."
  },
  {
   "id": "s10.2964",
@@ -4323,7 +4759,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "はい、お願いします。{nl}",
-  "en": ""
+  "en": "Thank you, I will."
  },
  {
   "id": "s10.29AC",
@@ -4335,7 +4771,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "私この間、<name>が{nl}アルバイトしている{nl}ピザ屋さんに行きました。{nl}",
-  "en": ""
+  "en": "The other day, I went to the pizza shop where you work, <name>."
  },
  {
   "id": "s10.29C8",
@@ -4347,7 +4783,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "あっ、そうなんだ。{nl}会えなくて残念{sigh}{nl}美味しかった？{nl}",
-  "en": ""
+  "en": "Oh, you did? Too bad I missed you{sigh} Was it good?"
  },
  {
   "id": "s10.29E0",
@@ -4359,7 +4795,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "はい……でも、店の人から、{nl}名前や住所を聞かれたので、{nl}少し怖かったです。{nl}",
-  "en": ""
+  "en": "Yes... But a man at the shop asked me for my name and address, so I was a little scared."
  },
  {
   "id": "s10.29F4",
@@ -4371,7 +4807,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "（中村さんかな………{sweat}）{nl}",
-  "en": ""
+  "en": "(Nakamura-san, maybe...?{sweat})"
  },
  {
   "id": "s10.2A04",
@@ -4383,7 +4819,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "あの、きちんと答えなくては{nl}いけなかったんでしょうか？{nl}",
-  "en": ""
+  "en": "Um, should I have given him a proper answer?"
  },
  {
   "id": "s10.2A14",
@@ -4395,7 +4831,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "いや……気にしなくてもいいよ{sigh}{nl}何でもないから{sigh}{nl}",
-  "en": ""
+  "en": "No... Don't worry about it{sigh} It's nothing, really{sigh}"
  },
  {
   "id": "s10.2A38",
@@ -4407,7 +4843,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "あっ、<name>。{nl}今日も、寒いですね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. It's cold again today, isn't it?"
  },
  {
   "id": "s10.2A50",
@@ -4419,7 +4855,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "ほんとだね。{nl}こう寒いと、{nl}花も咲かないんじゃない？{nl}",
-  "en": ""
+  "en": "It really is. I guess no flowers bloom when it's this cold, huh?"
  },
  {
   "id": "s10.2A64",
@@ -4431,7 +4867,7 @@
   "speaker": "絵美",
   "scene": 51,
   "jp": "そんな事ないですよ。{nl}サザンカとか、デンドロビウムは{nl}冬に咲くんです。{nl}",
-  "en": ""
+  "en": "Oh, that's not true. Sasanquas and dendrobiums bloom in winter."
  },
  {
   "id": "s10.2A78",
@@ -4443,7 +4879,7 @@
   "speaker": "{first}",
   "scene": 51,
   "jp": "そうなんだ{sigh}{nl}",
-  "en": ""
+  "en": "Oh, really?{sigh}"
  },
  {
   "id": "s10.2A94",
@@ -4455,7 +4891,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "ええ、家の庭でも育ててますから、{nl}今度、お見せしますね。{nl}",
-  "en": ""
+  "en": "Yes. I grow them in our garden at home too, so I'll show you sometime."
  },
  {
   "id": "s10.2AD0",
@@ -4467,7 +4903,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "やあ、絵美ちゃん。{nl}遥ちゃんの所に行くのかな？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Off to see Haruka-chan?"
  },
  {
   "id": "s10.2AE0",
@@ -4479,7 +4915,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "はい。{nl}よくわかりましたね。{nl}",
-  "en": ""
+  "en": "Yes. How did you know?"
  },
  {
   "id": "s10.2AF0",
@@ -4491,7 +4927,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "はは、まあね。{nl}",
-  "en": ""
+  "en": "Haha, just a hunch."
  },
  {
   "id": "s10.2AFC",
@@ -4503,7 +4939,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "すごいですね。{nl}あ、もう行かなきゃ。{nl}",
-  "en": ""
+  "en": "That's amazing. Oh, I have to go now."
  },
  {
   "id": "s10.2B0C",
@@ -4515,7 +4951,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "うん。{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "Okay. See you."
  },
  {
   "id": "s10.2B30",
@@ -4527,7 +4963,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あ、絵美ちゃん。{nl}寒いね～{sweat}{nl}",
-  "en": ""
+  "en": "Oh, Emi-chan. It's freeeezing, huh{sweat}"
  },
  {
   "id": "s10.2B40",
@@ -4539,7 +4975,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "そうですね。{nl}でも私、今日は使い捨てカイロを{nl}もってきているんです。{nl}",
-  "en": ""
+  "en": "It is. But I brought a disposable hand warmer with me today."
  },
  {
   "id": "s10.2B54",
@@ -4551,7 +4987,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あ、いいね。{nl}それなら寒くないよね。{nl}俺も、もってくればよかったかな。{nl}",
-  "en": ""
+  "en": "Ooh, nice. That'd keep the cold away. Maybe I should've brought one too."
  },
  {
   "id": "s10.2B68",
@@ -4563,7 +4999,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "あ、私もう１つありますから、{nl}<name>も使ってください。{nl}",
-  "en": ""
+  "en": "Oh, I have one more, so please use it, <name>."
  },
  {
   "id": "s10.2B7C",
@@ -4575,7 +5011,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "ありがとう。絵美ちゃん。{nl}",
-  "en": ""
+  "en": "Thank you, Emi-chan."
  },
  {
   "id": "s10.2B8C",
@@ -4587,7 +5023,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "はい。うふふ。{nl}",
-  "en": ""
+  "en": "You're welcome. Hehe."
  },
  {
   "id": "s10.2BC4",
@@ -4599,7 +5035,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "やあ、絵美ちゃん。{nl}あれ？{nl}その荷物はどうしたの？{nl}",
-  "en": ""
+  "en": "Hey, Emi-chan. Huh? What's that you're carrying?"
  },
  {
   "id": "s10.2BD8",
@@ -4611,7 +5047,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "あ、これですか？{nl}遥ちゃんがくれたんです。{nl}自家製の電気暖房具だって{nl}遥ちゃんが言ってました。{nl}",
-  "en": ""
+  "en": "Oh, this? Haruka-chan gave it to me. She said it's a homemade electric heater."
  },
  {
   "id": "s10.2BF0",
@@ -4623,7 +5059,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "へえ、遥ちゃんて器用なんだな。{nl}こんなものまで作っちゃうんだ。{nl}ちょっと試していいかな？{nl}",
-  "en": ""
+  "en": "Wow, Haruka-chan's good with her hands. She even makes things like this. Mind if I try it out?"
  },
  {
   "id": "s10.2C04",
@@ -4635,7 +5071,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "はい。いいですよ。{nl}",
-  "en": ""
+  "en": "Sure, go ahead."
  },
  {
   "id": "s10.2C10",
@@ -4647,7 +5083,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "どれどれ、暖めたい部分に{nl}巻き付けてつかうのか。{nl}えーと、動かすのは{nl}このスイッチかな？{nl}ポチッとな。（カチッ）{nl}",
-  "en": ""
+  "en": "Let's see, you wrap it around the part you want to warm up, huh. Umm, is this the switch that turns it on? And... press! (Click)"
  },
  {
   "id": "s10.2C34",
@@ -4659,7 +5095,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "ふんぎゃあぁぁぁぁぁぁ～！！！{nl}",
-  "en": ""
+  "en": "GWAAAAAAAAAAAAAGH!!!"
  },
  {
   "id": "s10.2C44",
@@ -4671,7 +5107,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "きゃあ！<name>。{nl}だいじょうぶですか！？{nl}",
-  "en": ""
+  "en": "Eek! <name>! Are you all right!?"
  },
  {
   "id": "s10.2C5C",
@@ -4683,7 +5119,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あ、ああなんとかね。{nl}それよりこの道具は{nl}どうも失敗みたいだね。{nl}",
-  "en": ""
+  "en": "Y-Yeah, more or less. Anyway, looks like this gadget's a failure."
  },
  {
   "id": "s10.2C74",
@@ -4695,7 +5131,19 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "そうですね。{nl}でも、遥ちゃんが試した時は{nl}問題なかったんですけど…{nl}",
-  "en": ""
+  "en": "It seems so. But there wasn't any problem when Haruka-chan tried it..."
+ },
+ {
+  "id": "s10.2C9C",
+  "at": [
+   11420
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 52,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.2CB4",
@@ -4707,7 +5155,7 @@
   "speaker": "まりあ",
   "scene": 52,
   "jp": "あら、何をしているのかしら？{nl}",
-  "en": ""
+  "en": "Oh? And what might you be doing?"
  },
  {
   "id": "s10.2CC0",
@@ -4719,7 +5167,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "ま、まりあ先生………{sigh}{nl}",
-  "en": ""
+  "en": "M-Maria-sensei...{sigh}"
  },
  {
   "id": "s10.2CCC",
@@ -4731,7 +5179,7 @@
   "speaker": "まりあ",
   "scene": 52,
   "jp": "どうかしましたか？{nl}",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "s10.2CD8",
@@ -4743,7 +5191,19 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "い、いや{sigh}{nl}何でもないです{sigh}{nl}",
-  "en": ""
+  "en": "N-No{sigh} It's nothing{sigh}"
+ },
+ {
+  "id": "s10.2CFC",
+  "at": [
+   11516
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 52,
+  "jp": "やあ、絵美ちゃん。{nl}",
+  "en": "Hey, Emi-chan."
  },
  {
   "id": "s10.2D0C",
@@ -4755,7 +5215,7 @@
   "speaker": "まりあ",
   "scene": 52,
   "jp": "あら、何をしているの？{nl}",
-  "en": ""
+  "en": "Oh? What are you doing?"
  },
  {
   "id": "s10.2D18",
@@ -4767,7 +5227,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "げっ！！{nl}まりあ先生………{sigh}{nl}",
-  "en": ""
+  "en": "Yikes!! Maria-sensei...{sigh}"
  },
  {
   "id": "s10.2D2C",
@@ -4779,7 +5239,7 @@
   "speaker": "まりあ",
   "scene": 52,
   "jp": "あなた、もうじき試験でしょう？{nl}",
-  "en": ""
+  "en": "You have exams coming up soon, do you not?"
  },
  {
   "id": "s10.2D38",
@@ -4791,7 +5251,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "さ、さよならっ{sigh}{nl}",
-  "en": ""
+  "en": "G-Goodbye!{sigh}"
  },
  {
   "id": "s10.2D58",
@@ -4803,7 +5263,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "あ、こんにちは{sigh}{nl}",
-  "en": ""
+  "en": "Oh, hello{sigh}"
  },
  {
   "id": "s10.2D68",
@@ -4815,7 +5275,7 @@
   "speaker": "悦子",
   "scene": 52,
   "jp": "おや、どうしたんだい？{nl}",
-  "en": ""
+  "en": "Well now, what's the matter?"
  },
  {
   "id": "s10.2D74",
@@ -4827,7 +5287,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あ、え、悦子さん{sigh}{nl}",
-  "en": ""
+  "en": "Ah, uh, Etsuko-san{sigh}"
  },
  {
   "id": "s10.2D84",
@@ -4839,7 +5299,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "あの、失礼します{sigh}{nl}",
-  "en": ""
+  "en": "Um, please excuse me{sigh}"
  },
  {
   "id": "s10.2D90",
@@ -4851,7 +5311,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あらら………{nl}",
-  "en": ""
+  "en": "Uh-oh..."
  },
  {
   "id": "s10.2DA0",
@@ -4863,7 +5323,7 @@
   "speaker": "悦子",
   "scene": 52,
   "jp": "どうしたんだい？{nl}",
-  "en": ""
+  "en": "What's the matter?"
  },
  {
   "id": "s10.2DAC",
@@ -4875,7 +5335,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "いや、何でもないです{sigh}{nl}",
-  "en": ""
+  "en": "No, it's nothing{sigh}"
  },
  {
   "id": "s10.2DD0",
@@ -4887,7 +5347,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あれま、いなくなってる{sigh}{nl}",
-  "en": ""
+  "en": "Huh, she's gone{sigh}"
  },
  {
   "id": "s10.2DE0",
@@ -4899,7 +5359,7 @@
   "speaker": "悦子",
   "scene": 52,
   "jp": "おや、何やってるんだい？{nl}",
-  "en": ""
+  "en": "Well now, what're you up to?"
  },
  {
   "id": "s10.2DEC",
@@ -4911,7 +5371,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あ、悦子さん{sigh}{nl}今、絵美ちゃんがいませんでした？{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san{sigh} Wasn't Emi-chan here just now?"
  },
  {
   "id": "s10.2DFC",
@@ -4923,7 +5383,7 @@
   "speaker": "悦子",
   "scene": 52,
   "jp": "ああ、いたよ。{nl}なんだい、あの子に用事かい？{nl}",
-  "en": ""
+  "en": "Sure, she was here. What, you need somethin' from that girl?"
  },
  {
   "id": "s10.2E0C",
@@ -4935,7 +5395,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "え、ええ、まあ{sigh}{nl}",
-  "en": ""
+  "en": "Y-Yeah, kind of{sigh}"
  },
  {
   "id": "s10.2E1C",
@@ -4947,7 +5407,7 @@
   "speaker": "悦子",
   "scene": 52,
   "jp": "うーん、あの子は男の子が{nl}苦手だからねぇ{sigh}{nl}",
-  "en": ""
+  "en": "Hmm, that girl's not too comfortable around boys, y'know{sigh}"
  },
  {
   "id": "s10.2E30",
@@ -4959,7 +5419,7 @@
   "speaker": "悦子",
   "scene": 52,
   "jp": "何か用なら、伝えておくよ。{nl}",
-  "en": ""
+  "en": "If you need somethin', I'll pass it on to her."
  },
  {
   "id": "s10.2E3C",
@@ -4971,7 +5431,19 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "い、いや、いいです{sigh}{nl}",
-  "en": ""
+  "en": "N-No, that's okay{sigh}"
+ },
+ {
+  "id": "s10.2E5C",
+  "at": [
+   11868
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "絵美",
+  "scene": 52,
+  "jp": "あ、<name>。{nl}",
+  "en": "Oh, <name>."
  },
  {
   "id": "s10.2E74",
@@ -4983,7 +5455,7 @@
   "speaker": "遥",
   "scene": 52,
   "jp": "こんにちはです♪{nl}",
-  "en": ""
+  "en": "Hello♪"
  },
  {
   "id": "s10.2E80",
@@ -4995,7 +5467,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "あ、二人で何してたの？{nl}",
-  "en": ""
+  "en": "Oh, what were you two doing?"
  },
  {
   "id": "s10.2E90",
@@ -5007,7 +5479,7 @@
   "speaker": "遥",
   "scene": 52,
   "jp": "遥たちは、文化祭の相談を{nl}してたです。{nl}",
-  "en": ""
+  "en": "Haruka and Emi-chan were talking over plans for the Culture Festival."
  },
  {
   "id": "s10.2EA4",
@@ -5019,7 +5491,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "今年も、二人で一緒に{nl}見学するんです。{nl}",
-  "en": ""
+  "en": "We're going to look around it together again this year, just the two of us."
  },
  {
   "id": "s10.2EB8",
@@ -5031,7 +5503,19 @@
   "speaker": "遥",
   "scene": 52,
   "jp": "それでは、またです。{nl}",
-  "en": ""
+  "en": "Well then, see you again."
+ },
+ {
+  "id": "s10.2EC4",
+  "at": [
+   11972
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 52,
+  "jp": "うん、またね。{nl}",
+  "en": "Okay, see you later."
  },
  {
   "id": "s10.2EE4",
@@ -5043,7 +5527,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "あ、<name>。{nl}何をしていたんですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>. What were you doing?"
  },
  {
   "id": "s10.2EFC",
@@ -5055,7 +5539,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "絵美ちゃんを探してたんだ。{nl}",
-  "en": ""
+  "en": "I was looking for you, Emi-chan."
  },
  {
   "id": "s10.2F08",
@@ -5067,7 +5551,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "私を………？{nl}",
-  "en": ""
+  "en": "For me...?"
  },
  {
   "id": "s10.2F14",
@@ -5079,7 +5563,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "なんですか？{nl}",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "s10.2F20",
@@ -5091,7 +5575,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "うん、あのね………{nl}",
-  "en": ""
+  "en": "Well, you see..."
  },
  {
   "id": "s10.2F30",
@@ -5103,7 +5587,7 @@
   "speaker": "遥",
   "scene": 52,
   "jp": "あ、絵美ちゃんと<name>です。{nl}",
-  "en": ""
+  "en": "Ah, it is Emi-chan and <name>."
  },
  {
   "id": "s10.2F48",
@@ -5115,7 +5599,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "あ、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan."
  },
  {
   "id": "s10.2F54",
@@ -5127,7 +5611,7 @@
   "speaker": "遥",
   "scene": 52,
   "jp": "二人で何してるですか？{nl}",
-  "en": ""
+  "en": "What are you two doing?"
  },
  {
   "id": "s10.2F64",
@@ -5139,7 +5623,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "ちょっと、お話してたの。{nl}では、もう行きますね。{nl}",
-  "en": ""
+  "en": "Just talking a little. Well, I'll be going now."
  },
  {
   "id": "s10.2F78",
@@ -5151,7 +5635,7 @@
   "speaker": "遥",
   "scene": 52,
   "jp": "遥も行くです♪{nl}",
-  "en": ""
+  "en": "Haruka is going too♪"
  },
  {
   "id": "s10.2F84",
@@ -5163,6 +5647,6 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
  }
 ]

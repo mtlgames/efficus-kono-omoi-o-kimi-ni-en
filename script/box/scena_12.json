@@ -86,8 +86,7 @@
  {
   "id": "s12.0934",
   "at": [
-   2356,
-   2408
+   2356
   ],
   "n": 1,
   "box": "dialogue",
@@ -131,6 +130,18 @@
   "scene": 42,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s12.0968",
+  "at": [
+   2408
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 42,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s12.0978",
@@ -226,7 +237,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "よお、<name>かい。{nl}どうだい。元気でやってるかい。{nl}",
-  "en": ""
+  "en": "Hey, if it isn't <name>. How's it goin'? Doin' well?"
  },
  {
   "id": "s12.09F0",
@@ -238,7 +249,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ{sigh}　どうも悦子さん。{nl}",
-  "en": ""
+  "en": "Oh{sigh} Hello, Etsuko-san."
  },
  {
   "id": "s12.0A00",
@@ -250,7 +261,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんた、{nl}以前は男子校だったんだって。{nl}どうだい、この学園は？{nl}女の子がいっぱいで楽しいだろう。{nl}",
-  "en": ""
+  "en": "I hear you came from a boys' school, hon. So, how d'you like it here? Girls everywhere you look. Must be fun, eh?"
  },
  {
   "id": "s12.0A18",
@@ -262,7 +273,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "え、いや、その{sigh}{nl}",
-  "en": ""
+  "en": "Huh? No, I mean, uh...{sigh}"
  },
  {
   "id": "s12.0A28",
@@ -274,7 +285,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あっはっは。{nl}冗談だよ。面白い子だねぇ。{nl}",
-  "en": ""
+  "en": "Ahaha! I'm only pullin' your leg. You're a funny one, you are."
  },
  {
   "id": "s12.0A3C",
@@ -286,7 +297,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ま、しっかりと頑張りな。{nl}",
-  "en": ""
+  "en": "Well, you give it your all, now."
  },
  {
   "id": "s12.0A4C",
@@ -298,7 +309,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それじゃあ、失礼するよ。{nl}",
-  "en": ""
+  "en": "Right, I'll be off, then."
  },
  {
   "id": "s12.0A6C",
@@ -310,7 +321,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "お、<name>かい。{nl}その様子じゃあ、もうここには{nl}慣れたみたいだね。{nl}",
-  "en": ""
+  "en": "Oh, it's <name>. By the look of you, you're all settled in here."
  },
  {
   "id": "s12.0A88",
@@ -322,7 +333,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、そこそこには。{nl}",
-  "en": ""
+  "en": "Yeah, more or less."
  },
  {
   "id": "s12.0A94",
@@ -334,7 +345,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "うん、いいことだよ。{nl}それじゃ、あたしゃ用事が{nl}あるから行かせてもらうよ。{nl}",
-  "en": ""
+  "en": "Well, that's good to hear. Now, I've got things to see to, so I'll be on my way."
  },
  {
   "id": "s12.0ABC",
@@ -346,7 +357,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "お、<name>。{nl}もうすぐ体育祭だね。{nl}あんたはどの種目に出るんだい。{nl}",
-  "en": ""
+  "en": "Hey, <name>. Sports Festival's comin' up. Which event are you in?"
  },
  {
   "id": "s12.0AD8",
@@ -358,7 +369,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "一応１５００ｍに出るつもりですよ。{nl}",
-  "en": ""
+  "en": "I'm planning on running the 1,500 meters."
  },
  {
   "id": "s12.0AE4",
@@ -370,7 +381,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ほう、あんなしんどい{nl}種目に出るのかい。{nl}あんたも物好きだねえ。{nl}",
-  "en": ""
+  "en": "Ooh, a killer like that? Takes all sorts, I s'pose."
  },
  {
   "id": "s12.0AF8",
@@ -382,7 +393,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうでもないと思いますが{sweat}{nl}",
-  "en": ""
+  "en": "I don't think it's that weird{sweat}"
  },
  {
   "id": "s12.0B04",
@@ -394,7 +405,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まあ、いいさね。{nl}じゃあ、頑張んな。{nl}",
-  "en": ""
+  "en": "Well, suit yourself. Go get 'em, then."
  },
  {
   "id": "s12.0B28",
@@ -406,22 +417,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "<name>、元気かい。{nl}最近は友達とかも{nl}できたみたいじゃないかい。{nl}",
-  "en": ""
+  "en": "How are you, <name>? Looks like you've made yourself some friends lately."
  },
  {
   "id": "s12.0B40",
   "at": [
-   2880,
-   3620,
-   8236,
-   8752
+   2880
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうですね。{nl}",
-  "en": ""
+  "en": "Yeah, I guess I have."
  },
  {
   "id": "s12.0B50",
@@ -433,7 +441,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いいことだね。{nl}",
-  "en": ""
+  "en": "That's what I like to hear."
  },
  {
   "id": "s12.0B60",
@@ -445,7 +453,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なにか知りたいことがあれば{nl}聞きにきな。教えてやるよ。{nl}",
-  "en": ""
+  "en": "If there's ever anything you want to know, come and ask. I'll fill you in."
  },
  {
   "id": "s12.0B70",
@@ -457,7 +465,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やっぱり、お金を取られるんですか？{nl}",
-  "en": ""
+  "en": "You're going to charge me for it, aren't you?"
  },
  {
   "id": "s12.0B80",
@@ -469,7 +477,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "当たり前さね。{nl}世の中そんなに甘くないよ。{nl}",
-  "en": ""
+  "en": "'Course I am. Nothin' in this world comes free, hon."
  },
  {
   "id": "s12.0B90",
@@ -481,7 +489,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "やっぱり{sweat}{nl}",
-  "en": ""
+  "en": "I knew it{sweat}"
  },
  {
   "id": "s12.0BA0",
@@ -493,7 +501,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それじゃ、{nl}あたしゃ行かせてもらうよ。{nl}",
-  "en": ""
+  "en": "Right then, I'll be gettin' along."
  },
  {
   "id": "s12.0BC4",
@@ -505,7 +513,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "どうだい、もうすぐテストだろ。{nl}頑張って勉強してるかい？{nl}",
-  "en": ""
+  "en": "Well? Tests are just 'round the corner, aren't they? Studyin' hard?"
  },
  {
   "id": "s12.0BD4",
@@ -517,7 +525,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、それなりに。{nl}",
-  "en": ""
+  "en": "Yeah, hard enough."
  },
  {
   "id": "s12.0BE4",
@@ -529,7 +537,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい。{nl}ま、学生はそうでなきゃね。{nl}頑張んな。{nl}",
-  "en": ""
+  "en": "Good. Well, that's what bein' a student's all about. Keep at it."
  },
  {
   "id": "s12.0C0C",
@@ -541,7 +549,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、あんたも{nl}まりあから逃亡中かい？{nl}",
-  "en": ""
+  "en": "Oh? You on the run from Maria, too?"
  },
  {
   "id": "s12.0C1C",
@@ -553,7 +561,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "え？{nl}いえ、別に逃げちゃいませんが。{nl}どうしたんです？{nl}",
-  "en": ""
+  "en": "Huh? No, I'm not running from anybody. Why, what's up?"
  },
  {
   "id": "s12.0C34",
@@ -565,7 +573,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なんだそうなのかい。{nl}この時期になると別の意味で{nl}慌ただしくなって面白いんだけどね。{nl}",
-  "en": ""
+  "en": "Is that all? Shame. This time of year there's a different sort of rush on, and I do enjoy the show."
  },
  {
   "id": "s12.0C48",
@@ -577,7 +585,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "う～ん、わかったような、{nl}わからないような。{nl}",
-  "en": ""
+  "en": "Hmm, I sort of get it, and I sort of don't."
  },
  {
   "id": "s12.0C5C",
@@ -589,7 +597,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まあ、その内わかるさね。{nl}そんじゃあね。{nl}",
-  "en": ""
+  "en": "Well, you'll find out soon enough. So long, now."
  },
  {
   "id": "s12.0C80",
@@ -601,7 +609,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ん、どうしたんだい？{nl}深見ちゃんと朱美ちゃんなら{nl}ここにはいないよ。{nl}",
-  "en": ""
+  "en": "Hm? What is it? If you're after Fukami-chan and Akemi-chan, they're not here."
  },
  {
   "id": "s12.0C94",
@@ -613,7 +621,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へ？どうしたんです。{nl}いったい？{nl}",
-  "en": ""
+  "en": "Huh? What do you mean? What's going on?"
  },
  {
   "id": "s12.0CA8",
@@ -625,7 +633,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あー、知らないんなら{nl}それでいいんだよ。{nl}さあ、あっち行った。{nl}",
-  "en": ""
+  "en": "Ahh, if you don't know, then never you mind. Go on, off with you."
  },
  {
   "id": "s12.0CD0",
@@ -637,7 +645,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あっ、悦子さん。{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san."
  },
  {
   "id": "s12.0CE0",
@@ -651,7 +659,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あー、すまないね。{nl}あたしゃ、今忙しいんだ。{nl}また、後にしておくれ。{nl}",
-  "en": ""
+  "en": "Ahh, sorry, hon. I've got my hands full just now. Come back later, will you?"
  },
  {
   "id": "s12.0CF4",
@@ -663,7 +671,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そ、そうですか。{nl}",
-  "en": ""
+  "en": "O-oh, okay."
  },
  {
   "id": "s12.0D08",
@@ -675,7 +683,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "行ってしまった{sweat}{nl}",
-  "en": ""
+  "en": "And there she goes{sweat}"
  },
  {
   "id": "s12.0D28",
@@ -687,7 +695,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "どうだい、調子は？{nl}もうすぐ文化祭で大変だろう。{nl}",
-  "en": ""
+  "en": "How's it goin'? Culture Festival's nearly here. Must be keepin' you busy."
  },
  {
   "id": "s12.0D38",
@@ -699,7 +707,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いえ、男子の方はこれといって{nl}やらないもんで。{nl}",
-  "en": ""
+  "en": "Not really. The boys aren't putting on anything special."
  },
  {
   "id": "s12.0D48",
@@ -711,7 +719,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あれま、そうなのかい。{nl}まあ、しょうがないか。{nl}男は数えるくらいしかいないからね。{nl}",
-  "en": ""
+  "en": "Goodness, is that so? Ah, well, I s'pose not. You can count the boys here on your fingers."
  },
  {
   "id": "s12.0D5C",
@@ -723,7 +731,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そういうことです。{nl}",
-  "en": ""
+  "en": "That's about the size of it."
  },
  {
   "id": "s12.0D7C",
@@ -735,7 +743,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おお、<name>。{nl}元気にしているかい♪{nl}",
-  "en": ""
+  "en": "Well, hello, <name>! Keepin' well, are you?♪"
  },
  {
   "id": "s12.0D94",
@@ -747,7 +755,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん、今日はご機嫌ですね。{nl}",
-  "en": ""
+  "en": "You're in a good mood today, Etsuko-san."
  },
  {
   "id": "s12.0DA4",
@@ -759,20 +767,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい。{nl}まあ、もうすぐ文化祭だからね。{nl}あたしゃ、{nl}毎年楽しみにしてるんだよ。{nl}",
-  "en": ""
+  "en": "Am I? Well, the Culture Festival's almost here. I look forward to it every year, I do."
  },
  {
   "id": "s12.0DBC",
   "at": [
-   3516,
-   10588
+   3516
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうなんですか。{nl}",
-  "en": ""
+  "en": "Oh, really?"
  },
  {
   "id": "s12.0DC8",
@@ -784,7 +791,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうさね。{nl}いろんな差し入れとかもあるしね。{nl}本当、楽しみだよ。{nl}そんじゃあね。{nl}",
-  "en": ""
+  "en": "That's right. Folks bring me all sorts of goodies, for one thing. Oh, I can hardly wait. So long, now."
  },
  {
   "id": "s12.0DF4",
@@ -796,7 +803,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんたもうすぐ修学旅行だろ。{nl}今年はどこに行くんだい？{nl}",
-  "en": ""
+  "en": "You've got your school trip soon, haven't you? Where are they takin' you this year?"
  },
  {
   "id": "s12.0E04",
@@ -808,7 +815,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "えーと、たしか京都ですよ。{nl}",
-  "en": ""
+  "en": "Uh, Kyoto, if I remember right."
  },
  {
   "id": "s12.0E14",
@@ -820,7 +827,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい。{nl}そりゃ楽しみだろう。{nl}",
-  "en": ""
+  "en": "Kyoto, eh? I'll bet you can't wait."
+ },
+ {
+  "id": "s12.0E24",
+  "at": [
+   3620
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね。{nl}",
+  "en": "Yeah, I'm looking forward to it."
  },
  {
   "id": "s12.0E34",
@@ -832,7 +851,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、楽しんできな。{nl}",
-  "en": ""
+  "en": "Well, you go and have yourself a good time."
  },
  {
   "id": "s12.0E54",
@@ -844,7 +863,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いいねえ、修学旅行かい。{nl}",
-  "en": ""
+  "en": "A school trip, eh? Lucky you."
  },
  {
   "id": "s12.0E60",
@@ -856,7 +875,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さんは行かないんですか？{nl}",
-  "en": ""
+  "en": "Aren't you coming with us, Etsuko-san?"
  },
  {
   "id": "s12.0E70",
@@ -868,7 +887,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なにバカなこと言ってんだい。{nl}あたしゃ用務員だよ。{nl}",
-  "en": ""
+  "en": "Don't be ridiculous. I'm the janitor, hon."
  },
  {
   "id": "s12.0E80",
@@ -880,7 +899,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、そうですね。{nl}用務員のオバサンじゃ{nl}行けないですよね。{nl}",
-  "en": ""
+  "en": "Oh, right. I guess they wouldn't bring along the old janitor lady."
  },
  {
   "id": "s12.0EA0",
@@ -892,7 +911,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あたしゃまだそんなに{nl}歳取っちゃいないよ！{nl}まだ２８だっていってるだろう！{nl}",
-  "en": ""
+  "en": "I'm not that old yet! How many times do I have to tell you, I'm only 28!"
  },
  {
   "id": "s12.0EB4",
@@ -904,7 +923,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "す、すみません。{nl}",
-  "en": ""
+  "en": "S-sorry!"
  },
  {
   "id": "s12.0ED4",
@@ -916,7 +935,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いよいよだねえ。{nl}来週は寂しくなるね。{nl}",
-  "en": ""
+  "en": "So, it's nearly time. It'll be lonely 'round here next week."
  },
  {
   "id": "s12.0EE4",
@@ -928,7 +947,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ははは、お土産を買ってきますよ。{nl}",
-  "en": ""
+  "en": "Hahaha, I'll bring you back a souvenir."
  },
  {
   "id": "s12.0EF4",
@@ -940,7 +959,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい。{nl}じゃあ、楽しみに待っていようかね。{nl}",
-  "en": ""
+  "en": "Will you, now? Then I'll be lookin' forward to it."
  },
  {
   "id": "s12.0F18",
@@ -952,7 +971,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おっ、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>!"
  },
  {
   "id": "s12.0F2C",
@@ -964,7 +983,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん、なんか嬉しそうですね。{nl}",
-  "en": ""
+  "en": "You look pretty happy, Etsuko-san."
  },
  {
   "id": "s12.0F3C",
@@ -976,7 +995,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、修学旅行のお土産ですって{nl}いろんな娘から土産を{nl}もらったからね。{nl}",
-  "en": ""
+  "en": "That I am. All sorts of girls have been bringin' me souvenirs from the school trip."
  },
  {
   "id": "s12.0F50",
@@ -988,7 +1007,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へえ、そうだったんですか。{nl}",
-  "en": ""
+  "en": "Oh, so that's why."
  },
  {
   "id": "s12.0F60",
@@ -1000,7 +1019,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、あたしゃ嬉しくてね。{nl}そいじゃあね。{nl}",
-  "en": ""
+  "en": "Yep, it's made my day. Well, so long, now."
  },
  {
   "id": "s12.0F84",
@@ -1012,22 +1031,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "<name>じゃないか。{nl}",
-  "en": ""
+  "en": "<name>! Fancy seein' you here."
  },
  {
   "id": "s12.0F94",
   "at": [
-   3988,
-   4096,
-   4496,
-   6776
+   3988
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、悦子さん。{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san."
  },
  {
   "id": "s12.0FA0",
@@ -1039,7 +1055,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "もうすぐ球技大会が{nl}あるみたいだねえ。{nl}",
-  "en": ""
+  "en": "I hear there's a Ball Game Tournament comin' up."
  },
  {
   "id": "s12.0FB0",
@@ -1051,7 +1067,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、柊子が張り切ってましたよ。{nl}",
-  "en": ""
+  "en": "Yeah, Shuko's all fired up about it."
  },
  {
   "id": "s12.0FC0",
@@ -1063,7 +1079,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "はっはっは。{nl}深見ちゃんはこういった時は{nl}元気が良いからねえ。{nl}はたから見ていてもわかり{nl}やすくていいさね。{nl}",
-  "en": ""
+  "en": "Hahaha! Fukami-chan's always full of pep for stuff like this. Easy to read, too. I like that in a girl."
  },
  {
   "id": "s12.0FE0",
@@ -1075,7 +1091,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まあ、あんたも頑張んな。{nl}",
-  "en": ""
+  "en": "Well, you give it your best, too."
+ },
+ {
+  "id": "s12.1000",
+  "at": [
+   4096
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さん。{nl}",
+  "en": "Oh, Etsuko-san."
  },
  {
   "id": "s12.1024",
@@ -1088,7 +1116,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そ、そうですか。{nl}（いってしまった{sweat}）{nl}",
-  "en": ""
+  "en": "O-oh, okay. (And there she goes{sweat})"
  },
  {
   "id": "s12.1048",
@@ -1100,7 +1128,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "また、あわただしくなってきたねえ。{nl}てえことはテストが{nl}近いってことだね。{nl}",
-  "en": ""
+  "en": "It's gettin' hectic 'round here again. That means there's a test comin' up."
  },
  {
   "id": "s12.105C",
@@ -1112,7 +1140,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "良く分かりますね。{nl}",
-  "en": ""
+  "en": "I'm amazed you can tell."
  },
  {
   "id": "s12.1068",
@@ -1124,7 +1152,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、深見ちゃんや朱美ちゃんが{nl}ドタバタし始めたからね。{nl}一発でわかるさね。{nl}",
-  "en": ""
+  "en": "Well, Fukami-chan and Akemi-chan started runnin' around in a panic. Dead giveaway."
  },
  {
   "id": "s12.107C",
@@ -1136,7 +1164,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "な、なるほど{sweat}{nl}",
-  "en": ""
+  "en": "I-I get it{sweat}"
  },
  {
   "id": "s12.109C",
@@ -1148,7 +1176,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おっ、<name>。{nl}期末テスト頑張んなよ。{nl}もうそろそろだろう。{nl}",
-  "en": ""
+  "en": "Hey, <name>. Good luck on your finals. Must be about that time."
  },
  {
   "id": "s12.10B8",
@@ -1160,7 +1188,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうですね。{nl}あんまり悪い成績には{nl}なりたくないですからね。{nl}",
-  "en": ""
+  "en": "Yeah, it is. I'd rather not end up with lousy grades."
  },
  {
   "id": "s12.10D0",
@@ -1172,7 +1200,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "はっはっは、そりゃそうだ。{nl}誰だってそうだろうね。{nl}",
-  "en": ""
+  "en": "Hahaha, I should think not! Who would?"
  },
  {
   "id": "s12.10E4",
@@ -1184,7 +1212,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃ、あんまりじゃましても{nl}いけないからね。{nl}あたしゃ行こうかね。{nl}",
-  "en": ""
+  "en": "Well, I shouldn't keep you from it. I'd best be off."
  },
  {
   "id": "s12.110C",
@@ -1196,7 +1224,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "さあ、もうすぐ冬休みだねえ。{nl}",
-  "en": ""
+  "en": "Well, now, it's almost winter break."
  },
  {
   "id": "s12.111C",
@@ -1208,7 +1236,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "休みになるとあんた達が来なく{nl}なるから寂しいねえ。{nl}",
-  "en": ""
+  "en": "You kids won't be comin' in once it starts. It gets lonely, y'know."
  },
  {
   "id": "s12.112C",
@@ -1220,7 +1248,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "休みの間も来るんですか？{nl}",
-  "en": ""
+  "en": "You come in even during the break?"
  },
  {
   "id": "s12.113C",
@@ -1232,7 +1260,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、これで結構やることが{nl}多いからね。{nl}いつもと同じさね。{nl}",
-  "en": ""
+  "en": "'Course. There's a fair bit to do, believe it or not. Same as any other day."
  },
  {
   "id": "s12.1150",
@@ -1244,7 +1272,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へえ、頑張ってくださいね。{nl}",
-  "en": ""
+  "en": "Wow. Well, good luck with it."
  },
  {
   "id": "s12.1160",
@@ -1256,7 +1284,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、そうだね。{nl}あんたも暇があったら遊びにおいで。{nl}",
-  "en": ""
+  "en": "Thanks, hon. If you've got time to kill, come by and see me."
  },
  {
   "id": "s12.1170",
@@ -1268,7 +1296,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あはは、そうですね。{nl}",
-  "en": ""
+  "en": "Ahaha, maybe I will."
+ },
+ {
+  "id": "s12.1190",
+  "at": [
+   4496
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さん。{nl}",
+  "en": "Oh, Etsuko-san."
  },
  {
   "id": "s12.11E0",
@@ -1280,7 +1320,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}元気でやってるかい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Doin' all right, are you?"
  },
  {
   "id": "s12.11F8",
@@ -1292,7 +1332,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はあ、一応………{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, I guess...{sigh}"
  },
  {
   "id": "s12.1208",
@@ -1304,7 +1344,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "若いんだから、もっとシャキっと{nl}しなくちゃだめだよ。{nl}",
-  "en": ""
+  "en": "You're young, hon! Put a little more snap into it!"
  },
  {
   "id": "s12.121C",
@@ -1316,7 +1356,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃ、もう行くからね。{nl}",
-  "en": ""
+  "en": "Right, I'm off, then."
  },
  {
   "id": "s12.123C",
@@ -1328,7 +1368,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}どうだい、気になる女の子は{nl}いたかい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. So, any girls caught your eye yet?"
  },
  {
   "id": "s12.1258",
@@ -1340,7 +1380,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いや、その………{sigh}{nl}",
-  "en": ""
+  "en": "Uh, well, I...{sigh}"
  },
  {
   "id": "s12.1268",
@@ -1352,7 +1392,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なんだい、あたしとか言うんじゃ{nl}ないだろうね。{nl}",
-  "en": ""
+  "en": "What's this? Don't tell me it's yours truly."
  },
  {
   "id": "s12.1278",
@@ -1364,7 +1404,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ご冗談を………{sweat}{nl}",
-  "en": ""
+  "en": "You've got to be kidding...{sweat}"
  },
  {
   "id": "s12.1290",
@@ -1376,7 +1416,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ぶん殴られたいのかい！！！{nl}",
-  "en": ""
+  "en": "You askin' me to deck you?!"
  },
  {
   "id": "s12.129C",
@@ -1388,28 +1428,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "………もう、殴られてます{sweat}{nl}",
-  "en": ""
+  "en": "...You already decked me{sweat}"
  },
  {
   "id": "s12.12BC",
   "at": [
-   4796,
-   5348,
-   5588,
-   5912,
-   6324,
-   7800,
-   8016,
-   8908,
-   9252,
-   9688
+   4796
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}",
-  "en": ""
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.12D4",
@@ -1421,7 +1452,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "どうだい、この学園は、{nl}女の子がたくさんいるだろう。{nl}",
-  "en": ""
+  "en": "Well? Plenty of girls at this academy, eh?"
  },
  {
   "id": "s12.12E4",
@@ -1433,7 +1464,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, there sure are{sigh}"
  },
  {
   "id": "s12.12F4",
@@ -1445,7 +1476,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "気にいった女の子がいたら、{nl}とにかく、会って話すことだね。{nl}",
-  "en": ""
+  "en": "If there's one you've taken a likin' to, just go and see her. Talk to her."
  },
  {
   "id": "s12.1308",
@@ -1457,7 +1488,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "もっとも、ストーカーみたいに、{nl}ついて回るんじゃないよ。{nl}",
-  "en": ""
+  "en": "Mind you, that doesn't mean trailin' after her like some stalker."
  },
  {
   "id": "s12.131C",
@@ -1469,7 +1500,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それじゃ、しっかりやんな。{nl}",
-  "en": ""
+  "en": "Right, then. Go give it your best."
  },
  {
   "id": "s12.133C",
@@ -1483,7 +1514,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あっ、悦子さん。{nl}こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san. Hello."
  },
  {
   "id": "s12.1350",
@@ -1495,7 +1526,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}どうだい、いい娘はいたかい。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. So, found yourself a nice girl yet?"
  },
  {
   "id": "s12.1368",
@@ -1507,20 +1538,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん………{nl}ポン引きみたいですよ{sweat}{nl}",
-  "en": ""
+  "en": "Etsuko-san... You sound like some shady street tout{sweat}"
  },
  {
   "id": "s12.1384",
   "at": [
-   4996,
-   10452
+   4996
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "一言多いよ。{nl}",
-  "en": ""
+  "en": "You and that mouth of yours."
  },
  {
   "id": "s12.1390",
@@ -1532,7 +1562,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はい………{sweat}{nl}",
-  "en": ""
+  "en": "Sorry...{sweat}"
  },
  {
   "id": "s12.13B0",
@@ -1544,20 +1574,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "どうだい、仲良くなれそうな子は{nl}いたかい？{nl}",
-  "en": ""
+  "en": "So, any girls you think you might get along with?"
  },
  {
   "id": "s12.13C0",
   "at": [
-   5056,
-   7836
+   5056
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、なんとか{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, I think so{sigh}"
  },
  {
   "id": "s12.13CC",
@@ -1569,7 +1598,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい。{nl}",
-  "en": ""
+  "en": "Do you, now?"
  },
  {
   "id": "s12.13DC",
@@ -1581,7 +1610,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "でも、その子だけを狙っても、{nl}上手くはいかないよ。{nl}",
-  "en": ""
+  "en": "But it won't work if you've only got eyes for that one girl."
  },
  {
   "id": "s12.13F0",
@@ -1593,7 +1622,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ちゃんと、グループ単位で{nl}仲良くならないとね。{nl}",
-  "en": ""
+  "en": "You've got to get in good with her whole circle of friends, see?"
  },
  {
   "id": "s12.1400",
@@ -1605,7 +1634,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はあ、なるほど………{nl}",
-  "en": ""
+  "en": "Huh. That makes sense..."
  },
  {
   "id": "s12.1420",
@@ -1617,7 +1646,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}どうだい、ちゃんとデートを{nl}してるかい。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Are you takin' the girls out on proper dates?"
  },
  {
   "id": "s12.143C",
@@ -1629,7 +1658,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ちゃんとって、言われても{sigh}{nl}",
-  "en": ""
+  "en": "I don't know about \"proper\"...{sigh}"
  },
  {
   "id": "s12.144C",
@@ -1641,7 +1670,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "仲良くなるには、{nl}やっぱりデートが一番だからね。{nl}",
-  "en": ""
+  "en": "If you want to get close to someone, there's nothin' beats a date."
  },
  {
   "id": "s12.145C",
@@ -1653,7 +1682,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ははは……がんばります{sigh}{nl}",
-  "en": ""
+  "en": "Hahaha... I'll do my best{sigh}"
  },
  {
   "id": "s12.147C",
@@ -1665,7 +1694,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そろそろ体育祭だけど、{nl}あんたは心配なさそうだねぇ。{nl}",
-  "en": ""
+  "en": "Sports Festival's nearly here, but I don't s'pose you've got anything to worry about."
  },
  {
   "id": "s12.148C",
@@ -1677,7 +1706,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "えっ、どうしてですか？{nl}",
-  "en": ""
+  "en": "Huh? What makes you say that?"
  },
  {
   "id": "s12.149C",
@@ -1689,7 +1718,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いつも、元気に走り回ってる{nl}じゃないか。{nl}",
-  "en": ""
+  "en": "Well, you're always tearin' around the place, full of energy."
  },
  {
   "id": "s12.14AC",
@@ -1701,7 +1730,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "たしかに、そうですけど{sigh}{nl}",
-  "en": ""
+  "en": "Okay, that's true{sigh}"
  },
  {
   "id": "s12.14CC",
@@ -1713,7 +1742,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "………また、何かあったら{nl}電話しとくれ。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "...Call me if anything else turns up. Right, bye now."
+ },
+ {
+  "id": "s12.14E4",
+  "at": [
+   5348
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.14F8",
@@ -1725,7 +1766,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん、携帯電話ですか？{nl}",
-  "en": ""
+  "en": "Is that a cell phone, Etsuko-san?"
  },
  {
   "id": "s12.1504",
@@ -1737,7 +1778,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうだよ。{nl}",
-  "en": ""
+  "en": "It sure is."
  },
  {
   "id": "s12.1514",
@@ -1749,7 +1790,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "何処でも電話できるってのは、{nl}便利なもんだよ。{nl}",
-  "en": ""
+  "en": "Bein' able to call from anywhere is a real handy thing."
  },
  {
   "id": "s12.1528",
@@ -1761,7 +1802,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんたも、持ってた方が{nl}便利じゃないのかい？{nl}",
-  "en": ""
+  "en": "Wouldn't it be handy for you to have one, too?"
  },
  {
   "id": "s12.1538",
@@ -1773,7 +1814,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうですね………考えておきます。{nl}",
-  "en": ""
+  "en": "I guess it would... I'll think about it."
  },
  {
   "id": "s12.1544",
@@ -1785,7 +1826,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、それじゃあね。{nl}",
-  "en": ""
+  "en": "You do that. So long, now."
  },
  {
   "id": "s12.1564",
@@ -1797,7 +1838,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}デートの場所は、{nl}ちゃんと考えてるかい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Are you puttin' some thought into where you go on your dates?"
  },
  {
   "id": "s12.1580",
@@ -1809,7 +1850,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "考えてるって？{nl}",
-  "en": ""
+  "en": "Some thought?"
  },
  {
   "id": "s12.1590",
@@ -1821,7 +1862,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ちゃんと、相手が好きな場所を{nl}選ばなくちゃだめだよ。{nl}",
-  "en": ""
+  "en": "You've got to pick a place that she likes, y'know."
  },
  {
   "id": "s12.15A0",
@@ -1833,7 +1874,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、一応は考えてます{sigh}{nl}",
-  "en": ""
+  "en": "Sure, I do think about it, more or less{sigh}"
  },
  {
   "id": "s12.15B0",
@@ -1845,7 +1886,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい？{nl}まぁ、しっかりやんなよ。{nl}",
-  "en": ""
+  "en": "Do you? Well, go give it your best."
+ },
+ {
+  "id": "s12.15D4",
+  "at": [
+   5588
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.15E8",
@@ -1857,7 +1910,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん、その格好は{nl}どうしたんですか？{nl}",
-  "en": ""
+  "en": "Etsuko-san, what's with the outfit?"
  },
  {
   "id": "s12.15FC",
@@ -1869,7 +1922,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いや何ね、ちょっと古い知り合いに{nl}会ってきたんだよ。{nl}",
-  "en": ""
+  "en": "Oh, it's nothin'. I just went to see someone I used to know."
  },
  {
   "id": "s12.1610",
@@ -1881,7 +1934,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "さて、さっさと着替えようかね。{nl}そんじゃ、またね。{nl}",
-  "en": ""
+  "en": "Well, I'd best hurry up and get changed. See you later, hon."
  },
  {
   "id": "s12.1634",
@@ -1893,7 +1946,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}なんか用かい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. You want me for somethin'?"
  },
  {
   "id": "s12.164C",
@@ -1905,7 +1958,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "………すごい格好ですね{sigh}{nl}",
-  "en": ""
+  "en": "...That's some outfit{sigh}"
  },
  {
   "id": "s12.1658",
@@ -1917,7 +1970,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、これかい？{nl}これは、あたしの仕事服だよ。{nl}",
-  "en": ""
+  "en": "What, this? These are my workin' clothes."
  },
  {
   "id": "s12.1668",
@@ -1929,7 +1982,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、いつもの服は？{nl}",
-  "en": ""
+  "en": "Huh? Then what about the ones you always wear?"
  },
  {
   "id": "s12.1674",
@@ -1941,7 +1994,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あれは、制服さね。{nl}",
-  "en": ""
+  "en": "That's just the uniform."
  },
  {
   "id": "s12.1688",
@@ -1953,7 +2006,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "………そうだったのか{sigh}{nl}",
-  "en": ""
+  "en": "...So that's how it is{sigh}"
  },
  {
   "id": "s12.16A8",
@@ -1965,7 +2018,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}そういえば、デートの場所は、{nl}ちゃんと、毎回変えてるかい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Say, are you pickin' a different place for every date?"
  },
  {
   "id": "s12.16C4",
@@ -1977,7 +2030,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、まあ………{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, pretty much...{sigh}"
  },
  {
   "id": "s12.16D4",
@@ -1989,7 +2042,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それならいいけどさ。{nl}同じ場所ばっかりだと、{nl}相手もつまらないからね。{nl}",
-  "en": ""
+  "en": "That's all right, then. She'll get bored if it's the same old place every time."
  },
  {
   "id": "s12.16E8",
@@ -2001,7 +2054,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、気をつけます{sigh}{nl}",
-  "en": ""
+  "en": "Right, I'll keep that in mind{sigh}"
  },
  {
   "id": "s12.16F8",
@@ -2013,7 +2066,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まあ、しっかりやんなよ。{nl}",
-  "en": ""
+  "en": "Well, go give it your best."
+ },
+ {
+  "id": "s12.1718",
+  "at": [
+   5912
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.1730",
@@ -2025,7 +2090,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんたも学生なんだから、{nl}この時期くらいは、{nl}ちゃんと勉強しなよ。{nl}",
-  "en": ""
+  "en": "You're a student, y'know. This time of year, at least, you ought to hit the books."
  },
  {
   "id": "s12.1744",
@@ -2037,7 +2102,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はは、わかってますよ{sigh}{nl}",
-  "en": ""
+  "en": "Haha, I know, I know{sigh}"
  },
  {
   "id": "s12.1754",
@@ -2049,7 +2114,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃ、しっかりね。{nl}",
-  "en": ""
+  "en": "Right, get to it, then."
  },
  {
   "id": "s12.1774",
@@ -2061,7 +2126,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、悦子さんがいない………？{nl}",
-  "en": ""
+  "en": "Huh? No Etsuko-san...?"
  },
  {
   "id": "s12.1780",
@@ -2073,7 +2138,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "こちらラビット、こちらラビット。{nl}オオカミは狩り場へ向かった………{nl}",
-  "en": ""
+  "en": "Rabbit here, this is Rabbit. The Wolf is headin' for the huntin' grounds..."
  },
  {
   "id": "s12.1790",
@@ -2085,7 +2150,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "………何を連絡しているんだろう？{nl}",
-  "en": ""
+  "en": "...What on earth is she reporting?"
  },
  {
   "id": "s12.17A0",
@@ -2097,7 +2162,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おやまぁ、<name>じゃないか。{nl}何してたんだい？{nl}",
-  "en": ""
+  "en": "My, my, if it isn't <name>. What've you been up to?"
  },
  {
   "id": "s12.17B8",
@@ -2109,7 +2174,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さんこそ、何をしてたんです？{nl}",
-  "en": ""
+  "en": "What have YOU been up to, Etsuko-san?"
  },
  {
   "id": "s12.17C8",
@@ -2121,7 +2186,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いや、何ね。{nl}遥ちゃんに、柊子ちゃんのいる場所を{nl}教えてたのさ。{nl}",
-  "en": ""
+  "en": "Oh, nothin' much. I was just tellin' Haruka-chan where to find Shuko-chan."
  },
  {
   "id": "s12.17DC",
@@ -2133,20 +2198,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ああ、テスト期間ですからね{sigh}{nl}それにしても………{nl}",
-  "en": ""
+  "en": "Oh, right, it's test time{sigh} But still..."
  },
  {
   "id": "s12.17F0",
   "at": [
-   6128,
-   9544
+   6128
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "なんだい？{nl}",
-  "en": ""
+  "en": "But what?"
  },
  {
   "id": "s12.17FC",
@@ -2158,7 +2222,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん、{nl}ラビットは似合いませんよ。{nl}",
-  "en": ""
+  "en": "Etsuko-san, you are no rabbit."
  },
  {
   "id": "s12.1820",
@@ -2170,7 +2234,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "一言、多かった………{sweat}{nl}",
-  "en": ""
+  "en": "Me and my big mouth...{sweat}"
  },
  {
   "id": "s12.1840",
@@ -2182,7 +2246,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あれ、悦子さん。{nl}何かあったんですか？{nl}",
-  "en": ""
+  "en": "Huh? Etsuko-san. Did something happen?"
  },
  {
   "id": "s12.1850",
@@ -2194,7 +2258,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いや、気にすることはないよ。{nl}",
-  "en": ""
+  "en": "Nah, nothin' for you to worry about."
  },
  {
   "id": "s12.1860",
@@ -2206,7 +2270,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ちょっと、情報収集を{nl}していたんでね。{nl}",
-  "en": ""
+  "en": "I was just gatherin' a little information."
  },
  {
   "id": "s12.1870",
@@ -2218,7 +2282,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はあ………{sigh}{nl}",
-  "en": ""
+  "en": "Uh-huh...{sigh}"
  },
  {
   "id": "s12.1880",
@@ -2230,7 +2294,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃ、もう行くよ。{nl}",
-  "en": ""
+  "en": "Well, I'm off, then."
  },
  {
   "id": "s12.1894",
@@ -2242,7 +2306,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "謎の多い人だ………{sweat}{nl}",
-  "en": ""
+  "en": "That woman is one big mystery...{sweat}"
+ },
+ {
+  "id": "s12.18B4",
+  "at": [
+   6324
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.18CC",
@@ -2255,7 +2331,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "悪いね{sigh}{nl}今、ちょっと急いでるんだよ{sweat}{nl}",
-  "en": ""
+  "en": "Sorry, hon{sigh} I'm in a bit of a rush just now{sweat}"
  },
  {
   "id": "s12.18E4",
@@ -2267,7 +2343,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれれ………行っちゃった{sweat}{nl}",
-  "en": ""
+  "en": "Hey, wait... And she's gone{sweat}"
  },
  {
   "id": "s12.1904",
@@ -2279,7 +2355,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、悦子さんは………？{nl}",
-  "en": ""
+  "en": "Huh? Where's Etsuko-san...?"
  },
  {
   "id": "s12.1910",
@@ -2292,7 +2368,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "<name>の情報だね、{nl}ちょっと待ってな。{nl}…………………{nl}はいよ、送っておいたよ。{nl}そんじゃね。{nl}",
-  "en": ""
+  "en": "Information on <name>, was it? Hang on a minute. ... There you go, I've sent it over. Bye, now."
  },
  {
   "id": "s12.1934",
@@ -2306,7 +2382,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>じゃないか。{nl}どうしたんだい？{nl}",
-  "en": ""
+  "en": "Well, if it isn't <name>. What's the matter?"
  },
  {
   "id": "s12.194C",
@@ -2318,7 +2394,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あの……今、何を？{nl}",
-  "en": ""
+  "en": "Um... What were you doing just now?"
  },
  {
   "id": "s12.195C",
@@ -2330,7 +2406,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "細かい事を気にするんじゃないよ。{nl}",
-  "en": ""
+  "en": "Don't you go frettin' over little things."
  },
  {
   "id": "s12.196C",
@@ -2342,7 +2418,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それより、あんた結構モテるんだね。{nl}",
-  "en": ""
+  "en": "Anyway, you're quite the hit with the girls, aren't you?"
  },
  {
   "id": "s12.1978",
@@ -2354,7 +2430,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうなんですか？{nl}",
-  "en": ""
+  "en": "I am?"
  },
  {
   "id": "s12.1988",
@@ -2366,7 +2442,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まぁ、女子部に出入りする{nl}唯一の男だからね。{nl}みんな興味があるのさ。{nl}",
-  "en": ""
+  "en": "Well, you're the only boy who comes and goes in the girls' division. They're all curious."
  },
  {
   "id": "s12.19A4",
@@ -2378,7 +2454,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうなのか………？{nl}",
-  "en": ""
+  "en": "Is that how it is...?"
  },
  {
   "id": "s12.19C4",
@@ -2390,7 +2466,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}あたしに、何か用かい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. You need me for somethin'?"
  },
  {
   "id": "s12.19DC",
@@ -2402,7 +2478,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いやぁ………女の子の情報の事{nl}なんですけど{sigh}{nl}",
-  "en": ""
+  "en": "Uh, yeah... It's about, you know, that information on the girls...{sigh}"
  },
  {
   "id": "s12.19F0",
@@ -2414,7 +2490,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんな事、ここじゃぁダメだよ。{nl}後で、電話しとくれ。{nl}",
-  "en": ""
+  "en": "Not here, you can't ask me that! Call me later."
  },
  {
   "id": "s12.1A04",
@@ -2426,7 +2502,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃぁね。{nl}",
-  "en": ""
+  "en": "Right, bye now."
  },
  {
   "id": "s12.1A24",
@@ -2438,7 +2514,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>じゃないか。{nl}どうだい。{nl}よろしくやってるかい。{nl}",
-  "en": ""
+  "en": "Well, if it isn't <name>. So, how are you gettin' on with the girls?"
  },
  {
   "id": "s12.1A40",
@@ -2450,7 +2526,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、なんとか。{nl}",
-  "en": ""
+  "en": "Yeah, more or less."
  },
  {
   "id": "s12.1A50",
@@ -2462,7 +2538,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "はっはっは。{nl}そうかい、そうかい。{nl}その調子で頑張んな。{nl}",
-  "en": ""
+  "en": "Hahaha! Good, good. You just keep it up."
+ },
+ {
+  "id": "s12.1A78",
+  "at": [
+   6776
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "あ、悦子さん。{nl}",
+  "en": "Oh, Etsuko-san."
  },
  {
   "id": "s12.1A88",
@@ -2474,7 +2562,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おお、<name>。{nl}どうしたんだい。{nl}なにか相談ごとかい？{nl}",
-  "en": ""
+  "en": "Oh, <name>. What is it? Need some advice?"
  },
  {
   "id": "s12.1AA4",
@@ -2486,7 +2574,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いえ、そういうわけじゃ{nl}ないんですけど{sigh}{nl}",
-  "en": ""
+  "en": "No, it's nothing like that{sigh}"
  },
  {
   "id": "s12.1AB4",
@@ -2498,7 +2586,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい。{nl}ま、悩みがないのは{nl}良いことさね。{nl}なにかあったらいつでも来な。{nl}話ぐらいは聞いてやるよ。{nl}",
-  "en": ""
+  "en": "No? Well, it's a fine thing, havin' no worries. If anything comes up, my door's always open. I'll lend you an ear, at least."
  },
  {
   "id": "s12.1AE4",
@@ -2510,7 +2598,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あ～忙しい、忙しい{sigh}{nl}",
-  "en": ""
+  "en": "Ahh, busy, busy, busy{sigh}"
  },
  {
   "id": "s12.1AF0",
@@ -2522,7 +2610,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、悦子さんじゃないですか。{nl}なんか忙しそうですね。{nl}",
-  "en": ""
+  "en": "Oh, it's Etsuko-san. You look pretty busy."
  },
  {
   "id": "s12.1B04",
@@ -2534,7 +2622,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、<name>かい。{nl}ちょっといま忙しくてね。{nl}また後にしてくんないかい。{nl}",
-  "en": ""
+  "en": "Oh, <name>. I'm a bit busy just now. Could you come back later?"
  },
  {
   "id": "s12.1B20",
@@ -2546,7 +2634,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "手伝いましょうか？{nl}",
-  "en": ""
+  "en": "Want me to lend a hand?"
  },
  {
   "id": "s12.1B30",
@@ -2558,7 +2646,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "はは、あんたじゃ無理だよ。{nl}かえって足手まといになるだけさ。{nl}気持ちだけもらっとくよ。{nl}",
-  "en": ""
+  "en": "Ha! It's not a job for you, hon. You'd just get in my way. It's a kind thought, though."
  },
  {
   "id": "s12.1B4C",
@@ -2570,7 +2658,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "行ってしまった。{nl}",
-  "en": ""
+  "en": "And there she goes."
  },
  {
   "id": "s12.1B6C",
@@ -2582,7 +2670,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}そういえば、あんたはまだ、{nl}部活には入ってないんだよね。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Say, you still haven't joined a club, have you?"
  },
  {
   "id": "s12.1B88",
@@ -2594,7 +2682,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、そうですよ。{nl}",
-  "en": ""
+  "en": "Yes, that's right."
  },
  {
   "id": "s12.1B94",
@@ -2606,7 +2694,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そろそろ文化祭だし、{nl}色々と見てみるといいよ。{nl}",
-  "en": ""
+  "en": "The Culture Festival's comin' up. Good chance to look around and see what's what."
  },
  {
   "id": "s12.1BA4",
@@ -2618,7 +2706,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうですね。{nl}考えておきます{sigh}{nl}",
-  "en": ""
+  "en": "Good idea. I'll think about it{sigh}"
  },
  {
   "id": "s12.1BC8",
@@ -2630,7 +2718,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}もう、１１月に入っちまったねぇ。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. November already, would you believe it?"
  },
  {
   "id": "s12.1BE0",
@@ -2642,7 +2730,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "早いものですね。{nl}",
-  "en": ""
+  "en": "Time sure flies."
  },
  {
   "id": "s12.1BF0",
@@ -2654,7 +2742,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あたしゃ、寒いのはどうも苦手でね。{nl}早く、春が来ないかねぇ………{nl}",
-  "en": ""
+  "en": "I can't stand the cold, myself. I wish spring would hurry up and get here..."
  },
  {
   "id": "s12.1C00",
@@ -2666,7 +2754,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そんなにお肉があるのに、{nl}寒さが苦手なんですか？{nl}",
-  "en": ""
+  "en": "You've got all that padding, and you still can't take the cold?"
  },
  {
   "id": "s12.1C34",
@@ -2678,7 +2766,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "イタタタタタタタ………{sweat}{nl}どうしてこう、余計なことを{nl}言っちゃうのかな{sigh}{nl}",
-  "en": ""
+  "en": "Ow, ow, ow, ow, ow...{sweat} Why do I always have to go and say these things?{sigh}"
  },
  {
   "id": "s12.1C5C",
@@ -2690,7 +2778,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}この一ヶ月、どうだったね。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. How's this past month been for you?"
  },
  {
   "id": "s12.1C74",
@@ -2702,7 +2790,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうですね、楽しいですよ。{nl}",
-  "en": ""
+  "en": "Let's see... It's been fun."
  },
  {
   "id": "s12.1C80",
@@ -2714,7 +2802,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい？{nl}でも、異性がいると、{nl}色々と気を使わないかい？{nl}",
-  "en": ""
+  "en": "Has it, now? But with girls around, don't you have to watch your step all the time?"
  },
  {
   "id": "s12.1C94",
@@ -2726,7 +2814,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "それも楽しいですよ。{nl}",
-  "en": ""
+  "en": "That's part of the fun."
  },
  {
   "id": "s12.1CA4",
@@ -2738,20 +2826,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "へえ、あんた、意外と大物だよ。{nl}",
-  "en": ""
+  "en": "Well, well. You've got more nerve than I thought."
  },
  {
   "id": "s12.1CB0",
   "at": [
-   7344,
-   9292
+   7344
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうですか？{nl}",
-  "en": ""
+  "en": "You think so?"
  },
  {
   "id": "s12.1CC0",
@@ -2763,7 +2850,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、あたしが言うんだから、{nl}間違いないよ。{nl}",
-  "en": ""
+  "en": "I'm the one tellin' you, aren't I? So it must be true."
  },
  {
   "id": "s12.1CE4",
@@ -2775,7 +2862,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、悦子さん………？{nl}",
-  "en": ""
+  "en": "Huh? Etsuko-san...?"
  },
  {
   "id": "s12.1D2C",
@@ -2787,7 +2874,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あの………{nl}",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "s12.1D3C",
@@ -2799,7 +2886,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんた、若いんだからね、{nl}細かいことを気にしちゃだめだよ。{nl}",
-  "en": ""
+  "en": "You're young, hon. You mustn't go frettin' over little things."
  },
  {
   "id": "s12.1D50",
@@ -2811,7 +2898,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まぁ、今度ラーメンでも、{nl}おごってあげるよ。{nl}",
-  "en": ""
+  "en": "Tell you what, I'll treat you to some ramen one of these days."
  },
  {
   "id": "s12.1D64",
@@ -2823,7 +2910,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃね。{nl}",
-  "en": ""
+  "en": "Bye, now."
  },
  {
   "id": "s12.1D78",
@@ -2835,7 +2922,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "うーむ………{sweat}{nl}",
-  "en": ""
+  "en": "Hmmm...{sweat}"
  },
  {
   "id": "s12.1D98",
@@ -2847,7 +2934,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}どうかしたかい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Somethin' the matter?"
  },
  {
   "id": "s12.1DB0",
@@ -2859,7 +2946,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "その服、似合いますね{sigh}{nl}",
-  "en": ""
+  "en": "Those clothes look good on you{sigh}"
  },
  {
   "id": "s12.1DC0",
@@ -2871,7 +2958,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうだろう。{nl}",
-  "en": ""
+  "en": "Don't they just?"
  },
  {
   "id": "s12.1DD0",
@@ -2883,7 +2970,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "これは、あたしの{nl}お気に入りなんだよ。{nl}",
-  "en": ""
+  "en": "This is my favorite outfit, this is."
  },
  {
   "id": "s12.1DE0",
@@ -2895,7 +2982,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "でも、でかい腹が目立ちますよ。{nl}",
-  "en": ""
+  "en": "It does make your big belly stand out, though."
  },
  {
   "id": "s12.1DF8",
@@ -2907,7 +2994,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんたは、どうしていつもそう………{nl}",
-  "en": ""
+  "en": "Why is it you always have to go and..."
  },
  {
   "id": "s12.1E04",
@@ -2919,7 +3006,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "一言、多いですね………{sweat}{nl}",
-  "en": ""
+  "en": "...say one thing too many, right?{sweat}"
  },
  {
   "id": "s12.1E24",
@@ -2931,7 +3018,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}旅行の支度は、出来てるのかい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Are you all packed for your trip?"
  },
  {
   "id": "s12.1E3C",
@@ -2943,7 +3030,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、もう大体は出来てますよ。{nl}",
-  "en": ""
+  "en": "Yeah, just about."
  },
  {
   "id": "s12.1E4C",
@@ -2955,7 +3042,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃ、はりきって行ってきなよ。{nl}",
-  "en": ""
+  "en": "Then off you go, and make the most of it."
  },
  {
   "id": "s12.1E58",
@@ -2967,7 +3054,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はは、行ってきます。{nl}",
-  "en": ""
+  "en": "Haha, I will. See you when I get back."
+ },
+ {
+  "id": "s12.1E78",
+  "at": [
+   7800
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.1E90",
@@ -2979,7 +3078,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "こんな所で、遊んでていいのかい？{nl}",
-  "en": ""
+  "en": "Should you be hangin' around here havin' fun?"
+ },
+ {
+  "id": "s12.1E9C",
+  "at": [
+   7836
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "ええ、なんとか{sigh}{nl}",
+  "en": "Yeah, I think so{sigh}"
  },
  {
   "id": "s12.1EAC",
@@ -2991,7 +3102,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ちゃんと、楽しい思い出を作りなよ。{nl}それじゃね。{nl}",
-  "en": ""
+  "en": "Make some good memories, you hear? Bye, now."
  },
  {
   "id": "s12.1EE4",
@@ -3003,7 +3114,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}もうじき、京都に出発だね。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. You'll be off to Kyoto any day now."
  },
  {
   "id": "s12.1EFC",
@@ -3015,7 +3126,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ。{nl}お土産は、何がいいですか？{nl}",
-  "en": ""
+  "en": "Yep. What would you like for a souvenir?"
  },
  {
   "id": "s12.1F10",
@@ -3027,7 +3138,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうさね、八つ橋あたりでいいよ。{nl}",
-  "en": ""
+  "en": "Let's see, now. Some yatsuhashi sweets'll do me fine."
  },
  {
   "id": "s12.1F1C",
@@ -3039,7 +3150,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はは{sigh}{nl}じゃあ、それを買ってきます。{nl}",
-  "en": ""
+  "en": "Haha{sigh} Okay, I'll get you some."
  },
  {
   "id": "s12.1F30",
@@ -3051,7 +3162,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃ、よろしくね。{nl}",
-  "en": ""
+  "en": "Right, I'm countin' on you."
+ },
+ {
+  "id": "s12.1F50",
+  "at": [
+   8016
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.1F64",
@@ -3063,7 +3186,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん………{nl}その格好は、なんだか怪しいですね{sigh}{nl}",
-  "en": ""
+  "en": "Etsuko-san... You look kind of suspicious in that getup{sigh}"
  },
  {
   "id": "s12.1F74",
@@ -3075,7 +3198,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい？{nl}あたしの知り合いの中では、{nl}おとなしい方だよ。{nl}",
-  "en": ""
+  "en": "Do I? Compared to some folks I know, this is on the tame side."
  },
  {
   "id": "s12.1F88",
@@ -3087,7 +3210,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "普段、どういう人たちと{nl}付き合ってるんです？{nl}",
-  "en": ""
+  "en": "Just what kind of people do you hang around with?"
  },
  {
   "id": "s12.1F9C",
@@ -3099,7 +3222,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それは、秘密さね{heart}{nl}",
-  "en": ""
+  "en": "Now that would be tellin'{heart}"
  },
  {
   "id": "s12.1FBC",
@@ -3111,7 +3234,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}球技大会に向けて、練習中かい？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Trainin' for the Ball Game Tournament, are you?"
  },
  {
   "id": "s12.1FD4",
@@ -3123,7 +3246,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いや、そんな事はないですよ。{nl}",
-  "en": ""
+  "en": "Nope, nothing like that."
  },
  {
   "id": "s12.1FE4",
@@ -3135,7 +3258,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい？{nl}走ってたから、練習中かと思ったよ。{nl}",
-  "en": ""
+  "en": "No? You were runnin', so I thought you must be in trainin'."
  },
  {
   "id": "s12.1FF4",
@@ -3147,7 +3270,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "それは、いつもの事ですよ{sigh}{nl}",
-  "en": ""
+  "en": "I'm always running{sigh}"
  },
  {
   "id": "s12.2014",
@@ -3159,7 +3282,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}そろそろ球技大会だね。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. It's nearly time for the Ball Game Tournament."
+ },
+ {
+  "id": "s12.202C",
+  "at": [
+   8236
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね。{nl}",
+  "en": "Yeah, it really is."
  },
  {
   "id": "s12.203C",
@@ -3171,7 +3306,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "さっき、遥ちゃんが、{nl}苦手なりに、一生懸命練習してたよ。{nl}",
-  "en": ""
+  "en": "I saw Haruka-chan practicin' just now. She's no good at it, but she was givin' it her all."
  },
  {
   "id": "s12.2050",
@@ -3183,7 +3318,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "がんばるねえ。{nl}",
-  "en": ""
+  "en": "She's really tryin', that one."
  },
  {
   "id": "s12.2064",
@@ -3195,7 +3330,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "遥ちゃんも、がんばってるなぁ。{nl}",
-  "en": ""
+  "en": "So Haruka-chan's working hard, too, huh?"
  },
  {
   "id": "s12.2084",
@@ -3207,7 +3342,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}そういえば、さっき絵美ちゃんが、{nl}遥ちゃんと一緒に練習してたよ。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Say, I just saw Emi-chan practicin' together with Haruka-chan."
  },
  {
   "id": "s12.20A0",
@@ -3219,7 +3354,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "もうすぐ球技大会ですからね。{nl}",
-  "en": ""
+  "en": "Well, the Ball Game Tournament's coming up soon."
  },
  {
   "id": "s12.20AC",
@@ -3231,7 +3366,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんたも、少しは練習したら{nl}どうだい？{nl}",
-  "en": ""
+  "en": "How about you do a bit of practicin' yourself?"
  },
  {
   "id": "s12.20BC",
@@ -3243,7 +3378,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はは……考えておきます{sigh}{nl}",
-  "en": ""
+  "en": "Haha... I'll think about it{sigh}"
  },
  {
   "id": "s12.20DC",
@@ -3255,7 +3390,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、{nl}<name>じゃないか。{nl}",
-  "en": ""
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.20F0",
@@ -3267,7 +3402,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "こんにちは、悦子さん。{nl}",
-  "en": ""
+  "en": "Hello, Etsuko-san."
  },
  {
   "id": "s12.2100",
@@ -3279,7 +3414,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "さっき、朱美ちゃんに会ったよ。{nl}",
-  "en": ""
+  "en": "I ran into Akemi-chan just now."
  },
  {
   "id": "s12.2110",
@@ -3291,7 +3426,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "球技大会が近いってのに、{nl}あの子は相変わらず{nl}マイペースだねぇ。{nl}",
-  "en": ""
+  "en": "Ball Game Tournament's right around the corner, and that girl's still doin' things at her own sweet pace."
  },
  {
   "id": "s12.2124",
@@ -3303,7 +3438,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "朱美らしい………{sigh}{nl}",
-  "en": ""
+  "en": "That's Akemi for you...{sigh}"
  },
  {
   "id": "s12.2158",
@@ -3315,7 +3450,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>。{nl}もうすぐ球技大会だね。{nl}",
-  "en": ""
+  "en": "Well, well, <name>. Ball Game Tournament's almost here."
  },
  {
   "id": "s12.2174",
@@ -3327,7 +3462,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "さっき、智恵ちゃんとも{nl}話したんだけどねぇ、{nl}柊子ちゃんは相変わらず燃えてるね。{nl}",
-  "en": ""
+  "en": "I was just sayin' to Tomoe-chan, that Shuko-chan's all fired up, same as ever."
  },
  {
   "id": "s12.2188",
@@ -3339,7 +3474,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "スポーツですからね{sigh}{nl}",
-  "en": ""
+  "en": "Well, it is sports{sigh}"
  },
  {
   "id": "s12.2198",
@@ -3351,7 +3486,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんたも、彼女らに{nl}負けないようにしなよ。{nl}",
-  "en": ""
+  "en": "Don't you go lettin' those girls show you up, now."
  },
  {
   "id": "s12.21A8",
@@ -3363,7 +3498,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はは、がんばりますよ。{nl}",
-  "en": ""
+  "en": "Haha, I'll do my best."
  },
  {
   "id": "s12.21C8",
@@ -3375,7 +3510,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おんや、<name>。{nl}元気でやってるかい？{nl}",
-  "en": ""
+  "en": "Well, now, <name>. Keepin' well, are you?"
  },
  {
   "id": "s12.21E0",
@@ -3387,7 +3522,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、元気ですよ。{nl}",
-  "en": ""
+  "en": "Yep, I'm doing great."
  },
  {
   "id": "s12.21EC",
@@ -3399,7 +3534,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうだ、向こうで夏樹ちゃんに{nl}会ったんだけどね、{nl}",
-  "en": ""
+  "en": "Oh, that's right. I ran into Natsuki-chan over there,"
  },
  {
   "id": "s12.2200",
@@ -3411,7 +3546,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "彼女、まだ何に出るか、{nl}決まってないみたいだね。{nl}",
-  "en": ""
+  "en": "and it sounds like she still hasn't settled on what to play."
  },
  {
   "id": "s12.2210",
@@ -3423,7 +3558,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "うーん、どうするんだろう？{nl}",
-  "en": ""
+  "en": "Hmm, I wonder what she'll do."
  },
  {
   "id": "s12.2220",
@@ -3435,20 +3570,31 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まぁ、当日までには、{nl}はっきりするさね。{nl}",
-  "en": ""
+  "en": "Ah, well. She'll have made up her mind by the day."
+ },
+ {
+  "id": "s12.2230",
+  "at": [
+   8752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですね。{nl}",
+  "en": "Yeah, I guess so."
  },
  {
   "id": "s12.2250",
   "at": [
-   8784,
-   9076
+   8784
   ],
   "n": 3,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>かい。{nl}",
-  "en": ""
+  "en": "Oh, it's <name>."
  },
  {
   "id": "s12.2264",
@@ -3460,7 +3606,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、悦子さん。{nl}もうすっかり秋ですね。{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san. It's really fall now, isn't it?"
  },
  {
   "id": "s12.2278",
@@ -3472,7 +3618,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、まったく嫌な季節だよ。{nl}落ち葉のせいでいくら{nl}掃除してもキリがないからね。{nl}",
-  "en": ""
+  "en": "That it is, and a rotten season, too. With all these dead leaves, there's no end to the sweepin'."
  },
  {
   "id": "s12.228C",
@@ -3484,7 +3630,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はあ、そういうもんですか。{nl}",
-  "en": ""
+  "en": "Huh. Is that how it is?"
  },
  {
   "id": "s12.229C",
@@ -3496,7 +3642,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そういうもんだよ。{nl}なんなら一度やってみるかい。{nl}",
-  "en": ""
+  "en": "That's how it is. You can have a go yourself, if you like."
  },
  {
   "id": "s12.22AC",
@@ -3508,7 +3654,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、いや、遠慮しておきます{sigh}{nl}",
-  "en": ""
+  "en": "Oh, uh, no, I'll pass{sigh}"
+ },
+ {
+  "id": "s12.22CC",
+  "at": [
+   8908
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.22E0",
@@ -3520,7 +3678,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、悦子さんじゃないですか。{nl}なんかヒマそうですね。{nl}",
-  "en": ""
+  "en": "Oh, it's Etsuko-san. Looks like you've got time on your hands."
  },
  {
   "id": "s12.22F0",
@@ -3532,7 +3690,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まあ、散歩中ってところだよ。{nl}タマにはこういうのも{nl}良いかと思ってね。{nl}",
-  "en": ""
+  "en": "Well, I'm out for a stroll, you might say. I figured it'd do me good once in a while."
  },
  {
   "id": "s12.2304",
@@ -3544,7 +3702,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いつもそうだと思ってましたけど{sweat}{nl}",
-  "en": ""
+  "en": "I thought you were always out for a stroll{sweat}"
  },
  {
   "id": "s12.231C",
@@ -3556,20 +3714,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なんてことを言うんだい。{nl}これでもあたしゃ、{nl}いつも忙しいんだよ。{nl}",
-  "en": ""
+  "en": "Now what kind of thing is that to say? I'll have you know I'm always busy."
  },
  {
   "id": "s12.2330",
   "at": [
-   9008,
-   10464
+   9008
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "す、すみません{sigh}{nl}",
-  "en": ""
+  "en": "S-sorry{sigh}"
  },
  {
   "id": "s12.2340",
@@ -3581,7 +3738,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "わかれば、いいんだよ。{nl}",
-  "en": ""
+  "en": "So long as you understand."
  },
  {
   "id": "s12.2350",
@@ -3593,7 +3750,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "さて、あたしゃ散歩の{nl}続きでもしようかね。{nl}",
-  "en": ""
+  "en": "Well, I think I'll get on with my stroll."
+ },
+ {
+  "id": "s12.2374",
+  "at": [
+   9076
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>かい。{nl}",
+  "en": "Oh, it's <name>."
  },
  {
   "id": "s12.2388",
@@ -3605,7 +3774,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、悦子さん。{nl}１つ聞いていいですか？{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san. Can I ask you something?"
  },
  {
   "id": "s12.239C",
@@ -3617,7 +3786,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あん？{nl}なんだい、言ってみな{nl}",
-  "en": ""
+  "en": "Hm? What is it? Out with it."
  },
  {
   "id": "s12.23AC",
@@ -3629,7 +3798,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さんがいつも持っている{nl}手帳ってなにが書いてあるんですか？{nl}なんか興味があるんですけど。{nl}",
-  "en": ""
+  "en": "That notebook you always carry, Etsuko-san. What's written in it? I'm kind of curious."
  },
  {
   "id": "s12.23C4",
@@ -3641,7 +3810,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、これかい。{nl}",
-  "en": ""
+  "en": "Oh, you mean this?"
  },
  {
   "id": "s12.23D4",
@@ -3653,7 +3822,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "悪いね。{nl}企業機密だから{nl}教えてやれないねえ。{nl}",
-  "en": ""
+  "en": "Sorry, hon. That's a trade secret. Can't tell you."
  },
  {
   "id": "s12.23E8",
@@ -3665,7 +3834,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうなんですか。{nl}なんか気になるなあ。{nl}",
-  "en": ""
+  "en": "Oh, really? Now I'm even more curious."
  },
  {
   "id": "s12.23FC",
@@ -3677,7 +3846,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あきらめな。{nl}世の中、知らない方が{nl}良いってこともあるからね。{nl}",
-  "en": ""
+  "en": "Give it up. There are things in this world you're better off not knowin'."
+ },
+ {
+  "id": "s12.2424",
+  "at": [
+   9252
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.243C",
@@ -3689,7 +3870,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "もう、１２月だよ。{nl}やんなっちゃうねぇ。{nl}",
-  "en": ""
+  "en": "December already. Makes you want to cry."
+ },
+ {
+  "id": "s12.244C",
+  "at": [
+   9292
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうですか？{nl}",
+  "en": "You think so?"
  },
  {
   "id": "s12.2458",
@@ -3701,7 +3894,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ。{nl}こう寒いと、関節が痛んでねぇ{sweat}{nl}",
-  "en": ""
+  "en": "That it does. When it's this cold, it gets me right in the joints{sweat}"
  },
  {
   "id": "s12.2468",
@@ -3713,7 +3906,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ははは、もう若くないですからね。{nl}",
-  "en": ""
+  "en": "Hahaha, well, you're not young anymore."
  },
  {
   "id": "s12.2490",
@@ -3725,7 +3918,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "もう一発、いくかい？{nl}",
-  "en": ""
+  "en": "Want another one, do you?"
  },
  {
   "id": "s12.249C",
@@ -3737,7 +3930,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "い、いえ………{nl}結構です………{sweat}{nl}",
-  "en": ""
+  "en": "N-no... I'm good, thanks...{sweat}"
  },
  {
   "id": "s12.24C0",
@@ -3749,7 +3942,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれれ、悦子さーん………{sigh}{nl}",
-  "en": ""
+  "en": "Hey, wait, Etsuko-saaan...{sigh}"
  },
  {
   "id": "s12.24CC",
@@ -3761,7 +3954,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "こちらタートル、こちらタートル。{nl}オオカミは穴へもぐった………{nl}",
-  "en": ""
+  "en": "Turtle here, this is Turtle. The Wolf has gone down its hole..."
  },
  {
   "id": "s12.24DC",
@@ -3773,7 +3966,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "………何の連絡なんだろう？{nl}",
-  "en": ""
+  "en": "...What kind of report is that?"
  },
  {
   "id": "s12.2504",
@@ -3785,7 +3978,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "何の連絡ですか？{nl}",
-  "en": ""
+  "en": "What was that report about?"
  },
  {
   "id": "s12.2514",
@@ -3797,7 +3990,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、いつもの事さね。{nl}",
-  "en": ""
+  "en": "Oh, just the usual."
  },
  {
   "id": "s12.2524",
@@ -3809,7 +4002,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "遥ちゃんに、柊子ちゃんのいる場所を{nl}教えてたのさ。{nl}",
-  "en": ""
+  "en": "I was tellin' Haruka-chan where to find Shuko-chan."
  },
  {
   "id": "s12.2534",
@@ -3821,7 +4014,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ああ、そんな時期ですからね。{nl}それにしても………{nl}",
-  "en": ""
+  "en": "Oh, right, it's that time of year. But still..."
+ },
+ {
+  "id": "s12.2548",
+  "at": [
+   9544
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "なんだい？{nl}",
+  "en": "But what?"
  },
  {
   "id": "s12.2554",
@@ -3833,7 +4038,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "タートルとは、似合ってますね。{nl}",
-  "en": ""
+  "en": "\"Turtle,\" huh? It suits you."
  },
  {
   "id": "s12.2570",
@@ -3845,7 +4050,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "余計なことを、{nl}言わなきゃよかったなぁ………{sweat}{nl}",
-  "en": ""
+  "en": "I should've kept my big mouth shut...{sweat}"
  },
  {
   "id": "s12.2594",
@@ -3857,7 +4062,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、たしかにいたと思ったのに？{nl}",
-  "en": ""
+  "en": "Huh? I could've sworn she was here."
  },
  {
   "id": "s12.25A0",
@@ -3869,7 +4074,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "クリムゾンツーからチェイサーへ、{nl}クリムゾンツーからチェイサーへ……{nl}",
-  "en": ""
+  "en": "Crimson Two to Chaser. Crimson Two to Chaser..."
  },
  {
   "id": "s12.25B0",
@@ -3881,7 +4086,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "通信中か{sigh}{nl}邪魔しちゃ悪いし、{nl}また今度にしよう。{nl}",
-  "en": ""
+  "en": "She's in the middle of a transmission{sigh} I'd better not disturb her. I'll come back another time."
+ },
+ {
+  "id": "s12.25D8",
+  "at": [
+   9688
+  ],
+  "n": 3,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "おや、<name>。{nl}",
+  "en": "Well, if it isn't <name>."
  },
  {
   "id": "s12.2600",
@@ -3893,7 +4110,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "情報収集ですか？{nl}",
-  "en": ""
+  "en": "Gathering information?"
  },
  {
   "id": "s12.2610",
@@ -3905,7 +4122,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうだよ。{nl}この時期は、色々とあってね。{nl}",
-  "en": ""
+  "en": "That's right. There's all sorts goin' on this time of year."
  },
  {
   "id": "s12.2628",
@@ -3917,7 +4134,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さん………何をしているやら{sigh}{nl}",
-  "en": ""
+  "en": "Etsuko-san... What on earth is she up to?{sigh}"
  },
  {
   "id": "s12.2648",
@@ -3929,7 +4146,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "………それじゃ、よろしく頼んだよ。{nl}じゃあね。{nl}",
-  "en": ""
+  "en": "...Right, then, I'm countin' on you. Bye, now."
  },
  {
   "id": "s12.265C",
@@ -3941,7 +4158,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>じゃないかい。{nl}いつからいたんだい？{nl}",
-  "en": ""
+  "en": "Oh, if it isn't <name>. How long have you been standin' there?"
  },
  {
   "id": "s12.2674",
@@ -3953,7 +4170,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いや、ついさっきからですけど{sigh}{nl}誰と電話していたんです？{nl}",
-  "en": ""
+  "en": "I only just got here{sigh} Who were you on the phone with?"
  },
  {
   "id": "s12.2684",
@@ -3965,7 +4182,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、朱美ちゃんだよ。{nl}",
-  "en": ""
+  "en": "Oh, that was Akemi-chan."
  },
  {
   "id": "s12.2694",
@@ -3977,7 +4194,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なにね、あたしのゴーグルが{nl}壊れちゃったんでね、{nl}修理を頼んでたんだよ。{nl}",
-  "en": ""
+  "en": "My goggles went and broke on me, y'see, so I was askin' her to fix 'em."
  },
  {
   "id": "s12.26A8",
@@ -3989,7 +4206,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へえ………朱美にですか。{nl}",
-  "en": ""
+  "en": "Huh... You asked Akemi?"
  },
  {
   "id": "s12.26B8",
@@ -4001,7 +4218,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あの子も器用なもんだよねぇ。{nl}",
-  "en": ""
+  "en": "She's awful good with her hands, that girl."
  },
  {
   "id": "s12.26C8",
@@ -4013,7 +4230,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あんたのモバイルも、{nl}壊れたら直してもらうといいよ。{nl}",
-  "en": ""
+  "en": "If that PDA of yours ever breaks, you should have her fix it for you."
  },
  {
   "id": "s12.26E0",
@@ -4025,7 +4242,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "大事に使ってるから、大丈夫さ{sigh}{nl}",
-  "en": ""
+  "en": "I take good care of it, so it'll be fine{sigh}"
  },
  {
   "id": "s12.2700",
@@ -4037,7 +4254,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あれ、悦子さんじゃないですか。{nl}なんか元気がないですね。{nl}",
-  "en": ""
+  "en": "Oh, it's Etsuko-san. You don't look too lively."
  },
  {
   "id": "s12.2714",
@@ -4049,7 +4266,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "こう寒くっちゃね。{nl}元気もなくなるってもんさ。{nl}早く暖かくならないもんかね。{nl}",
-  "en": ""
+  "en": "It's this cold, hon. It'd take the life out of anybody. I wish it'd hurry up and get warm."
  },
  {
   "id": "s12.2728",
@@ -4061,7 +4278,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "まだまだ先じゃないですか。{nl}",
-  "en": ""
+  "en": "Isn't that still a long way off?"
  },
  {
   "id": "s12.2738",
@@ -4073,7 +4290,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まったく嫌になっちゃうね。{nl}",
-  "en": ""
+  "en": "Honestly, it's enough to make you weep."
  },
  {
   "id": "s12.2758",
@@ -4085,7 +4302,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "お、<name>じゃないか。{nl}ちょうどいいところに来たね。{nl}",
-  "en": ""
+  "en": "Oh, if it isn't <name>! You've come at just the right time."
  },
  {
   "id": "s12.2770",
@@ -4097,7 +4314,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、悦子さん。{nl}俺になにか用ですか？{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san. Did you need me for something?"
  },
  {
   "id": "s12.2780",
@@ -4109,7 +4326,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なにも言わずにちょっと{nl}この器具を身に付けておくれ。{nl}",
-  "en": ""
+  "en": "Don't ask any questions, just strap this gadget on for me."
  },
  {
   "id": "s12.2790",
@@ -4121,7 +4338,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "なんです、これ？{nl}腹巻きみたいですけど？{nl}このコードはなんですか？{nl}",
-  "en": ""
+  "en": "What is this? It looks like a belly warmer. What's this cord for?"
  },
  {
   "id": "s12.27A4",
@@ -4133,7 +4350,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いいかい？{nl}それじゃあいくよ。{nl}（カチリ）{nl}",
-  "en": ""
+  "en": "Ready? Here goes, then. (Click)"
  },
  {
   "id": "s12.27C0",
@@ -4145,7 +4362,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ぎょえぇぇぇぇぇぇぇぇぇぇ！！！！{nl}",
-  "en": ""
+  "en": "GYAAAAAAAAAAAAAH!!!!"
  },
  {
   "id": "s12.27D4",
@@ -4157,7 +4374,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "どひーーーーーーー！！！！！！！！{nl}",
-  "en": ""
+  "en": "YEEEOOOOOOOW!!!!"
  },
  {
   "id": "s12.27E0",
@@ -4169,7 +4386,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "むう、失敗みたいだねえ。{nl}",
-  "en": ""
+  "en": "Hmm. Looks like that didn't work."
  },
  {
   "id": "s12.27EC",
@@ -4181,7 +4398,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "な、なんですかこれ{sigh}{nl}",
-  "en": ""
+  "en": "Wh-what is this thing?{sigh}"
  },
  {
   "id": "s12.27F8",
@@ -4193,7 +4410,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、遥ちゃんに電気腹巻きの{nl}モニターを頼まれてね。{nl}ダメだったって報告しとかなきゃね。{nl}",
-  "en": ""
+  "en": "Haruka-chan asked me to test her electric belly warmer. I'd better let her know it's no good."
  },
  {
   "id": "s12.280C",
@@ -4205,7 +4422,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ひ、ひでえ{sweat}{nl}",
-  "en": ""
+  "en": "Th-that's just cruel{sweat}"
  },
  {
   "id": "s12.282C",
@@ -4217,7 +4434,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さんどうしたんです？{nl}むずかしい顔して？{nl}",
-  "en": ""
+  "en": "What's wrong, Etsuko-san? Why the serious face?"
  },
  {
   "id": "s12.283C",
@@ -4229,7 +4446,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ん～、ダイエット{nl}しようかと思ってね。{nl}",
-  "en": ""
+  "en": "Hmm, I was thinkin' of goin' on a diet."
  },
  {
   "id": "s12.284C",
@@ -4241,7 +4458,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ぷぷっ、悦子さんがですか？{nl}",
-  "en": ""
+  "en": "Pfft! You, Etsuko-san?"
  },
  {
   "id": "s12.285C",
@@ -4253,7 +4470,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なんだい？{nl}そんなにおかしいかい？{nl}",
-  "en": ""
+  "en": "What? Is it that funny?"
  },
  {
   "id": "s12.286C",
@@ -4265,7 +4482,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、すみません{sigh}{nl}でも、ムリしてやせなくても{nl}いいと思いますよ。{nl}",
-  "en": ""
+  "en": "Oh, sorry{sigh} But I don't think you need to force yourself to lose weight."
  },
  {
   "id": "s12.2884",
@@ -4277,7 +4494,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうかい？{nl}",
-  "en": ""
+  "en": "You don't?"
  },
  {
   "id": "s12.2890",
@@ -4289,7 +4506,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ええ、今のままがいいですよ。{nl}",
-  "en": ""
+  "en": "Nope. You're fine just the way you are."
  },
  {
   "id": "s12.28A0",
@@ -4301,7 +4518,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そういってくれると嬉しいねえ。{nl}まあこんな事で悩んでも{nl}しょうがないしね。{nl}",
-  "en": ""
+  "en": "Well, aren't you sweet to say so! Ah, well, no use frettin' over a thing like this."
  },
  {
   "id": "s12.28B4",
@@ -4313,22 +4530,43 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "そうですよ。{nl}それにスマートな悦子さんなんて{nl}想像できないですよ。{nl}",
-  "en": ""
+  "en": "Exactly. Besides, I can't even imagine a slim Etsuko-san."
+ },
+ {
+  "id": "s12.28D4",
+  "at": [
+   10452
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "一言多いよ。{nl}",
+  "en": "You and that mouth of yours."
+ },
+ {
+  "id": "s12.28E0",
+  "at": [
+   10464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "す、すみません{sigh}{nl}",
+  "en": "S-sorry{sigh}"
  },
  {
   "id": "s12.2900",
   "at": [
-   10496,
-   10640,
-   11436,
-   12220
+   10496
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、そんじゃ頑張んな。{nl}",
-  "en": ""
+  "en": "Right, then, you give it your all."
  },
  {
   "id": "s12.2910",
@@ -4340,37 +4578,31 @@
   "speaker": "智恵",
   "scene": 45,
   "jp": "ありがとうございます。{nl}悦子さん。それでは。{nl}",
-  "en": ""
+  "en": "Thank you very much, Etsuko-san. Goodbye, then."
  },
  {
   "id": "s12.292C",
   "at": [
-   10540,
-   10680,
-   11476,
-   12264
+   10540
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "あいよ。{nl}",
-  "en": ""
+  "en": "Anytime, hon."
  },
  {
   "id": "s12.2938",
   "at": [
-   10552,
-   10692,
-   11488,
-   12276
+   10552
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "どうしたんです？{nl}",
-  "en": ""
+  "en": "What was that about?"
  },
  {
   "id": "s12.2948",
@@ -4382,7 +4614,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、朱美ちゃんが{nl}どこにいるかってね。{nl}いつものことさね。{nl}",
-  "en": ""
+  "en": "Oh, she wanted to know where Akemi-chan was. Same as always."
+ },
+ {
+  "id": "s12.295C",
+  "at": [
+   10588
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "そうなんですか。{nl}",
+  "en": "Oh, really?"
  },
  {
   "id": "s12.296C",
@@ -4394,7 +4638,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そういうこと。{nl}そんじゃあね。{nl}",
-  "en": ""
+  "en": "That's about it. So long, now."
+ },
+ {
+  "id": "s12.2990",
+  "at": [
+   10640
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そんじゃ頑張んな。{nl}",
+  "en": "Right, then, you give it your all."
  },
  {
   "id": "s12.29A0",
@@ -4408,7 +4664,31 @@
   "speaker": "智恵",
   "scene": 45,
   "jp": "ありがとうございます。{nl}悦子さん。{nl}",
-  "en": ""
+  "en": "Thank you very much, Etsuko-san."
+ },
+ {
+  "id": "s12.29B8",
+  "at": [
+   10680
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あいよ。{nl}",
+  "en": "Anytime, hon."
+ },
+ {
+  "id": "s12.29C4",
+  "at": [
+   10692
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたんです？{nl}",
+  "en": "What was that about?"
  },
  {
   "id": "s12.29D4",
@@ -4420,7 +4700,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なに、ちょっとした相談さね。{nl}気にしなさんな。{nl}",
-  "en": ""
+  "en": "Oh, she just wanted a bit of advice. Never you mind."
  },
  {
   "id": "s12.29E8",
@@ -4432,7 +4712,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それよりなにか用かい？{nl}",
-  "en": ""
+  "en": "Anyway, did you need me for somethin'?"
  },
  {
   "id": "s12.29F4",
@@ -4446,7 +4726,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "いえ、これといってないです。{nl}",
-  "en": ""
+  "en": "No, nothing in particular."
  },
  {
   "id": "s12.2A00",
@@ -4460,21 +4740,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そうなのかい。{nl}それじゃ、わたしも{nl}行かせてもらうよ。{nl}",
-  "en": ""
+  "en": "No? Then I'll be on my way, too."
  },
  {
   "id": "s12.2A28",
   "at": [
-   10792,
-   11580,
-   12360
+   10792
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "ほう、そうなのかい。{nl}",
-  "en": ""
+  "en": "Ooh, is that right?"
  },
  {
   "id": "s12.2A38",
@@ -4488,7 +4766,7 @@
   "speaker": "朱美",
   "scene": 45,
   "jp": "へへ～、そうなんだよ。{nl}でね、でね。{nl}",
-  "en": ""
+  "en": "Hee hee, it sure is! And then, and then..."
  },
  {
   "id": "s12.2A4C",
@@ -4505,7 +4783,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "おや、<name>かい。{nl}どうしたんだい。{nl}",
-  "en": ""
+  "en": "Oh, it's <name>. What's up?"
  },
  {
   "id": "s12.2A68",
@@ -4517,49 +4795,43 @@
   "speaker": "朱美",
   "scene": 45,
   "jp": "あっ、<name>。{nl}やほ～。{nl}",
-  "en": ""
+  "en": "Oh, <name>! Yoo-hoo!"
  },
  {
   "id": "s12.2A80",
   "at": [
-   10880,
-   11668,
-   12448
+   10880
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "なに話してんの？{nl}",
-  "en": ""
+  "en": "What are you two talking about?"
  },
  {
   "id": "s12.2A90",
   "at": [
-   10896,
-   11684,
-   12464
+   10896
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "朱美",
   "scene": 45,
   "jp": "へへ～、な・い・しょ♪{nl}",
-  "en": ""
+  "en": "Hee hee, it's a se-cret!♪"
  },
  {
   "id": "s12.2A9C",
   "at": [
-   10908,
-   11696,
-   12476
+   10908
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "なんだよ、気になるな。{nl}",
-  "en": ""
+  "en": "Aw, come on. Now I'm curious."
  },
  {
   "id": "s12.2AAC",
@@ -4571,7 +4843,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まあ、気にしなさんな。{nl}じゃ、朱美ちゃん行こうか。{nl}",
-  "en": ""
+  "en": "Now, never you mind. Shall we go, Akemi-chan?"
  },
  {
   "id": "s12.2AC0",
@@ -4585,7 +4857,7 @@
   "speaker": "朱美",
   "scene": 45,
   "jp": "うん。{nl}じゃあね～、<name>。{nl}",
-  "en": ""
+  "en": "Yeah! See ya, <name>!"
  },
  {
   "id": "s12.2AE0",
@@ -4597,21 +4869,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "う～ん、気になる。{nl}",
-  "en": ""
+  "en": "Hmm, now I'm really curious."
  },
  {
   "id": "s12.2B00",
   "at": [
-   11008,
-   11792,
-   12572
+   11008
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "じゃあ、しっかりやんな。{nl}",
-  "en": ""
+  "en": "Right, then, go and do it proper."
  },
  {
   "id": "s12.2B10",
@@ -4625,7 +4895,7 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "うん、ありがとう。{nl}じゃあね、悦子さん。{nl}",
-  "en": ""
+  "en": "Yep, thanks! See ya, Etsuko-san!"
  },
  {
   "id": "s12.2B24",
@@ -4639,21 +4909,19 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "あれ、<name>も{nl}悦子さんに相談？{nl}",
-  "en": ""
+  "en": "Huh? Are you here to get advice from Etsuko-san too, <name>?"
  },
  {
   "id": "s12.2B3C",
   "at": [
-   11068,
-   11852,
-   12632
+   11068
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "いや、そうじゃないけど。{nl}",
-  "en": ""
+  "en": "No, it's not that."
  },
  {
   "id": "s12.2B4C",
@@ -4665,7 +4933,7 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "あっ、もう行かなきゃ。{nl}じゃあね～。{nl}",
-  "en": ""
+  "en": "Oh, I've gotta run! See ya!"
  },
  {
   "id": "s12.2B7C",
@@ -4679,7 +4947,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "悦子さんから新しい情報でも{nl}ないかなと思って。{nl}",
-  "en": ""
+  "en": "I was wondering if you had any new information for me, Etsuko-san."
  },
  {
   "id": "s12.2B90",
@@ -4691,7 +4959,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ないこともないけど、{nl}ここじゃいつもの様にいかないね。{nl}また、家からでも連絡をおくれ。{nl}",
-  "en": ""
+  "en": "I might have, but we can't do our usual business here. Give me a call from home."
  },
  {
   "id": "s12.2BA4",
@@ -4703,21 +4971,19 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あっ、そうですね{sigh}{nl}それじゃ、悦子さん。{nl}",
-  "en": ""
+  "en": "Oh, right{sigh} See you, then, Etsuko-san."
  },
  {
   "id": "s12.2BB8",
   "at": [
-   11192,
-   11976,
-   12752
+   11192
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、そんじゃあね。{nl}",
-  "en": ""
+  "en": "Yep, bye, now."
  },
  {
   "id": "s12.2BD8",
@@ -4731,21 +4997,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "いいかい、しっかりすんだよ。{nl}",
-  "en": ""
+  "en": "You go and do it right, you hear?"
  },
  {
   "id": "s12.2BE8",
   "at": [
-   11240,
-   12024,
-   12800
+   11240
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "夏樹",
   "scene": 45,
   "jp": "うん、ありがとう悦子さん。{nl}",
-  "en": ""
+  "en": "Mm-hm. Thank you, Etsuko-san."
  },
  {
   "id": "s12.2BF4",
@@ -4759,7 +5023,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "どうも、悦子さん。{nl}あれ、夏樹も来てたんだ。{nl}",
-  "en": ""
+  "en": "Hello, Etsuko-san. Oh, Natsuki, you're here, too?"
  },
  {
   "id": "s12.2C08",
@@ -4773,7 +5037,7 @@
   "speaker": "夏樹",
   "scene": 45,
   "jp": "あ、<name>。{nl}あ、あの、なんでもないんだよ{sigh}{nl}じゃあ、私は行くね。{nl}",
-  "en": ""
+  "en": "Oh, <name>. U-um, it's nothing, really{sigh} Well, I'm going now."
  },
  {
   "id": "s12.2C2C",
@@ -4787,7 +5051,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "お、<name>かい。{nl}噂をすればなんとやらだね。{nl}",
-  "en": ""
+  "en": "Oh, <name>! Speak of the devil, eh?"
  },
  {
   "id": "s12.2C44",
@@ -4801,7 +5065,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "え、どういうことですか？{nl}俺の変な噂でもしていたんですか？{nl}",
-  "en": ""
+  "en": "Huh? What do you mean? Were you spreading weird rumors about me?"
  },
  {
   "id": "s12.2C54",
@@ -4815,21 +5079,19 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんなことないさ。{nl}あんたも、まんざらじゃ{nl}ないねってことさね。{nl}",
-  "en": ""
+  "en": "Nothin' of the sort. I'm just sayin' you're not doin' half bad for yourself."
  },
  {
   "id": "s12.2C68",
   "at": [
-   11368,
-   12156,
-   12928
+   11368
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "さっぱりわからん。{nl}",
-  "en": ""
+  "en": "I have no idea what you're talking about."
  },
  {
   "id": "s12.2C78",
@@ -4843,21 +5105,55 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "あははは。{nl}まあ、その内わかるかもしんないね。{nl}",
-  "en": ""
+  "en": "Ahahaha! Well, you might figure it out one of these days."
  },
  {
   "id": "s12.2C8C",
   "at": [
-   11404,
-   12188,
-   12964
+   11404
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "悦子",
   "scene": 45,
   "jp": "そんじゃあね。頑張んな。{nl}",
-  "en": ""
+  "en": "Right, bye, now. Good luck."
+ },
+ {
+  "id": "s12.2CAC",
+  "at": [
+   11436
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そんじゃ頑張んな。{nl}",
+  "en": "Right, then, you give it your all."
+ },
+ {
+  "id": "s12.2CD4",
+  "at": [
+   11476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あいよ。{nl}",
+  "en": "Anytime, hon."
+ },
+ {
+  "id": "s12.2CE0",
+  "at": [
+   11488
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたんです？{nl}",
+  "en": "What was that about?"
  },
  {
   "id": "s12.2CF0",
@@ -4870,20 +5166,67 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "なに、ちょっとした相談さね。{nl}気にしなさんな。{nl}それよりなにか用かい？{nl}",
-  "en": ""
+  "en": "Oh, she just wanted a bit of advice. Never you mind. Anyway, did you need me for somethin'?"
+ },
+ {
+  "id": "s12.2D3C",
+  "at": [
+   11580
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ほう、そうなのかい。{nl}",
+  "en": "Ooh, is that right?"
  },
  {
   "id": "s12.2D7C",
   "at": [
-   11644,
-   12424
+   11644
   ],
   "n": 4,
   "box": "dialogue",
   "speaker": "朱美",
   "scene": 45,
   "jp": "あ、<name>。{nl}やほ～。{nl}",
-  "en": ""
+  "en": "Oh, <name>! Yoo-hoo!"
+ },
+ {
+  "id": "s12.2D94",
+  "at": [
+   11668
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なに話してんの？{nl}",
+  "en": "What are you two talking about?"
+ },
+ {
+  "id": "s12.2DA4",
+  "at": [
+   11684
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "へへ～、な・い・しょ♪{nl}",
+  "en": "Hee hee, it's a se-cret!♪"
+ },
+ {
+  "id": "s12.2DB0",
+  "at": [
+   11696
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんだよ、気になるな。{nl}",
+  "en": "Aw, come on. Now I'm curious."
  },
  {
   "id": "s12.2DC0",
@@ -4896,20 +5239,43 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "まあ、そういうこと。{nl}気にしなさんな。{nl}じゃ、朱美ちゃん行こうか。{nl}",
-  "en": ""
+  "en": "Well, there you have it. Never you mind. Shall we go, Akemi-chan?"
  },
  {
   "id": "s12.2DF0",
   "at": [
-   11760,
-   12540
+   11760
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 45,
   "jp": "う～ん気になる。{nl}",
-  "en": ""
+  "en": "Hmm, now I'm really curious."
+ },
+ {
+  "id": "s12.2E10",
+  "at": [
+   11792
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "じゃあ、しっかりやんな。{nl}",
+  "en": "Right, then, go and do it proper."
+ },
+ {
+  "id": "s12.2E4C",
+  "at": [
+   11852
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、そうじゃないけど。{nl}",
+  "en": "No, it's not that."
  },
  {
   "id": "s12.2E5C",
@@ -4922,7 +5288,7 @@
   "speaker": "柊子",
   "scene": 45,
   "jp": "あ、もう行かなきゃ。{nl}じゃあね～。{nl}",
-  "en": ""
+  "en": "Oh, I've gotta run! See ya!"
  },
  {
   "id": "s12.2EA0",
@@ -4935,7 +5301,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ないことはないけど、{nl}ここじゃいつもの様にいかないね。{nl}また、家からでも連絡をおくれ。{nl}",
-  "en": ""
+  "en": "I might have, but we can't do our usual business here. Give me a call from home."
  },
  {
   "id": "s12.2EB4",
@@ -4948,7 +5314,235 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "あ、そうですね。{nl}それじゃ、悦子さん。{nl}",
-  "en": ""
+  "en": "Oh, right. See you, then, Etsuko-san."
+ },
+ {
+  "id": "s12.2EC8",
+  "at": [
+   11976
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そんじゃあね。{nl}",
+  "en": "Yep, bye, now."
+ },
+ {
+  "id": "s12.2EF8",
+  "at": [
+   12024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 45,
+  "jp": "うん、ありがとう悦子さん。{nl}",
+  "en": "Mm-hm. Thank you, Etsuko-san."
+ },
+ {
+  "id": "s12.2F7C",
+  "at": [
+   12156
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "さっぱりわからん。{nl}",
+  "en": "I have no idea what you're talking about."
+ },
+ {
+  "id": "s12.2F9C",
+  "at": [
+   12188
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃあね。頑張んな。{nl}",
+  "en": "Right, bye, now. Good luck."
+ },
+ {
+  "id": "s12.2FBC",
+  "at": [
+   12220
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そんじゃ頑張んな。{nl}",
+  "en": "Right, then, you give it your all."
+ },
+ {
+  "id": "s12.2FE8",
+  "at": [
+   12264
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "あいよ。{nl}",
+  "en": "Anytime, hon."
+ },
+ {
+  "id": "s12.2FF4",
+  "at": [
+   12276
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "どうしたんです？{nl}",
+  "en": "What was that about?"
+ },
+ {
+  "id": "s12.3048",
+  "at": [
+   12360
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ほう、そうなのかい。{nl}",
+  "en": "Ooh, is that right?"
+ },
+ {
+  "id": "s12.3088",
+  "at": [
+   12424
+  ],
+  "n": 4,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "あ、<name>。{nl}やほ～。{nl}",
+  "en": "Oh, <name>! Yoo-hoo!"
+ },
+ {
+  "id": "s12.30A0",
+  "at": [
+   12448
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なに話してんの？{nl}",
+  "en": "What are you two talking about?"
+ },
+ {
+  "id": "s12.30B0",
+  "at": [
+   12464
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 45,
+  "jp": "へへ～、な・い・しょ♪{nl}",
+  "en": "Hee hee, it's a se-cret!♪"
+ },
+ {
+  "id": "s12.30BC",
+  "at": [
+   12476
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "なんだよ、気になるな。{nl}",
+  "en": "Aw, come on. Now I'm curious."
+ },
+ {
+  "id": "s12.30FC",
+  "at": [
+   12540
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "う～ん気になる。{nl}",
+  "en": "Hmm, now I'm really curious."
+ },
+ {
+  "id": "s12.311C",
+  "at": [
+   12572
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "じゃあ、しっかりやんな。{nl}",
+  "en": "Right, then, go and do it proper."
+ },
+ {
+  "id": "s12.3158",
+  "at": [
+   12632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "いや、そうじゃないけど。{nl}",
+  "en": "No, it's not that."
+ },
+ {
+  "id": "s12.31D0",
+  "at": [
+   12752
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "ああ、そんじゃあね。{nl}",
+  "en": "Yep, bye, now."
+ },
+ {
+  "id": "s12.3200",
+  "at": [
+   12800
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "夏樹",
+  "scene": 45,
+  "jp": "うん、ありがとう悦子さん。{nl}",
+  "en": "Mm-hm. Thank you, Etsuko-san."
+ },
+ {
+  "id": "s12.3280",
+  "at": [
+   12928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 45,
+  "jp": "さっぱりわからん。{nl}",
+  "en": "I have no idea what you're talking about."
+ },
+ {
+  "id": "s12.32A4",
+  "at": [
+   12964
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "悦子",
+  "scene": 45,
+  "jp": "そんじゃあね。頑張んな。{nl}",
+  "en": "Right, bye, now. Good luck."
  },
  {
   "id": "s12.32C4",
@@ -4960,7 +5554,7 @@
   "speaker": "朱美",
   "scene": 45,
   "jp": "………やっぱり、遥ちゃんにも{nl}協力してもらおうか。{nl}",
-  "en": ""
+  "en": "...Yeah, let's get Haruka-chan to help out too."
  },
  {
   "id": "s12.32D4",
@@ -4972,7 +5566,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "それがいいね、{nl}そろそろ煮詰まってきたしねぇ{sigh}{nl}",
-  "en": ""
+  "en": "Good idea. We've about run dry, the two of us{sigh}"
  },
  {
   "id": "s12.32E4",
@@ -4984,7 +5578,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "何がです？{nl}",
-  "en": ""
+  "en": "Run dry on what?"
  },
  {
   "id": "s12.32F4",
@@ -4996,7 +5590,7 @@
   "speaker": "朱美",
   "scene": 45,
   "jp": "あれ……<name>。{nl}いつからいたの？{nl}",
-  "en": ""
+  "en": "Oh... <name>. How long have you been there?"
  },
  {
   "id": "s12.330C",
@@ -5008,7 +5602,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "つい、さっきから{sigh}{nl}それで、二人とも何をしてるの？{nl}",
-  "en": ""
+  "en": "Just got here{sigh} So what are you two doing?"
  },
  {
   "id": "s12.3320",
@@ -5020,7 +5614,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "手製のモバイルを作ろうと思ってね。{nl}",
-  "en": ""
+  "en": "We're plannin' to build our own PDA."
  },
  {
   "id": "s12.3330",
@@ -5032,7 +5626,7 @@
   "speaker": "朱美",
   "scene": 45,
   "jp": "いろんな、ジャンクパーツを{nl}集めてさ♪{nl}",
-  "en": ""
+  "en": "Out of, like, all kinds of junk parts♪"
  },
  {
   "id": "s12.3340",
@@ -5044,7 +5638,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "へえ………面白そうだね。{nl}完成したら、見せてよ。{nl}",
-  "en": ""
+  "en": "Huh... Sounds like fun. Show me when it's finished."
  },
  {
   "id": "s12.3354",
@@ -5056,7 +5650,7 @@
   "speaker": "悦子",
   "scene": 45,
   "jp": "ああ、いいよ。{nl}完成は、来年になるだろうけどね。{nl}",
-  "en": ""
+  "en": "Sure thing, hon. 'Course, it won't be finished till next year."
  },
  {
   "id": "s12.3364",
@@ -5068,6 +5662,6 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "はは、楽しみに待ってますよ。{nl}",
-  "en": ""
+  "en": "Haha, I'll be looking forward to it."
  }
 ]

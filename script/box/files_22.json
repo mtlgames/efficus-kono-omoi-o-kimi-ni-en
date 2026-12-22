@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ふぁ…………{sweat}{nl}今日はもう、終業式か。{nl}早いなぁ………{nl}",
-  "en": ""
+  "en": "Yaaawn...{sweat} So it's the closing ceremony already. That was quick..."
  },
  {
   "id": "f22.003C",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "初めてこの門をくぐってから、{nl}もう３ヶ月も経ったんだな………{nl}",
-  "en": ""
+  "en": "It's been three whole months since I first walked through this gate..."
  },
  {
   "id": "f22.01B8",
@@ -33,7 +33,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "やっ、<name>。{nl}おっはよー。{nl}",
-  "en": ""
+  "en": "Hey, <name>! Mooorning!"
  },
  {
   "id": "f22.01D0",
@@ -45,7 +45,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "やあ、柊子。{nl}おはよう。{nl}",
-  "en": ""
+  "en": "Hey, Shuko. Good morning."
  },
  {
   "id": "f22.01E4",
@@ -57,7 +57,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "ねえ、何をボーッとしてたの？{nl}",
-  "en": ""
+  "en": "So what were you spacing out about?"
  },
  {
   "id": "f22.01F0",
@@ -69,7 +69,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いや、今までの事を、{nl}色々と考えてたんだ。{nl}",
-  "en": ""
+  "en": "Oh, I was just thinking back on everything that's happened."
  },
  {
   "id": "f22.0200",
@@ -81,7 +81,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "ふう～ん。{nl}ホントに、色々あったよね。{nl}",
-  "en": ""
+  "en": "Hmmm. Yeah, a whole lot sure has happened!"
  },
  {
   "id": "f22.0210",
@@ -93,7 +93,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "はは、まったくだ{sigh}{nl}",
-  "en": ""
+  "en": "Haha, you can say that again{sigh}"
  },
  {
   "id": "f22.0220",
@@ -105,7 +105,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "また、来年もよろしくね♪{nl}",
-  "en": ""
+  "en": "Let's have another great year next year♪"
  },
  {
   "id": "f22.022C",
@@ -117,7 +117,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、こちらこそ、よろしく。{nl}",
-  "en": ""
+  "en": "Yeah, I'm looking forward to it, too."
  },
  {
   "id": "f22.024C",
@@ -129,7 +129,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "それじゃ、ボクは女子部の校舎に{nl}行くね。{nl}",
-  "en": ""
+  "en": "Well, I'm off to the girls' building!"
  },
  {
   "id": "f22.025C",
@@ -141,7 +141,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ。{nl}終業式の時に、また会おう。{nl}",
-  "en": ""
+  "en": "Okay. See you at the closing ceremony."
  },
  {
   "id": "f22.0270",
@@ -153,7 +153,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "それじゃね♪{nl}",
-  "en": ""
+  "en": "See ya♪"
  },
  {
   "id": "f22.0280",
@@ -165,7 +165,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "さて、俺も男子部に行こう。{nl}",
-  "en": ""
+  "en": "Well, I'd better head to the boys' building, too."
  },
  {
   "id": "f22.0290",
@@ -177,7 +177,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "いい忘れてた{sigh}{nl}",
-  "en": ""
+  "en": "Oops, I forgot to say something{sigh}"
  },
  {
   "id": "f22.02A0",
@@ -189,7 +189,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "来年は、中等部みたいに、{nl}共学になるといいね。{nl}",
-  "en": ""
+  "en": "I hope we go co-ed next year, like the middle school!"
  },
  {
   "id": "f22.02B0",
@@ -201,7 +201,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、ホントに{sigh}{nl}",
-  "en": ""
+  "en": "Yeah, me too. I really do{sigh}"
  },
  {
   "id": "f22.02D0",
@@ -213,7 +213,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "おはよ～、<name>。{nl}………何してるの？{nl}",
-  "en": ""
+  "en": "Mooorning, <name>! ...Whatcha doing?"
  },
  {
   "id": "f22.02E8",
@@ -225,7 +225,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、朱美。{nl}転校してきた頃の事を、{nl}考えてたんだ。{nl}",
-  "en": ""
+  "en": "Oh, Akemi. I was just thinking about when I first transferred here."
  },
  {
   "id": "f22.02FC",
@@ -237,7 +237,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "そうなんだ。{nl}",
-  "en": ""
+  "en": "Oh, yeah?"
  },
  {
   "id": "f22.030C",
@@ -249,7 +249,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "ねえ………楽しかった？{nl}",
-  "en": ""
+  "en": "So... was it fun?"
  },
  {
   "id": "f22.0318",
@@ -261,7 +261,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、ものすごくね。{nl}朱美とも、知り合えたし。{nl}",
-  "en": ""
+  "en": "Yeah, a ton of fun. I got to meet you, for one thing, Akemi."
  },
  {
   "id": "f22.032C",
@@ -273,7 +273,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "もう{sigh}{nl}恥ずかしいじゃない………{nl}",
-  "en": ""
+  "en": "Oh, stop{sigh} You're embarrassing me..."
  },
  {
   "id": "f22.033C",
@@ -285,7 +285,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "はは。{nl}でも、正直な感想だよ。{nl}",
-  "en": ""
+  "en": "Haha. But that's honestly how I feel."
  },
  {
   "id": "f22.034C",
@@ -297,7 +297,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "バカ………{heart}{nl}",
-  "en": ""
+  "en": "Dummy...{heart}"
  },
  {
   "id": "f22.036C",
@@ -309,7 +309,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "それじゃさ、終業式でね。{nl}",
-  "en": ""
+  "en": "Well, see you at the closing ceremony, 'kay?"
  },
  {
   "id": "f22.0378",
@@ -321,7 +321,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、また後で。{nl}",
-  "en": ""
+  "en": "Yeah, see you later."
  },
  {
   "id": "f22.0388",
@@ -333,7 +333,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "ねえ………{nl}",
-  "en": ""
+  "en": "Hey..."
  },
  {
   "id": "f22.0394",
@@ -345,7 +345,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "どうした？{nl}",
-  "en": ""
+  "en": "What's up?"
  },
  {
   "id": "f22.03A0",
@@ -357,7 +357,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "一緒のクラスだったら、{nl}良かったのにね{sigh}{nl}",
-  "en": ""
+  "en": "It would've been nice if we were in the same class, huh{sigh}"
  },
  {
   "id": "f22.03B4",
@@ -369,7 +369,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "俺も、そう思うよ………{nl}",
-  "en": ""
+  "en": "Yeah, I think so, too..."
  },
  {
   "id": "f22.03D4",
@@ -381,7 +381,7 @@
   "speaker": "智恵",
   "scene": 25,
   "jp": "あら、こんな所で何をしているの？{nl}",
-  "en": ""
+  "en": "Oh, what are you doing in a place like this?"
  },
  {
   "id": "f22.03E0",
@@ -393,7 +393,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、智恵か。{nl}ちょっと、昔を思い出してたんだよ。{nl}",
-  "en": ""
+  "en": "Oh, Tomoe. I was just thinking about old times."
  },
  {
   "id": "f22.03F0",
@@ -405,7 +405,7 @@
   "speaker": "智恵",
   "scene": 25,
   "jp": "もしかして、転校してきた時の事？{nl}",
-  "en": ""
+  "en": "Would that be the time when you transferred here, by any chance?"
  },
  {
   "id": "f22.03FC",
@@ -417,7 +417,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "はは……当たり。{nl}あの頃は、転校したてで、{nl}色々と不安だったけどね{sigh}{nl}",
-  "en": ""
+  "en": "Haha... Bingo. I'd only just changed schools back then, so I was nervous about all sorts of things{sigh}"
  },
  {
   "id": "f22.0414",
@@ -429,7 +429,7 @@
   "speaker": "智恵",
   "scene": 25,
   "jp": "とても、そうは見えなかったわよ。{nl}",
-  "en": ""
+  "en": "You certainly didn't look it."
  },
  {
   "id": "f22.0420",
@@ -441,7 +441,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ひどいなぁ………{sweat}{nl}こう見えても、俺は繊細なんだよ。{nl}",
-  "en": ""
+  "en": "Ouch...{sweat} I'm a sensitive guy, you know, even if I don't look it."
  },
  {
   "id": "f22.0444",
@@ -453,7 +453,7 @@
   "speaker": "智恵",
   "scene": 25,
   "jp": "じゃあ、また後でね。{nl}",
-  "en": ""
+  "en": "Well, I will see you later, then."
  },
  {
   "id": "f22.0450",
@@ -465,7 +465,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ。{nl}終業式の時に、またね。{nl}",
-  "en": ""
+  "en": "Yeah. See you at the closing ceremony."
  },
  {
   "id": "f22.0474",
@@ -477,7 +477,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "<name>っ。{nl}",
-  "en": ""
+  "en": "<name>!"
  },
  {
   "id": "f22.0488",
@@ -489,7 +489,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "どうしたの？{nl}",
-  "en": ""
+  "en": "What's the matter?"
  },
  {
   "id": "f22.0494",
@@ -501,7 +501,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "やあ、夏樹ちゃん。{nl}そういえば夏樹ちゃんも、{nl}３ヶ月前に転校してきたんだよね。{nl}",
-  "en": ""
+  "en": "Hey, Natsuki-chan. Come to think of it, you transferred here three months ago, too, didn't you?"
  },
  {
   "id": "f22.04AC",
@@ -513,7 +513,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "ええ、そうよ。{nl}",
-  "en": ""
+  "en": "Mm-hm, that's right."
  },
  {
   "id": "f22.04BC",
@@ -525,7 +525,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "もう、３ヶ月たったのよね。{nl}なんだか、すごく懐かしい{nl}気がする………{nl}",
-  "en": ""
+  "en": "It's been three months already, hasn't it? Somehow, it feels like such a long time ago..."
  },
  {
   "id": "f22.04D0",
@@ -537,7 +537,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "それだけ、今の生活に{nl}なじんだって事だよ。{nl}",
-  "en": ""
+  "en": "That just shows how much you've settled into your life here."
  },
  {
   "id": "f22.04E4",
@@ -549,7 +549,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "そうね。{nl}",
-  "en": ""
+  "en": "I guess so."
  },
  {
   "id": "f22.0504",
@@ -561,7 +561,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "もう少し、ゆっくり話して{nl}いたいけど………{nl}",
-  "en": ""
+  "en": "I wish we could take our time and talk a little longer..."
  },
  {
   "id": "f22.0514",
@@ -573,7 +573,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "校舎が違うからね{sigh}{nl}仕方ないさ。{nl}",
-  "en": ""
+  "en": "Well, we're in different buildings{sigh} Nothing we can do about it."
  },
  {
   "id": "f22.0524",
@@ -585,7 +585,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "うん………{nl}私ね、最初は、男子部と女子部が{nl}別々で良かったなって思ったの。{nl}",
-  "en": ""
+  "en": "Mm... You know, at first I was glad the boys' and girls' buildings were separate."
  },
  {
   "id": "f22.053C",
@@ -597,7 +597,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "でも、今は……一緒がいいな。{nl}",
-  "en": ""
+  "en": "But now... I'd like it better if we were together."
  },
  {
   "id": "f22.054C",
@@ -609,7 +609,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "夏樹ちゃん………{nl}",
-  "en": ""
+  "en": "Natsuki-chan..."
  },
  {
   "id": "f22.056C",
@@ -621,7 +621,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "あっ、<name>です！{nl}",
-  "en": ""
+  "en": "Oh, it is <name>!"
  },
  {
   "id": "f22.0580",
@@ -633,7 +633,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "やあ。{nl}おはよう、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Hey. Good morning, Haruka-chan."
  },
  {
   "id": "f22.0590",
@@ -645,7 +645,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "おはようです。{nl}",
-  "en": ""
+  "en": "Good morning!"
  },
  {
   "id": "f22.05A0",
@@ -657,7 +657,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "今、何をしていたですか？{nl}",
-  "en": ""
+  "en": "What were you doing just now?"
  },
  {
   "id": "f22.05AC",
@@ -669,7 +669,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "うん、ちょっとね{sigh}{nl}そういえば、初めて会った時の事、{nl}覚えてる？{nl}",
-  "en": ""
+  "en": "Oh, just something{sigh} Say, do you remember the first time we met?"
  },
  {
   "id": "f22.05C4",
@@ -681,7 +681,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "はい！　覚えてるです♪{nl}",
-  "en": ""
+  "en": "Yes! Haruka remembers♪"
  },
  {
   "id": "f22.05D4",
@@ -693,7 +693,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "<name>は、遠い目をしながら、{nl}校舎を眺めていたですよ。{nl}",
-  "en": ""
+  "en": "<name> was gazing at the school building with a faraway look."
  },
  {
   "id": "f22.05E8",
@@ -705,7 +705,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "あの時、そんなに怪しかったかな{sigh}{nl}",
-  "en": ""
+  "en": "Did I really look that suspicious back then{sigh}"
  },
  {
   "id": "f22.05F8",
@@ -717,7 +717,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "それはもう、言わないで欲しいです{sigh}{nl}",
-  "en": ""
+  "en": "Haruka wishes you would not bring that up anymore{sigh}"
  },
  {
   "id": "f22.0618",
@@ -729,7 +729,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "じゃあ、そろそろ終業式の{nl}準備をしないと。{nl}",
-  "en": ""
+  "en": "Well, we'd better get ready for the closing ceremony."
  },
  {
   "id": "f22.062C",
@@ -741,7 +741,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "はいです。{nl}",
-  "en": ""
+  "en": "Yes, indeed!"
  },
  {
   "id": "f22.063C",
@@ -753,7 +753,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "ねえ、<name>。{nl}今日は遥と、遊園地に行きませんか？{nl}",
-  "en": ""
+  "en": "Say, <name>, would you like to go to the amusement park with Haruka today?"
  },
  {
   "id": "f22.0654",
@@ -765,7 +765,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "うん、いいよ。{nl}それじゃあ、終業式の後でね。{nl}",
-  "en": ""
+  "en": "Sure, sounds good. After the closing ceremony, then."
  },
  {
   "id": "f22.0668",
@@ -777,7 +777,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "はいです。{nl}それでは、遥は楽しみにしてるです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Haruka will be looking forward to it."
  },
  {
   "id": "f22.068C",
@@ -789,7 +789,7 @@
   "speaker": "絵美",
   "scene": 25,
   "jp": "<name>。{nl}",
-  "en": ""
+  "en": "<name>."
  },
  {
   "id": "f22.069C",
@@ -801,7 +801,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "あっ、絵美ちゃん。{nl}おはよう。{nl}",
-  "en": ""
+  "en": "Oh, Emi-chan. Good morning."
  },
  {
   "id": "f22.06B0",
@@ -813,7 +813,7 @@
   "speaker": "絵美",
   "scene": 25,
   "jp": "はい、おはようございます。{nl}",
-  "en": ""
+  "en": "Yes, good morning to you, too."
  },
  {
   "id": "f22.06C0",
@@ -825,7 +825,7 @@
   "speaker": "絵美",
   "scene": 25,
   "jp": "あの、そろそろ、{nl}終業式が始まりますよ。{nl}",
-  "en": ""
+  "en": "Um, the closing ceremony is about to start."
  },
  {
   "id": "f22.06D0",
@@ -837,7 +837,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "そうだね。{nl}それじゃ、行こうか。{nl}",
-  "en": ""
+  "en": "You're right. Well, shall we go?"
  },
  {
   "id": "f22.06F4",
@@ -849,7 +849,7 @@
   "speaker": "絵美",
   "scene": 25,
   "jp": "では、行ってきますね。{nl}",
-  "en": ""
+  "en": "I'll be going, then."
  },
  {
   "id": "f22.0700",
@@ -861,7 +861,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、また後でね。{nl}",
-  "en": ""
+  "en": "Okay, see you later."
  },
  {
   "id": "f22.0710",
@@ -873,7 +873,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "さて、俺もそろそろ、行かないとな。{nl}",
-  "en": ""
+  "en": "Well, I'd better get going, too."
  },
  {
   "id": "f22.0730",
@@ -885,7 +885,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "おはよう、<name>。{nl}校門で立ち止まって、{nl}どうかしたの？{nl}",
-  "en": ""
+  "en": "Good morning, <name>. Is something wrong? You just stopped at the gate."
  },
  {
   "id": "f22.074C",
@@ -897,7 +897,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いえ、ちょっと考え事を{nl}していたんです。{nl}そろそろ、行きましょうか。{nl}",
-  "en": ""
+  "en": "No, I was just thinking about something. Shall we get going?"
  },
  {
   "id": "f22.0760",
@@ -909,7 +909,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "ええ、そうね。{nl}",
-  "en": ""
+  "en": "Yes, let's."
  },
  {
   "id": "f22.0780",
@@ -921,7 +921,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "そういえば、恵さん。{nl}大学部は、冬休みに{nl}入ってるんですよね。{nl}",
-  "en": ""
+  "en": "Come to think of it, Megumi-san, isn't the university already on winter break?"
  },
  {
   "id": "f22.0794",
@@ -933,7 +933,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "ええ、そうよ。{nl}私は、調べたい事があったから、{nl}図書室を利用しに来たのよ。{nl}",
-  "en": ""
+  "en": "Yes, it is. There was something I wanted to look up, so I came to use the library."
  },
  {
   "id": "f22.07A8",
@@ -945,7 +945,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "大変ですね{sweat}{nl}",
-  "en": ""
+  "en": "That sounds like a lot of work{sweat}"
  },
  {
   "id": "f22.07B8",
@@ -957,7 +957,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "たいしたことじゃないわよ。{nl}",
-  "en": ""
+  "en": "Oh, it's nothing much."
  },
  {
   "id": "f22.07C8",
@@ -969,7 +969,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "そうだ、今日は、時間あるかしら？{nl}",
-  "en": ""
+  "en": "That reminds me, would you have some time today?"
  },
  {
   "id": "f22.07D4",
@@ -981,7 +981,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "たっぷりと{sigh}{nl}",
-  "en": ""
+  "en": "Loads of it{sigh}"
  },
  {
   "id": "f22.07E0",
@@ -993,7 +993,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "今日、テニスサークルのみんなと{nl}遊びに行くんだけど、{nl}あなたも来る？{nl}",
-  "en": ""
+  "en": "I'm going out with everyone from the tennis club today. Would you care to join us?"
  },
  {
   "id": "f22.07F4",
@@ -1005,7 +1005,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "えっ、いいんですか？{nl}",
-  "en": ""
+  "en": "Huh? Are you sure it's okay?"
  },
  {
   "id": "f22.0804",
@@ -1017,7 +1017,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "ええ、歓迎するわよ。{nl}どうするの？{nl}",
-  "en": ""
+  "en": "Of course, you'd be most welcome. What do you say?"
  },
  {
   "id": "f22.0814",
@@ -1029,7 +1029,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "絶対に行きます！{nl}",
-  "en": ""
+  "en": "I'm definitely coming!"
  },
  {
   "id": "f22.0820",
@@ -1041,7 +1041,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "ふふ………{nl}じゃあ、後で校門でね。{nl}",
-  "en": ""
+  "en": "Hehe... I'll see you at the gate later, then."
  },
  {
   "id": "f22.0830",
@@ -1053,7 +1053,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ええ、それでは。{nl}",
-  "en": ""
+  "en": "Yes, see you then."
  },
  {
   "id": "f22.0850",
@@ -1065,7 +1065,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "あら、<name>。{nl}何か、珍しい物でもあるの？{nl}",
-  "en": ""
+  "en": "Well, well, <name>. See something interesting over there?"
  },
  {
   "id": "f22.0868",
@@ -1077,7 +1077,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "あっ、泉さん{sigh}{nl}ちょっと、昔を思い出して{nl}いたんです。{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san{sigh} I was just thinking about old times."
  },
  {
   "id": "f22.087C",
@@ -1089,7 +1089,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "そうね………{nl}どお、楽しかった？{nl}",
-  "en": ""
+  "en": "I see... So, did you have fun?"
  },
  {
   "id": "f22.088C",
@@ -1101,7 +1101,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ええ。{nl}泉さんとも知り合えましたし。{nl}",
-  "en": ""
+  "en": "Yes. I got to meet you, for one thing, Izumi-san."
  },
  {
   "id": "f22.08A0",
@@ -1113,7 +1113,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "本当に、上手いわね。{nl}",
-  "en": ""
+  "en": "My, you really are a smooth talker."
  },
  {
   "id": "f22.08AC",
@@ -1125,7 +1125,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いや……その………{sigh}{nl}",
-  "en": ""
+  "en": "No, I... I mean...{sigh}"
  },
  {
   "id": "f22.08CC",
@@ -1137,7 +1137,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "そういえば、大学部は、{nl}もう冬休みじゃなかったですか？{nl}",
-  "en": ""
+  "en": "Say, isn't the university already on winter break?"
  },
  {
   "id": "f22.08E0",
@@ -1149,7 +1149,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "ええ。{nl}今日は、忘れ物を取りにきたのよ。{nl}",
-  "en": ""
+  "en": "It is. I just came to pick up something I left behind."
  },
  {
   "id": "f22.08F0",
@@ -1161,7 +1161,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "そうだったんですか。{nl}それじゃあ、俺は終業式に行くんで。{nl}",
-  "en": ""
+  "en": "Oh, I see. Well, I'm off to the closing ceremony."
  },
  {
   "id": "f22.0904",
@@ -1173,7 +1173,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "ええ、それじゃね、{nl}",
-  "en": ""
+  "en": "All right, see you later!"
  },
  {
   "id": "f22.0924",
@@ -1185,7 +1185,7 @@
   "speaker": "まりあ",
   "scene": 25,
   "jp": "あら、<name>。{nl}今日は、終業式ですよ。{nl}",
-  "en": ""
+  "en": "Oh, <name>. Today is the closing ceremony."
  },
  {
   "id": "f22.093C",
@@ -1197,7 +1197,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "あっ、まりあ先生{sigh}{nl}おはようございます。{nl}",
-  "en": ""
+  "en": "Oh, Maria-sensei{sigh} Good morning."
  },
  {
   "id": "f22.0950",
@@ -1209,7 +1209,7 @@
   "speaker": "まりあ",
   "scene": 25,
   "jp": "おはよう、<name>。{nl}",
-  "en": ""
+  "en": "Good morning, <name>."
  },
  {
   "id": "f22.0968",
@@ -1221,7 +1221,7 @@
   "speaker": "まりあ",
   "scene": 25,
   "jp": "そろそろ、教室に行きなさい。{nl}終業式に遅刻なんかしたら、{nl}一生の恥ですよ。{nl}",
-  "en": ""
+  "en": "You should be going to your classroom. To be late for the closing ceremony would be a lifelong disgrace."
  },
  {
   "id": "f22.097C",
@@ -1233,7 +1233,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "はーい{sigh}{nl}",
-  "en": ""
+  "en": "All right{sigh}"
  },
  {
   "id": "f22.099C",
@@ -1245,7 +1245,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "おや、<name>。{nl}何してるんだい。{nl}",
-  "en": ""
+  "en": "Well now, <name>. What're you up to?"
  },
  {
   "id": "f22.09B4",
@@ -1257,7 +1257,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "あっ、悦子さん{sigh}{nl}今から、登校ですか？{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san{sigh} Are you just getting to school?"
  },
  {
   "id": "f22.09C8",
@@ -1269,7 +1269,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "まさかねぇ。{nl}",
-  "en": ""
+  "en": "'Course not."
  },
  {
   "id": "f22.09D8",
@@ -1281,7 +1281,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "あたしゃ、あんたがいたから、{nl}様子を見に来たんだよ。{nl}",
-  "en": ""
+  "en": "I saw you standin' here, so I came to see what was going on."
  },
  {
   "id": "f22.09E8",
@@ -1293,7 +1293,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "そ、そうだったんですか{sigh}{nl}",
-  "en": ""
+  "en": "O-Oh, is that why{sigh}"
  },
  {
   "id": "f22.09F4",
@@ -1305,7 +1305,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "ほらほら、いつまでも{nl}ボサッとしてないで、{nl}さっさと終業式にいきなよ。{nl}",
-  "en": ""
+  "en": "Come on, now, don't stand around spacing out all day. Off with you to the closing ceremony!"
  },
  {
   "id": "f22.0A08",
@@ -1317,7 +1317,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "はーい。{nl}それじゃ、また。{nl}",
-  "en": ""
+  "en": "Okaaay. Well, see you."
  },
  {
   "id": "f22.0A30",
@@ -1329,7 +1329,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "長いようで短いような………{nl}でも、充実した日々だったな。{nl}",
-  "en": ""
+  "en": "It felt long, and it felt short... But they were good, full days."
  },
  {
   "id": "f22.0A40",
@@ -1341,7 +1341,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "さぁ、そろそろ行こう。{nl}",
-  "en": ""
+  "en": "All right, time to get going."
  },
  {
   "id": "f22.0A78",
@@ -1353,7 +1353,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "こうして………{nl}転校してからの３ヶ月が過ぎた。{nl}",
-  "en": ""
+  "en": "And so... three months went by since I changed schools."
  },
  {
   "id": "f22.0A88",
@@ -1365,7 +1365,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "慌ただしくも、充実した日々………{nl}",
-  "en": ""
+  "en": "Hectic days, but full ones..."
  },
  {
   "id": "f22.0A94",
@@ -1377,7 +1377,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "俺は、満足した日々を{nl}送れたんだろうか？{nl}",
-  "en": ""
+  "en": "Did I make the most of them, I wonder?"
  },
  {
   "id": "f22.0AA4",
@@ -1389,7 +1389,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "もうすぐ……クリスマスだ…………{nl}",
-  "en": ""
+  "en": "It'll be Christmas soon..."
  },
  {
   "id": "f22.0AB8",
@@ -1401,7 +1401,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "やほー、<name>。{nl}もう、みんな待ってるよ。{nl}",
-  "en": ""
+  "en": "Heya, <name>! Everybody's already waiting!"
  },
  {
   "id": "f22.0AD0",
@@ -1413,7 +1413,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、ゴメン{sigh}{nl}",
-  "en": ""
+  "en": "Oh, sorry{sigh}"
  },
  {
   "id": "f22.0AE0",
@@ -1425,7 +1425,7 @@
   "speaker": "柊子",
   "scene": 25,
   "jp": "終業式も終わったし、{nl}今日はみんなで、{nl}パーっと騒ごうね♪{nl}",
-  "en": ""
+  "en": "The closing ceremony's over, so let's all go wild today♪"
  },
  {
   "id": "f22.0AF4",
@@ -1437,7 +1437,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、そうしよう♪{nl}",
-  "en": ""
+  "en": "Yeah, let's do it♪"
  },
  {
   "id": "f22.0B0C",
@@ -1449,7 +1449,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "もー……遅いぞ{sigh}{nl}",
-  "en": ""
+  "en": "Jeez... You're late, mister{sigh}"
  },
  {
   "id": "f22.0B18",
@@ -1461,7 +1461,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、悪い。{nl}みんなもう、集まってる？{nl}",
-  "en": ""
+  "en": "Yeah, my bad. Is everybody here already?"
  },
  {
   "id": "f22.0B28",
@@ -1473,7 +1473,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "そんなの、とっくよぉ～{sigh}{nl}",
-  "en": ""
+  "en": "They've been here for, like, ages{sigh}"
  },
  {
   "id": "f22.0B34",
@@ -1485,7 +1485,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "それじゃ、早速みんなで、{nl}カラオケにでも行こうか♪{nl}",
-  "en": ""
+  "en": "Well then, let's all go hit karaoke or something♪"
  },
  {
   "id": "f22.0B48",
@@ -1497,7 +1497,7 @@
   "speaker": "朱美",
   "scene": 25,
   "jp": "うん、そうしよー♪{nl}",
-  "en": ""
+  "en": "Yeah, let's do iiit♪"
  },
  {
   "id": "f22.0B60",
@@ -1509,7 +1509,7 @@
   "speaker": "智恵",
   "scene": 25,
   "jp": "ねえ、みんなもう、待ってるわよ。{nl}",
-  "en": ""
+  "en": "Hey, everyone is already waiting, you know."
  },
  {
   "id": "f22.0B6C",
@@ -1521,7 +1521,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ああ、悪い{sigh}{nl}",
-  "en": ""
+  "en": "Oh, sorry{sigh}"
  },
  {
   "id": "f22.0B7C",
@@ -1533,7 +1533,7 @@
   "speaker": "智恵",
   "scene": 25,
   "jp": "今日で２学期も終わりだし、{nl}久しぶりに、羽を伸ばしましょうね。{nl}",
-  "en": ""
+  "en": "The second term ends today, so let us unwind a little. It has been a while."
  },
  {
   "id": "f22.0B8C",
@@ -1545,7 +1545,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "はは……そうしよう。{nl}",
-  "en": ""
+  "en": "Haha... Yeah, let's."
  },
  {
   "id": "f22.0BA4",
@@ -1557,7 +1557,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "ゴメンね、待たせちゃった？{nl}",
-  "en": ""
+  "en": "I'm sorry, did I keep you waiting?"
  },
  {
   "id": "f22.0BB0",
@@ -1569,7 +1569,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いや、そんなに待ってないよ。{nl}それじゃあ、そろそろ行こうか。{nl}",
-  "en": ""
+  "en": "No, I haven't been waiting long. Well, shall we get going?"
  },
  {
   "id": "f22.0BC0",
@@ -1581,7 +1581,7 @@
   "speaker": "夏樹",
   "scene": 25,
   "jp": "ええ{heart}{nl}",
-  "en": ""
+  "en": "Mm-hm{heart}"
  },
  {
   "id": "f22.0BD8",
@@ -1593,7 +1593,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "何してるですか？{nl}",
-  "en": ""
+  "en": "What are you doing?"
  },
  {
   "id": "f22.0BE4",
@@ -1605,7 +1605,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いや、ちょっと考え事をね{sigh}{nl}",
-  "en": ""
+  "en": "Oh, just thinking about something{sigh}"
  },
  {
   "id": "f22.0BF4",
@@ -1617,7 +1617,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "<name>、変わってないですね。{nl}",
-  "en": ""
+  "en": "<name> has not changed at all."
  },
  {
   "id": "f22.0C04",
@@ -1629,7 +1629,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ははは……確かに{sigh}{nl}それじゃ、行こうか。{nl}",
-  "en": ""
+  "en": "Hahaha... I guess not{sigh} Well, shall we go?"
  },
  {
   "id": "f22.0C18",
@@ -1641,7 +1641,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "はいです。{nl}今日は一日中、{nl}<name>と一緒に過ごすです♪{nl}",
-  "en": ""
+  "en": "Yes, indeed! Today Haruka will spend the whole day with <name>♪"
  },
  {
   "id": "f22.0C40",
@@ -1653,7 +1653,7 @@
   "speaker": "絵美",
   "scene": 25,
   "jp": "ごめんなさい、お待たせしました{sigh}{nl}",
-  "en": ""
+  "en": "I'm sorry to have kept you waiting{sigh}"
  },
  {
   "id": "f22.0C50",
@@ -1665,7 +1665,7 @@
   "speaker": "遥",
   "scene": 25,
   "jp": "遥、遅れちゃったです{sigh}{nl}",
-  "en": ""
+  "en": "Haruka is late{sigh}"
  },
  {
   "id": "f22.0C5C",
@@ -1677,7 +1677,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いや、待ってないから大丈夫だよ。{nl}それじゃ、そろそろ行こうか。{nl}",
-  "en": ""
+  "en": "It's fine, I wasn't waiting. Well, shall we get going?"
  },
  {
   "id": "f22.0C70",
@@ -1689,7 +1689,7 @@
   "speaker": "絵美",
   "scene": 25,
   "jp": "ええ、行きましょう。{nl}",
-  "en": ""
+  "en": "Yes, let's go."
  },
  {
   "id": "f22.0C88",
@@ -1701,7 +1701,7 @@
   "speaker": "恵",
   "scene": 25,
   "jp": "お待たせ。{nl}そろそろ、行きましょうか。{nl}",
-  "en": ""
+  "en": "Sorry to keep you waiting. Shall we be on our way?"
  },
  {
   "id": "f22.0C98",
@@ -1713,7 +1713,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ええ、そうですね。{nl}",
-  "en": ""
+  "en": "Yes, let's."
  },
  {
   "id": "f22.0CAC",
@@ -1725,7 +1725,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "そこの少年！{nl}",
-  "en": ""
+  "en": "You there, young man!"
  },
  {
   "id": "f22.0CBC",
@@ -1737,7 +1737,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "何を、考え込んでたのかな？{nl}",
-  "en": ""
+  "en": "And what might you be brooding about, hmm?"
  },
  {
   "id": "f22.0CC8",
@@ -1749,7 +1749,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いえ、何でもないですよ{sigh}{nl}それじゃあ、行きましょうか。{nl}",
-  "en": ""
+  "en": "Oh, it's nothing{sigh} Well, shall we go?"
  },
  {
   "id": "f22.0CDC",
@@ -1761,7 +1761,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "そうね。{nl}",
-  "en": ""
+  "en": "Yes, let's."
  },
  {
   "id": "f22.0CE8",
@@ -1773,7 +1773,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "今日は、テニスサークルの{nl}みんなも来るのよ。{nl}",
-  "en": ""
+  "en": "Everyone from the tennis club is coming today, too."
  },
  {
   "id": "f22.0CF8",
@@ -1785,7 +1785,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "たっぷりと、飲みましょうね。{nl}",
-  "en": ""
+  "en": "We're going to drink our fill, you hear?"
  },
  {
   "id": "f22.0D04",
@@ -1797,7 +1797,7 @@
   "speaker": "泉",
   "scene": 25,
   "jp": "俺は、未成年ですってば………{sigh}{nl}",
-  "en": ""
+  "en": "I keep telling you, I'm underage...{sigh}"
  },
  {
   "id": "f22.0D1C",
@@ -1809,7 +1809,7 @@
   "speaker": "まりあ",
   "scene": 25,
   "jp": "<name>。{nl}終業式が終わったのに、{nl}こんな所で何をしているのです？{nl}",
-  "en": ""
+  "en": "<name>. The closing ceremony is over. What are you doing here?"
  },
  {
   "id": "f22.0D34",
@@ -1821,7 +1821,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "あっ、まりあ先生{sigh}{nl}ちょっと、考え事です。{nl}",
-  "en": ""
+  "en": "Oh, Maria-sensei{sigh} I was just thinking about something."
  },
  {
   "id": "f22.0D44",
@@ -1833,7 +1833,7 @@
   "speaker": "まりあ",
   "scene": 25,
   "jp": "そうですか。{nl}どうです？{nl}３ヶ月間、通った感想は。{nl}",
-  "en": ""
+  "en": "I see. Well? What are your impressions after three months here?"
  },
  {
   "id": "f22.0D58",
@@ -1845,7 +1845,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "いや、まだちょっと{sigh}{nl}でも………いい学園ですね。{nl}",
-  "en": ""
+  "en": "It's a little early for me to say{sigh} But... it's a good school."
  },
  {
   "id": "f22.0D6C",
@@ -1857,7 +1857,7 @@
   "speaker": "まりあ",
   "scene": 25,
   "jp": "そう言ってもらうと、{nl}私もうれしいですよ。{nl}",
-  "en": ""
+  "en": "I am pleased to hear you say so."
  },
  {
   "id": "f22.0D80",
@@ -1869,7 +1869,7 @@
   "speaker": "まりあ",
   "scene": 25,
   "jp": "それでは、暗くならないうちに、{nl}帰りなさいね。{nl}",
-  "en": ""
+  "en": "Now then, see that you go home before it gets dark."
  },
  {
   "id": "f22.0D90",
@@ -1881,7 +1881,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "はい、わかりました{sigh}{nl}",
-  "en": ""
+  "en": "Yes, I understand{sigh}"
  },
  {
   "id": "f22.0DAC",
@@ -1893,7 +1893,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "あや、あんたも今、帰りかい？{nl}",
-  "en": ""
+  "en": "Oh, you headin' home now, too?"
  },
  {
   "id": "f22.0DB8",
@@ -1905,7 +1905,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "あれ、悦子さん。{nl}お出かけですか？{nl}",
-  "en": ""
+  "en": "Oh, Etsuko-san. Are you going out?"
  },
  {
   "id": "f22.0DCC",
@@ -1917,7 +1917,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "ああ、ちょっくら情報収集にね。{nl}",
-  "en": ""
+  "en": "That I am. Off to do a little information gatherin'."
  },
  {
   "id": "f22.0DDC",
@@ -1929,7 +1929,7 @@
   "speaker": "悦子",
   "scene": 25,
   "jp": "それじゃ、また来年にね。{nl}",
-  "en": ""
+  "en": "Well, see you next year, hon."
  },
  {
   "id": "f22.0DE8",
@@ -1941,7 +1941,7 @@
   "speaker": "{first}",
   "scene": 25,
   "jp": "ええ、それではまた。{nl}",
-  "en": ""
+  "en": "Yes, see you then."
  },
  {
   "id": "f22.0E04",
@@ -2030,8 +2030,7 @@
  {
   "id": "f22.0E68",
   "at": [
-   3688,
-   3740
+   3688
   ],
   "n": 1,
   "box": "dialogue",
@@ -2075,6 +2074,18 @@
   "scene": 29,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "f22.0E9C",
+  "at": [
+   3740
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 29,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "f22.0EAC",

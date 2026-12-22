@@ -9,7 +9,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、私に何か用？{nl}",
-  "en": ""
+  "en": "Oh my, did you need me for something?"
  },
  {
   "id": "s22.0080",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いえ、用ってほどの事ではないです{sigh}{nl}これから、お出かけですか？{nl}",
-  "en": ""
+  "en": "No, no, it's nothing that important{sigh} Are you on your way out?"
  },
  {
   "id": "s22.0098",
@@ -33,7 +33,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ええ、私たち、{nl}これから、テニスをしに行くのよ。{nl}",
-  "en": ""
+  "en": "Yes, we're just off to play some tennis."
  },
  {
   "id": "s22.00B0",
@@ -45,7 +45,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "そういうこと。{nl}",
-  "en": ""
+  "en": "Yep, that's right."
  },
  {
   "id": "s22.00BC",
@@ -57,7 +57,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あっ、泉さん。{nl}泉さんも行くんですか。{nl}",
-  "en": ""
+  "en": "Oh, Izumi-san. Are you going too?"
  },
  {
   "id": "s22.00D4",
@@ -69,7 +69,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "ええ。{nl}それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Yes. Well, see you around!"
  },
  {
   "id": "s22.0124",
@@ -81,7 +81,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, hello there."
  },
  {
   "id": "s22.0130",
@@ -93,7 +93,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "恵さんは、今日もテニスですか？{nl}",
-  "en": ""
+  "en": "Are you playing tennis again today, Megumi-san?"
  },
  {
   "id": "s22.0144",
@@ -105,7 +105,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ええ、そうよ。{nl}テニスサークルに、入っているの。{nl}",
-  "en": ""
+  "en": "Yes, that's right. I belong to the tennis club, you see."
  },
  {
   "id": "s22.0158",
@@ -117,7 +117,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "運動公園でやっているから、{nl}たまには、あなたも来てみたら{nl}どうかしら。{nl}",
-  "en": ""
+  "en": "We play over at the Sports Park. Why don't you drop by sometime?"
  },
  {
   "id": "s22.016C",
@@ -129,7 +129,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "そうですね。{nl}今度、行ってみます。{nl}",
-  "en": ""
+  "en": "Good idea. I'll come by one of these days."
  },
  {
   "id": "s22.0184",
@@ -141,7 +141,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "それじゃあね。{nl}",
-  "en": ""
+  "en": "Goodbye for now."
  },
  {
   "id": "s22.0200",
@@ -153,7 +153,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、どうしたの？{nl}",
-  "en": ""
+  "en": "Oh my, is something wrong?"
  },
  {
   "id": "s22.020C",
@@ -165,7 +165,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いえ、恵さんがいたのでついつい……{nl}",
-  "en": ""
+  "en": "Oh, nothing. I just saw you there, Megumi-san, and, well..."
  },
  {
   "id": "s22.0220",
@@ -177,7 +177,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そう？{nl}ねえ、あなたは、{nl}テニスは好きなのかしら？{nl}",
-  "en": ""
+  "en": "Is that so? Tell me, do you like tennis?"
  },
  {
   "id": "s22.0234",
@@ -189,7 +189,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "うーん、あんまり、{nl}やったことがないんですよ。{nl}",
-  "en": ""
+  "en": "Hmm, I haven't really played it much."
  },
  {
   "id": "s22.024C",
@@ -201,7 +201,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そお？{nl}たまには、テニスもいいわよ。{nl}それじゃあね。{nl}",
-  "en": ""
+  "en": "Oh? Tennis can be quite nice now and then, you know. Well, see you later."
  },
  {
   "id": "s22.02A4",
@@ -213,7 +213,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、<name>じゃない。{nl}今からテニスなんだけど、{nl}一緒に来る？{nl}",
-  "en": ""
+  "en": "Oh my, if it isn't <name>. We're just off to play tennis. Would you care to join us?"
  },
  {
   "id": "s22.02C8",
@@ -225,7 +225,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "それどころじゃないでしょ！{nl}早く行かないとみんなに怒られるよ。{nl}",
-  "en": ""
+  "en": "There's no time for that! If we don't hurry, everybody'll be mad at us!"
  },
  {
   "id": "s22.02E0",
@@ -237,7 +237,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "悪いけど、急いでるから{sigh}{nl}じゃね。{nl}",
-  "en": ""
+  "en": "Sorry, but we're in a rush{sigh} See ya!"
  },
  {
   "id": "s22.02F8",
@@ -249,7 +249,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "またね。{nl}",
-  "en": ""
+  "en": "See you later."
  },
  {
   "id": "s22.0328",
@@ -261,7 +261,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あっ、恵さんだ………{nl}そうか、テニスサークルに入って{nl}いるって言ってたな。{nl}",
-  "en": ""
+  "en": "Oh, there's Megumi-san... That's right, she did say she was in the tennis club."
  },
  {
   "id": "s22.033C",
@@ -273,7 +273,7 @@
   "speaker": "女の子Ａ",
   "scene": 0,
   "jp": "恵さん、今日は負けませんよ。{nl}",
-  "en": ""
+  "en": "Megumi-san, I won't lose to you today!"
  },
  {
   "id": "s22.034C",
@@ -285,7 +285,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "お手柔らかにね。{nl}",
-  "en": ""
+  "en": "Do go easy on me."
  },
  {
   "id": "s22.0358",
@@ -297,7 +297,7 @@
   "speaker": "女の子Ｂ",
   "scene": 0,
   "jp": "恵さんその服いいですね。{nl}どこで買ったんですか？{nl}",
-  "en": ""
+  "en": "That's a lovely outfit, Megumi-san. Where did you buy it?"
  },
  {
   "id": "s22.0368",
@@ -309,7 +309,7 @@
   "speaker": "女の子Ｃ",
   "scene": 0,
   "jp": "柊子ちゃんも{nl}テニス上手いんですよね。{nl}",
-  "en": ""
+  "en": "Shuko-chan's good at tennis too, isn't she?"
  },
  {
   "id": "s22.037C",
@@ -321,7 +321,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "柊子は運動なら{nl}なんでも上手だから。{nl}",
-  "en": ""
+  "en": "Shuko's good at just about any sport."
  },
  {
   "id": "s22.038C",
@@ -333,7 +333,7 @@
   "speaker": "女の子Ａ",
   "scene": 0,
   "jp": "さあて今日も頑張りますか！{nl}",
-  "en": ""
+  "en": "All right, let's give it our all again today!"
  },
  {
   "id": "s22.03C0",
@@ -345,7 +345,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "あれ、<name>。{nl}こんな所で、どうしたの？{nl}",
-  "en": ""
+  "en": "Well, well, <name>! What are you doing in a place like this?"
  },
  {
   "id": "s22.03E0",
@@ -357,7 +357,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "さては、サークルの女の子達を{nl}覗きに来たな？{nl}",
-  "en": ""
+  "en": "Aha, so you came to peek at the girls in our club, did you?"
  },
  {
   "id": "s22.03F0",
@@ -369,7 +369,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "い、いえ、そんな………{nl}",
-  "en": ""
+  "en": "N-no, I would never..."
  },
  {
   "id": "s22.0404",
@@ -381,7 +381,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "まっ、うちのサークルは、{nl}かわいい子が多いからね。{nl}",
-  "en": ""
+  "en": "Well, our club does have a lot of cute girls."
  },
  {
   "id": "s22.041C",
@@ -393,7 +393,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "でも、覗きはいけないよねぇ……{sweat}{nl}",
-  "en": ""
+  "en": "But peeking is naughty, young man...{sweat}"
  },
  {
   "id": "s22.0428",
@@ -405,7 +405,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あ、あの、ですね……{sigh}{nl}",
-  "en": ""
+  "en": "U-um, you see...{sigh}"
  },
  {
   "id": "s22.043C",
@@ -417,7 +417,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そこらにしときなさいよ。{nl}<name>、困ってるわよ。{nl}",
-  "en": ""
+  "en": "That will do, Izumi. You're embarrassing poor <name>."
  },
  {
   "id": "s22.0458",
@@ -429,7 +429,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "ふふふ、冗談よ、冗談。{nl}なんかさ、面白くって。{nl}",
-  "en": ""
+  "en": "Hee hee, just kidding, just kidding! He's just so much fun to tease."
  },
  {
   "id": "s22.0468",
@@ -441,7 +441,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "………勘弁してよ{sweat}{nl}",
-  "en": ""
+  "en": "...Give me a break{sweat}"
  },
  {
   "id": "s22.047C",
@@ -453,7 +453,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ねえ、せっかく来たんだから、{nl}少しくらい、やってみる？{nl}",
-  "en": ""
+  "en": "Well, since you came all this way, would you like to play a little?"
  },
  {
   "id": "s22.048C",
@@ -465,7 +465,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "えっ、いいんですか？{nl}",
-  "en": ""
+  "en": "Huh? Are you sure it's okay?"
  },
  {
   "id": "s22.049C",
@@ -477,7 +477,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ええ。{nl}",
-  "en": ""
+  "en": "Of course."
  },
  {
   "id": "s22.04BC",
@@ -489,7 +489,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "つ、疲れた………{sigh}{nl}なかなかハードだな{sigh}{nl}",
-  "en": ""
+  "en": "I-I'm beat...{sigh} This is pretty tough stuff{sigh}"
  },
  {
   "id": "s22.04D4",
@@ -501,7 +501,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "どお？{nl}楽しいでしょう。{nl}機会があったら、またやりましょう。{nl}",
-  "en": ""
+  "en": "Well? It's fun, isn't it? Let's play again when we have the chance."
  },
  {
   "id": "s22.04E8",
@@ -513,7 +513,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ええ{sigh}{nl}",
-  "en": ""
+  "en": "Sure{sigh}"
  },
  {
   "id": "s22.04F8",
@@ -525,7 +525,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "じゃあ、私たちは、{nl}そろそろ帰るわね。{nl}",
-  "en": ""
+  "en": "Well then, I suppose we should be heading home."
  },
  {
   "id": "s22.0510",
@@ -537,7 +537,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "じゃあね。{nl}また、楽しみましょう。{nl}",
-  "en": ""
+  "en": "See ya! Let's have some more fun sometime."
  },
  {
   "id": "s22.0520",
@@ -549,7 +549,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ええ、それじゃ。{nl}",
-  "en": ""
+  "en": "Sure, see you."
  },
  {
   "id": "s22.054C",
@@ -561,7 +561,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "あら、<name>じゃない。{nl}これから恵と食事に行くんだけど{nl}一緒に行く？{nl}",
-  "en": ""
+  "en": "Well, if it isn't <name>! Megumi and I are off to get something to eat. Wanna come along?"
  },
  {
   "id": "s22.0570",
@@ -573,7 +573,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そうね。{nl}<name>がいると、楽しいかもね。{nl}",
-  "en": ""
+  "en": "Good idea. It might be fun to have <name> with us."
  },
  {
   "id": "s22.0584",
@@ -585,7 +585,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "えっ……でも………{nl}",
-  "en": ""
+  "en": "Huh...? But..."
  },
  {
   "id": "s22.0598",
@@ -597,7 +597,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "さあ、遠慮しないで{nl}一緒に行きましょ♪{nl}",
-  "en": ""
+  "en": "Now, now, don't be shy! Come along with us♪"
  },
  {
   "id": "s22.05C0",
@@ -609,7 +609,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "すごい量ですね{nl}",
-  "en": ""
+  "en": "That's an awful lot of food."
  },
  {
   "id": "s22.05D0",
@@ -621,7 +621,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そうかしら。{nl}いつも、このくらい頼むけど。{nl}ねえ、泉。{nl}",
-  "en": ""
+  "en": "Is it? We always order about this much. Don't we, Izumi?"
  },
  {
   "id": "s22.05E8",
@@ -633,7 +633,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "そうね。{nl}前菜はこのくらいよね。{nl}",
-  "en": ""
+  "en": "Yep. That's about right for appetizers."
  },
  {
   "id": "s22.05F8",
@@ -645,7 +645,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "（……これで前菜？）{nl}",
-  "en": ""
+  "en": "(...These are the appetizers?)"
  },
  {
   "id": "s22.0620",
@@ -657,7 +657,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "これ、おいしいわね。{nl}もう１つ、注文しましょうか。{nl}",
-  "en": ""
+  "en": "Mm, this is delicious. Shall we order another one?"
  },
  {
   "id": "s22.0634",
@@ -669,7 +669,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "そうね。{nl}あと、これとこれもいいわね。{nl}",
-  "en": ""
+  "en": "Let's! Ooh, and this one and this one look good too."
  },
  {
   "id": "s22.0644",
@@ -681,7 +681,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "（まだ食べるのか{sigh}）{nl}",
-  "en": ""
+  "en": "(They're ordering even more?{sigh})"
  },
  {
   "id": "s22.0654",
@@ -693,7 +693,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、<name>。{nl}あまり食べてないけど、{nl}口に合わなかったかしら？{nl}",
-  "en": ""
+  "en": "Oh my, <name>. You've hardly eaten a thing. Is it not to your taste?"
  },
  {
   "id": "s22.0670",
@@ -705,7 +705,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いえいえ{sigh}{nl}おいしいですよ{sigh}{nl}（もう、普段の３倍は食べてるよ{sweat}）{nl}",
-  "en": ""
+  "en": "No, no{sigh} It's delicious{sigh} (I've already eaten three times what I normally do{sweat})"
  },
  {
   "id": "s22.06A4",
@@ -717,7 +717,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "げふっ…………{sigh}{nl}",
-  "en": ""
+  "en": "Urp...{sigh}"
  },
  {
   "id": "s22.06B8",
@@ -729,7 +729,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "あー、おいしかった♪{nl}",
-  "en": ""
+  "en": "Ahh, that hit the spot♪"
  },
  {
   "id": "s22.06CC",
@@ -741,7 +741,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そうね。{nl}そろそろ、デザートにしましょう。{nl}",
-  "en": ""
+  "en": "It did. Shall we move on to dessert?"
  },
  {
   "id": "s22.06DC",
@@ -753,7 +753,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "（まだ食うのか{sigh}）{nl}あの…………{nl}いつも、こんなに食べてるんですか？{nl}",
-  "en": ""
+  "en": "(There's more!?{sigh}) Um... Do you always eat this much?"
  },
  {
   "id": "s22.06F4",
@@ -765,7 +765,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そうよ？{nl}普通の量だと思うけど。{nl}",
-  "en": ""
+  "en": "Why, yes. It's a perfectly normal amount, I should think."
  },
  {
   "id": "s22.070C",
@@ -777,7 +777,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "まあ、普通よりは、{nl}ちょっと多いかもね。{nl}",
-  "en": ""
+  "en": "Well, maybe a little more than normal."
  },
  {
   "id": "s22.0720",
@@ -789,7 +789,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "それにしても、<name>って、{nl}意外と小食なのね。{nl}",
-  "en": ""
+  "en": "Still, <name>, you're a surprisingly light eater, aren't you?"
  },
  {
   "id": "s22.073C",
@@ -801,7 +801,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "私達の、半分くらいの量しか、{nl}食べてないでしょ。{nl}少し足りないんじゃないの？{nl}",
-  "en": ""
+  "en": "You only ate about half as much as we did, right? Sure that's enough for you?"
  },
  {
   "id": "s22.0750",
@@ -813,7 +813,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いえ、もう十分いただきました{sigh}{nl}",
-  "en": ""
+  "en": "No, really, I've had plenty{sigh}"
  },
  {
   "id": "s22.077C",
@@ -825,7 +825,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "どうも、ごちそうさまです。{nl}",
-  "en": ""
+  "en": "Thank you very much for the meal."
  },
  {
   "id": "s22.078C",
@@ -837,20 +837,19 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、いいわよ。{nl}また、今度一緒に、{nl}食事でもしましょうね。{nl}",
-  "en": ""
+  "en": "Oh, you're quite welcome. Let's get something to eat together again sometime."
  },
  {
   "id": "s22.07A8",
   "at": [
-   1960,
-   8944
+   1960
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "泉",
   "scene": 0,
   "jp": "それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Well then, see you around."
  },
  {
   "id": "s22.07BC",
@@ -862,7 +861,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "それにしても、すごい量だったな{sweat}{nl}",
-  "en": ""
+  "en": "Still, that was one serious amount of food{sweat}"
  },
  {
   "id": "s22.0814",
@@ -874,7 +873,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、<name>。{nl}",
-  "en": ""
+  "en": "Oh my, <name>."
  },
  {
   "id": "s22.0830",
@@ -886,7 +885,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "今から食事？{nl}",
-  "en": ""
+  "en": "Off to get something to eat?"
  },
  {
   "id": "s22.083C",
@@ -898,7 +897,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "うーん、どうしようかなって、{nl}考えてたところです。{nl}お二人は？{nl}",
-  "en": ""
+  "en": "Hmm, I was just trying to make up my mind about that. How about you two?"
  },
  {
   "id": "s22.0854",
@@ -910,7 +909,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "私たちは、いまさっき食べて来た{nl}ところなのよ。{nl}",
-  "en": ""
+  "en": "Oh, we actually just got back from eating."
  },
  {
   "id": "s22.0868",
@@ -922,7 +921,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "もうちょっと早ければ、{nl}また誘ったのに。{nl}ねえ、恵。{nl}",
-  "en": ""
+  "en": "If you'd come by a little sooner, we'd have dragged you along again. Right, Megumi?"
  },
  {
   "id": "s22.0884",
@@ -934,7 +933,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ええ、そうね。{nl}ごめんなさい、<name>。{nl}",
-  "en": ""
+  "en": "Yes, we would have. I'm sorry, <name>."
  },
  {
   "id": "s22.089C",
@@ -946,7 +945,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いえ、そんな。{nl}（またすごい量の{nl}　料理を食べたのかな？）{nl}",
-  "en": ""
+  "en": "Oh, no, don't worry about it. (I wonder if they put away another mountain of food?)"
  },
  {
   "id": "s22.08B4",
@@ -958,7 +957,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "また今度ね。{nl}それじゃあ。{nl}",
-  "en": ""
+  "en": "Another time, then. Goodbye for now."
  },
  {
   "id": "s22.08CC",
@@ -970,7 +969,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "じゃね。{nl}",
-  "en": ""
+  "en": "See ya!"
  },
  {
   "id": "s22.08F4",
@@ -982,7 +981,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、<name>も食事？{nl}",
-  "en": ""
+  "en": "Oh my, are you here for a meal too, <name>?"
  },
  {
   "id": "s22.0908",
@@ -994,7 +993,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いや、俺はもう食べました。{nl}恵さんは、今日も外食ですか？{nl}",
-  "en": ""
+  "en": "No, I've already eaten. Are you eating out again today, Megumi-san?"
  },
  {
   "id": "s22.0920",
@@ -1006,7 +1005,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "いえ。{nl}今日は、自分で作るの。{nl}泉も呼んでね。{nl}",
-  "en": ""
+  "en": "No, today I'm doing the cooking myself. I've invited Izumi, too."
  },
  {
   "id": "s22.0934",
@@ -1018,7 +1017,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "深見家って、たしか、{nl}ものすごく大きな屋敷ですよね？{nl}専属のシェフとかはいないの？{nl}",
-  "en": ""
+  "en": "The Fukami place is a gigantic mansion, isn't it? Don't you have your own private chef?"
  },
  {
   "id": "s22.0950",
@@ -1030,7 +1029,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "いるわよ。{nl}でも、たまには自分で調理するのも、{nl}楽しいわよ。{nl}",
-  "en": ""
+  "en": "We do. But it's fun to do the cooking myself once in a while."
  },
  {
   "id": "s22.0964",
@@ -1042,7 +1041,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "そうなんだ。{nl}",
-  "en": ""
+  "en": "Oh, I see."
  },
  {
   "id": "s22.0978",
@@ -1054,7 +1053,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "機会があったら、ごちそうするわね。{nl}それじゃあ、またね。{nl}",
-  "en": ""
+  "en": "I'll treat you to something if the chance comes up. See you later, then."
  },
  {
   "id": "s22.09A0",
@@ -1066,7 +1065,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あ、恵さん。こんにちは。{nl}",
-  "en": ""
+  "en": "Oh, Megumi-san. Hello."
  },
  {
   "id": "s22.09B0",
@@ -1078,7 +1077,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら………？{nl}どなた？{nl}",
-  "en": ""
+  "en": "Oh my...? And who might you be?"
  },
  {
   "id": "s22.09C0",
@@ -1090,7 +1089,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "えっ{sigh}{nl}{first}ですけど{sigh}{nl}",
-  "en": ""
+  "en": "Huh{sigh} It's me, {first}{sigh}"
  },
  {
   "id": "s22.09D8",
@@ -1102,7 +1101,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "まあ、ごめんなさいね。{nl}今日は、コンタクトをつけてないの{sigh}{nl}",
-  "en": ""
+  "en": "Goodness, I'm so sorry. I don't have my contacts in today{sigh}"
  },
  {
   "id": "s22.09E8",
@@ -1114,7 +1113,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あれれ？{nl}恵さんて、視力いくつですか？{nl}",
-  "en": ""
+  "en": "Wait, really? Just how bad is your eyesight, Megumi-san?"
  },
  {
   "id": "s22.0A00",
@@ -1126,7 +1125,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そうね。たしか………{nl}０．２くらいだったかしら。{nl}",
-  "en": ""
+  "en": "Let me see. I believe it was... somewhere around 20/100?"
  },
  {
   "id": "s22.0A10",
@@ -1138,7 +1137,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あ、なるほど。{nl}",
-  "en": ""
+  "en": "Oh, that explains it."
  },
  {
   "id": "s22.0A20",
@@ -1150,7 +1149,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "私は、予備のコンタクトを取りに{nl}家に戻るから。{nl}それじゃ、またね。{nl}",
-  "en": ""
+  "en": "I'm going home to get my spare contacts. See you later."
  },
  {
   "id": "s22.0A6C",
@@ -1162,7 +1161,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、泉。{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, Izumi. Is something the matter?"
  },
  {
   "id": "s22.0A7C",
@@ -1174,7 +1173,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "へ、泉さん？{nl}泉さんは、いませんけど？{nl}",
-  "en": ""
+  "en": "Huh, Izumi-san? Izumi-san isn't here, though."
  },
  {
   "id": "s22.0A94",
@@ -1186,7 +1185,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、もしかして<name>？{nl}",
-  "en": ""
+  "en": "Oh my, could that be you, <name>?"
  },
  {
   "id": "s22.0AB0",
@@ -1198,7 +1197,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ごめんなさい。{nl}泉と、間違えたわ{sigh}{nl}",
-  "en": ""
+  "en": "I'm sorry. I mistook you for Izumi{sigh}"
  },
  {
   "id": "s22.0AC0",
@@ -1210,7 +1209,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "もしかして、{nl}コンタクトをなくしたんですか？{nl}",
-  "en": ""
+  "en": "Don't tell me you've lost your contacts?"
  },
  {
   "id": "s22.0AD4",
@@ -1222,7 +1221,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "そうなのよ{sigh}{nl}注意はするんだけど、{nl}すぐ落とすのよね{sigh}{nl}",
-  "en": ""
+  "en": "I'm afraid so{sigh} I do try to be careful, but they just keep falling out{sigh}"
  },
  {
   "id": "s22.0AF0",
@@ -1234,7 +1233,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "早く、取りに帰らないと。{nl}それじゃ、またね。{nl}",
-  "en": ""
+  "en": "I'd better hurry home and get the others. See you later."
  },
  {
   "id": "s22.0B34",
@@ -1246,7 +1245,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、<name>。{nl}今日は、何かしら？{nl}",
-  "en": ""
+  "en": "Oh my, <name>. What brings you here today?"
  },
  {
   "id": "s22.0B4C",
@@ -1258,7 +1257,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いや、恵さんがここに来るのは、{nl}珍しいなって思って。{nl}",
-  "en": ""
+  "en": "Nothing, I just thought it was unusual to see you around here, Megumi-san."
  },
  {
   "id": "s22.0B60",
@@ -1270,7 +1269,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ええ。柊子に、予備のコンタクトを{nl}預けてあったから、取りに来たの。{nl}",
-  "en": ""
+  "en": "Yes, well, I left my spare contacts with Shuko, so I've come to pick them up."
  },
  {
   "id": "s22.0B70",
@@ -1282,7 +1281,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あれま、また落としたんですか{sigh}{nl}でも、よく俺だってわかりましたね。{nl}",
-  "en": ""
+  "en": "Uh-oh, did you drop them again{sigh} I'm impressed you could tell it was me, though."
  },
  {
   "id": "s22.0B88",
@@ -1294,7 +1293,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ふふ。動きやしぐさで、{nl}大体わかるようになったわ。{nl}",
-  "en": ""
+  "en": "Hehe. I've learned to tell who you are by your movements and mannerisms."
  },
  {
   "id": "s22.0BA0",
@@ -1306,7 +1305,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "あれ？{nl}珍しい組み合わせだね。{nl}何かあったの？{nl}",
-  "en": ""
+  "en": "Huh? Now there's a pair you don't see every day. Something up?"
  },
  {
   "id": "s22.0BB8",
@@ -1318,7 +1317,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "コンタクトを落としちゃったのよ。{nl}あなたに預けてある予備を、{nl}取りに来たんだけど。{nl}",
-  "en": ""
+  "en": "I dropped my contacts. I came for the spare pair I left with you."
  },
  {
   "id": "s22.0BD0",
@@ -1330,7 +1329,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "あ、あれね。{nl}ちょっと待ってて。{nl}",
-  "en": ""
+  "en": "Oh, those! Hang on a sec!"
  },
  {
   "id": "s22.0BF4",
@@ -1342,7 +1341,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "ごめん{sigh}{nl}家に忘れてきちゃった{sigh}{nl}",
-  "en": ""
+  "en": "Sorry{sigh} I left them at home{sigh}"
  },
  {
   "id": "s22.0C04",
@@ -1354,7 +1353,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "…………………",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s22.0C14",
@@ -1366,7 +1365,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "ごめんなさい…………{nl}",
-  "en": ""
+  "en": "I'm really sorry..."
  },
  {
   "id": "s22.0C28",
@@ -1378,7 +1377,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "いいわ。{nl}家に取りに戻るから。{nl}またね。{nl}",
-  "en": ""
+  "en": "It's all right. I'll go back to the house for them. See you later."
  },
  {
   "id": "s22.0C44",
@@ -1390,7 +1389,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "うん、それじゃ………{nl}",
-  "en": ""
+  "en": "Okay, see you..."
  },
  {
   "id": "s22.0C6C",
@@ -1402,7 +1401,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "あら、<name>。{nl}ちょうど良かったわ。{nl}聞きたいことがあったの。{nl}",
-  "en": ""
+  "en": "Oh, <name>! Perfect timing. There's something I wanted to ask you."
  },
  {
   "id": "s22.0C88",
@@ -1414,7 +1413,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "俺にですか？{nl}",
-  "en": ""
+  "en": "Ask me?"
  },
  {
   "id": "s22.0C9C",
@@ -1426,7 +1425,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "恵ってさ、すっごくスタイルがいいと{nl}思わない？{nl}",
-  "en": ""
+  "en": "Megumi's got an absolutely fabulous figure, don't you think?"
  },
  {
   "id": "s22.0CAC",
@@ -1438,7 +1437,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "い、いきなり何を………{sigh}{nl}",
-  "en": ""
+  "en": "Wh-where did that come from...{sigh}"
  },
  {
   "id": "s22.0CC0",
@@ -1450,7 +1449,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "実はね、知り合いから、{nl}恵をモデルに使えないかって話が{nl}来たんだけどさ。{nl}",
-  "en": ""
+  "en": "Well, you see, someone I know came to me asking if they could use Megumi as a model."
  },
  {
   "id": "s22.0CD4",
@@ -1462,7 +1461,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "へえ、すごいですね。{nl}",
-  "en": ""
+  "en": "Wow, that's amazing."
  },
  {
   "id": "s22.0CE8",
@@ -1474,7 +1473,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "ところが、すごい関門があるのよ。{nl}",
-  "en": ""
+  "en": "Ah, but there's one monster of an obstacle in the way."
  },
  {
   "id": "s22.0CF4",
@@ -1486,7 +1485,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "関門？{nl}",
-  "en": ""
+  "en": "An obstacle?"
  },
  {
   "id": "s22.0D08",
@@ -1498,7 +1497,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "恵の父親が許さないのよ。{nl}父親さえ許してくれれば、{nl}すぐにでもデビューできるんだけど。{nl}",
-  "en": ""
+  "en": "Megumi's father won't allow it. If he'd only say yes, she could make her debut tomorrow."
  },
  {
   "id": "s22.0D20",
@@ -1510,7 +1509,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "やっぱ厳しくってね。{nl}",
-  "en": ""
+  "en": "He's a strict one, all right."
  },
  {
   "id": "s22.0D2C",
@@ -1522,7 +1521,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "そんなに厳しい父親なんですか？{nl}",
-  "en": ""
+  "en": "Is her father really that strict?"
  },
  {
   "id": "s22.0D3C",
@@ -1534,7 +1533,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "なかなかに厳しいわよ。{nl}もし、恵をねらうんだったら、{nl}注意した方がいいわよ♪{nl}",
-  "en": ""
+  "en": "Oh, he's pretty fierce. So if you've got your eye on Megumi, you'd better watch out♪"
  },
  {
   "id": "s22.0D50",
@@ -1546,7 +1545,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "い、泉さん{sigh}{nl}",
-  "en": ""
+  "en": "I-Izumi-san{sigh}"
  },
  {
   "id": "s22.0D64",
@@ -1558,7 +1557,7 @@
   "speaker": "泉",
   "scene": 0,
   "jp": "冗談よ。{nl}それじゃね。{nl}",
-  "en": ""
+  "en": "Just kidding! See you later."
  },
  {
   "id": "s22.0DB0",
@@ -1570,7 +1569,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、どうかしたの？{nl}",
-  "en": ""
+  "en": "Oh, is something the matter?"
  },
  {
   "id": "s22.0DBC",
@@ -1582,7 +1581,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いや、実はちょっと、{nl}聞きたいことがあって。{nl}",
-  "en": ""
+  "en": "Well, actually, there's something I wanted to ask you."
  },
  {
   "id": "s22.0DD0",
@@ -1594,7 +1593,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "何かしら？{nl}",
-  "en": ""
+  "en": "What might that be?"
  },
  {
   "id": "s22.0DDC",
@@ -1606,7 +1605,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "恵さんに、モデルの話があったって{nl}聞いたんですけど。{nl}",
-  "en": ""
+  "en": "I heard you got an offer to work as a model, Megumi-san."
  },
  {
   "id": "s22.0DF0",
@@ -1618,7 +1617,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ふふ、情報源は泉ね。{nl}",
-  "en": ""
+  "en": "Hehe, and your source would be Izumi."
  },
  {
   "id": "s22.0DFC",
@@ -1630,7 +1629,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ええ、まあ。{nl}",
-  "en": ""
+  "en": "Yeah, more or less."
  },
  {
   "id": "s22.0E0C",
@@ -1642,7 +1641,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "話が来たのは本当よ。{nl}でも、私には無理ね。{nl}時々、泉がうらやましく思うわ。{nl}",
-  "en": ""
+  "en": "It's true that there was an offer. But it's out of the question for me. Sometimes I do envy Izumi."
  },
  {
   "id": "s22.0E24",
@@ -1654,7 +1653,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "自分の好きなように行動して、{nl}しっかりとした将来をみすえて……{nl}",
-  "en": ""
+  "en": "She does just as she likes, and still has her eyes firmly on her future..."
  },
  {
   "id": "s22.0E3C",
@@ -1666,7 +1665,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あ、ごめんなさい。{nl}こんな話をしても{nl}面白くないものね。{nl}",
-  "en": ""
+  "en": "Oh, forgive me. This can't be a very interesting topic for you."
  },
  {
   "id": "s22.0E58",
@@ -1678,7 +1677,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "モデルの話は断ったわ。{nl}仕方ないものね。{nl}",
-  "en": ""
+  "en": "I turned the modeling offer down. There was really no other choice."
  },
  {
   "id": "s22.0E68",
@@ -1690,7 +1689,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "そうなんですか。{nl}泉さん、がっかりしてませんでした？{nl}",
-  "en": ""
+  "en": "Oh, I see. Wasn't Izumi-san disappointed?"
  },
  {
   "id": "s22.0E80",
@@ -1702,7 +1701,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "大丈夫よ。{nl}彼女は、わかってくれてるから。{nl}",
-  "en": ""
+  "en": "It's all right. She understands how things are for me."
  },
  {
   "id": "s22.0E98",
@@ -1714,7 +1713,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Well, I'll see you around."
  },
  {
   "id": "s22.0EC0",
@@ -1726,7 +1725,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ふふふ、いつも元気ね。{nl}",
-  "en": ""
+  "en": "Hehehe, you're always so full of energy."
  },
  {
   "id": "s22.0ECC",
@@ -1738,7 +1737,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "それだけが取り柄ですよ。{nl}",
-  "en": ""
+  "en": "It's the only thing I've got going for me."
  },
  {
   "id": "s22.0EE0",
@@ -1750,7 +1749,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "あら、そうでもないわよ。{nl}",
-  "en": ""
+  "en": "Oh, I wouldn't say that."
  },
  {
   "id": "s22.0EF0",
@@ -1762,7 +1761,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "ねえ、もしも私が、{nl}モデルとかやっていたら、{nl}あなたはどう思うかしら。{nl}",
-  "en": ""
+  "en": "Tell me, if I did do something like modeling, what would you think of me?"
  },
  {
   "id": "s22.0F04",
@@ -1774,7 +1773,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "綺麗だと思いますよ。{nl}俺、憧れちゃいます。{nl}",
-  "en": ""
+  "en": "I think you'd be beautiful. I'd be your biggest admirer."
  },
  {
   "id": "s22.0F18",
@@ -1786,7 +1785,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "本当。{nl}ありがとう。{nl}",
-  "en": ""
+  "en": "Really? Thank you."
  },
  {
   "id": "s22.0F30",
@@ -1798,7 +1797,7 @@
   "speaker": "恵",
   "scene": 0,
   "jp": "私も少し、元気が出たわ。{nl}それじゃ、また会いましょう。{nl}",
-  "en": ""
+  "en": "Now you've cheered me up a little, too. I hope I see you again soon."
  },
  {
   "id": "s22.0F5C",
@@ -1810,7 +1809,7 @@
   "speaker": "朱美",
   "scene": 0,
   "jp": "やっ、<name>。{nl}もしかして、今、暇人？{nl}",
-  "en": ""
+  "en": "Hey, <name>! You wouldn't happen to have, like, nothing to do right now?"
  },
  {
   "id": "s22.0F74",
@@ -1822,7 +1821,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "俺はね………{nl}",
-  "en": ""
+  "en": "Me? Well..."
  },
  {
   "id": "s22.0F84",
@@ -1834,7 +1833,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "暇人である",
-  "en": ""
+  "en": "I've got nothing to do"
  },
  {
   "id": "s22.0F88",
@@ -1846,7 +1845,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "今日は予定がある",
-  "en": ""
+  "en": "I've got plans today"
  },
  {
   "id": "s22.0FAC",
@@ -1858,7 +1857,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "ならさ、{nl}今から、深見製菓の工場に行かない？{nl}柊子達が、案内してくれるんだって。{nl}",
-  "en": ""
+  "en": "Then c'mon, wanna go to the Fukami Confectionery factory? Shuko and them are gonna show us around!"
  },
  {
   "id": "s22.0FC0",
@@ -1870,7 +1869,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "お菓子工場か。{nl}一度、行ってみるのも面白そうだね。{nl}",
-  "en": ""
+  "en": "A sweets factory, huh? Might be fun to see one for once."
  },
  {
   "id": "s22.0FD8",
@@ -1882,7 +1881,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "でしょ。{nl}今から行こう♪{nl}",
-  "en": ""
+  "en": "Right? So let's go, like, now♪"
  },
  {
   "id": "s22.0FE8",
@@ -1894,7 +1893,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "お、おいおい………{nl}",
-  "en": ""
+  "en": "H-hey, hold on..."
  },
  {
   "id": "s22.1008",
@@ -1906,7 +1905,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "あ、そうなんだ。{nl}ならいいわ。{nl}ばいばーい。{nl}",
-  "en": ""
+  "en": "Oh, you do? 'Kay, never mind, then. Bye-bye!"
  },
  {
   "id": "s22.103C",
@@ -1918,7 +1917,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "さ、着いたよ。{nl}",
-  "en": ""
+  "en": "Ta-da, here we are!"
  },
  {
   "id": "s22.1048",
@@ -1930,7 +1929,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "強引なやつだなぁ………{nl}",
-  "en": ""
+  "en": "You sure don't take no for an answer..."
  },
  {
   "id": "s22.105C",
@@ -1942,7 +1941,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "だって、暇なんでしょ？{nl}だったら、いいじゃん。{nl}",
-  "en": ""
+  "en": "Well, you've got nothing to do, right? So what's the problem?"
  },
  {
   "id": "s22.106C",
@@ -1954,7 +1953,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "うーむ……{nl}まあいいや。{nl}",
-  "en": ""
+  "en": "Hmm... Oh, well, why not."
  },
  {
   "id": "s22.1084",
@@ -1966,7 +1965,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "あっれー？{nl}<name>も来たんだ。{nl}まあいいや。{nl}こっちだよ。{nl}",
-  "en": ""
+  "en": "Huuuh? You came too, <name>? Oh well, the more the merrier! It's this way!"
  },
  {
   "id": "s22.10C0",
@@ -1978,7 +1977,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "へえ、お菓子工場って、{nl}こうなってるんだ………{nl}",
-  "en": ""
+  "en": "Wow, so this is what a sweets factory looks like inside..."
  },
  {
   "id": "s22.10D8",
@@ -1990,7 +1989,7 @@
   "speaker": "遥",
   "scene": 1,
   "jp": "あれ、<name>？{nl}どうして、ここにいるですか？{nl}",
-  "en": ""
+  "en": "Oh, <name>? Why are you here?"
  },
  {
   "id": "s22.10F0",
@@ -2002,7 +2001,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ちょっと、見学に来たんだ。{nl}",
-  "en": ""
+  "en": "I just came to take a look around."
  },
  {
   "id": "s22.1104",
@@ -2014,7 +2013,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "ほら、恵姉さんが、新製品の試食を{nl}するっていってるからさ。{nl}人数は多いほうがいいでしょ？{nl}",
-  "en": ""
+  "en": "See, Megumi-neesan said we're gonna taste-test a new product. The more people the better, right?"
  },
  {
   "id": "s22.1120",
@@ -2026,7 +2025,7 @@
   "speaker": "遥",
   "scene": 1,
   "jp": "それは、犠牲者は多い方がいいって{nl}事ですか？{nl}",
-  "en": ""
+  "en": "Do you mean, the more victims the better?"
  },
  {
   "id": "s22.1138",
@@ -2038,7 +2037,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "えっ？{nl}なんで？？{nl}",
-  "en": ""
+  "en": "Huh? How come??"
  },
  {
   "id": "s22.1150",
@@ -2050,7 +2049,7 @@
   "speaker": "遥",
   "scene": 1,
   "jp": "柊子お姉ちゃんは、{nl}恵お姉ちゃんの作った料理の味を{nl}知らないですか？{nl}",
-  "en": ""
+  "en": "Shuko-oneechan, do you not know what Megumi-oneechan's cooking tastes like?"
  },
  {
   "id": "s22.116C",
@@ -2062,7 +2061,7 @@
   "speaker": "遥",
   "scene": 1,
   "jp": "あれは猛毒ですよ。{nl}",
-  "en": ""
+  "en": "It is deadly poison."
  },
  {
   "id": "s22.117C",
@@ -2074,7 +2073,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "何が、何ですって………？{nl}",
-  "en": ""
+  "en": "Excuse me, what was that...?"
  },
  {
   "id": "s22.1190",
@@ -2086,7 +2085,7 @@
   "speaker": "遥",
   "scene": 1,
   "jp": "その声は………{nl}恵………お姉ちゃん……………？{nl}",
-  "en": ""
+  "en": "That voice... Megumi... Megumi-oneechan...?"
  },
  {
   "id": "s22.11A8",
@@ -2098,7 +2097,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "遥！{nl}",
-  "en": ""
+  "en": "Haruka!"
  },
  {
   "id": "s22.11B8",
@@ -2110,7 +2109,7 @@
   "speaker": "遥",
   "scene": 1,
   "jp": "は、遥は帰るです！！！{nl}",
-  "en": ""
+  "en": "H-Haruka is going home!!!"
  },
  {
   "id": "s22.11D0",
@@ -2122,7 +2121,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "ふふ……遥ったら。{nl}",
-  "en": ""
+  "en": "Hehe... Oh, Haruka."
  },
  {
   "id": "s22.11E0",
@@ -2134,7 +2133,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "ねえ、恵姉さん？{nl}ウチの製品って、{nl}恵姉さんが原案出してるの？{nl}",
-  "en": ""
+  "en": "Hey, Megumi-neesan? Are you the one who comes up with our products?"
  },
  {
   "id": "s22.11F8",
@@ -2146,7 +2145,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "いつもは違うわよ。{nl}でも、今回は私も作ってみたの。{nl}",
-  "en": ""
+  "en": "Not usually, no. But this time I tried my hand at making some, too."
  },
  {
   "id": "s22.1208",
@@ -2158,7 +2157,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "へえ～………{nl}（恵さんって、{nl}　お菓子も作るんだ………）{nl}",
-  "en": ""
+  "en": "Ohhh... (So Megumi-san makes sweets, too...)"
  },
  {
   "id": "s22.1220",
@@ -2170,7 +2169,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "ちょっと待っててね。{nl}私が作ったおまんじゅうを、{nl}持ってきてあげるから。{nl}",
-  "en": ""
+  "en": "Wait here just a moment. I'll go and bring you the manju I made."
  },
  {
   "id": "s22.1244",
@@ -2182,7 +2181,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "ねえ、さっき遥が言ってたこと、{nl}どういう意味だろ？{nl}",
-  "en": ""
+  "en": "Hey, what do you think Haruka meant by what she said just now?"
  },
  {
   "id": "s22.1254",
@@ -2194,7 +2193,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "さぁ？{nl}とにかく、食べてみればわかるよ。{nl}",
-  "en": ""
+  "en": "Who knows? Anyway, we'll find out once we try one."
  },
  {
   "id": "s22.1268",
@@ -2206,7 +2205,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "そだね。{nl}でも、なーんか気になるんだよね。{nl}",
-  "en": ""
+  "en": "Yeah, true. But something about it's really bugging me."
  },
  {
   "id": "s22.127C",
@@ -2218,7 +2217,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "まあ、危険物ってことはないでしょ。{nl}",
-  "en": ""
+  "en": "Oh, c'mon, it's not like they're gonna be hazardous."
  },
  {
   "id": "s22.1290",
@@ -2230,7 +2229,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "おまたせ。{nl}さあ、どれでも好きなのをどうぞ。{nl}",
-  "en": ""
+  "en": "Thank you for waiting. Now then, please help yourselves to any you like."
  },
  {
   "id": "s22.12A0",
@@ -2242,7 +2241,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "へぇ、いろんな種類があるなぁ。{nl}カラフルで、見た目からして奇麗だ。{nl}",
-  "en": ""
+  "en": "Wow, there are all kinds. They're so colorful, they're pretty just to look at."
  },
  {
   "id": "s22.12B4",
@@ -2254,7 +2253,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "じゃあ、早速、食べてみようよ。{nl}",
-  "en": ""
+  "en": "Okay, let's dig right in!"
  },
  {
   "id": "s22.12D0",
@@ -2266,7 +2265,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "では柊子からどうぞ",
-  "en": ""
+  "en": "You go first, Shuko"
  },
  {
   "id": "s22.12D4",
@@ -2278,7 +2277,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "朱美はどれを食べる？",
-  "en": ""
+  "en": "Which one do you want, Akemi?"
  },
  {
   "id": "s22.12D8",
@@ -2290,7 +2289,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "俺が１つ食べてみよう",
-  "en": ""
+  "en": "I'll try one myself"
  },
  {
   "id": "s22.1310",
@@ -2302,7 +2301,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "うー……ちょっと不安だけど。{nl}（ぱく）{nl}",
-  "en": ""
+  "en": "Ugh... I'm kinda nervous about this. (Chomp)"
  },
  {
   "id": "s22.1324",
@@ -2314,7 +2313,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "どお？{nl}",
-  "en": ""
+  "en": "Sooo?"
  },
  {
   "id": "s22.1338",
@@ -2326,7 +2325,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "くぅ～～～………{nl}",
-  "en": ""
+  "en": "Nnnngh..."
  },
  {
   "id": "s22.1344",
@@ -2338,7 +2337,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "どうした、柊子？{nl}",
-  "en": ""
+  "en": "What's wrong, Shuko?"
  },
  {
   "id": "s22.1354",
@@ -2350,7 +2349,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "うわっ！{nl}",
-  "en": ""
+  "en": "Whoa!"
  },
  {
   "id": "s22.1378",
@@ -2362,7 +2361,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "恵姉さん！！{nl}この異常な物質は何！！！{nl}",
-  "en": ""
+  "en": "Megumi-neesan!! What IS this freaky substance!!!"
  },
  {
   "id": "s22.138C",
@@ -2374,7 +2373,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "何って……おまんじゅうよ？{nl}",
-  "en": ""
+  "en": "What is it...? It's a manju, of course."
  },
  {
   "id": "s22.139C",
@@ -2386,7 +2385,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "何がおまんじゅうよ！{nl}いったい、どうやったら、{nl}これが食べ物と思えるのよ！{nl}",
-  "en": ""
+  "en": "That's no manju! How on earth could you ever think this was food!"
  },
  {
   "id": "s22.13B4",
@@ -2398,7 +2397,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "そもそも、何を入れたの！？{nl}",
-  "en": ""
+  "en": "What did you even put in it!?"
  },
  {
   "id": "s22.13C4",
@@ -2410,7 +2409,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "えーっとね………{nl}",
-  "en": ""
+  "en": "Let me see..."
  },
  {
   "id": "s22.13D4",
@@ -2422,7 +2421,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "サバのお刺し身と餡子でしょ。{nl}それとお酢とみりんで調理して、{nl}隠し味に………{nl}",
-  "en": ""
+  "en": "There's mackerel sashimi and sweet bean paste. I cooked those with vinegar and mirin, and then my secret ingredient..."
  },
  {
   "id": "s22.13EC",
@@ -2434,7 +2433,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "もういいよ{sweat}{nl}",
-  "en": ""
+  "en": "Okay, I've heard enough{sweat}"
  },
  {
   "id": "s22.13F8",
@@ -2446,7 +2445,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "どうやら、食べなくて正解だったな{sweat}{nl}なあ、朱美…………{nl}朱美？{nl}うわっ！{nl}朱美が倒れてる！{nl}も、もしかして、食べたのか！？{nl}しっかりしろ、朱美～！！！{nl}",
-  "en": ""
+  "en": "Looks like not eating it was the right call{sweat} Right, Akemi...? Akemi? Whoa! Akemi's collapsed! D-don't tell me you ate one!? Hang in there, Akemiii!!!"
  },
  {
   "id": "s22.1428",
@@ -2459,7 +2458,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "あ…………{nl}死んだおじいちゃんが呼んでる………{nl}",
-  "en": ""
+  "en": "Ahh... My dead grandpa's calling me..."
  },
  {
   "id": "s22.1450",
@@ -2471,7 +2470,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "どれどれ………{nl}じゃあ、この一番大きいのに決めた。{nl}（ぱく）{nl}",
-  "en": ""
+  "en": "Let's see, let's see... 'Kay, I'm going for this one, the biggest! (Chomp)"
  },
  {
   "id": "s22.1468",
@@ -2483,7 +2482,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "どう？{nl}",
-  "en": ""
+  "en": "How is it?"
  },
  {
   "id": "s22.1478",
@@ -2495,7 +2494,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "s22.149C",
@@ -2507,7 +2506,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "あ、朱美！？{nl}どうしたの！？{nl}",
-  "en": ""
+  "en": "Ah, Akemi!? What's wrong!?"
  },
  {
   "id": "s22.14B0",
@@ -2520,7 +2519,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "恵姉さん！{nl}いったい、何を食べさせたのよ！！{nl}",
-  "en": ""
+  "en": "Megumi-neesan! What in the world did you feed them!!"
  },
  {
   "id": "s22.14C4",
@@ -2533,7 +2532,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "ふ、普通のお菓子よ{sigh}{nl}普通の…………{nl}",
-  "en": ""
+  "en": "J-just an ordinary sweet{sigh} Perfectly ordinary..."
  },
  {
   "id": "s22.14D4",
@@ -2545,7 +2544,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "しっかりしろ！{nl}朱美！！{nl}",
-  "en": ""
+  "en": "Hang in there! Akemi!!"
  },
  {
   "id": "s22.151C",
@@ -2557,7 +2556,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "朱美、大丈夫？{nl}意識はしっかりしてる？{nl}",
-  "en": ""
+  "en": "Akemi, you okay? Is your head clear?"
  },
  {
   "id": "s22.1534",
@@ -2569,7 +2568,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "うん、もう大丈夫。{nl}少し、めまいがするだけ。{nl}",
-  "en": ""
+  "en": "Yeah, I'm fine now. Just a little dizzy, that's all."
  },
  {
   "id": "s22.154C",
@@ -2582,7 +2581,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "ごめんね………{nl}ウチのお菓子が、{nl}全部あんなのだとは、思わないでね{sigh}{nl}",
-  "en": ""
+  "en": "I'm sorry... Just don't go thinking all our sweets are like that, okay{sigh}"
  },
  {
   "id": "s22.1568",
@@ -2595,7 +2594,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "これ、お詫びね。{nl}ウチのお菓子。{nl}製品版だから味は保証するよ。{nl}",
-  "en": ""
+  "en": "Here, this is to say sorry. Some of our sweets. They're the ones we sell, so I guarantee they taste good!"
  },
  {
   "id": "s22.1584",
@@ -2607,7 +2606,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "わるいわね。{nl}",
-  "en": ""
+  "en": "Aw, you didn't have to."
  },
  {
   "id": "s22.1590",
@@ -2619,7 +2618,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "家まで送ろうか。{nl}",
-  "en": ""
+  "en": "Want me to walk you home?"
  },
  {
   "id": "s22.15A0",
@@ -2631,7 +2630,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "いいよ、いいよ{sigh}{nl}もう、すっかり治ったから。{nl}それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Nah, no need, no need{sigh} I'm, like, totally cured already. See ya!"
  },
  {
   "id": "s22.15B4",
@@ -2643,7 +2642,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ああ、俺もそろそろ帰ろう。{nl}",
-  "en": ""
+  "en": "Yeah, I should get going, too."
  },
  {
   "id": "s22.15C8",
@@ -2655,7 +2654,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "うん。{nl}それじゃ、おやすみ。{nl}",
-  "en": ""
+  "en": "Okay. Well, good night!"
  },
  {
   "id": "s22.15F4",
@@ -2667,7 +2666,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "どれどれ、では早速。{nl}（ぱく）{nl}…………………{nl}ぐっ！{nl}",
-  "en": ""
+  "en": "Let's see here. Don't mind if I do. (Chomp) ... Urk!"
  },
  {
   "id": "s22.1610",
@@ -2679,7 +2678,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "どう？{nl}おいしい？{nl}",
-  "en": ""
+  "en": "How is it? Is it good?"
  },
  {
   "id": "s22.1620",
@@ -2691,7 +2690,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "どうっと、い、言われましても………{nl}何と……いうか、{nl}け、形容しがたい、あ、味で………{nl}言うなれば、生ゴミ……いや、{nl}ナチュラルな食感で………{nl}",
-  "en": ""
+  "en": "H-how is it? W-well, it's... how can I put this... a t-taste that defies description... You might call it raw garb-- I mean, a naturally raw texture..."
  },
  {
   "id": "s22.1644",
@@ -2703,7 +2702,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "うんうん。{nl}",
-  "en": ""
+  "en": "Yes, yes, go on."
  },
  {
   "id": "s22.1650",
@@ -2715,7 +2714,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "こ、個性的な、しょ、食材の……{nl}う……吐きそ……ハーモニーが、{nl}なかなか…………{nl}",
-  "en": ""
+  "en": "A h-harmony of... urgh... gonna hurl... h-highly individual ingredients... It's really quite..."
  },
  {
   "id": "s22.166C",
@@ -2727,7 +2726,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "大丈夫？{nl}顔、緑色だよ。{nl}",
-  "en": ""
+  "en": "You okay? Your face is all green."
  },
  {
   "id": "s22.167C",
@@ -2739,7 +2738,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "と、と、と、とても……おいし……{nl}",
-  "en": ""
+  "en": "It's v-v-v-very... delish..."
  },
  {
   "id": "s22.1694",
@@ -2751,7 +2750,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "ちょ、ちょっと{sigh}{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "H-hey, whoa{sigh} What's wrong?"
  },
  {
   "id": "s22.16E8",
@@ -2763,7 +2762,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "あ、もう動ける？{nl}",
-  "en": ""
+  "en": "Oh, can you move again?"
  },
  {
   "id": "s22.16F4",
@@ -2775,7 +2774,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ああ。{nl}あまりの味に、{nl}ちょっと気が遠くなってしまった{sigh}{nl}",
-  "en": ""
+  "en": "Yeah. The taste was so incredible, I kind of blacked out for a second{sigh}"
  },
  {
   "id": "s22.1710",
@@ -2787,7 +2786,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "あたし、食べなくてよかったわ{sigh}{nl}",
-  "en": ""
+  "en": "Man, am I glad I didn't eat any{sigh}"
  },
  {
   "id": "s22.1754",
@@ -2799,7 +2798,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ああ、ありがとう。{nl}",
-  "en": ""
+  "en": "Oh, thank you."
  },
  {
   "id": "s22.1764",
@@ -2811,7 +2810,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "家まで、送ろうか？{nl}",
-  "en": ""
+  "en": "Want us to walk you home?"
  },
  {
   "id": "s22.1770",
@@ -2823,7 +2822,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "いや、もう大丈夫だから。{nl}それじゃ、そろそろ帰るね。{nl}",
-  "en": ""
+  "en": "No, I'm all right now. Well, I'd better be heading home."
  },
  {
   "id": "s22.1784",
@@ -2835,7 +2834,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "うん、わかった。{nl}それじゃ、またね。{nl}",
-  "en": ""
+  "en": "Okay, gotcha. See you later!"
  },
  {
   "id": "s22.179C",
@@ -2847,7 +2846,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "ばいばーい。{nl}",
-  "en": ""
+  "en": "Bye-byeee!"
  },
  {
   "id": "s22.17C8",
@@ -2859,7 +2858,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "<name>やるじゃない！{nl}",
-  "en": ""
+  "en": "<name>, you sly dog!"
  },
  {
   "id": "s22.17E0",
@@ -2871,7 +2870,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "あの難攻不落の恵さんと、{nl}デートするなんて。{nl}",
-  "en": ""
+  "en": "I mean, a date with Megumi-san, the impregnable fortress herself!"
  },
  {
   "id": "s22.17F0",
@@ -2883,7 +2882,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "（なんだ、なんだ？）{nl}",
-  "en": ""
+  "en": "(What? What's going on?)"
  },
  {
   "id": "s22.1804",
@@ -2895,7 +2894,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "これこれ。{nl}",
-  "en": ""
+  "en": "This, this! Look!"
  },
  {
   "id": "s22.1824",
@@ -2907,7 +2906,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "（あっ、「週刊ＵＰＡ！」だ。{nl}恵さんとデートした時に、{nl}撮られた写真が載ってるのか……）{nl}",
-  "en": ""
+  "en": "(Ah, it's Weekly UPA! Did they print the photo they took on my date with Megumi-san...?)"
  },
  {
   "id": "s22.1840",
@@ -2919,7 +2918,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "この右端に写ってるの、{nl}<name>でしょ。{nl}",
-  "en": ""
+  "en": "This guy here on the right edge, that's you, isn't it, <name>?"
  },
  {
   "id": "s22.1858",
@@ -2931,7 +2930,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "街で会ったときに、{nl}同じ服を着ているのみたもん。{nl}",
-  "en": ""
+  "en": "I've totally seen you wearing those same clothes when I ran into you in town."
  },
  {
   "id": "s22.186C",
@@ -2943,7 +2942,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "どう？{nl}柊子のお姉さんと{nl}デートした感想は？{nl}",
-  "en": ""
+  "en": "Sooo? How was your date with Shuko's big sister?"
  },
  {
   "id": "s22.1884",
@@ -2955,7 +2954,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "やっぱりおっぱいは、{nl}ドーン！っておっきかった？{nl}",
-  "en": ""
+  "en": "Was her chest really, like, as huge as it looks? Ka-BOOM!"
  },
  {
   "id": "s22.1898",
@@ -2967,7 +2966,7 @@
   "speaker": "智恵",
   "scene": 2,
   "jp": "朱美、下品{sweat}{nl}",
-  "en": ""
+  "en": "Akemi, don't be vulgar{sweat}"
  },
  {
   "id": "s22.18A8",
@@ -2979,7 +2978,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "最近は、わかんないけど、{nl}軽くＤカップはあるよ。{nl}うらやましいよね～。{nl}",
-  "en": ""
+  "en": "Dunno about lately, but she's a D cup, easy. Man, I'm jealous!"
  },
  {
   "id": "s22.18C0",
@@ -2991,7 +2990,7 @@
   "speaker": "智恵",
   "scene": 2,
   "jp": "柊子、自分のお姉さんでしょ{sweat}{nl}",
-  "en": ""
+  "en": "Shuko, that is your own sister{sweat}"
  },
  {
   "id": "s22.18D8",
@@ -3003,7 +3002,7 @@
   "speaker": "朱美",
   "scene": 2,
   "jp": "あー、まだ読み終わってないのに！{nl}",
-  "en": ""
+  "en": "Heyyy, I wasn't done reading that!"
  },
  {
   "id": "s22.18E4",
@@ -3015,7 +3014,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "悪い。ちょっと貸しといて。{nl}（恵さん知ってるのかな………）{nl}",
-  "en": ""
+  "en": "Sorry, let me borrow it for a bit. (I wonder if Megumi-san knows about this...)"
  },
  {
   "id": "s22.197C",
@@ -3027,7 +3026,7 @@
   "speaker": "泉",
   "scene": 2,
   "jp": "あら、<name>。{nl}",
-  "en": ""
+  "en": "Oh, <name>."
  },
  {
   "id": "s22.1998",
@@ -3039,7 +3038,7 @@
   "speaker": "泉",
   "scene": 2,
   "jp": "雑誌見たわよ。{nl}結構やるじゃないの。{nl}もう恵には会ったのかしら？{nl}",
-  "en": ""
+  "en": "I saw the magazine. You're quite the operator, aren't you? Have you seen Megumi yet?"
  },
  {
   "id": "s22.19AC",
@@ -3051,7 +3050,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "いえ、まだなんです。{nl}恵さんは？{nl}",
-  "en": ""
+  "en": "No, not yet. Where is Megumi-san?"
  },
  {
   "id": "s22.19C4",
@@ -3063,7 +3062,7 @@
   "speaker": "泉",
   "scene": 2,
   "jp": "さあ？{nl}校内には居ると思うけど？{nl}",
-  "en": ""
+  "en": "Who knows? I think she's somewhere on campus, though."
  },
  {
   "id": "s22.19D8",
@@ -3075,7 +3074,7 @@
   "speaker": "泉",
   "scene": 2,
   "jp": "見かけたら、<name>が{nl}探してたって、伝えとくわね。{nl}それじゃ。{nl}",
-  "en": ""
+  "en": "If I spot her, I'll tell her <name> was looking for her. See you!"
  },
  {
   "id": "s22.1A10",
@@ -3087,7 +3086,7 @@
   "speaker": "遥",
   "scene": 2,
   "jp": "あ、<name>です。{nl}",
-  "en": ""
+  "en": "Ah, it is <name>."
  },
  {
   "id": "s22.1A24",
@@ -3099,7 +3098,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "あ、遥ちゃん。{nl}恵さんを知らない？{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan. Have you seen Megumi-san?"
  },
  {
   "id": "s22.1A3C",
@@ -3111,7 +3110,7 @@
   "speaker": "遥",
   "scene": 2,
   "jp": "恵お姉ちゃんなら、{nl}大学部ではないですか？{nl}",
-  "en": ""
+  "en": "Would Megumi-oneechan not be over at the university?"
  },
  {
   "id": "s22.1A4C",
@@ -3123,7 +3122,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "そうだな。{nl}ありがとう、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Good point. Thanks, Haruka-chan."
  },
  {
   "id": "s22.1A60",
@@ -3135,7 +3134,7 @@
   "speaker": "遥",
   "scene": 2,
   "jp": "では遥は、もう行くですね。{nl}",
-  "en": ""
+  "en": "Then Haruka will be going now."
  },
  {
   "id": "s22.1A88",
@@ -3147,7 +3146,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "<name>、ちょうど良かったわ。{nl}ちょっと喫茶店に行かない？{nl}",
-  "en": ""
+  "en": "<name>, what perfect timing. Would you care to come to a cafe with me?"
  },
  {
   "id": "s22.1A9C",
@@ -3159,7 +3158,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "あ、はい。{nl}",
-  "en": ""
+  "en": "Oh, sure."
  },
  {
   "id": "s22.1ACC",
@@ -3171,7 +3170,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "これは、もう見たかしら？{nl}",
-  "en": ""
+  "en": "Have you seen this yet?"
  },
  {
   "id": "s22.1ADC",
@@ -3183,7 +3182,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "この雑誌が出てから、{nl}色々な事務所から、{nl}一日中、電話がかかってくるの。{nl}",
-  "en": ""
+  "en": "Ever since this magazine came out, all sorts of agencies have been calling all day long."
  },
  {
   "id": "s22.1AF0",
@@ -3195,7 +3194,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "（やっぱり………）{nl}",
-  "en": ""
+  "en": "(I knew it...)"
  },
  {
   "id": "s22.1B00",
@@ -3207,7 +3206,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "お父様なんか、{nl}怒っちゃってもう大変。{nl}",
-  "en": ""
+  "en": "And Father is furious. It's been quite an ordeal."
  },
  {
   "id": "s22.1B14",
@@ -3219,7 +3218,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "「うちの恵に、{nl}　あんな仕事はさせない」って。{nl}",
-  "en": ""
+  "en": "\"I won't have my Megumi doing that sort of work,\" he says."
  },
  {
   "id": "s22.1B24",
@@ -3231,7 +3230,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "（厳しそうだなぁ………{nl}　恵さんも、困ってるだろうな……）{nl}",
-  "en": ""
+  "en": "(He does sound strict... This must be hard on Megumi-san, too...)"
  },
  {
   "id": "s22.1B38",
@@ -3243,7 +3242,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "私としては、{nl}もうちょっと左向きの顔の方が、{nl}自信あるんだけどな。{nl}",
-  "en": ""
+  "en": "Personally, I'm more confident in my face when it's turned a little further to the left."
  },
  {
   "id": "s22.1B4C",
@@ -3255,7 +3254,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "へ？{nl}",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "s22.1B5C",
@@ -3267,7 +3266,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "ちょっと幸せかな。{nl}",
-  "en": ""
+  "en": "I suppose I'm a little bit happy."
  },
  {
   "id": "s22.1B68",
@@ -3279,7 +3278,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "え？？？{nl}",
-  "en": ""
+  "en": "What???"
  },
  {
   "id": "s22.1B78",
@@ -3291,7 +3290,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "お父様から反対されてるんだけど、{nl}昔から、タレントやモデルに、{nl}憧れてたから………{nl}",
-  "en": ""
+  "en": "Father is against it, but I've always dreamed of being a model or a TV personality..."
  },
  {
   "id": "s22.1B90",
@@ -3303,7 +3302,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "ちょっと夢がかなったみたい。{nl}",
-  "en": ""
+  "en": "It feels as though a little of that dream has come true."
  },
  {
   "id": "s22.1B9C",
@@ -3315,7 +3314,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "（恵さん、嬉しそうだ………）{nl}",
-  "en": ""
+  "en": "(Megumi-san looks so happy...)"
  },
  {
   "id": "s22.1BC8",
@@ -3327,7 +3326,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "<name>、ありがとう。{nl}付き合ってくれて。{nl}これから泉と会う約束があるから。{nl}",
-  "en": ""
+  "en": "Thank you for keeping me company, <name>. I have plans to meet Izumi now."
  },
  {
   "id": "s22.1BE4",
@@ -3339,7 +3338,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "またね♪{nl}",
-  "en": ""
+  "en": "See you again♪"
  },
  {
   "id": "s22.1C3C",
@@ -3351,7 +3350,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ん、電話か。{nl}誰だろう？{nl}",
-  "en": ""
+  "en": "Hm, the phone? I wonder who it is."
  },
  {
   "id": "s22.1C50",
@@ -3363,7 +3362,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "もしもし。{nl}",
-  "en": ""
+  "en": "Hello?"
  },
  {
   "id": "s22.1C5C",
@@ -3375,7 +3374,7 @@
   "speaker": "？？？",
   "scene": 2,
   "jp": "もしもし。{nl}深見と申しますが、{nl}{first}君のお宅でしょうか？{nl}",
-  "en": ""
+  "en": "Hello. My name is Fukami. Would this be the residence of {first}-kun?"
  },
  {
   "id": "s22.1C70",
@@ -3387,7 +3386,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ええ、そうですよ。{nl}（深見？{nl}　もしかして恵さんのお父さん？）{nl}",
-  "en": ""
+  "en": "Yes, that's right. (Fukami? Could this be Megumi-san's father?)"
  },
  {
   "id": "s22.1C84",
@@ -3399,7 +3398,7 @@
   "speaker": "恵の父",
   "scene": 2,
   "jp": "{first}君と、お話したいのですが、{nl}ご在宅でしょうか？{nl}",
-  "en": ""
+  "en": "I would like to speak with {first}-kun. Is he at home?"
  },
  {
   "id": "s22.1C94",
@@ -3411,7 +3410,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "{first}は俺です。{nl}",
-  "en": ""
+  "en": "I'm {first}."
  },
  {
   "id": "s22.1CA0",
@@ -3423,7 +3422,7 @@
   "speaker": "恵の父",
   "scene": 2,
   "jp": "そうか、君か。{nl}恵が、いつもお世話になっている{nl}そうだね。{nl}",
-  "en": ""
+  "en": "I see, so it's you. I hear you have been very good to my Megumi."
  },
  {
   "id": "s22.1CB4",
@@ -3435,7 +3434,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "いえ、こちらこそ。{nl}",
-  "en": ""
+  "en": "Oh, no, she's been good to me."
  },
  {
   "id": "s22.1CC0",
@@ -3447,7 +3446,7 @@
   "speaker": "恵の父",
   "scene": 2,
   "jp": "一度、君と話したいと思って、{nl}今、恵と、車で君の家に{nl}向かっている。{nl}もうすぐ着くから、ちょっと出てきて{nl}もらえないだろうか？{nl}",
-  "en": ""
+  "en": "I have been meaning to have a talk with you. Megumi and I are in the car now, on our way to your house. We shall be there shortly. Would you mind stepping outside?"
  },
  {
   "id": "s22.1CDC",
@@ -3459,7 +3458,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "………わかりました。{nl}",
-  "en": ""
+  "en": "...All right."
  },
  {
   "id": "s22.1CEC",
@@ -3471,7 +3470,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "何を言われるんだろう………{nl}やっぱりこの前の写真のことかな{sigh}{nl}",
-  "en": ""
+  "en": "What's he going to say to me...? It must be about that photo{sigh}"
  },
  {
   "id": "s22.1D30",
@@ -3483,7 +3482,7 @@
   "speaker": "恵の父",
   "scene": 2,
   "jp": "君が{first}か？{nl}",
-  "en": ""
+  "en": "So you are {first}?"
  },
  {
   "id": "s22.1D40",
@@ -3495,7 +3494,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "ごめんなさい。{nl}柊子がうっかり喋っちゃって………{nl}",
-  "en": ""
+  "en": "I'm sorry. Shuko let it slip..."
  },
  {
   "id": "s22.1D68",
@@ -3507,7 +3506,7 @@
   "speaker": "恵の父",
   "scene": 2,
   "jp": "写真週刊誌を見たときには驚いたが、{nl}恵が男と付き合ってると聞いて、{nl}私はそれ以上に驚いた。{nl}",
-  "en": ""
+  "en": "I was surprised when I saw that photo magazine. I was more surprised still to hear that Megumi is seeing a man."
  },
  {
   "id": "s22.1D80",
@@ -3519,7 +3518,7 @@
   "speaker": "恵",
   "scene": 2,
   "jp": "お父様………{nl}",
-  "en": ""
+  "en": "Father..."
  },
  {
   "id": "s22.1D90",
@@ -3531,7 +3530,7 @@
   "speaker": "恵の父",
   "scene": 2,
   "jp": "君に聞きたいことがある。{nl}君は、恵とはどういう付き合いを{nl}しているのかな。{nl}",
-  "en": ""
+  "en": "There is something I want to ask you. What exactly is the nature of your relationship with Megumi?"
  },
  {
   "id": "s22.1DA8",
@@ -3543,7 +3542,7 @@
   "speaker": "",
   "scene": 2,
   "jp": "友人として付き合っています",
-  "en": ""
+  "en": "We're just good friends"
  },
  {
   "id": "s22.1DAC",
@@ -3555,7 +3554,7 @@
   "speaker": "",
   "scene": 2,
   "jp": "恋人として付き合っています",
-  "en": ""
+  "en": "We're seeing each other as a couple"
  },
  {
   "id": "s22.1DB0",
@@ -3567,7 +3566,7 @@
   "speaker": "",
   "scene": 2,
   "jp": "何が聞きたいんですか？",
-  "en": ""
+  "en": "What is it you want to know?"
  },
  {
   "id": "s22.1DE0",
@@ -3579,7 +3578,7 @@
   "speaker": "恵の父",
   "scene": 3,
   "jp": "ふむ………{nl}恵は深見家、さらには、{nl}深見グループの跡取りだ。{nl}君は、そのことを知っているのかね？{nl}",
-  "en": ""
+  "en": "Hmm... Megumi is heir to the Fukami family and, what is more, to the Fukami Group. Are you aware of that?"
  },
  {
   "id": "s22.1E00",
@@ -3591,7 +3590,7 @@
   "speaker": "恵",
   "scene": 3,
   "jp": "お父様！{nl}まだ私は、決めていません！{nl}",
-  "en": ""
+  "en": "Father! I haven't decided on that yet!"
  },
  {
   "id": "s22.1E14",
@@ -3603,7 +3602,7 @@
   "speaker": "恵の父",
   "scene": 3,
   "jp": "どうなんだね？{nl}",
-  "en": ""
+  "en": "Well, are you?"
  },
  {
   "id": "s22.1E24",
@@ -3615,7 +3614,7 @@
   "speaker": "",
   "scene": 3,
   "jp": "俺には関係ありません",
-  "en": ""
+  "en": "That has nothing to do with me"
  },
  {
   "id": "s22.1E28",
@@ -3627,7 +3626,7 @@
   "speaker": "",
   "scene": 3,
   "jp": "だから好きなんです",
-  "en": ""
+  "en": "That's exactly why I love her"
  },
  {
   "id": "s22.1E54",
@@ -3639,7 +3638,7 @@
   "speaker": "恵の父",
   "scene": 4,
   "jp": "ふむ………{nl}最後に、君は、{nl}恵のことをどう思ってるのかな？{nl}",
-  "en": ""
+  "en": "Hmm... One last question. How do you feel about Megumi?"
  },
  {
   "id": "s22.1E6C",
@@ -3651,7 +3650,7 @@
   "speaker": "",
   "scene": 4,
   "jp": "好きです",
-  "en": ""
+  "en": "I love her"
  },
  {
   "id": "s22.1E70",
@@ -3663,7 +3662,7 @@
   "speaker": "",
   "scene": 4,
   "jp": "嫌いです",
-  "en": ""
+  "en": "I hate her"
  },
  {
   "id": "s22.1E98",
@@ -3675,7 +3674,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "そうか………、{nl}今回の写真の件は私が処理した。{nl}もう、あんな下衆な会社からの{nl}電話はなくなるはずだ。{nl}",
-  "en": ""
+  "en": "I see... I have dealt with the matter of the photograph. There should be no more calls from those vulgar companies."
  },
  {
   "id": "s22.1EB4",
@@ -3687,7 +3686,7 @@
   "speaker": "恵",
   "scene": 5,
   "jp": "私に黙って………{nl}",
-  "en": ""
+  "en": "Without a word to me..."
  },
  {
   "id": "s22.1EC0",
@@ -3699,7 +3698,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "恵は可愛かった………{nl}もちろん柊子や遥も可愛いが、{nl}初めての娘なだけに、{nl}恵にはよりいっそうの、{nl}思い入れがある。{nl}",
-  "en": ""
+  "en": "Megumi was such a sweet child... Shuko and Haruka are sweet too, of course, but Megumi was my first daughter, and so she holds an even more special place in my heart."
  },
  {
   "id": "s22.1EE0",
@@ -3711,7 +3710,7 @@
   "speaker": "恵",
   "scene": 5,
   "jp": "お父様！{nl}",
-  "en": ""
+  "en": "Father!"
  },
  {
   "id": "s22.1EEC",
@@ -3723,7 +3722,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "私は恵に幸せに{nl}なってもらいたい。{nl}もちろんあらゆる面でだ。{nl}そのためには、私はあらゆる努力を、{nl}惜しまないつもりだ。{nl}",
-  "en": ""
+  "en": "I want Megumi to be happy. In every respect, naturally. And to that end, I intend to spare no effort whatsoever."
  },
  {
   "id": "s22.1F0C",
@@ -3735,7 +3734,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "それで、いくらだね？{nl}",
-  "en": ""
+  "en": "So, how much?"
  },
  {
   "id": "s22.1F18",
@@ -3747,7 +3746,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "はあ？{nl}",
-  "en": ""
+  "en": "Excuse me?"
  },
  {
   "id": "s22.1F28",
@@ -3759,7 +3758,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "いくら払えば、{nl}娘から手を引いてくれるのかね？{nl}",
-  "en": ""
+  "en": "How much must I pay you to leave my daughter alone?"
  },
  {
   "id": "s22.1F38",
@@ -3771,7 +3770,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "あ、あんたって人は！{nl}",
-  "en": ""
+  "en": "Wh-what kind of man are you!"
  },
  {
   "id": "s22.1F60",
@@ -3783,7 +3782,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "うむ！{nl}",
-  "en": ""
+  "en": "Hmph!"
  },
  {
   "id": "s22.1F6C",
@@ -3795,7 +3794,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "自分の娘の前で、{nl}なんてこと言うんだ！{nl}",
-  "en": ""
+  "en": "How can you say a thing like that right in front of your own daughter!"
  },
  {
   "id": "s22.1F80",
@@ -3807,7 +3806,7 @@
   "speaker": "恵",
   "scene": 5,
   "jp": "<name>、やめて！{nl}",
-  "en": ""
+  "en": "<name>, stop it!"
  },
  {
   "id": "s22.1F90",
@@ -3819,7 +3818,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "恵さんの幸せだって？{nl}そんな事で、本当に恵さんが、{nl}幸せになれると思っているのか！{nl}",
-  "en": ""
+  "en": "Megumi-san's happiness? Do you honestly think something like that is going to make Megumi-san happy!"
  },
  {
   "id": "s22.1FA4",
@@ -3831,7 +3830,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "恵さんにだって、{nl}恵さんの夢があるんだ！{nl}",
-  "en": ""
+  "en": "Megumi-san has dreams of her own, you know!"
  },
  {
   "id": "s22.1FB4",
@@ -3843,7 +3842,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "本当に、幸せにしたいのなら、{nl}なんで自由にやらせてあげないんだ！{nl}",
-  "en": ""
+  "en": "If you really want to make her happy, why won't you let her live the way she wants!"
  },
  {
   "id": "s22.1FC4",
@@ -3855,7 +3854,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "今のあんたは、{nl}恵さんを不幸にしているだけだ！{nl}",
-  "en": ""
+  "en": "The way you are now, all you're doing is making Megumi-san miserable!"
  },
  {
   "id": "s22.1FD4",
@@ -3867,7 +3866,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "ぬぬ……若造め！{nl}私に説教しようというのか！{nl}",
-  "en": ""
+  "en": "Grr... You young whelp! You presume to lecture me!"
  },
  {
   "id": "s22.1FE4",
@@ -3879,7 +3878,7 @@
   "speaker": "恵の父",
   "scene": 5,
   "jp": "貴様一人くらい、{nl}社会的に抹殺するなど、{nl}たやすいことなのだぞ！！{nl}",
-  "en": ""
+  "en": "I could erase the likes of you from society without lifting a finger, do you hear!!"
  },
  {
   "id": "s22.1FF8",
@@ -3891,7 +3890,7 @@
   "speaker": "{first}",
   "scene": 5,
   "jp": "こ、この！{nl}",
-  "en": ""
+  "en": "Wh-why, you!"
  },
  {
   "id": "s22.2004",
@@ -3903,7 +3902,7 @@
   "speaker": "",
   "scene": 5,
   "jp": "鉄拳制裁！",
-  "en": ""
+  "en": "Let my fist do the talking!"
  },
  {
   "id": "s22.2008",
@@ -3915,7 +3914,7 @@
   "speaker": "",
   "scene": 5,
   "jp": "まだ言いたいことがある",
-  "en": ""
+  "en": "I'm not done talking yet"
  },
  {
   "id": "s22.2044",
@@ -3927,7 +3926,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "くされ外道がぁ！！！！！{nl}",
-  "en": ""
+  "en": "You rotten bastaaard!!!!!"
  },
  {
   "id": "s22.2058",
@@ -3939,7 +3938,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "お、お父様！！！{nl}",
-  "en": ""
+  "en": "F-Father!!!"
  },
  {
   "id": "s22.2068",
@@ -3951,7 +3950,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "思い知ったか！！！{nl}",
-  "en": ""
+  "en": "How do you like that!!!"
  },
  {
   "id": "s22.20F8",
@@ -3963,7 +3962,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "たしかに、今の俺はただの学生だ。{nl}だけどそれでも、今のあんたよりは、{nl}恵さんを幸せに出来る！{nl}",
-  "en": ""
+  "en": "Sure, right now I'm just a student. But even so, I can make Megumi-san happier than you can the way you are now!"
  },
  {
   "id": "s22.210C",
@@ -3975,7 +3974,7 @@
   "speaker": "恵の父",
   "scene": 6,
   "jp": "なっ？{nl}",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "s22.2118",
@@ -3987,7 +3986,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "俺は、恵さんの人生を縛ったりは{nl}しない！{nl}",
-  "en": ""
+  "en": "I'd never tie down Megumi-san's life!"
  },
  {
   "id": "s22.2128",
@@ -3999,7 +3998,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "恵さんと一緒に笑って、{nl}恵さんと一緒に泣いて、{nl}二人で、人生を作って行けるんだ！{nl}",
-  "en": ""
+  "en": "I can laugh with Megumi-san and cry with Megumi-san, and the two of us can build a life together!"
  },
  {
   "id": "s22.213C",
@@ -4011,7 +4010,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "あんたは、恵さんを人形のように、{nl}飾っているだけだ！！{nl}",
-  "en": ""
+  "en": "All you do is put Megumi-san on display, like some doll!!"
  },
  {
   "id": "s22.214C",
@@ -4023,7 +4022,7 @@
   "speaker": "恵の父",
   "scene": 6,
   "jp": "わ、私が………{nl}恵を…………{nl}",
-  "en": ""
+  "en": "I... I've been treating... Megumi..."
  },
  {
   "id": "s22.2160",
@@ -4035,7 +4034,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "もう止めなさい！{nl}",
-  "en": ""
+  "en": "Stop this at once!"
  },
  {
   "id": "s22.2178",
@@ -4047,7 +4046,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "<name>、いい加減にして！{nl}言いすぎよ。{nl}",
-  "en": ""
+  "en": "<name>, that is enough! You've gone too far."
  },
  {
   "id": "s22.218C",
@@ -4059,7 +4058,7 @@
   "speaker": "主人公",
   "scene": 6,
   "jp": "あ、す、すみません。{nl}",
-  "en": ""
+  "en": "Oh, I... I'm sorry."
  },
  {
   "id": "s22.21A0",
@@ -4071,20 +4070,19 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "………ごめんなさい。{nl}もう、帰るわね。{nl}",
-  "en": ""
+  "en": "...I'm sorry. We'll be going home now."
  },
  {
   "id": "s22.21B4",
   "at": [
-   8628,
-   8760
+   8628
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 6,
   "jp": "恵さん…………………{nl}",
-  "en": ""
+  "en": "Megumi-san..."
  },
  {
   "id": "s22.2208",
@@ -4096,7 +4094,7 @@
   "speaker": "恵の父",
   "scene": 6,
   "jp": "ふむ………{nl}君の主張はよく分かった。{nl}時間を取らせて、悪かったな。{nl}恵、帰るぞ！！{nl}",
-  "en": ""
+  "en": "Hmm... You have made your position quite clear. I apologize for taking up your time. Megumi, we are leaving!!"
  },
  {
   "id": "s22.2228",
@@ -4108,7 +4106,19 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "さよなら…………{nl}",
-  "en": ""
+  "en": "Goodbye..."
+ },
+ {
+  "id": "s22.2238",
+  "at": [
+   8760
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 6,
+  "jp": "恵さん…………………{nl}",
+  "en": "Megumi-san..."
  },
  {
   "id": "s22.2268",
@@ -4120,7 +4130,7 @@
   "speaker": "泉",
   "scene": 6,
   "jp": "<name>…………{nl}恵から話は聞いたわよ。{nl}",
-  "en": ""
+  "en": "<name>... Megumi told me all about it."
  },
  {
   "id": "s22.2280",
@@ -4132,7 +4142,7 @@
   "speaker": "泉",
   "scene": 6,
   "jp": "まったく、もうちょっとその場の{nl}雰囲気を考えて行動しなさいよ。{nl}",
-  "en": ""
+  "en": "Honestly, you could try reading the room a little before you go off like that."
  },
  {
   "id": "s22.2298",
@@ -4144,7 +4154,7 @@
   "speaker": "泉",
   "scene": 6,
   "jp": "ま、あの親父さんには、{nl}たまにはいい薬かもね。{nl}",
-  "en": ""
+  "en": "Well, maybe a dose of that now and then is just what her old man needs."
  },
  {
   "id": "s22.22A8",
@@ -4156,7 +4166,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "笑い事じゃ無いですよ{sweat}{nl}恵さん、怒ってなかったですか？{nl}",
-  "en": ""
+  "en": "It's no laughing matter{sweat} Wasn't Megumi-san angry?"
  },
  {
   "id": "s22.22C0",
@@ -4168,7 +4178,7 @@
   "speaker": "泉",
   "scene": 6,
   "jp": "大丈夫よ。{nl}むしろ、楽しんでたみたい。{nl}",
-  "en": ""
+  "en": "Don't worry. If anything, it sounded like she enjoyed it."
  },
  {
   "id": "s22.22D4",
@@ -4180,7 +4190,19 @@
   "speaker": "泉",
   "scene": 6,
   "jp": "ま、恵に会ったら、{nl}<name>が気にしてたって、{nl}伝えとくわ。{nl}",
-  "en": ""
+  "en": "Anyway, if I see Megumi, I'll tell her <name> was worried about her."
+ },
+ {
+  "id": "s22.22F0",
+  "at": [
+   8944
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "泉",
+  "scene": 6,
+  "jp": "それじゃ、またね。{nl}",
+  "en": "Well then, see you around."
  },
  {
   "id": "s22.2318",
@@ -4192,7 +4214,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "あ、<name>。{nl}",
-  "en": ""
+  "en": "Ah, <name>."
  },
  {
   "id": "s22.2334",
@@ -4204,7 +4226,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "ねえ、<name>。{nl}遥のお父さんと、喧嘩したですか？{nl}",
-  "en": ""
+  "en": "Tell Haruka, <name>. Did you have a fight with Haruka's father?"
  },
  {
   "id": "s22.234C",
@@ -4216,7 +4238,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "あ、ああ………{nl}その………何と言ったらいいのか……{nl}",
-  "en": ""
+  "en": "Uh, y-yeah... Well... I don't really know how to put this..."
  },
  {
   "id": "s22.2364",
@@ -4228,7 +4250,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "それで、勝ったですか？{nl}",
-  "en": ""
+  "en": "And did you win?"
  },
  {
   "id": "s22.2370",
@@ -4240,7 +4262,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ああ、一撃で星になった{sigh}{nl}………ごめんね{sweat}{nl}",
-  "en": ""
+  "en": "Yeah, one punch, and he went twinkling into the night sky{sigh} ...Sorry{sweat}"
  },
  {
   "id": "s22.2388",
@@ -4252,7 +4274,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "<name>は強いです。{nl}遥、びっくりしちゃいました♪{nl}",
-  "en": ""
+  "en": "<name> is strong. Haruka was so surprised♪"
  },
  {
   "id": "s22.239C",
@@ -4264,7 +4286,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "あの………遥ちゃん？{nl}",
-  "en": ""
+  "en": "Um... Haruka-chan?"
  },
  {
   "id": "s22.23B0",
@@ -4276,7 +4298,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "お父さんは恵お姉ちゃんを{nl}過保護にしすぎです。{nl}",
-  "en": ""
+  "en": "Father is much too overprotective of Megumi-oneechan."
  },
  {
   "id": "s22.23C4",
@@ -4288,7 +4310,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "遥も、一度頭を冷やすべきだと、{nl}思ってたです。{nl}",
-  "en": ""
+  "en": "Haruka also thought that he should cool off for once."
  },
  {
   "id": "s22.23DC",
@@ -4300,7 +4322,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "だから、気にすることは無いですよ。{nl}",
-  "en": ""
+  "en": "So there is no need to let it bother you."
  },
  {
   "id": "s22.23F0",
@@ -4312,7 +4334,7 @@
   "speaker": "遥",
   "scene": 6,
   "jp": "それでは、遥は行くですね。{nl}",
-  "en": ""
+  "en": "Then Haruka will be going now."
  },
  {
   "id": "s22.23FC",
@@ -4324,7 +4346,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ああ、それじゃ。{nl}",
-  "en": ""
+  "en": "Yeah, see you."
  },
  {
   "id": "s22.2424",
@@ -4336,7 +4358,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "や、<name>。{nl}お父さんと、喧嘩したんだって？{nl}",
-  "en": ""
+  "en": "Hey, <name>! I hear you had a fight with my dad?"
  },
  {
   "id": "s22.243C",
@@ -4348,7 +4370,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "うーん、やっぱり、もう知ってたか{sweat}{nl}俺も短気だったとは思うんだけどね。{nl}",
-  "en": ""
+  "en": "Hmm, so you did hear about it{sweat} I do think I was too quick to lose my temper."
  },
  {
   "id": "s22.2450",
@@ -4360,7 +4382,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "いいって、いいって♪{nl}",
-  "en": ""
+  "en": "No sweat, no sweat♪"
  },
  {
   "id": "s22.2464",
@@ -4372,7 +4394,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "何があったかは知らないけど、{nl}お父さん、ずいぶんと、{nl}すっきりした顔してたよ。{nl}",
-  "en": ""
+  "en": "I dunno what happened, but Dad came home looking like a load was off his mind!"
  },
  {
   "id": "s22.247C",
@@ -4384,7 +4406,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "なにか、吹っ切れたみたい。{nl}",
-  "en": ""
+  "en": "It's like he finally let go of something."
  },
  {
   "id": "s22.2488",
@@ -4396,7 +4418,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "うーん………{nl}拳で語り合ってしまったのかな？{nl}",
-  "en": ""
+  "en": "Hmm... Guess we talked it out with our fists?"
  },
  {
   "id": "s22.24A0",
@@ -4408,7 +4430,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "あはは。{nl}ボクは良く分からないけど、{nl}男同士って、面白いね♪{nl}",
-  "en": ""
+  "en": "Ahaha! I don't really get it, but guys sure are funny with each other♪"
  },
  {
   "id": "s22.24B4",
@@ -4420,7 +4442,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "変な事いうなよ………{sweat}{nl}",
-  "en": ""
+  "en": "Don't make it sound weird...{sweat}"
  },
  {
   "id": "s22.24C4",
@@ -4432,7 +4454,7 @@
   "speaker": "柊子",
   "scene": 6,
   "jp": "それじゃね♪{nl}",
-  "en": ""
+  "en": "See ya♪"
  },
  {
   "id": "s22.24F0",
@@ -4444,7 +4466,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "今日はクリスマスイブか。{nl}何にも予定はないし{nl}ゲーセンにでも行こうかな？{nl}",
-  "en": ""
+  "en": "So today's Christmas Eve, huh? I don't have any plans. Maybe I'll hit the arcade or something."
  },
  {
   "id": "s22.2508",
@@ -4456,7 +4478,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "あっと、誰だろう？{nl}…………中村さんだったりして{sweat}{nl}",
-  "en": ""
+  "en": "Whoops, who could that be? ...Watch it be Nakamura-san{sweat}"
  },
  {
   "id": "s22.251C",
@@ -4468,7 +4490,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "はい、もしもし。{nl}",
-  "en": ""
+  "en": "Yes, hello?"
  },
  {
   "id": "s22.252C",
@@ -4480,7 +4502,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "あの、<name>？{nl}恵です。{nl}",
-  "en": ""
+  "en": "Um, <name>? It's Megumi."
  },
  {
   "id": "s22.2544",
@@ -4492,7 +4514,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "あ、恵さん。{nl}",
-  "en": ""
+  "en": "Oh, Megumi-san."
  },
  {
   "id": "s22.2554",
@@ -4504,7 +4526,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "この前はごめんなさい。{nl}今日ね、私の家で、{nl}クリスマスパーティーがあるの。{nl}",
-  "en": ""
+  "en": "I'm sorry about the other day. You see, we're having a Christmas party at my house today."
  },
  {
   "id": "s22.256C",
@@ -4516,7 +4538,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "あなたも、来てくれないかしら？{nl}",
-  "en": ""
+  "en": "Would you come and join us?"
  },
  {
   "id": "s22.2578",
@@ -4528,7 +4550,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "ええ、もちろん行きます。{nl}",
-  "en": ""
+  "en": "Yes, of course I'll come."
  },
  {
   "id": "s22.2588",
@@ -4540,7 +4562,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "そう。{nl}じゃあ、待ってるわね。{nl}",
-  "en": ""
+  "en": "I'm glad. I'll be waiting for you, then."
  },
  {
   "id": "s22.259C",
@@ -4552,7 +4574,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "恵さんの家で、{nl}クリスマスパーティか。{nl}必ず行かなくちゃな。{nl}",
-  "en": ""
+  "en": "A Christmas party at Megumi-san's house, huh? I've got to be there, no matter what."
  },
  {
   "id": "s22.25CC",
@@ -4564,7 +4586,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "よし、入るぞ。{nl}",
-  "en": ""
+  "en": "All right, in I go."
  },
  {
   "id": "s22.25DC",
@@ -4576,7 +4598,7 @@
   "speaker": "{first}",
   "scene": 6,
   "jp": "あ、恵さん………{nl}",
-  "en": ""
+  "en": "Oh, Megumi-san..."
  },
  {
   "id": "s22.25EC",
@@ -4588,7 +4610,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "待ってたのよ。{nl}今日は、来てくれてありがとう。{nl}",
-  "en": ""
+  "en": "I've been waiting for you. Thank you for coming today."
  },
  {
   "id": "s22.2600",
@@ -4600,7 +4622,7 @@
   "speaker": "恵",
   "scene": 6,
   "jp": "そろそろ始まるから。{nl}さ、あがって。{nl}",
-  "en": ""
+  "en": "It's about to begin. Please, come in."
  },
  {
   "id": "s22.2644",
@@ -4612,7 +4634,7 @@
   "speaker": "柊子",
   "scene": 7,
   "jp": "メリークリスマス！！{nl}",
-  "en": ""
+  "en": "Merry Christmas!!"
  },
  {
   "id": "s22.2670",
@@ -4624,7 +4646,7 @@
   "speaker": "恵",
   "scene": 7,
   "jp": "<name>。{nl}",
-  "en": ""
+  "en": "<name>."
  },
  {
   "id": "s22.2680",
@@ -4636,7 +4658,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "恵さん。{nl}あの、あれから………{nl}",
-  "en": ""
+  "en": "Megumi-san. Um, after what happened..."
  },
  {
   "id": "s22.2694",
@@ -4648,7 +4670,7 @@
   "speaker": "恵",
   "scene": 7,
   "jp": "あれからね、お父様と話し合ったの。{nl}お父様も、悩んでたみたい。{nl}",
-  "en": ""
+  "en": "Father and I had a long talk afterwards. It seems it had been weighing on him, too."
  },
  {
   "id": "s22.26A8",
@@ -4660,7 +4682,7 @@
   "speaker": "恵",
   "scene": 7,
   "jp": "今のままで、{nl}本当に私は幸せなのかって………{nl}",
-  "en": ""
+  "en": "Whether I was truly happy with the way things were..."
  },
  {
   "id": "s22.26C0",
@@ -4672,7 +4694,7 @@
   "speaker": "恵",
   "scene": 7,
   "jp": "ふふ………{nl}あの後、家についてから、{nl}お父様が何ていったと思う？{nl}",
-  "en": ""
+  "en": "Hehe... What do you suppose Father said once we got home that day?"
  },
  {
   "id": "s22.26D4",
@@ -4684,7 +4706,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "うーん、わからないなぁ……{nl}",
-  "en": ""
+  "en": "Hmm, I have no idea..."
  },
  {
   "id": "s22.26FC",
@@ -4696,7 +4718,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "「私を殴り飛ばした奴は初めてだ。」{nl}ですって。{nl}",
-  "en": ""
+  "en": "\"He's the first one to ever send me flying,\" he said."
  },
  {
   "id": "s22.2718",
@@ -4708,7 +4730,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "「私を怒鳴りつけた奴は初めてだ。」{nl}ですって。{nl}",
-  "en": ""
+  "en": "\"He's the first one to ever shout at me,\" he said."
  },
  {
   "id": "s22.2730",
@@ -4720,7 +4742,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "お父様ったら、{nl}ずいぶん<name>が、{nl}気に入ったみたい。{nl}",
-  "en": ""
+  "en": "It seems Father has taken quite a liking to you, <name>."
  },
  {
   "id": "s22.2750",
@@ -4732,7 +4754,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "今度、またじっくり、{nl}話し合いたいそうよ。{nl}",
-  "en": ""
+  "en": "He says he'd like to sit down for another good, long talk with you."
  },
  {
   "id": "s22.2760",
@@ -4744,7 +4766,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "ははは、勘弁してほしいなぁ{sweat}{nl}",
-  "en": ""
+  "en": "Hahaha, I'd rather be spared that{sweat}"
  },
  {
   "id": "s22.2774",
@@ -4756,7 +4778,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "ふふ、だめよ。{nl}",
-  "en": ""
+  "en": "Hehe, I'm afraid not."
  },
  {
   "id": "s22.2780",
@@ -4768,7 +4790,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "恵さん？{nl}",
-  "en": ""
+  "en": "Megumi-san?"
  },
  {
   "id": "s22.27A4",
@@ -4780,7 +4802,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "お父様に、会ってね。{nl}",
-  "en": ""
+  "en": "Please meet with Father."
  },
  {
   "id": "s22.27B0",
@@ -4792,7 +4814,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "はい…………{nl}",
-  "en": ""
+  "en": "I will..."
  },
  {
   "id": "s22.27C0",
@@ -4804,7 +4826,7 @@
   "speaker": "柊子",
   "scene": 8,
   "jp": "恵姉さ～ん。どこ行ったの～。{nl}",
-  "en": ""
+  "en": "Megumi-neesaaan! Where'd you gooo?"
  },
  {
   "id": "s22.27D0",
@@ -4816,7 +4838,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "さあ、行きましょう{heart}{nl}",
-  "en": ""
+  "en": "Come, let's go{heart}"
  },
  {
   "id": "s22.27F4",
@@ -4828,7 +4850,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "その後、恵さんのお父さんと{nl}じっくり話し合い、{nl}二人の交際を認めてもらった。{nl}",
-  "en": ""
+  "en": "After that, I sat down with Megumi-san's father for a long talk, and he gave the two of us his blessing."
  },
  {
   "id": "s22.2808",
@@ -4840,7 +4862,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "そして今では、{nl}幸せな学園生活を送っている。{nl}",
-  "en": ""
+  "en": "And now my school days are happy ones."
  },
  {
   "id": "s22.2818",
@@ -4852,7 +4874,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "………まあ、同時に一つの{nl}悩みも出来てしまったが………{nl}",
-  "en": ""
+  "en": "...Well, I did end up with one new headache at the same time, though..."
  },
  {
   "id": "s22.2834",
@@ -4864,7 +4886,7 @@
   "speaker": "遥",
   "scene": 8,
   "jp": "お姉ちゃんとつきあうからには、{nl}それなりの人になってもらうです。{nl}ね、お姉ちゃん。{nl}",
-  "en": ""
+  "en": "If you are going to date our sister, you will have to become a person worthy of her. Right, Oneechan?"
  },
  {
   "id": "s22.284C",
@@ -4876,7 +4898,7 @@
   "speaker": "柊子",
   "scene": 8,
   "jp": "そうそう、将来の深見家を、{nl}継ぐかもしれないんだから。{nl}半端な男じゃ困るもんね。{nl}",
-  "en": ""
+  "en": "Yep, yep! You might be the next head of the Fukami family, after all. No half-baked guys allowed!"
  },
  {
   "id": "s22.2864",
@@ -4888,7 +4910,7 @@
   "speaker": "遥",
   "scene": 8,
   "jp": "月曜日から金曜日の夜は勉強です。{nl}家庭教師も、たっくさん雇ったです。{nl}",
-  "en": ""
+  "en": "Monday to Friday, your evenings are for studying. Haruka has hired lots and lots of tutors, too."
  },
  {
   "id": "s22.2878",
@@ -4900,7 +4922,7 @@
   "speaker": "遥",
   "scene": 8,
   "jp": "あ、理系の教科は遥の担当ですから、{nl}ビシビシ鍛えるです♪{nl}",
-  "en": ""
+  "en": "Oh, and Haruka is in charge of math and science, so Haruka will drill you without mercy♪"
  },
  {
   "id": "s22.288C",
@@ -4912,7 +4934,7 @@
   "speaker": "遥",
   "scene": 8,
   "jp": "でも土曜日だけは、恵お姉ちゃんと{nl}デートしたいと思うから、{nl}お休みにしたです。{nl}",
-  "en": ""
+  "en": "But Haruka thought you would want to go on dates with Megumi-oneechan, so Saturdays are free."
  },
  {
   "id": "s22.28A4",
@@ -4924,7 +4946,7 @@
   "speaker": "柊子",
   "scene": 8,
   "jp": "そうよ！妹たちの優しさに、{nl}感謝してもらわないとね。{nl}",
-  "en": ""
+  "en": "That's right! You'd better be grateful for how nice her little sisters are!"
  },
  {
   "id": "s22.28B4",
@@ -4936,7 +4958,7 @@
   "speaker": "{first}",
   "scene": 8,
   "jp": "恵さん、何とか言ってよ。{nl}",
-  "en": ""
+  "en": "Megumi-san, say something to them."
  },
  {
   "id": "s22.28C4",
@@ -4948,7 +4970,7 @@
   "speaker": "恵",
   "scene": 8,
   "jp": "応援するから、頑張ってね{heart}{nl}",
-  "en": ""
+  "en": "I'll be cheering for you, so do your best{heart}"
  },
  {
   "id": "s22.28F0",
@@ -5037,8 +5059,7 @@
  {
   "id": "s22.2954",
   "at": [
-   10580,
-   10632
+   10580
   ],
   "n": 1,
   "box": "dialogue",
@@ -5082,6 +5103,18 @@
   "scene": 12,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s22.2988",
+  "at": [
+   10632
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 12,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s22.2998",

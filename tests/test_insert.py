@@ -28,6 +28,13 @@ def test_box_words():
         dialogue.words(en, "x{nl}", 2, 272)
 
 
+def _name(out: bytes, extra: bytes, r: int) -> str:
+    off = struct.unpack_from("<i", out[r:r + 3] + (b"\xff" if out[r + 2] & 0x80 else b"\0"))[0]
+    src, o = (extra, off - (insert.OVERFLOW - insert.SCRIPT_BASE)) if off < 0 else (out, off)
+    s = src[o:src.index(0, o)]
+    return "{first}" if s == b"\x81\x97" else s.decode("cp932")
+
+
 def test_script_boxes_cover_every_line_and_read_back():
     """Every 0x43/0x47 word with text is in exactly one box, and an inserted box reads back in order."""
     man = json.loads((insert.SCRIPT / "manifest.json").read_text(encoding="utf-8"))
@@ -49,6 +56,10 @@ def test_script_boxes_cover_every_line_and_read_back():
                 if b["n"] > 2 * b["jp"].count("<name>")}
         out = insert.insert_script(blob, meta, script[stem], text, extra, boxes[stem])
         assert len(out) <= insert.SCRIPT_END - insert.SCRIPT_BASE, stem
+        name = {r: _name(blob, extra, r) for e in script[stem] for r in e["refs"] if blob[r + 3] == 0x42}
+        moved = {r for r in name if _name(out, extra, r) != name[r]}
+        want = {max(r for r in name if r < b["at"][0]): dialogue.SPEAKERS[b["id"]] for b in boxes[stem] if b["id"] in dialogue.SPEAKERS}
+        assert {r: _name(out, extra, r) for r in moved} == want, stem  # only the wrong name tags change
         for b in boxes[stem]:
             if b["id"] in text:
                 got = b""

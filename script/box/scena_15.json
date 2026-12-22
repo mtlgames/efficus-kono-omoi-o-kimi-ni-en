@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "うーん・・{nl}今日は体育祭の日だったな。{nl}",
-  "en": ""
+  "en": "Hmm... Today's the day of the Sports Festival, isn't it?"
  },
  {
   "id": "s15.0030",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あー、疲れた{sigh}{nl}もう死にそうだ・・・お休み。{nl}",
-  "en": ""
+  "en": "Aah, I'm beat{sigh} I'm about to drop dead... Good night."
  },
  {
   "id": "s15.0078",
@@ -35,7 +35,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "はー、疲れた{sweat}{nl}１５００ｍ走はさすがに厳しいなぁ。{nl}",
-  "en": ""
+  "en": "Whew, I'm beat{sweat} The 1,500 meters really is a killer."
  },
  {
   "id": "s15.0088",
@@ -49,7 +49,7 @@
   "speaker": "アナウンス",
   "scene": 1,
   "jp": "只今より、２年女子による{nl}４００ｍリレーを行います。{nl}選手の方は集合してください。{nl}",
-  "en": ""
+  "en": "The second-year girls' 400-meter relay will now begin. All runners, please assemble."
  },
  {
   "id": "s15.009C",
@@ -61,7 +61,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "柊子達のクラスも参加しているだろう{nl}から、見に行ってみよう。{nl}",
-  "en": ""
+  "en": "Shuko's class should be in this one, too. Let's go have a look."
  },
  {
   "id": "s15.00E8",
@@ -73,7 +73,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "あっと！{nl}そろそろ柊子と智恵たちの番だな。{nl}",
-  "en": ""
+  "en": "Whoa! It's almost time for Shuko and Tomoe to run."
  },
  {
   "id": "s15.0134",
@@ -85,7 +85,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "あっと！{nl}そろそろ智恵たちの番か。{nl}あれ、柊子がアンカーで出てら。{nl}",
-  "en": ""
+  "en": "Whoa! Tomoe's team is almost up. Hey, Shuko's out there running anchor."
  },
  {
   "id": "s15.0160",
@@ -97,7 +97,7 @@
   "speaker": "男の声",
   "scene": 1,
   "jp": "よーい！{nl}",
-  "en": ""
+  "en": "Get set!"
  },
  {
   "id": "s15.0174",
@@ -109,7 +109,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "智恵がんばれ～！！！{nl}（あんまり速くはないけど、{nl}　一生懸命に走ってるな。）{nl}",
-  "en": ""
+  "en": "Go, Tomoeee!!! (She's not all that fast, but she's running her heart out.)"
  },
  {
   "id": "s15.0188",
@@ -121,7 +121,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "よし・・・{nl}",
-  "en": ""
+  "en": "All right..."
  },
  {
   "id": "s15.0198",
@@ -133,7 +133,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "力の限り応援！",
-  "en": ""
+  "en": "Cheer with everything I've got!"
  },
  {
   "id": "s15.019C",
@@ -145,7 +145,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "適当に応援",
-  "en": ""
+  "en": "Cheer a little"
  },
  {
   "id": "s15.01A0",
@@ -157,7 +157,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "疲れたから応援しない",
-  "en": ""
+  "en": "Too tired to cheer"
  },
  {
   "id": "s15.01CC",
@@ -169,7 +169,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "がんばれー！　智恵ー！！{nl}抜けー！　抜きかえせー！！！{nl}",
-  "en": ""
+  "en": "Go! Tomoeee!! Pass 'em! Pass 'em right back!!!"
  },
  {
   "id": "s15.01E8",
@@ -181,7 +181,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "３位だ！{nl}がんばったなー。{nl}",
-  "en": ""
+  "en": "Third place! She really gave it her all."
  },
  {
   "id": "s15.0218",
@@ -193,7 +193,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "それいけー！　智恵ー！！{nl}",
-  "en": ""
+  "en": "Go for it! Tomoeee!!"
  },
  {
   "id": "s15.0230",
@@ -205,7 +205,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "５位だ！{nl}うーん、まあまあかな？{nl}",
-  "en": ""
+  "en": "Fifth place! Hmm, not too bad, I guess?"
  },
  {
   "id": "s15.0260",
@@ -217,7 +217,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "おやおや、見る間に差がついてくなあ。{nl}こりゃ、だめだわ{sweat}{nl}",
-  "en": ""
+  "en": "Oh, boy. She's falling further behind by the second. Yep, it's hopeless{sweat}"
  },
  {
   "id": "s15.0278",
@@ -229,7 +229,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ビリか。{nl}やれやれだな。{nl}",
-  "en": ""
+  "en": "Dead last, huh. Good grief."
  },
  {
   "id": "s15.02B0",
@@ -241,7 +241,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "最後は柊子か。{nl}それにしても速い・・・{nl}このままいけば、{nl}逆転勝ちもあるかな？{nl}",
-  "en": ""
+  "en": "Shuko's running anchor, huh. Man, she's fast... If she keeps this up, could they come from behind and win?"
  },
  {
   "id": "s15.02CC",
@@ -253,7 +253,7 @@
   "speaker": "",
   "scene": 2,
   "jp": "大声を出して応援しよう",
-  "en": ""
+  "en": "Cheer at the top of my lungs"
  },
  {
   "id": "s15.02D0",
@@ -265,7 +265,7 @@
   "speaker": "",
   "scene": 2,
   "jp": "普通に応援しよう",
-  "en": ""
+  "en": "Cheer normally"
  },
  {
   "id": "s15.02F4",
@@ -277,7 +277,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "柊子！　がんばれ！{nl}もっとぶっちぎるんだー！！{nl}よーし、随分差が開いたぞ！{nl}このまま行けば・・・{nl}",
-  "en": ""
+  "en": "Shuko! Go! Leave 'em in the dust!! All right, she's opened up a huge lead! If she keeps this up..."
  },
  {
   "id": "s15.0314",
@@ -289,7 +289,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "がんばれー！{nl}（速いなぁ・・・{nl}　もしかして、俺でも勝てないかも）{nl}",
-  "en": ""
+  "en": "Gooo! (She's fast... Come to think of it, even I might not be able to beat her.)"
  },
  {
   "id": "s15.0348",
@@ -301,7 +301,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "いっちばーん！{nl}やったーーーーー！{nl}",
-  "en": ""
+  "en": "Number ooone! We did iiiiit!"
  },
  {
   "id": "s15.0358",
@@ -313,7 +313,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "やった、一着だ！{nl}",
-  "en": ""
+  "en": "Yes! First place!"
  },
  {
   "id": "s15.038C",
@@ -325,7 +325,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "やったね、これで総合でも優勝だよ！{nl}<name>、応援ありがとう。{nl}",
-  "en": ""
+  "en": "We did it! That makes us the overall champs, too! Thanks for cheering, <name>!"
  },
  {
   "id": "s15.03A8",
@@ -337,7 +337,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "練習したかいがあったね。{nl}私も嬉しいな。{nl}",
-  "en": ""
+  "en": "All that practice was worth it. I'm so glad."
  },
  {
   "id": "s15.03BC",
@@ -349,7 +349,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "もしも～し。{nl}",
-  "en": ""
+  "en": "Hellooo?"
  },
  {
   "id": "s15.03D0",
@@ -361,7 +361,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "誰か忘れちゃいませんか？{nl}私だってがんばったんだからね。{nl}",
-  "en": ""
+  "en": "Aren't you guys, like, forgetting someone? I worked my butt off too, y'know!"
  },
  {
   "id": "s15.03E4",
@@ -373,7 +373,7 @@
   "speaker": "智恵",
   "scene": 3,
   "jp": "あ、ごめんなさい。{nl}そういえば、{nl}朱美はどの種目に出場していたの？{nl}",
-  "en": ""
+  "en": "Oh, I'm sorry. Come to think of it, which event were you in, Akemi?"
  },
  {
   "id": "s15.0400",
@@ -385,7 +385,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "えっへん！{nl}よくぞ聞いてくれました。{nl}",
-  "en": ""
+  "en": "Ahem! I'm sooo glad you asked!"
  },
  {
   "id": "s15.0414",
@@ -397,7 +397,7 @@
   "speaker": "朱美",
   "scene": 3,
   "jp": "なにを隠そう、パン食い競争に{nl}出場したんだよ。{nl}ちゃんと１番になったんだから。{nl}",
-  "en": ""
+  "en": "Believe it or not, I was in the bun-snatching race! And I totally came in first, thank you very much!"
  },
  {
   "id": "s15.042C",
@@ -409,7 +409,7 @@
   "speaker": "柊子",
   "scene": 3,
   "jp": "………朱美らしい。{nl}",
-  "en": ""
+  "en": "...That's so Akemi."
  },
  {
   "id": "s15.04C8",
@@ -421,7 +421,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "ハアッ！ハアッ！ハアッ！{nl}し、死ぬ！いや、まじで・・・{nl}１５００ｍ走の後に、３０００ｍ走に{nl}なんて出るんじゃなかった{sweat}{nl}",
-  "en": ""
+  "en": "Haah! Haah! Haah! I-I'm dying! No, for real... Why did I run the 3,000 meters right after the 1,500{sweat}"
  },
  {
   "id": "s15.04E4",
@@ -433,7 +433,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "しかし本気を出したおかげで{nl}１位になれたし・・・{nl}遥ちゃんにほだされて、{nl}頑張っちゃったな・・・{nl}",
-  "en": ""
+  "en": "Still, I got serious and took first place... I couldn't say no to Haruka-chan, so I went all out..."
  },
  {
   "id": "s15.0500",
@@ -445,7 +445,7 @@
   "speaker": "遥",
   "scene": 4,
   "jp": "わっっっ！！！！{nl}",
-  "en": ""
+  "en": "BOO!!!!"
  },
  {
   "id": "s15.0514",
@@ -457,7 +457,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "わぁっ{sigh}{nl}な、なんだ？？？{nl}",
-  "en": ""
+  "en": "Waah{sigh} Wh-what the!?"
  },
  {
   "id": "s15.052C",
@@ -469,7 +469,7 @@
   "speaker": "遥",
   "scene": 4,
   "jp": "えへへ～、<name>、{nl}聞いてください{heart}{nl}",
-  "en": ""
+  "en": "Hee hee hee, <name>, please listen to this{heart}"
  },
  {
   "id": "s15.0548",
@@ -481,7 +481,7 @@
   "speaker": "遥",
   "scene": 4,
   "jp": "じゃぁ～ん、三等賞でーっす！！{nl}遥、すごく頑張ったです！！{nl}",
-  "en": ""
+  "en": "Ta-daaa, third prize!! Haruka tried very, very hard!!"
  },
  {
   "id": "s15.0558",
@@ -493,7 +493,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "（プッ、遥ちゃん、{nl}　よっぽどうれしかったんだな・・）{nl}",
-  "en": ""
+  "en": "(Pfft. Haruka-chan must be really happy about it...)"
  },
  {
   "id": "s15.0570",
@@ -505,7 +505,7 @@
   "speaker": "遥",
   "scene": 4,
   "jp": "<name>、聞いてるですか？{nl}",
-  "en": ""
+  "en": "<name>, are you listening?"
  },
  {
   "id": "s15.0580",
@@ -517,7 +517,7 @@
   "speaker": "{first}",
   "scene": 4,
   "jp": "あ、ああ。ゴメン、ゴメン。{nl}おめでとう。{nl}",
-  "en": ""
+  "en": "Y-yeah. Sorry, sorry. Congratulations."
  },
  {
   "id": "s15.0598",
@@ -529,7 +529,7 @@
   "speaker": "遥",
   "scene": 4,
   "jp": "はい。{nl}すっごく、うれしいです{heart}{nl}早速、柊子お姉ちゃんにも、{nl}見せてくるです。{nl}",
-  "en": ""
+  "en": "Thank you! Haruka is so very happy{heart} Haruka will go and show this to Shuko-oneechan right away!"
  },
  {
   "id": "s15.05D8",
@@ -618,8 +618,7 @@
  {
   "id": "s15.063C",
   "at": [
-   1596,
-   1648
+   1596
   ],
   "n": 1,
   "box": "dialogue",
@@ -663,6 +662,18 @@
   "scene": 8,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s15.0670",
+  "at": [
+   1648
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 8,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s15.0680",

@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "夏も終わり………{nl}これから、めっきり寒くなる季節。{nl}俺は突然、両親の都合で転校する事に{nl}なった。{nl}",
-  "en": ""
+  "en": "Summer's over... It's all downhill into the cold from here. And out of the blue, I had to change schools because of my parents."
  },
  {
   "id": "f20.0034",
@@ -21,7 +21,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "あまりに急な話に、驚きはしたが、{nl}俺自信、反対する気はなかった。{nl}",
-  "en": ""
+  "en": "It was so sudden that it caught me off guard, but I had no objections myself."
  },
  {
   "id": "f20.0044",
@@ -33,7 +33,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "教師の勧めるままに入った高校は、{nl}よりによって体育会系の{nl}男子校だったし。{nl}",
-  "en": ""
+  "en": "I'd just gone to the high school my teacher recommended, and it had to be a jock school. For boys only."
  },
  {
   "id": "f20.0058",
@@ -45,7 +45,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "このまま空しく{nl}３年間が過ぎていくのかと、{nl}悩んでた時期だったからな。{nl}",
-  "en": ""
+  "en": "I'd been starting to worry that all three years would slip by, empty, just like that."
  },
  {
   "id": "f20.006C",
@@ -57,7 +57,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "二つ返事で、転校に賛成して、{nl}結局、俺は今こうして、{nl}見知らぬ学校の前にいるわけだ。{nl}",
-  "en": ""
+  "en": "So I said yes to the transfer on the spot, and that's how I ended up here, in front of a school I've never seen before."
  },
  {
   "id": "f20.0080",
@@ -69,7 +69,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "今度こそ、楽しい高校生活を{nl}過ごせるといいけど………{nl}",
-  "en": ""
+  "en": "I just hope I get to enjoy high school this time around..."
  },
  {
   "id": "f20.009C",
@@ -81,7 +81,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "何をしてるのですか？{nl}",
-  "en": ""
+  "en": "What are you doing?"
  },
  {
   "id": "f20.00A8",
@@ -93,7 +93,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "えっ？{nl}あ、ああ。ちょっと、考え事を………{nl}",
-  "en": ""
+  "en": "Huh? Oh, uh... Just thinking about something..."
  },
  {
   "id": "f20.00B8",
@@ -105,7 +105,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "（ちっちゃい子だな。小学生かな？{nl}　でも、たしかこの制服は、{nl}　中等部だったような気がするけど）{nl}",
-  "en": ""
+  "en": "(She's tiny. Grade school, maybe? But I'm pretty sure that uniform is the middle school's.)"
  },
  {
   "id": "f20.00D0",
@@ -117,7 +117,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "怪しい人ですか？{nl}",
-  "en": ""
+  "en": "Are you a suspicious person?"
  },
  {
   "id": "f20.00DC",
@@ -129,7 +129,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いや、全然怪しくない{sigh}{nl}明日から、{nl}ここに通う事になったんだ。{nl}一応、高等部の二年生だよ。{nl}",
-  "en": ""
+  "en": "No, not suspicious at all{sigh} I'm going to be a student here starting tomorrow. A high school second-year, for the record."
  },
  {
   "id": "f20.00FC",
@@ -141,7 +141,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "では、遥の先輩になるですね。{nl}遥は、深見遥というです。{nl}",
-  "en": ""
+  "en": "Then you will be Haruka's senpai. Haruka's name is Haruka Fukami."
  },
  {
   "id": "f20.010C",
@@ -153,7 +153,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "うん、俺は{last}{first}。{nl}よろしくね、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Right. I'm {first} {last}. Nice to meet you, Haruka-chan."
  },
  {
   "id": "f20.0120",
@@ -165,20 +165,19 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "はいです。{nl}先輩は、この学園に来たのは{nl}はじめてですか？{nl}",
-  "en": ""
+  "en": "Yes, indeed! Is this Senpai's first time at the academy?"
  },
  {
   "id": "f20.0134",
   "at": [
-   308,
-   384
+   308
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 0,
   "jp": "うん、そうだよ。{nl}",
-  "en": ""
+  "en": "Yeah, it is."
  },
  {
   "id": "f20.0144",
@@ -190,7 +189,7 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "では、遥が学園を案内するです♪{nl}",
-  "en": ""
+  "en": "Then Haruka will show you around the academy♪"
  },
  {
   "id": "f20.0170",
@@ -202,7 +201,19 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "先輩は、高等部ですから、{nl}男子部の校舎に通うですね。{nl}",
-  "en": ""
+  "en": "Senpai is in high school, so you will be going to the boys' building."
+ },
+ {
+  "id": "f20.0180",
+  "at": [
+   384
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 0,
+  "jp": "うん、そうだよ。{nl}",
+  "en": "Yeah, that's right."
  },
  {
   "id": "f20.018C",
@@ -214,7 +225,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "（エフィカス学園は、中等部、{nl}　高等部、大学部の３つが、{nl}　１つの敷地内に在る大きな学園だ。{nl}",
-  "en": ""
+  "en": "(Efficus Academy is a huge school, with a middle school, a high school and a university all on one campus."
  },
  {
   "id": "f20.01A0",
@@ -226,7 +237,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "　ずっと男子禁制だったが、{nl}　数年前から、段々と共学に{nl}　変わっているそうだ。{nl}",
-  "en": ""
+  "en": "For ages no boys were allowed in, but apparently it's been going co-ed bit by bit for a few years."
  },
  {
   "id": "f20.01B4",
@@ -238,7 +249,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "　とはいえ、{nl}　完全に共学なのは中等部のみで、{nl}　高等部は男女で校舎が別れてるし、{nl}　比率としても圧倒的に女子が多い。{nl}　大学部はいまだ女子大だそうだし{sigh}{nl}",
-  "en": ""
+  "en": "Then again, only the middle school is fully co-ed. The high school has separate buildings for boys and girls, and the girls far outnumber us. And I hear the university is still women only{sigh})"
  },
  {
   "id": "f20.01D8",
@@ -250,7 +261,7 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "でも、遥は男子部に入ったことがない{nl}ですから、中等部を案内するです♪{nl}",
-  "en": ""
+  "en": "But Haruka has never been inside the boys' building, so Haruka will show you the middle school♪"
  },
  {
   "id": "f20.01E8",
@@ -262,7 +273,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "お～い………{sweat}{nl}（俺は中学に通うわけでは無いぞ{sigh}）{nl}",
-  "en": ""
+  "en": "Um, hello...?{sweat} (I'm not going to be attending middle school, you know{sigh})"
  },
  {
   "id": "f20.0200",
@@ -274,7 +285,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "何をしているのです？{nl}",
-  "en": ""
+  "en": "What are you doing?"
  },
  {
   "id": "f20.0214",
@@ -286,7 +297,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "遥さん、{nl}そろそろ授業が始まりますよ。{nl}",
-  "en": ""
+  "en": "Haruka-san, class is about to begin."
  },
  {
   "id": "f20.0228",
@@ -298,7 +309,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "それに、あなたは誰ですか？{nl}見たところ、私服のようですが、{nl}学校はどうなさったの？{nl}",
-  "en": ""
+  "en": "And who might you be? You appear to be out of uniform. Should you not be in school?"
  },
  {
   "id": "f20.023C",
@@ -310,7 +321,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "え～っと{sigh}{nl}俺は、明日からここに通う事に{nl}なりました{last}{first}です。{nl}",
-  "en": ""
+  "en": "Uhh{sigh} I'm {first} {last}. I'll be attending this school starting tomorrow."
  },
  {
   "id": "f20.0254",
@@ -322,7 +333,7 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "遥は、先輩を案内してるです{sigh}{nl}",
-  "en": ""
+  "en": "Haruka is showing Senpai around{sigh}"
  },
  {
   "id": "f20.0268",
@@ -334,7 +345,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "あら、あなたでしたの。{nl}転校生の事は聞いていますよ。{nl}",
-  "en": ""
+  "en": "Oh, so that is who you are. I have been told about the transfer student."
  },
  {
   "id": "f20.027C",
@@ -346,7 +357,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "私は、高等部で英語を担当している{nl}倉田まりあです。{nl}",
-  "en": ""
+  "en": "I am Maria Kurata. I teach English in the high school."
  },
  {
   "id": "f20.0290",
@@ -358,7 +369,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "遥さん、{nl}彼は私が案内しますから、{nl}あなたは授業に行きなさい。{nl}",
-  "en": ""
+  "en": "Haruka-san, I will show him around. You are to go to class."
  },
  {
   "id": "f20.02AC",
@@ -370,7 +381,7 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "はいです。{nl}では先輩、遥は行くですね。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Then Haruka is going now, Senpai."
  },
  {
   "id": "f20.02C8",
@@ -382,7 +393,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ずいぶんと小さな子ですね。{nl}彼女、中学生なんですか？{nl}",
-  "en": ""
+  "en": "She's awfully little, isn't she? Is she really in middle school?"
  },
  {
   "id": "f20.02DC",
@@ -394,7 +405,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "見た目は小さいですけどね。{nl}あれでも天才少女といわれています。{nl}",
-  "en": ""
+  "en": "She may look small, but that girl is said to be a genius."
  },
  {
   "id": "f20.02F0",
@@ -406,7 +417,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "おそらく、{nl}あなたよりも学力は上でしょう。{nl}",
-  "en": ""
+  "en": "Academically, she is most likely ahead of you."
  },
  {
   "id": "f20.0300",
@@ -418,7 +429,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ずばっと言いますね{sigh}{nl}",
-  "en": ""
+  "en": "You don't pull your punches, do you{sigh}"
  },
  {
   "id": "f20.0310",
@@ -430,7 +441,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "事実です。{nl}さ、行きますよ。{nl}",
-  "en": ""
+  "en": "It is a fact. Now, come along."
  },
  {
   "id": "f20.033C",
@@ -442,7 +453,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "ここが、あなたの通う男子部です。{nl}さっ、次に行きますよ。{nl}",
-  "en": ""
+  "en": "This is the boys' building, where you will have your classes. Now, on to the next stop."
  },
  {
   "id": "f20.034C",
@@ -454,7 +465,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "えっ、もう終わり？{nl}",
-  "en": ""
+  "en": "Huh? That's it already?"
  },
  {
   "id": "f20.035C",
@@ -466,7 +477,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "行きますよ！{nl}",
-  "en": ""
+  "en": "Come along!"
  },
  {
   "id": "f20.0384",
@@ -478,7 +489,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "ここが、女子部の校舎です。{nl}",
-  "en": ""
+  "en": "This is the girls' building."
  },
  {
   "id": "f20.0394",
@@ -490,7 +501,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "校舎も性別も違いますが、{nl}同じ高校生同士、{nl}仲良くしてくださいね。{nl}",
-  "en": ""
+  "en": "You differ in building and in gender, but you are all high school students. Do get along with one another."
  },
  {
   "id": "f20.03A8",
@@ -502,7 +513,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "なんで、校舎が別れてるんですか？{nl}クラスが同じの方が、{nl}仲良くできると思うけど？{nl}",
-  "en": ""
+  "en": "Why are the buildings separate? Wouldn't we get along better if we were all in the same class?"
  },
  {
   "id": "f20.03C0",
@@ -514,7 +525,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "今の男女比のまま、{nl}同じクラスにしたら、{nl}どうなると思いますか？{nl}",
-  "en": ""
+  "en": "With the current ratio of boys to girls, what do you think would happen if we put you all in one class?"
  },
  {
   "id": "f20.03D4",
@@ -526,7 +537,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "そりゃあ、天国？{nl}",
-  "en": ""
+  "en": "Well, uh... heaven?"
  },
  {
   "id": "f20.03E4",
@@ -538,7 +549,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "あなた、なかなか大物ですね。{nl}ですが、現実は厳しいですよ。{nl}",
-  "en": ""
+  "en": "You are quite the bold one, I see. Reality, however, is harsh."
  },
  {
   "id": "f20.03F4",
@@ -550,7 +561,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "へえ～………{nl}",
-  "en": ""
+  "en": "Is that so..."
  },
  {
   "id": "f20.0420",
@@ -562,7 +573,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "美術室や音楽室など、{nl}必要なものはすべて、{nl}この校舎にそろっています。{nl}",
-  "en": ""
+  "en": "The art room, the music room and all other necessary facilities are located in this building."
  },
  {
   "id": "f20.0438",
@@ -574,7 +585,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "ですからそれらの部屋を使うときは、{nl}こちらの校舎に移動することに{nl}なります。{nl}",
-  "en": ""
+  "en": "Whenever you need to use one of those rooms, you will therefore come over to this building."
  },
  {
   "id": "f20.044C",
@@ -586,7 +597,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "男子部のほうには何があるんです？{nl}",
-  "en": ""
+  "en": "So what's in the boys' building?"
  },
  {
   "id": "f20.045C",
@@ -598,7 +609,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "あれはプレハブのようなものです。{nl}教室以外は、何もありません。{nl}",
-  "en": ""
+  "en": "That is little more than a prefab. Apart from classrooms, it has nothing."
  },
  {
   "id": "f20.046C",
@@ -610,7 +621,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "そうですか………{nl}",
-  "en": ""
+  "en": "Oh. Great..."
  },
  {
   "id": "f20.0480",
@@ -622,7 +633,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "あっれ～、誰、それ？{nl}",
-  "en": ""
+  "en": "Hey, what's that? Who is it?"
  },
  {
   "id": "f20.0494",
@@ -634,7 +645,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "誰かの父兄さん？{nl}",
-  "en": ""
+  "en": "Somebody's parent or something?"
  },
  {
   "id": "f20.04A4",
@@ -646,7 +657,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "深見さん。{nl}人に対して「それ」とはなんですか！{nl}",
-  "en": ""
+  "en": "Fukami-san! You do not refer to a person as \"that\"!"
  },
  {
   "id": "f20.04B8",
@@ -658,7 +669,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "彼は明日からここに通う生徒です。{nl}あなたと同じ、２年生ですよ。{nl}",
-  "en": ""
+  "en": "He will be a student here as of tomorrow. He is a second-year, the same as you."
  },
  {
   "id": "f20.04CC",
@@ -670,7 +681,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "そうなんだ。{nl}ボクは深見柊子だよ。{nl}よろしくね♪{nl}",
-  "en": ""
+  "en": "Oh, gotcha! I'm Shuko Fukami. Nice to meet ya♪"
  },
  {
   "id": "f20.04E0",
@@ -682,7 +693,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "{last}{first}です。{nl}よろしくね、深見さん。{nl}",
-  "en": ""
+  "en": "I'm {first} {last}. Nice to meet you, Fukami-san."
  },
  {
   "id": "f20.04F0",
@@ -694,7 +705,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "（あれ………深見？{nl}　さっきの子も、深見だったな。{nl}　そんなに多い名字なのかな？）{nl}",
-  "en": ""
+  "en": "(Wait... Fukami? That girl earlier was a Fukami, too. Is it really that common a name?)"
  },
  {
   "id": "f20.0508",
@@ -706,7 +717,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "ボクの事は柊子でいいよ。{nl}",
-  "en": ""
+  "en": "Just call me Shuko!"
  },
  {
   "id": "f20.051C",
@@ -718,7 +729,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "それよりさ、転校生なんでしょ？{nl}ボクが案内してあげるよ♪{nl}",
-  "en": ""
+  "en": "Anyway, you're the transfer student, right? I'll show you around♪"
  },
  {
   "id": "f20.0534",
@@ -730,7 +741,7 @@
   "speaker": "まりあ",
   "scene": 0,
   "jp": "そうですね。{nl}同年代のほうがやりやすいでしょう。{nl}では、お願いしますよ。{nl}",
-  "en": ""
+  "en": "Very well. It will be easier with someone your own age. I leave him to you, then."
  },
  {
   "id": "f20.0554",
@@ -742,7 +753,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "さぁ、行こう♪{nl}",
-  "en": ""
+  "en": "C'mon, let's go♪"
  },
  {
   "id": "f20.057C",
@@ -754,7 +765,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "ねえ、どうして転校してきたの？{nl}",
-  "en": ""
+  "en": "Hey, so how come you transferred here?"
  },
  {
   "id": "f20.0588",
@@ -766,7 +777,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "親が転勤した都合で、{nl}俺も転校したんだよ。{nl}",
-  "en": ""
+  "en": "My parents got transferred for work, so I had to change schools, too."
  },
  {
   "id": "f20.059C",
@@ -778,7 +789,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "そうなんだ。{nl}前の学校って、どんな所だったの？{nl}",
-  "en": ""
+  "en": "Oh, okay! So what was your old school like?"
  },
  {
   "id": "f20.05AC",
@@ -790,7 +801,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "前の学校か…………{nl}",
-  "en": ""
+  "en": "My old school, huh..."
  },
  {
   "id": "f20.05BC",
@@ -802,7 +813,7 @@
   "speaker": "男",
   "scene": 0,
   "jp": "我らがタチバラ高校は、{nl}女人禁制じゃぁ～！！{nl}がははははははははは！！！{nl}",
-  "en": ""
+  "en": "Our beloved Tachibara High is NO PLACE FOR WOMEN!!! Gahahahahaha!!!"
  },
  {
   "id": "f20.05D0",
@@ -814,7 +825,7 @@
   "speaker": "男",
   "scene": 0,
   "jp": "先輩の命令には絶対服従じゃい！{nl}パン買って来いや～！！！{nl}がははははははははは！！！{nl}",
-  "en": ""
+  "en": "A senior's orders are ABSOLUTE! Now go buy me some bread!!! Gahahahahaha!!!"
  },
  {
   "id": "f20.05E4",
@@ -826,7 +837,7 @@
   "speaker": "男",
   "scene": 0,
   "jp": "男は筋肉じゃぁーーー！！{nl}がははははははははは！！！{nl}",
-  "en": ""
+  "en": "A man is made of MUSCLE!!! Gahahahahaha!!!"
  },
  {
   "id": "f20.05F8",
@@ -838,7 +849,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "前の学校は、体育会系の男子校でね。{nl}そりゃあもう、男の匂いが充満した、{nl}無法地帯だったよ。{nl}",
-  "en": ""
+  "en": "It was a boys-only jock school. A lawless wasteland, I'm telling you, and it reeked of men."
  },
  {
   "id": "f20.0614",
@@ -850,7 +861,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "面白そうじゃない。{nl}",
-  "en": ""
+  "en": "Hey, sounds like fun!"
  },
  {
   "id": "f20.0620",
@@ -862,7 +873,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いや、全然{sigh}{nl}右を向いても左を向いても、{nl}男しかいない。{nl}異常な世界だよ、あれは。{nl}",
-  "en": ""
+  "en": "No, not one bit{sigh} You look right, you look left, and there's nothing but guys. It's an unnatural world, that place."
  },
  {
   "id": "f20.0640",
@@ -874,7 +885,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "ふう～ん。{nl}でも、ここも似たようなものだよ。{nl}",
-  "en": ""
+  "en": "Hmmm. Well, it's kinda the same here, y'know."
  },
  {
   "id": "f20.0654",
@@ -886,7 +897,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "基本的には、{nl}女の子しかいないからね。{nl}",
-  "en": ""
+  "en": "I mean, it's pretty much all girls."
  },
  {
   "id": "f20.0664",
@@ -898,7 +909,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "男子部から、遊びに来るような人は{nl}いないの？{nl}",
-  "en": ""
+  "en": "Don't any of the guys come over from the boys' building to hang out?"
  },
  {
   "id": "f20.0678",
@@ -910,7 +921,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "そんな勇者はいないよ{sigh}{nl}基本的には男子校と女子校が、{nl}１つの敷地に在るようなものかな。{nl}",
-  "en": ""
+  "en": "Nobody's that much of a hero{sigh} It's basically like a boys' school and a girls' school sharing one campus."
  },
  {
   "id": "f20.0690",
@@ -922,7 +933,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "ほとんど、お互いの交流はないの。{nl}",
-  "en": ""
+  "en": "The two sides hardly ever mix."
  },
  {
   "id": "f20.069C",
@@ -934,7 +945,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "（そ、それは嫌だ………{sweat}{nl}　俺は、勇者になろう！！！）{nl}",
-  "en": ""
+  "en": "(N-No, anything but that...{sweat} Then I'll be that hero!!!)"
  },
  {
   "id": "f20.06B0",
@@ -946,7 +957,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "どうしたの？{nl}何かを決意したような目を{nl}してるけど。{nl}",
-  "en": ""
+  "en": "What's up? You look like you just made up your mind about something."
  },
  {
   "id": "f20.06C4",
@@ -958,7 +969,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "いや、なんでもない。{nl}",
-  "en": ""
+  "en": "Nah, it's nothing."
  },
  {
   "id": "f20.06D8",
@@ -970,7 +981,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "あれ、柊子？{nl}",
-  "en": ""
+  "en": "Huh? Shuko?"
  },
  {
   "id": "f20.06EC",
@@ -982,7 +993,7 @@
   "speaker": "？？？",
   "scene": 0,
   "jp": "誰、それ？{nl}従兄弟？{nl}それとも、拾ったの？{nl}",
-  "en": ""
+  "en": "Who's that? Your cousin? Or did you, like, pick it up somewhere?"
  },
  {
   "id": "f20.0704",
@@ -994,7 +1005,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "あ、紹介するよ。　彼は、{nl}転校生の{last}{first}君。{nl}今、学校を案内してるの。{nl}",
-  "en": ""
+  "en": "Oh, let me introduce you! This is {first} {last}-kun, the transfer student. I'm showing him around school."
  },
  {
   "id": "f20.071C",
@@ -1006,7 +1017,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "こっちは朱美。{nl}同級生なんだ。{nl}",
-  "en": ""
+  "en": "And this is Akemi. We're in the same class!"
  },
  {
   "id": "f20.0730",
@@ -1018,7 +1029,7 @@
   "speaker": "朱美",
   "scene": 0,
   "jp": "よろしくね。{nl}",
-  "en": ""
+  "en": "Nice to meet ya!"
  },
  {
   "id": "f20.073C",
@@ -1030,7 +1041,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "こちらこそよろしく。{nl}",
-  "en": ""
+  "en": "Nice to meet you, too."
  },
  {
   "id": "f20.074C",
@@ -1042,7 +1053,7 @@
   "speaker": "朱美",
   "scene": 0,
   "jp": "それじゃ、あたしは用事があるから。{nl}今度、暇なときにでも、{nl}遊びに来てね。{nl}",
-  "en": ""
+  "en": "Well, I've got stuff to do, so I'm gonna run. Come hang out sometime when you're free, 'kay?"
  },
  {
   "id": "f20.0774",
@@ -1054,7 +1065,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "それじゃ、次に行こう。{nl}",
-  "en": ""
+  "en": "Okay, on to the next stop!"
  },
  {
   "id": "f20.07A8",
@@ -1066,7 +1077,7 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "あっ、先輩です。{nl}",
-  "en": ""
+  "en": "Oh, it is Senpai!"
  },
  {
   "id": "f20.07B4",
@@ -1078,7 +1089,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "やあ、遥ちゃん。{nl}",
-  "en": ""
+  "en": "Hey there, Haruka-chan."
  },
  {
   "id": "f20.07C8",
@@ -1090,7 +1101,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "あれ？{nl}遥を知ってるの？{nl}",
-  "en": ""
+  "en": "Huh? You know Haruka?"
  },
  {
   "id": "f20.07D8",
@@ -1102,7 +1113,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ああ、今日、校門で会ったんだよ。{nl}そういえば、名字が一緒だけど？{nl}",
-  "en": ""
+  "en": "Yeah, we met at the gate today. Come to think of it, you two have the same last name..."
  },
  {
   "id": "f20.07EC",
@@ -1114,7 +1125,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "うん。{nl}遥は、ボクの妹だよ。{nl}",
-  "en": ""
+  "en": "Yep! Haruka's my little sister."
  },
  {
   "id": "f20.07FC",
@@ -1126,7 +1137,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "へえ………{nl}（似てない姉妹だなぁ……）{nl}",
-  "en": ""
+  "en": "Huh... (They're nothing alike, for sisters...)"
  },
  {
   "id": "f20.0814",
@@ -1138,7 +1149,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "あっ、そろそろ、行かないと{sigh}{nl}",
-  "en": ""
+  "en": "Oops, I'd better get going{sigh}"
  },
  {
   "id": "f20.0820",
@@ -1150,7 +1161,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "うん、大体わかったから大丈夫。{nl}",
-  "en": ""
+  "en": "Sure. I've pretty much got the idea now, so I'll be fine."
  },
  {
   "id": "f20.0830",
@@ -1162,7 +1173,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "そお？{nl}ねえ、明日から、普通に登校だよね。{nl}昼とか放課後にでも、遊びに来てよ。{nl}",
-  "en": ""
+  "en": "Yeah? You'll be coming to school normally starting tomorrow, right? Come see us at lunch or after school!"
  },
  {
   "id": "f20.0844",
@@ -1174,7 +1185,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ああ、そうさせてもらうよ。{nl}",
-  "en": ""
+  "en": "Thanks, I'll do that."
  },
  {
   "id": "f20.0858",
@@ -1186,7 +1197,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "うん。{nl}それじゃ、明日ね～。{nl}",
-  "en": ""
+  "en": "Great! Well, see you tomorrooow!"
  },
  {
   "id": "f20.0870",
@@ -1198,7 +1209,7 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "それでは、遥も行くですね。{nl}",
-  "en": ""
+  "en": "Then Haruka is going now, too."
  },
  {
   "id": "f20.0884",
@@ -1210,7 +1221,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "明日から新しい学園生活か………{nl}よし、がんばろう。{nl}",
-  "en": ""
+  "en": "A new school life starts tomorrow, huh... All right, let's do this."
  },
  {
   "id": "f20.08B8",
@@ -1222,7 +1233,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "う～ん………………{nl}",
-  "en": ""
+  "en": "Mmmngh..."
  },
  {
   "id": "f20.08C8",
@@ -1234,7 +1245,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "もう起きる時間か………{nl}",
-  "en": ""
+  "en": "Time to get up already...?"
  },
  {
   "id": "f20.08D8",
@@ -1246,7 +1257,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "はいはい…………{nl}",
-  "en": ""
+  "en": "Okay, okay..."
  },
  {
   "id": "f20.08EC",
@@ -1258,7 +1269,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "…………………{nl}",
-  "en": ""
+  "en": "..."
  },
  {
   "id": "f20.08F8",
@@ -1270,7 +1281,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ここは………何処だ？{nl}そうだ、俺の新しい部屋だよ{sigh}{nl}慌ただしく引越ししたからなぁ………{nl}",
-  "en": ""
+  "en": "Where... am I? Oh, right, this is my new room{sigh} We moved in such a rush..."
  },
  {
   "id": "f20.090C",
@@ -1282,7 +1293,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "まぁ、もうしばらくも生活すれば、{nl}次第に慣れていくさ。{nl}",
-  "en": ""
+  "en": "Oh well. Once I've lived here a while, I'll get used to it."
  },
  {
   "id": "f20.091C",
@@ -1294,7 +1305,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "おっと、いいかげん、{nl}学校に行かないと。{nl}",
-  "en": ""
+  "en": "Whoops, I'd really better get to school."
  },
  {
   "id": "f20.0948",
@@ -1306,7 +1317,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "今日から学校か。{nl}不安と期待でドキドキだな。{nl}自己紹介とか、するんだろうか………{nl}",
-  "en": ""
+  "en": "So school starts today. I'm so nervous and excited, my heart's pounding. Will I have to introduce myself or something...?"
  },
  {
   "id": "f20.0960",
@@ -1318,7 +1329,7 @@
   "speaker": "男",
   "scene": 0,
   "jp": "我ら、タチバラ高校の自己紹介は、{nl}全員裸で挨拶じゃーい！！{nl}がははははははははは！！！{nl}",
-  "en": ""
+  "en": "At Tachibara High, we introduce ourselves BUCK NAKED!!! Gahahahahaha!!!"
  },
  {
   "id": "f20.0974",
@@ -1330,7 +1341,7 @@
   "speaker": "男",
   "scene": 0,
   "jp": "声がちいさーい！！！！{nl}罰として１０ｋｍ走ってこいや！！{nl}がははははははははは！！！{nl}",
-  "en": ""
+  "en": "I CAN'T HEAR YOU!!!! Ten-kilometer run, as punishment!!! Gahahahahaha!!!"
  },
  {
   "id": "f20.098C",
@@ -1342,7 +1353,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "………嫌なことを思い出した{sweat}{nl}",
-  "en": ""
+  "en": "...Now there's a memory I didn't need{sweat}"
  },
  {
   "id": "f20.09A4",
@@ -1354,7 +1365,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "おっはよ～。{nl}今日から登校するんだね。{nl}",
-  "en": ""
+  "en": "Mooorning! So today's your first day, huh?"
  },
  {
   "id": "f20.09BC",
@@ -1366,7 +1377,7 @@
   "speaker": "柊子",
   "scene": 0,
   "jp": "ねぇ、緊張してる？{nl}",
-  "en": ""
+  "en": "Hey, are you nervous?"
  },
  {
   "id": "f20.09CC",
@@ -1378,7 +1389,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "緊張しまくり{sigh}",
-  "en": ""
+  "en": "Nervous wreck{sigh}"
  },
  {
   "id": "f20.09D0",
@@ -1390,7 +1401,7 @@
   "speaker": "",
   "scene": 0,
   "jp": "全然平気",
-  "en": ""
+  "en": "Cool as a cucumber"
  },
  {
   "id": "f20.09F8",
@@ -1402,7 +1413,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "やっぱり♪{nl}",
-  "en": ""
+  "en": "Knew it♪"
  },
  {
   "id": "f20.0A0C",
@@ -1414,7 +1425,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "でも、そんなに緊張しなくても{nl}大丈夫だよ。{nl}さぁ、早く行こうよ。{nl}",
-  "en": ""
+  "en": "But hey, you don't have to be that nervous. You'll be fine! C'mon, let's get going!"
  },
  {
   "id": "f20.0A20",
@@ -1426,7 +1437,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ。{nl}",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "f20.0A3C",
@@ -1438,7 +1449,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "ホントに～♪{nl}体、がちがちだよ。{nl}",
-  "en": ""
+  "en": "Oh, reeeally♪ You're stiff as a board!"
  },
  {
   "id": "f20.0A4C",
@@ -1450,7 +1461,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "そ、そう。{nl}ちょっと、ドキドキしてるかな。{nl}",
-  "en": ""
+  "en": "Y-You think? I guess my heart is beating a little fast."
  },
  {
   "id": "f20.0A60",
@@ -1462,7 +1473,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "緊張しなくても平気だよ。{nl}さぁ、行こう。{nl}",
-  "en": ""
+  "en": "No need to be nervous, you'll do fine! C'mon, let's go!"
  },
  {
   "id": "f20.0A70",
@@ -1474,7 +1485,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ。{nl}",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "f20.0AA0",
@@ -1486,7 +1497,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "あら、仲良く登校？{nl}柊子にしては、珍しいわね。{nl}",
-  "en": ""
+  "en": "Oh my, walking to school together? That's unusual for you, Shuko."
  },
  {
   "id": "f20.0AB4",
@@ -1498,7 +1509,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "あっ、恵姉さん{sigh}{nl}彼が、きのう話した転校生だよ。{nl}今日から、登校なんだ。{nl}",
-  "en": ""
+  "en": "Oh, Megumi-neesan{sigh} This is the transfer student I told you about yesterday. It's his first day!"
  },
  {
   "id": "f20.0ACC",
@@ -1510,7 +1521,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "ふぅん…………{nl}はじめまして。{nl}柊子の姉の、恵です。{nl}",
-  "en": ""
+  "en": "Hmm... How do you do? I'm Megumi, Shuko's older sister."
  },
  {
   "id": "f20.0AE0",
@@ -1522,7 +1533,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "あ、は、はじめまして。{nl}（奇麗な人だな………）{nl}",
-  "en": ""
+  "en": "Oh, uh, h-how do you do? (Wow, she's beautiful...)"
  },
  {
   "id": "f20.0AF4",
@@ -1534,7 +1545,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "妹は見ての通りおてんばだけど、{nl}仲良くしてあげてね。{nl}",
-  "en": ""
+  "en": "My sister is a tomboy, as you can see, but do be a good friend to her."
  },
  {
   "id": "f20.0B08",
@@ -1546,7 +1557,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "恵姉さん{sigh}{nl}",
-  "en": ""
+  "en": "Megumi-neesan{sigh}"
  },
  {
   "id": "f20.0B18",
@@ -1558,7 +1569,7 @@
   "speaker": "恵",
   "scene": 1,
   "jp": "それじゃ。{nl}",
-  "en": ""
+  "en": "Well then, goodbye."
  },
  {
   "id": "f20.0B38",
@@ -1570,7 +1581,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "め、恵姉さんのいうことは、{nl}気にしないでね{sigh}{nl}",
-  "en": ""
+  "en": "D-Don't pay any attention to what Megumi-neesan says, okay{sigh}"
  },
  {
   "id": "f20.0B48",
@@ -1582,7 +1593,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "あ、ああ。{nl}それにしても、３人姉妹なんだ。{nl}",
-  "en": ""
+  "en": "S-Sure. Anyway, so there are three of you sisters."
  },
  {
   "id": "f20.0B5C",
@@ -1594,7 +1605,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "うん、そうだよ。{nl}みんな、エフィカス学園に{nl}通ってるんだ。{nl}",
-  "en": ""
+  "en": "Yep, that's right! And we all go to Efficus Academy."
  },
  {
   "id": "f20.0B94",
@@ -1606,7 +1617,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "あっ、おはよ～。{nl}",
-  "en": ""
+  "en": "Oh, mooorning!"
  },
  {
   "id": "f20.0BA0",
@@ -1618,7 +1629,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "おはよう。{nl}",
-  "en": ""
+  "en": "Morning."
  },
  {
   "id": "f20.0BB4",
@@ -1630,7 +1641,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "それじゃ、ボク達は向こうだから。{nl}昼休みにでも、遊びに来てね。{nl}",
-  "en": ""
+  "en": "Well, we're over that way. Come see us at lunch or something, okay?"
  },
  {
   "id": "f20.0BCC",
@@ -1642,7 +1653,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "じゃね♪{nl}",
-  "en": ""
+  "en": "See ya♪"
  },
  {
   "id": "f20.0BE0",
@@ -1654,7 +1665,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "さて、俺はあっちか。{nl}",
-  "en": ""
+  "en": "Well then, I'm headed that way, huh."
  },
  {
   "id": "f20.0C10",
@@ -1666,7 +1677,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "おや、見なれない顔だね？{nl}",
-  "en": ""
+  "en": "Well now, there's a face I don't know."
  },
  {
   "id": "f20.0C1C",
@@ -1678,7 +1689,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "え、え～と………転校生です{sigh}{nl}（だ、誰だ？）{nl}",
-  "en": ""
+  "en": "Er, um... I'm a transfer student{sigh} (Wh-Who is this?)"
  },
  {
   "id": "f20.0C30",
@@ -1690,7 +1701,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "転校生ってことは………{nl}{last}{first}だね。{nl}",
-  "en": ""
+  "en": "Transfer student, eh...? Then you'll be {first} {last}."
  },
  {
   "id": "f20.0C40",
@@ -1702,7 +1713,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "よくご存知で{sigh}{nl}",
-  "en": ""
+  "en": "You're well informed{sigh}"
  },
  {
   "id": "f20.0C54",
@@ -1714,7 +1725,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "この学園で、あたしにわからないこと{nl}はないよ。{nl}",
-  "en": ""
+  "en": "There's nothin' at this academy I don't know about."
  },
  {
   "id": "f20.0C68",
@@ -1726,7 +1737,7 @@
   "speaker": "悦子",
   "scene": 1,
   "jp": "おっとあたしゃ、ここで用務員を{nl}やってる市井悦子ってもんだよ。{nl}よろしく。{nl}",
-  "en": ""
+  "en": "Oh, but where are my manners? I'm Etsuko Ichii, the janitor here. Pleased to meet you."
  },
  {
   "id": "f20.0C7C",
@@ -1738,7 +1749,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ、用務員のおばさんでしたか。{nl}",
-  "en": ""
+  "en": "Oh, so you're the old janitor lady."
  },
  {
   "id": "f20.0C98",
@@ -1750,7 +1761,7 @@
   "speaker": "悦子",
   "scene": 1,
   "jp": "あたしゃ、まだ２８だよ！！！{nl}",
-  "en": ""
+  "en": "I'm only 28, I'll have you know!!!"
  },
  {
   "id": "f20.0CA4",
@@ -1762,7 +1773,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "は、はい………{nl}",
-  "en": ""
+  "en": "Y-Yes, right..."
  },
  {
   "id": "f20.0CB8",
@@ -1774,7 +1785,7 @@
   "speaker": "悦子",
   "scene": 1,
   "jp": "まっ、それはそうとして、{nl}転校したばかりじゃ、{nl}知らないことも多いだろう。{nl}",
-  "en": ""
+  "en": "Well, never mind that. You've only just transferred, so there must be plenty you don't know yet."
  },
  {
   "id": "f20.0CD0",
@@ -1786,7 +1797,7 @@
   "speaker": "悦子",
   "scene": 1,
   "jp": "聞きたいことがあったら、{nl}いつでも来なよ。{nl}じゃぁね。{nl}",
-  "en": ""
+  "en": "Anything you want to ask, you come see me any time, hon. So long, now."
  },
  {
   "id": "f20.0CF0",
@@ -1798,7 +1809,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "おっと、急ごう{sigh}{nl}",
-  "en": ""
+  "en": "Whoops, better hurry{sigh}"
  },
  {
   "id": "f20.0DD0",
@@ -1810,7 +1821,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "あ、来た来た。{nl}",
-  "en": ""
+  "en": "Hey, there you are!"
  },
  {
   "id": "f20.0DE4",
@@ -1822,7 +1833,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "絶対に、来ると思ってたよ♪",
-  "en": ""
+  "en": "I just knew you'd come♪"
  },
  {
   "id": "f20.0DF0",
@@ -1834,7 +1845,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ。{nl}それにしても、{nl}この校舎は女の子ばっかりだね{sigh}{nl}",
-  "en": ""
+  "en": "Yeah. Man, this building really is all girls, isn't it{sigh}"
  },
  {
   "id": "f20.0E0C",
@@ -1846,7 +1857,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "でしょ？{nl}でも、気兼ねなく来てよね。{nl}",
-  "en": ""
+  "en": "Isn't it? But don't let that stop you from coming over!"
  },
  {
   "id": "f20.0E1C",
@@ -1858,7 +1869,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ、そうするよ。{nl}",
-  "en": ""
+  "en": "Yeah, I will."
  },
  {
   "id": "f20.0E30",
@@ -1870,7 +1881,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "うん、楽しみにしてるよ。{nl}まったねー♪{nl}",
-  "en": ""
+  "en": "Great, I'll be looking forward to it! See yaaa♪"
  },
  {
   "id": "f20.0E58",
@@ -1882,7 +1893,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "あ……たしか<name>だよね。{nl}柊子に用事？{nl}",
-  "en": ""
+  "en": "Oh... it's <name>, right? You here for Shuko?"
  },
  {
   "id": "f20.0E70",
@@ -1894,7 +1905,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "いや、朱美さんに会いに来たんだ。{nl}",
-  "en": ""
+  "en": "No, I came to see you, Akemi-san."
  },
  {
   "id": "f20.0E84",
@@ -1906,7 +1917,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "あたしに？{nl}悪い気はしないわね。{nl}",
-  "en": ""
+  "en": "Me? Hey, I don't mind!"
  },
  {
   "id": "f20.0E9C",
@@ -1918,7 +1929,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "ここは女の子ばっかりでしょ。{nl}悪くはないけど、{nl}面白味にかけるのよね。{nl}",
-  "en": ""
+  "en": "It's all girls around here, y'know? Not that it's bad or anything, it just gets kinda dull."
  },
  {
   "id": "f20.0EB4",
@@ -1930,7 +1941,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "ちょっと用があるから、{nl}そろそろ行くけど、{nl}また遊びに来てよね。{nl}",
-  "en": ""
+  "en": "I've got something to do, so I've gotta get going, but come hang out again, 'kay?"
  },
  {
   "id": "f20.0EC8",
@@ -1942,7 +1953,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ。",
-  "en": ""
+  "en": "Sure."
  },
  {
   "id": "f20.0ED8",
@@ -1954,7 +1965,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "あっ、それと。{nl}",
-  "en": ""
+  "en": "Oh, and one more thing."
  },
  {
   "id": "f20.0EE8",
@@ -1966,7 +1977,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "同学年なんだしさ、あたしのことは、{nl}朱美って呼んでくれていいよ。{nl}それじゃね。{nl}",
-  "en": ""
+  "en": "We're in the same year and all, so you can just call me Akemi. See ya!"
  },
  {
   "id": "f20.0F14",
@@ -1978,7 +1989,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "あれ、ポストに何か入ってら？{nl}………なんだ、ピザ屋のチラシか。{nl}どれどれ………{nl}",
-  "en": ""
+  "en": "Huh, there's something in the mailbox. ...Oh, just a flyer from a pizza shop. Let's see here..."
  },
  {
   "id": "f20.0F28",
@@ -1990,7 +2001,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "「臨時アルバイト募集{nl}　３：００～９：００過ぎまで。{nl}　１時間１０００円。{nl}　登録すればその日から働けます。」{nl}",
-  "en": ""
+  "en": "\"Temporary part-time help wanted. 3:00 to past 9:00. 1,000 yen an hour. Register and start work the same day.\""
  },
  {
   "id": "f20.0F40",
@@ -2002,7 +2013,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "………バイトねぇ。{nl}小遣いだけじゃ心もとないし、{nl}とりあえず、明日にでも{nl}登録してみようかな。{nl}",
-  "en": ""
+  "en": "...A part-time job, huh? My allowance alone won't get me far. Maybe I'll go and sign up tomorrow, just to see."
  },
  {
   "id": "f20.0F94",
@@ -2014,7 +2025,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ここがチラシにあったピザ屋か。{nl}",
-  "en": ""
+  "en": "So this is the pizza shop from the flyer."
  },
  {
   "id": "f20.0FA4",
@@ -2026,7 +2037,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "すみませーん。{nl}バイトの募集をみてきたんですが……{nl}",
-  "en": ""
+  "en": "Excuse meee! I'm here about the part-time job..."
  },
  {
   "id": "f20.0FB8",
@@ -2038,7 +2049,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "おお、バイト希望の人かい？{nl}",
-  "en": ""
+  "en": "Oh, you're here for the job?"
  },
  {
   "id": "f20.0FC4",
@@ -2050,7 +2061,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ええ、まあ。{nl}",
-  "en": ""
+  "en": "Yeah, more or less."
  },
  {
   "id": "f20.0FD0",
@@ -2062,7 +2073,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "そいつはありがたい！{nl}今、猫の手も借りたい状態なんだ。{nl}早速はじめてくれ。{nl}",
-  "en": ""
+  "en": "Man, am I glad to see you! We're so swamped I'd hire a cat if it had a free paw. Get started right away!"
  },
  {
   "id": "f20.0FE4",
@@ -2074,7 +2085,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "えっ！今からですか？{nl}",
-  "en": ""
+  "en": "What!? You mean now?"
  },
  {
   "id": "f20.0FF0",
@@ -2086,7 +2097,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "ああ、よろしく頼むよ。{nl}",
-  "en": ""
+  "en": "Yep. I'm counting on you, buddy!"
  },
  {
   "id": "f20.1008",
@@ -2098,7 +2109,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "おつかれさま。{nl}大変だっただろう。{nl}",
-  "en": ""
+  "en": "Good work today! Pretty rough, huh?"
  },
  {
   "id": "f20.1018",
@@ -2110,7 +2121,7 @@
   "speaker": "？？？",
   "scene": 1,
   "jp": "そうそう、自己紹介がまだだったな。{nl}俺は中村彰義。{nl}一応、チーフをやってる。{nl}",
-  "en": ""
+  "en": "Oh yeah, I haven't introduced myself yet. I'm Akiyoshi Nakamura. I'm the shift chief here, for what it's worth."
  },
  {
   "id": "f20.102C",
@@ -2122,7 +2133,7 @@
   "speaker": "中村",
   "scene": 1,
   "jp": "よろしくな。{nl}",
-  "en": ""
+  "en": "Good to have you."
  },
  {
   "id": "f20.1038",
@@ -2134,7 +2145,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "はい、よろしくお願いします。{nl}",
-  "en": ""
+  "en": "Thanks. I look forward to working with you."
  },
  {
   "id": "f20.1044",
@@ -2146,7 +2157,7 @@
   "speaker": "中村",
   "scene": 1,
   "jp": "時間は３時から９時過ぎまでだから、{nl}これからもよろしく頼むよ。{nl}",
-  "en": ""
+  "en": "Hours are from 3:00 till a bit past 9:00. I'll be counting on you from now on, too!"
  },
  {
   "id": "f20.1054",
@@ -2158,7 +2169,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "はーい。{nl}",
-  "en": ""
+  "en": "Got it."
  },
  {
   "id": "f20.1060",
@@ -2170,7 +2181,7 @@
   "speaker": "中村",
   "scene": 1,
   "jp": "そうだ、休日は１０時から{nl}バイトできるからな。{nl}",
-  "en": ""
+  "en": "Oh, right! On weekends and holidays, you can work from 10:00."
  },
  {
   "id": "f20.1070",
@@ -2182,7 +2193,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "はい、わかりました。{nl}",
-  "en": ""
+  "en": "Okay, got it."
  },
  {
   "id": "f20.10A8",
@@ -2271,8 +2282,7 @@
  {
   "id": "f20.110C",
   "at": [
-   4364,
-   4416
+   4364
   ],
   "n": 1,
   "box": "dialogue",
@@ -2316,6 +2326,18 @@
   "scene": 6,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "f20.1140",
+  "at": [
+   4416
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 6,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "f20.1150",

@@ -9,7 +9,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "今日は球技大会か。{nl}柊子がきっと、{nl}はしゃいでるだろうなぁ。{nl}",
-  "en": ""
+  "en": "The Ball Game Tournament's today, huh? I bet Shuko's bouncing off the walls."
  },
  {
   "id": "s28.0058",
@@ -21,7 +21,7 @@
   "speaker": "遥",
   "scene": 1,
   "jp": "今日は球技大会です。{nl}ちょっと気が重いですけど{sweat}{nl}それでも元気に起きるです。{nl}",
-  "en": ""
+  "en": "Today is the Ball Game Tournament. It weighs on Haruka a little{sweat} Even so, Haruka will get up full of energy!"
  },
  {
   "id": "s28.0070",
@@ -33,7 +33,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "・・・そういえばそうだった{sigh}{nl}早く学校に行こう。{nl}",
-  "en": ""
+  "en": "...Oh, right, that's today{sigh} I'd better hurry to school."
  },
  {
   "id": "s28.00A4",
@@ -45,7 +45,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "おはよう！{nl}今日、球技大会でしょ。{nl}",
-  "en": ""
+  "en": "Morning! It's the Ball Game Tournament today, right?"
  },
  {
   "id": "s28.00B8",
@@ -57,7 +57,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "良かったらうちのクラスの応援に{nl}来てくれないかな？{nl}",
-  "en": ""
+  "en": "If you're up for it, wanna come cheer for our class?"
  },
  {
   "id": "s28.00C8",
@@ -69,7 +69,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "かまわないよ。{nl}柊子は何に出るの？{nl}",
-  "en": ""
+  "en": "Sure, I don't mind. What are you playing in, Shuko?"
  },
  {
   "id": "s28.00E0",
@@ -81,7 +81,7 @@
   "speaker": "柊子",
   "scene": 1,
   "jp": "ボクはソフトボールに出るんだ♪{nl}そういえば<name>は、{nl}競技に出るの？{nl}",
-  "en": ""
+  "en": "I'm playing softball♪ Hey, are you competing in anything, <name>?"
  },
  {
   "id": "s28.00FC",
@@ -93,7 +93,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "俺はたしか…………{nl}",
-  "en": ""
+  "en": "I think I'm..."
  },
  {
   "id": "s28.010C",
@@ -105,7 +105,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "一応は出る",
-  "en": ""
+  "en": "Playing, sort of"
  },
  {
   "id": "s28.0110",
@@ -117,7 +117,7 @@
   "speaker": "",
   "scene": 1,
   "jp": "今日は見学",
-  "en": ""
+  "en": "Just watching today"
  },
  {
   "id": "s28.013C",
@@ -129,7 +129,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "たしか、男子部の競技は、{nl}午前中で終わりだっけ？{nl}",
-  "en": ""
+  "en": "The boys' division events are done by noon, right?"
  },
  {
   "id": "s28.014C",
@@ -141,7 +141,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ああ。{nl}男子部は、人数が少ないからね。{nl}",
-  "en": ""
+  "en": "Yeah. There aren't many of us in the boys' division."
  },
  {
   "id": "s28.0164",
@@ -153,7 +153,7 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "じゃあ、絶対に勝ち進むから、{nl}午後には応援に来てね。{nl}",
-  "en": ""
+  "en": "Then we'll keep on winning for sure, so come cheer for us in the afternoon!"
  },
  {
   "id": "s28.0174",
@@ -165,7 +165,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "ああ、そうするよ。{nl}",
-  "en": ""
+  "en": "Yeah, I will."
  },
  {
   "id": "s28.0184",
@@ -177,21 +177,19 @@
   "speaker": "柊子",
   "scene": 2,
   "jp": "約束だよ♪{nl}それじゃーねー。{nl}",
-  "en": ""
+  "en": "It's a promise♪ See yaaa!"
  },
  {
   "id": "s28.0244",
   "at": [
-   580,
-   812,
-   1120
+   580
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 14,
   "jp": "さて、そろそろ始まるな。{nl}",
-  "en": ""
+  "en": "All right, it's about to start."
  },
  {
   "id": "s28.0258",
@@ -203,7 +201,7 @@
   "speaker": "柊子",
   "scene": 14,
   "jp": "やっほー♪{nl}応援に来たよ。{nl}",
-  "en": ""
+  "en": "Heya♪ I came to cheer you on!"
  },
  {
   "id": "s28.0268",
@@ -215,7 +213,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "あ、柊子。{nl}来てくれたんだ。{nl}競技のほうはいいの？{nl}",
-  "en": ""
+  "en": "Oh, Shuko. You came! Don't you have a game to play?"
  },
  {
   "id": "s28.0284",
@@ -227,7 +225,7 @@
   "speaker": "柊子",
   "scene": 14,
   "jp": "うん。{nl}今は、他のクラスが試合中なんだ。{nl}試合、がんばってね{heart}{nl}",
-  "en": ""
+  "en": "Yep, but some other classes are playing right now. Good luck in your game{heart}"
  },
  {
   "id": "s28.0298",
@@ -239,7 +237,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "よっし、がんばるぞ。{nl}",
-  "en": ""
+  "en": "All right, I'll give it my all!"
  },
  {
   "id": "s28.02C0",
@@ -251,7 +249,7 @@
   "speaker": "柊子",
   "scene": 14,
   "jp": "すごかったね！{nl}優勝だよ♪{nl}",
-  "en": ""
+  "en": "That was awesome! You guys won the whole thing♪"
  },
  {
   "id": "s28.02D0",
@@ -264,7 +262,7 @@
   "speaker": "{first}",
   "scene": 14,
   "jp": "ああ。{nl}でも、もうへとへとだよ。{nl}",
-  "en": ""
+  "en": "Yeah. But man, I'm totally wiped out."
  },
  {
   "id": "s28.02E4",
@@ -276,20 +274,31 @@
   "speaker": "柊子",
   "scene": 14,
   "jp": "あはは、お疲れさま♪{nl}それじゃ、午後はよろしくね{heart}{nl}",
-  "en": ""
+  "en": "Ahaha, nice work out there♪ See you this afternoon, then{heart}"
  },
  {
   "id": "s28.02F4",
   "at": [
-   756,
-   2928
+   756
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 14,
   "jp": "ああ、必ず行くよ。{nl}",
-  "en": ""
+  "en": "Yeah, I'll be there for sure."
+ },
+ {
+  "id": "s28.032C",
+  "at": [
+   812
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 15,
+  "jp": "さて、そろそろ始まるな。{nl}",
+  "en": "All right, it's about to start."
  },
  {
   "id": "s28.0340",
@@ -301,7 +310,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "や、調子はどう？{nl}",
-  "en": ""
+  "en": "Hey, how's it going?"
  },
  {
   "id": "s28.034C",
@@ -313,7 +322,7 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "あ、朱美。{nl}応援に来てくれたんだ。{nl}",
-  "en": ""
+  "en": "Oh, Akemi. You came to cheer me on!"
  },
  {
   "id": "s28.0364",
@@ -325,7 +334,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "うん……{nl}がんばってね。{nl}",
-  "en": ""
+  "en": "Yeah... Good luck, 'kay?"
  },
  {
   "id": "s28.0374",
@@ -337,7 +346,7 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "ああ、がんばるよ。{nl}ところで、なんで制服なの？{nl}",
-  "en": ""
+  "en": "Thanks, I'll do my best. By the way, why are you in your uniform?"
  },
  {
   "id": "s28.038C",
@@ -349,7 +358,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "それは、あたしが見学だからよ♪{nl}",
-  "en": ""
+  "en": "'Cause I'm sitting this one out, duh♪"
  },
  {
   "id": "s28.0398",
@@ -361,7 +370,7 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "………なるほど{sweat}{nl}それじゃ、行ってくるね。{nl}",
-  "en": ""
+  "en": "...That explains it{sweat} Well, I'm off, then."
  },
  {
   "id": "s28.03B0",
@@ -373,7 +382,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "がんばってね。{nl}",
-  "en": ""
+  "en": "Good luck!"
  },
  {
   "id": "s28.03D4",
@@ -385,7 +394,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "すごいねー、優勝じゃない。{nl}",
-  "en": ""
+  "en": "Wow, you guys totally won the whole thing!"
  },
  {
   "id": "s28.03E8",
@@ -397,7 +406,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "案外、やるじゃん♪{nl}",
-  "en": ""
+  "en": "Not half bad, huh♪"
  },
  {
   "id": "s28.0408",
@@ -409,7 +418,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "ま、勝ったからいいじゃない。{nl}",
-  "en": ""
+  "en": "Well, hey, you won, so who cares?"
  },
  {
   "id": "s28.041C",
@@ -421,7 +430,7 @@
   "speaker": "朱美",
   "scene": 15,
   "jp": "それじゃ、あたしはそろそろ行くね。{nl}",
-  "en": ""
+  "en": "Anyway, I'm gonna get going."
  },
  {
   "id": "s28.0428",
@@ -433,7 +442,19 @@
   "speaker": "{first}",
   "scene": 15,
   "jp": "ああ、それじゃ。{nl}",
-  "en": ""
+  "en": "Yeah, see you."
+ },
+ {
+  "id": "s28.0460",
+  "at": [
+   1120
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 16,
+  "jp": "さて、そろそろ始まるな。{nl}",
+  "en": "All right, it's about to start."
  },
  {
   "id": "s28.0474",
@@ -445,7 +466,7 @@
   "speaker": "智恵",
   "scene": 16,
   "jp": "あ、<name>。{nl}これから試合？{nl}",
-  "en": ""
+  "en": "Oh, <name>. Is your match about to start?"
  },
  {
   "id": "s28.048C",
@@ -457,7 +478,7 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "ああ、そうだよ。{nl}",
-  "en": ""
+  "en": "Yeah, that's right."
  },
  {
   "id": "s28.04A0",
@@ -469,7 +490,7 @@
   "speaker": "智恵",
   "scene": 16,
   "jp": "あ、あの……{nl}試合、がんばってね。{nl}",
-  "en": ""
+  "en": "U-um... Good luck in your match."
  },
  {
   "id": "s28.04B0",
@@ -481,7 +502,7 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "ああ、がんばってくるよ。{nl}",
-  "en": ""
+  "en": "Thanks, I'll give it everything I've got."
  },
  {
   "id": "s28.04D4",
@@ -493,7 +514,7 @@
   "speaker": "智恵",
   "scene": 16,
   "jp": "すごいわね、優勝するなんて。{nl}",
-  "en": ""
+  "en": "How impressive, winning the whole tournament."
  },
  {
   "id": "s28.04E0",
@@ -505,7 +526,7 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "はは、もともと３チームしかないし。{nl}",
-  "en": ""
+  "en": "Haha, well, there were only three teams to begin with."
  },
  {
   "id": "s28.04F0",
@@ -517,7 +538,7 @@
   "speaker": "智恵",
   "scene": 16,
   "jp": "それでもすごいわよ。{nl}おめでとう。{nl}",
-  "en": ""
+  "en": "It's still impressive. Congratulations."
  },
  {
   "id": "s28.0500",
@@ -529,7 +550,7 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "ありがとう。{nl}ところで、智恵は何に出るの？{nl}",
-  "en": ""
+  "en": "Thanks. By the way, Tomoe, what are you playing in?"
  },
  {
   "id": "s28.0518",
@@ -541,7 +562,7 @@
   "speaker": "智恵",
   "scene": 16,
   "jp": "私は柊子と一緒にソフトボールよ。{nl}",
-  "en": ""
+  "en": "I'm playing softball together with Shuko."
  },
  {
   "id": "s28.0524",
@@ -553,7 +574,7 @@
   "speaker": "{first}",
   "scene": 16,
   "jp": "そうか。{nl}それじゃ、後で行くよ。{nl}",
-  "en": ""
+  "en": "I see. Then I'll come by later."
  },
  {
   "id": "s28.053C",
@@ -565,7 +586,7 @@
   "speaker": "智恵",
   "scene": 16,
   "jp": "うん。{nl}よろしくね♪{nl}",
-  "en": ""
+  "en": "Yes. I'll be looking forward to it♪"
  },
  {
   "id": "s28.0580",
@@ -577,7 +598,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "<name>。{nl}これから試合？{nl}",
-  "en": ""
+  "en": "<name>, is your match starting now?"
  },
  {
   "id": "s28.0594",
@@ -589,7 +610,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "あ、夏樹ちゃん。{nl}そうだよ。{nl}",
-  "en": ""
+  "en": "Oh, Natsuki-chan. That's right."
  },
  {
   "id": "s28.05AC",
@@ -601,7 +622,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "じゃあ私、応援するね。{nl}",
-  "en": ""
+  "en": "Then I'll cheer for you."
  },
  {
   "id": "s28.05B8",
@@ -613,7 +634,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "ありがとう。{nl}夏樹ちゃんは、何に出るの？{nl}",
-  "en": ""
+  "en": "Thanks. What are you playing in, Natsuki-chan?"
  },
  {
   "id": "s28.05D0",
@@ -625,7 +646,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "私は見学なの{sigh}{nl}",
-  "en": ""
+  "en": "I'm only watching{sigh}"
  },
  {
   "id": "s28.05DC",
@@ -637,7 +658,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "そうなんだ。{nl}",
-  "en": ""
+  "en": "Oh, I see."
  },
  {
   "id": "s28.05F0",
@@ -649,7 +670,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "うん。{nl}だから、ここで見てるね{heart}{nl}",
-  "en": ""
+  "en": "Mm-hm. So I'll be watching from right here{heart}"
  },
  {
   "id": "s28.0600",
@@ -661,7 +682,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "うん、それじゃ、行ってくるよ。{nl}",
-  "en": ""
+  "en": "Okay. Well, I'm off."
  },
  {
   "id": "s28.0624",
@@ -673,7 +694,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "すごいね、優勝よ。{nl}",
-  "en": ""
+  "en": "That was wonderful. You won it all."
  },
  {
   "id": "s28.0630",
@@ -685,7 +706,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "はは、でもさすがに疲れたよ{sigh}{nl}",
-  "en": ""
+  "en": "Haha, but I'm pretty beat, I have to say{sigh}"
  },
  {
   "id": "s28.0640",
@@ -697,7 +718,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "うん。{nl}ゆっくり休んでね。{nl}",
-  "en": ""
+  "en": "Mm-hm. Have a nice long rest."
  },
  {
   "id": "s28.0650",
@@ -709,7 +730,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "夏樹ちゃんは、午後はどうするの？{nl}",
-  "en": ""
+  "en": "What are you doing this afternoon, Natsuki-chan?"
  },
  {
   "id": "s28.0664",
@@ -721,7 +742,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "うん。{nl}柊子ちゃんの応援に、{nl}行こうと思ってるの。{nl}",
-  "en": ""
+  "en": "Well, I was thinking of going to cheer for Shuko-chan."
  },
  {
   "id": "s28.0678",
@@ -733,7 +754,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "それじゃあ、後で行くよ。{nl}",
-  "en": ""
+  "en": "Then I'll come by later."
  },
  {
   "id": "s28.068C",
@@ -745,7 +766,7 @@
   "speaker": "夏樹",
   "scene": 17,
   "jp": "うん。{nl}それじゃぁ、またね♪{nl}",
-  "en": ""
+  "en": "Okay. See you later, then♪"
  },
  {
   "id": "s28.06AC",
@@ -757,7 +778,7 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "さてと、そろそろ試合だな。{nl}",
-  "en": ""
+  "en": "All right, it's almost time for my game."
  },
  {
   "id": "s28.06D0",
@@ -769,46 +790,43 @@
   "speaker": "{first}",
   "scene": 17,
   "jp": "ふう………全然、勝てなかった{sweat}{nl}所詮はこんなものか………{nl}さて、気を取り直して、{nl}柊子の応援にでも行こう。{nl}",
-  "en": ""
+  "en": "Whew... We couldn't win a single one{sweat} Guess that's about what I'm good for... Oh well, chin up. I'll go cheer for Shuko or something."
  },
  {
   "id": "s28.071C",
   "at": [
-   1820,
-   1936
+   1820
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 18,
   "jp": "お、やってるやってる。{nl}",
-  "en": ""
+  "en": "Oh, they're already at it."
  },
  {
   "id": "s28.0730",
   "at": [
-   1840,
-   1956
+   1840
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "朱美",
   "scene": 18,
   "jp": "あっ、やっと来た。{nl}",
-  "en": ""
+  "en": "Ah, there you are! Took you long enough."
  },
  {
   "id": "s28.073C",
   "at": [
-   1852,
-   1988
+   1852
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 18,
   "jp": "様子はどう？{nl}",
-  "en": ""
+  "en": "How's it going?"
  },
  {
   "id": "s28.0750",
@@ -820,20 +838,43 @@
   "speaker": "朱美",
   "scene": 18,
   "jp": "もう圧勝！{nl}いやー、ウチって強いわ♪{nl}",
-  "en": ""
+  "en": "A total blowout! Man, our class is, like, crazy strong♪"
  },
  {
   "id": "s28.0760",
   "at": [
-   1888,
-   2024
+   1888
   ],
   "n": 1,
   "box": "dialogue",
   "speaker": "{first}",
   "scene": 18,
   "jp": "どれどれ………{nl}",
-  "en": ""
+  "en": "Let's have a look..."
+ },
+ {
+  "id": "s28.0790",
+  "at": [
+   1936
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "お、やってるやってる。{nl}",
+  "en": "Oh, they're already at it."
+ },
+ {
+  "id": "s28.07A4",
+  "at": [
+   1956
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "朱美",
+  "scene": 18,
+  "jp": "あっ、やっと来た。{nl}",
+  "en": "Ah, there you are! Took you long enough."
  },
  {
   "id": "s28.07B8",
@@ -845,7 +886,19 @@
   "speaker": "夏樹",
   "scene": 18,
   "jp": "こっちですよ。{nl}",
-  "en": ""
+  "en": "Over here."
+ },
+ {
+  "id": "s28.07C4",
+  "at": [
+   1988
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "様子はどう？{nl}",
+  "en": "How's it going?"
  },
  {
   "id": "s28.07D8",
@@ -857,7 +910,19 @@
   "speaker": "夏樹",
   "scene": 18,
   "jp": "すごいのよ。{nl}柊子ちゃんが大活躍してるの。{nl}",
-  "en": ""
+  "en": "It's amazing. Shuko-chan is the star of the game."
+ },
+ {
+  "id": "s28.07E8",
+  "at": [
+   2024
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 18,
+  "jp": "どれどれ………{nl}",
+  "en": "Let's have a look..."
  },
  {
   "id": "s28.080C",
@@ -869,7 +934,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "よぉっし！！{nl}",
-  "en": ""
+  "en": "All riiight!!"
  },
  {
   "id": "s28.081C",
@@ -881,7 +946,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "おっ！{nl}いった！！{nl}",
-  "en": ""
+  "en": "Whoa! There it goes!!"
  },
  {
   "id": "s28.0830",
@@ -893,7 +958,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "やったぁ！{nl}ホームラン！！！{nl}",
-  "en": ""
+  "en": "Yesss! Home run!!!"
  },
  {
   "id": "s28.0840",
@@ -905,7 +970,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "あいかわらず、すごいな。{nl}点差は………２８対４{sweat}{nl}どういう試合だ{sigh}{nl}",
-  "en": ""
+  "en": "She's as incredible as ever. And the score is... 28 to 4{sweat} What kind of game is this{sigh}"
  },
  {
   "id": "s28.087C",
@@ -917,7 +982,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "勝った、勝った！{nl}圧勝だよ！{nl}",
-  "en": ""
+  "en": "We won, we won! We totally crushed 'em!"
  },
  {
   "id": "s28.088C",
@@ -929,7 +994,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "すごいじゃないか。{nl}",
-  "en": ""
+  "en": "That was amazing."
  },
  {
   "id": "s28.089C",
@@ -941,7 +1006,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "あ、来てくれたんだ。{nl}",
-  "en": ""
+  "en": "Oh, you came!"
  },
  {
   "id": "s28.08A8",
@@ -953,7 +1018,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "ああ。{nl}",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "s28.08B8",
@@ -965,7 +1030,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "今日はすっごく調子がいいんだ。{nl}次も応援してね♪{nl}",
-  "en": ""
+  "en": "I'm on fire today! Cheer for me next game, too♪"
  },
  {
   "id": "s28.08C8",
@@ -977,7 +1042,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "ああ、がんばれよ。{nl}",
-  "en": ""
+  "en": "Sure. Go get 'em."
  },
  {
   "id": "s28.0914",
@@ -989,7 +1054,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "えっへへー、優勝だよ、優勝。{nl}",
-  "en": ""
+  "en": "Eheheh, we're the champs! The champs!"
  },
  {
   "id": "s28.0920",
@@ -1001,7 +1066,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "おめでとう♪{nl}しかし大活躍だったね。{nl}ホームラン連発じゃないか。{nl}",
-  "en": ""
+  "en": "Congratulations♪ You were on a real tear out there. It was one home run after another."
  },
  {
   "id": "s28.0938",
@@ -1013,7 +1078,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "スポーツは大得意だからね。{nl}毎日が球技大会だったら、{nl}嬉しいんだけどな♪{nl}",
-  "en": ""
+  "en": "Well, sports are my thing! Wish every day was the Ball Game Tournament♪"
  },
  {
   "id": "s28.094C",
@@ -1025,7 +1090,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "おいおい………{nl}",
-  "en": ""
+  "en": "Oh, come on..."
  },
  {
   "id": "s28.0960",
@@ -1037,7 +1102,7 @@
   "speaker": "柊子",
   "scene": 18,
   "jp": "それじゃ、そろそろ帰ろう。{nl}",
-  "en": ""
+  "en": "Okay, let's head home!"
  },
  {
   "id": "s28.096C",
@@ -1049,7 +1114,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "ああ、そうしよう。{nl}",
-  "en": ""
+  "en": "Yeah, let's."
  },
  {
   "id": "s28.09A4",
@@ -1061,7 +1126,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "さて、そろそろ時間だな。{nl}",
-  "en": ""
+  "en": "Well, it's about time."
  },
  {
   "id": "s28.09B8",
@@ -1073,7 +1138,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "<name>！{nl}これから試合ですか？{nl}",
-  "en": ""
+  "en": "<name>! Is your match about to start?"
  },
  {
   "id": "s28.09D4",
@@ -1085,7 +1150,7 @@
   "speaker": "絵美",
   "scene": 18,
   "jp": "がんばってくださいね。{nl}",
-  "en": ""
+  "en": "Please do your best."
  },
  {
   "id": "s28.09E0",
@@ -1097,7 +1162,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "あ、遥ちゃんと絵美ちゃん。{nl}どうしたの？{nl}",
-  "en": ""
+  "en": "Oh, Haruka-chan and Emi-chan. What's up?"
  },
  {
   "id": "s28.09F8",
@@ -1109,7 +1174,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "遥たちは応援に来たです。{nl}",
-  "en": ""
+  "en": "Haruka and Emi-chan came to cheer!"
  },
  {
   "id": "s28.0A04",
@@ -1121,7 +1186,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "はは、ありがとう。{nl}でも、そちらの方はいいの？{nl}",
-  "en": ""
+  "en": "Haha, thanks. But don't you have games of your own?"
  },
  {
   "id": "s28.0A1C",
@@ -1133,7 +1198,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "遥たちのクラスは、{nl}もう負けてしまったです。{nl}",
-  "en": ""
+  "en": "Haruka and Emi-chan's class has already lost."
  },
  {
   "id": "s28.0A34",
@@ -1145,7 +1210,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "だから、遥と絵美ちゃんは、{nl}ここで応援するです。{nl}",
-  "en": ""
+  "en": "So Haruka and Emi-chan will do their cheering here!"
  },
  {
   "id": "s28.0A44",
@@ -1157,7 +1222,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "うん、わかった。{nl}それじゃ、行ってくるね。{nl}",
-  "en": ""
+  "en": "Okay, got it. Well, I'm off, then."
  },
  {
   "id": "s28.0A58",
@@ -1169,7 +1234,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "はいです。{nl}",
-  "en": ""
+  "en": "Yes, indeed!"
  },
  {
   "id": "s28.0A6C",
@@ -1181,7 +1246,7 @@
   "speaker": "絵美",
   "scene": 18,
   "jp": "行ってらっしゃい。{nl}",
-  "en": ""
+  "en": "Good luck out there."
  },
  {
   "id": "s28.0A94",
@@ -1193,7 +1258,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "<name>、すごいです。{nl}",
-  "en": ""
+  "en": "<name>, that was amazing!"
  },
  {
   "id": "s28.0AAC",
@@ -1205,7 +1270,7 @@
   "speaker": "絵美",
   "scene": 18,
   "jp": "優勝、おめでとうございます。{nl}",
-  "en": ""
+  "en": "Congratulations on winning the tournament."
  },
  {
   "id": "s28.0AB8",
@@ -1217,7 +1282,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "ありがとう。{nl}二人の応援のおかげだよ。{nl}",
-  "en": ""
+  "en": "Thanks. It's all because you two were cheering for me."
  },
  {
   "id": "s28.0AD0",
@@ -1229,7 +1294,7 @@
   "speaker": "絵美",
   "scene": 18,
   "jp": "そんな…………{nl}",
-  "en": ""
+  "en": "Oh, not at all..."
  },
  {
   "id": "s28.0AE4",
@@ -1241,7 +1306,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "照れちゃうです{heart}{nl}",
-  "en": ""
+  "en": "You are making Haruka blush{heart}"
  },
  {
   "id": "s28.0AF0",
@@ -1253,7 +1318,7 @@
   "speaker": "{first}",
   "scene": 18,
   "jp": "それじゃ、{nl}俺はそろそろ行くね。{nl}",
-  "en": ""
+  "en": "Well, I should get going."
  },
  {
   "id": "s28.0B08",
@@ -1265,7 +1330,7 @@
   "speaker": "遥",
   "scene": 18,
   "jp": "はいです。{nl}それでは、遥たちはクラスに{nl}戻るです。{nl}",
-  "en": ""
+  "en": "Yes, indeed! Then Haruka and Emi-chan will go back to class."
  },
  {
   "id": "s28.0B24",
@@ -1277,7 +1342,7 @@
   "speaker": "絵美",
   "scene": 18,
   "jp": "失礼しますね。{nl}",
-  "en": ""
+  "en": "Please excuse us."
  },
  {
   "id": "s28.0B50",
@@ -1289,7 +1354,7 @@
   "speaker": "柊子",
   "scene": 19,
   "jp": "あれ、見学なんだ？{nl}",
-  "en": ""
+  "en": "Huh, you're just watching?"
  },
  {
   "id": "s28.0B64",
@@ -1301,7 +1366,19 @@
   "speaker": "柊子",
   "scene": 19,
   "jp": "だったら、大丈夫だね。{nl}",
-  "en": ""
+  "en": "Then you can make it, no problem!"
+ },
+ {
+  "id": "s28.0B70",
+  "at": [
+   2928
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "{first}",
+  "scene": 19,
+  "jp": "ああ、必ず行くよ。{nl}",
+  "en": "Yeah, I'll be there for sure."
  },
  {
   "id": "s28.0B80",
@@ -1313,7 +1390,7 @@
   "speaker": "柊子",
   "scene": 19,
   "jp": "うん、それじゃねー。{nl}",
-  "en": ""
+  "en": "Great! See ya!"
  },
  {
   "id": "s28.0BB0",
@@ -1402,8 +1479,7 @@
  {
   "id": "s28.0C14",
   "at": [
-   3092,
-   3144
+   3092
   ],
   "n": 1,
   "box": "dialogue",
@@ -1447,6 +1523,18 @@
   "scene": 24,
   "jp": "{last}君",
   "en": "{last}-kun"
+ },
+ {
+  "id": "s28.0C48",
+  "at": [
+   3144
+  ],
+  "n": 1,
+  "box": "dialogue",
+  "speaker": "",
+  "scene": 24,
+  "jp": "{first}君",
+  "en": "{first}-kun"
  },
  {
   "id": "s28.0C58",

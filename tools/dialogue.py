@@ -24,8 +24,10 @@ NAME = "<name>"
 NAME_PX = 96  # room for the widest thing a character calls the player
 BOX_PX = {"dialogue": 272, "choice": 240}  # as docs/boxes.tsv
 LINES = 3  # a fourth line scrolls the first one away without a key press
-SHARE_FROM = 8  # shorter repeated boxes ("うん。") stay separate: their English depends on the scene
+SHARE_FROM = 14  # shorter repeated boxes ("ああ、そうだけど。") stay separate: their English depends on the scene
 TOKEN = re.compile(r"<name>|\{[a-z]+\}|\s+|[^\s<{]+|.")
+# {box id: who really speaks}, where the Japanese game shows the wrong name; insert.py corrects the tag
+SPEAKERS = dict(x.split("\t") for x in (SCRIPT / "speakers.tsv").read_text(encoding="utf-8").splitlines() if x[:1] not in ("", "#"))
 
 
 def scripts() -> list[dict]:
@@ -127,6 +129,10 @@ def problems(entry: dict, en: str) -> list[str]:
     return out
 
 
+def shared(jp: str) -> bool:
+    return len(jp.replace("{nl}", "")) >= SHARE_FROM
+
+
 def extract(stem: str, blob: bytes, code_end: int, strings: list[dict], old: dict[str, dict]) -> list[dict]:
     jp = {e["offset"]: e["jp"] for e in strings}
     entries, same = [], {}
@@ -134,7 +140,7 @@ def extract(stem: str, blob: bytes, code_end: int, strings: list[dict], old: dic
         if not re.sub(r"<name>|\{nl\}|\s", "", text):
             continue  # script logic, not a text box
         key = (kind, speaker, text, n)
-        if len(text) >= SHARE_FROM and key in same:
+        if shared(text) and key in same:
             same[key]["at"].append(at)
             continue
         eid = f"{stem[0]}{stem[-2:]}.{at:04X}"
@@ -148,7 +154,7 @@ def main() -> None:
     exe = (ROOT / "work/disc/SLPS_015.49").read_bytes()
     recs = {a: fad.unpack_archive((ROOT / "work/disc" / a).read_bytes(), fad.read_table(exe, a),
                                   allow_raw=a == "FILES.FAD") for a in ("SCENA.FAD", "FILES.FAD")}
-    old = {e["id"]: e for es in load().values() for e in es}
+    old = {f"{e['id'].split('.')[0]}.{at:04X}": e for es in load().values() for e in es for at in e["at"]}
     BOXES.mkdir(exist_ok=True)
     total = 0
     for meta in scripts():
