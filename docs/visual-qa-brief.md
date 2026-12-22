@@ -30,6 +30,12 @@ Standing non-bugs, `ok`:
   different moment because the English text took more or fewer key presses. Sheets of a pair can drift apart: judge the English;
 - the pink "next" arrow over the third line of a box, the date and time over the scene: the original's;
 - the phone number `##$-%%#`: the original's;
+- `date_place`: a date spot's name sits 8 px left of the middle once the player has browsed to it: the original's (measured);
+- read at full size and found clean, though small on a sheet: the "Price" and "Date Spot" labels of `date_place`, the red
+  "Efficus Arcade" arch of `town_4`, the red Latin logo "hits" on the PDA's casing;
+- the "Is this OK?" box over the save list, its choices drawn on the rows that show through: the original's;
+- a black frame with a few dotted lines after an event ends: the town map loading, the same on the original;
+- `name_wide`: the hollow cursor touching the next name's first letter once a name has its full width;
 - calendar days showing an event over a date mark: made by the test (it fills every day);
 - the hero standing on roofs, walls or grass in `town_*`: the test puts him there to show every part of the map;
 - Japanese kept on purpose: smudged strokes on posters, notice boards, the shrine plaque and `元` tents of the town map; writing

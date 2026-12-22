@@ -8,7 +8,10 @@ Sources: `asm/engine.asm` (text), `asm/names.asm` (name entry), `tools/font.py` 
 - `draw_char` (`0x80046E7C`, dialogue `0x800471B4`) draws two letters per call, so typing speed stays close to the original.
 - Lines are wrapped by the build (`dialogue.wrap`): as few lines as the box needs, then as even as possible.
 - `text_px` is the one width routine: name plates, map labels and centred captions all size themselves with it.
-- Still full-width, two bytes, 16 px: memory-card save titles (the console draws them) and the name-entry grid.
+- Still full-width, two bytes, 16 px: memory-card save titles (the console draws them) and the name-entry grid. `draw_char`
+  turns full-width digits into `0`-`9`, except in strings at `0x800D50xx`, where only the grid copies its rows.
+- Two screens draw a heroine's short name at a fixed x (phone list `0x80059A38`, pose viewer `0x800649C8`): `phone_name` and
+  `pose_name` centre it. The clear-save prompts have seven copies of their x (`clear_prompts` in `asm/engine.asm`).
 - Player names are ASCII bytes: `NAME_LAST` `0x800AC538` (8 bytes), `NAME_FIRST` `0x800B5538` (8), `NAME_FULL` `0x800AC510` (12).
   A warp skips name entry, so `warp.lua` fills in the defaults on patched builds.
 - The name entry refuses a letter that makes a last or first name wider than 71 px or a nickname wider than 96 (`font.NAME_PX`):

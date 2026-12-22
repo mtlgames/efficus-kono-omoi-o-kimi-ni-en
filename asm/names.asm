@@ -92,6 +92,26 @@ to_ascii:
     .byte 0x7C, "-", 0x44, ".", 0x49, "!", 0x48, "?", 0x95, "&", 0, " "
     .align 4
 
+; draw string a2 centred in the 48 px that start at x = a0; the other arguments pass through (text_px leaves t2, t7-t9)
+phone_name:
+    lui     t8, 0x8003
+    b       centre_name
+    ori     t8, t8, 0xAA94
+pose_name:
+    li      t8, 0x8003AC90
+centre_name:
+    move    t7, ra
+    move    t9, a1
+    move    t2, a0
+    jal     text_px
+    move    a0, a2
+    srl     v0, v0, 1
+    addiu   a0, t2, 24
+    subu    a0, a0, v0
+    move    a1, t9
+    jr      t8
+    move    ra, t7
+
 plate_names:                        ; for text_px in engine.asm, in the order of codes 0C-0E
     .word NAME_FIRST, 8, NAME_LAST, 8, NAME_FULL, 12
 .endarea

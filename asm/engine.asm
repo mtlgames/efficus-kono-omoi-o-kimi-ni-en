@@ -9,7 +9,8 @@ PEN_COL    equ 0x800ABCFE      ; inline continuation: was columns, now pixels
 LINE_NO    equ 0x800ABCC6
 CHOICE_N   equ 0x800ABC66
 SCRIPT     equ 0x800ABD2C      ; running script: +0 base, +4 program counter
-NAME_LAST  equ 0x800AC538     ; names are ASCII bytes now: 8 / 8 / 12 (were u16 glyph numbers: 4 / 4 / 6)
+GRID_ROWS  equ 0x800D5000      ; the name-entry grid's rows on screen are copied into this 256-byte block
+NAME_LAST  equ 0x800AC538    ; names are ASCII bytes now: 8 / 8 / 12 (were u16 glyph numbers: 4 / 4 / 6)
 NAME_FIRST equ 0x800B5538
 NAME_FULL  equ 0x800AC510
 
@@ -73,7 +74,11 @@ draw_char:
     bnez    v0, @@pair
     addiu   v0, v1, -0x4F
     sltiu   v0, v0, 10
-    bnez    v0, @@ascii             ; digits the game formats as 82 4F-58: draw 0-9
+    beqz    v0, @@pair
+    srl     v0, a0, 8
+    andi    v0, v0, 0xFFFF
+    xori    v0, v0, (GRID_ROWS >> 8) & 0xFFFF
+    bnez    v0, @@ascii             ; digits the game formats as 82 4F-58: draw 0-9, but the letter grid keeps its cells
     addiu   s1, v1, -0x1F
     li      s1, 0x82
 @@pair:
@@ -373,6 +378,27 @@ text_px:
     nop
 .org 0x8004A61C
     nop
+
+; the clear-save screen's two prompts, centred on the screen like the original's: x = 8 + (320 - pixels) / 2
+.macro clear_prompts, first, second
+.org first
+    li      a0, 112                 ; "Press any button."
+.org second
+    li      a0, 54                  ; "Press SELECT to exit without saving"
+.endmacro
+    clear_prompts 0x80065F18, 0x80065F30
+    clear_prompts 0x80066294, 0x800662AC
+    clear_prompts 0x80066348, 0x80066360
+    clear_prompts 0x800663E0, 0x800663F8
+    clear_prompts 0x800664C0, 0x800664E4
+    clear_prompts 0x8006690C, 0x80066924
+    clear_prompts 0x80066ABC, 0x80066AD4
+
+; the phone list and the pose viewer draw a heroine's short name at a fixed x, right for its three 16 px cells only
+.org 0x80059A38
+    jal     phone_name              ; 0x8003AA94
+.org 0x800649C8
+    jal     pose_name               ; 0x8003AC90
 
 ; ---- signed 24-bit string offsets: a script's overflow strings live below 0x801E8000 (tools/insert.py) ----
 .org 0x800457A0                     ; 0x42 speaker

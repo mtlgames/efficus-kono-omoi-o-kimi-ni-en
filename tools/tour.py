@@ -64,7 +64,7 @@ def pages(blob: bytes, code_end: int, strings: list[dict], boxes: list[dict]) ->
     by_at = {at: b for b in boxes for at in b["at"]}
     tag_en = {r: e["en"] or e["jp"] for e in strings for r in e["refs"]}
     tag_of = {e["jp"]: e["en"] or e["jp"] for e in strings if any(blob[r + 3] == 0x42 for r in e["refs"])}
-    tag_id = {r: e["id"] for e in strings if e["group"] == "speaker" for r in e["refs"]}
+    tag_id = {r: e["id"] for e in strings if e["group"] == "speaker" and e["en"] for r in e["refs"]}
     out, tag, menu, at = [], None, None, 0
     seen = set()
     while at < code_end:
@@ -195,7 +195,7 @@ def read_block(folder: Path, ps: list[dict], calls: list[bytes], number: dict[st
         if why:
             bad.append(f"{p['shot']}\t{why}\t{p['speaker']}: {p['lines']}")
         else:
-            good += [f"TEXT {number[i]:X}\n" for i in p["ids"] + [p["tag_id"]] * bool(p["tag"] is not None and p.get("tag_id"))]
+            good += [f"TEXT {number[i]:X}\n" for i in p["ids"] + ([p["tag_id"]] if p["tag"] is not None and p.get("tag_id") else [])]
     (folder / "log.txt").write_text("".join(good), encoding="utf-8", newline="\n")
     (folder / "bad.txt").write_text("".join(b + "\n" for b in bad), encoding="utf-8", newline="\n")
     return bad

@@ -47,7 +47,7 @@ STYLES = {
     "neon": ([None, 13, 11, 10], 15),
     "banner": ([None, 6, 7], None),
     "gate": ([10, 11, 12, 13, 14, 15], None),
-    "panel": ([9, 5, 3, 1], None),
+    "panel": ([None, 5, 3, 1], 9),
     "bun": ([None, 4, 3, 2], None),
 }
 # painted over from the sign's own background: the nearest clean pixel of the row, or of the column
@@ -106,6 +106,9 @@ def draw(px: np.ndarray, label: dict) -> None:
             clean = np.flatnonzero(~np.isin(row, PLATE_INK))
             for i in np.flatnonzero(np.isin(row, PLATE_INK)):
                 row[i] = row[clean[np.abs(clean - i).argmin()]]
+    elif style == "panel":  # letters on a frame: the roof and rails left of the sign repeated, a post every 16 px
+        area[:] = np.tile(px[y:y + h, x - 6:x], w // 6 + 1)[:, :w]
+        area[:, 4::16] = outline
     elif style in OLD_INK:
         for line in area.T if style in BY_COLUMN else area:
             old = np.isin(line, OLD_INK[style])
@@ -170,8 +173,11 @@ def repoint(exe: bytearray, row: dict, x0: int, y0: int) -> None:
         raise ValueError(f"{row['en']} crosses a texture page")
     page = page & ~0x1F | x // 256 | y // 256 << 4
     sprites.PART.pack_into(exe, at, page, clut, x % 256, y % 256, w, h, *map(int, row["at"].split(",")))
-    if cut:
-        struct.pack_into("<H", exe, at + 16, 0xFFFF)
+    if cut:  # the parts after the next one move up, the 0xFFFF end mark included
+        end = at + 16
+        while struct.unpack_from("<H", exe, end)[0] != 0xFFFF:
+            end += 16
+        exe[at + 16:end] = exe[at + 32:end + 16]
 
 
 def apply(exe: bytearray, files: list[fad.FadRecord]) -> int:

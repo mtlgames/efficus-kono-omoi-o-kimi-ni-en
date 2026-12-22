@@ -95,7 +95,12 @@ def test_exe_changes_only_text_tables_and_hooks(disc):
             where, _, cut = row["record"].partition(" ")
             record, part = where.split(".")
             at = int(record, 16) + 16 * int(part)
-            allowed.append((at, at + sprites.PART.size + (2 if cut else 0)))
+            size = sprites.PART.size
+            allowed.append((at, at + size))
+            if cut:  # the next part is dropped, the rest of the record moves up
+                end = next(o for o in range(at, len(disc.jp.exe), size) if disc.jp.exe[o:o + 2] == b"\xff\xff")
+                assert disc.en.exe[at + size:end] == disc.jp.exe[at + 2 * size:end + size]
+                allowed.append((at + size, end))
     for a in signs.ARCHIVE.values():  # pictures are redrawn in place: their sectors stay where they were
         assert fad.read_table(disc.jp.exe, a) == fad.read_table(disc.en.exe, a)
     assert not differences(disc.jp.exe, disc.en.exe, allowed)
