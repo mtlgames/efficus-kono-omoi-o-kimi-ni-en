@@ -6,7 +6,7 @@
       "phase": 0,
       "name": "Setup",
       "check": "python -X utf8 tools/run_doctor.py . --guard --smoke \"python -X utf8 tools/smoke.py\"",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 1,
