@@ -6,6 +6,7 @@ Sources: `asm/engine.asm` (text), `asm/names.asm` (name entry), `tools/font.py` 
 ## Text
 - One byte per character (code list: `tools/font.py`), proportional: Fira Sans Medium 14 px in the original 16x16 cells.
 - `draw_char` (`0x80046E7C`, dialogue `0x800471B4`) draws two letters per call, so typing speed stays close to the original.
+- Lines are wrapped by the build (`dialogue.wrap`): as few lines as the box needs, then as even as possible.
 - `text_px` is the one width routine: name plates, map labels and centred captions all size themselves with it.
 - Still full-width, two bytes, 16 px: memory-card save titles (the console draws them) and the name-entry grid.
 - Player names are ASCII bytes: `NAME_LAST` `0x800AC538` (8 bytes), `NAME_FIRST` `0x800B5538` (8), `NAME_FULL` `0x800AC510` (12).

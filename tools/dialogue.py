@@ -23,6 +23,7 @@ BOXES = SCRIPT / "box"
 NAME = "<name>"
 NAME_PX = 96  # room for the widest thing a character calls the player
 BOX_PX = {"dialogue": 272, "choice": 240}  # as docs/boxes.tsv
+SPACE_PX = font.width(" ")
 LINES = 3  # a fourth line scrolls the first one away without a key press
 SHARE_FROM = 14  # shorter repeated boxes ("ああ、そうだけど。") stay separate: their English depends on the scene
 TOKEN = re.compile(r"<name>|\{[a-z]+\}|\s+|[^\s<{]+|.")
@@ -71,19 +72,31 @@ def runs(blob: bytes, code_end: int, jp: dict[int, str]):
 
 
 def wrap(en: str, px: int) -> list[str]:
-    """Greedy lines of at most px pixels; {nl} forces a break."""
+    """Lines of at most px pixels, as few as possible and then as even as possible; {nl} forces a break."""
     lines = []
     for part in en.split("{nl}"):
-        line = ""
-        for word in part.split(" "):
-            longer = f"{line} {word}" if line else word
-            if line and width(longer) > px:
-                lines.append(line)
-                line = word
+        words = [(w, width(w)) for w in part.split(" ")]
+        count = len(greedy(words, px))
+        lo, hi = max(w for _, w in words), px
+        while count > 1 and lo < hi:  # the narrowest box that still takes no more lines
+            mid = (lo + hi) // 2
+            if len(greedy(words, mid)) > count:
+                lo = mid + 1
             else:
-                line = longer
-        lines.append(line)
+                hi = mid
+        lines += greedy(words, hi)
     return lines
+
+
+def greedy(words: list[tuple[str, int]], px: int) -> list[str]:
+    """Lines filled word by word from (word, its pixels); a line's width is the sum of its words and spaces."""
+    lines, used = [[]], 0
+    for word, w in words:
+        if lines[-1] and used + SPACE_PX + w > px:
+            lines.append([])
+        used = used + SPACE_PX + w if lines[-1] else w
+        lines[-1].append(word)
+    return [" ".join(x) for x in lines]
 
 
 def width(line: str) -> int:

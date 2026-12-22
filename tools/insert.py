@@ -216,6 +216,7 @@ def marker() -> dict[str, str]:
         for i in ids:
             share[i] = min(share.get(i, 999), (px["dialogue"] - n * NAME_PX) // max(1, len(ids) - n))
     fill = "The quick brown fox jumps over the lazy dog, "
+    fill_px = {ch: font.width(ch) for ch in fill}
     out = {}
     for stem, es in load_script().items():
         tag = "X" if stem.startswith("slps") else stem[0].upper() + stem[6:]
@@ -235,8 +236,10 @@ def marker() -> dict[str, str]:
             s += "%s" * e["jp"].count("%s")
             limit = NAME_PX if CALL_NAME.fullmatch(e["jp"]) else min(px[e["group"]], share.get(e["id"], 999))
             size = e["slot_len"] - 1 if "slot_len" in e else 999
-            for ch in fill * 2:
-                if font.width(s + ch) > limit or len(font.encode(s + ch)) + nl > size:
+            w, n = font.width(s), len(font.encode(s)) + nl
+            for ch in fill * 2:  # plain letters: one byte each, and their widths add up
+                w, n = w + fill_px[ch], n + 1
+                if w > limit or n > size:
                     break
                 s += ch
             out[e["id"]] = s.rstrip()[:size] + ("{nl}" if nl else "")

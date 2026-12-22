@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 tools/build.py` -> build/efficus_en.bin + .cue (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (every test file, `batches.py lint` and `width.py` at once, ~20 s; `tests/test_build.py` builds the disc and allows changes only where the build writes; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/smoke.py build/efficus_en.cue` (no argument: the original disc; wraps the skill's `emu.py` with `tools/routes/boot.txt`, ends on the title in ~4 s, shots in `work/qa/smoke`)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/scene_states.py" regen tools/debug/scenes.tsv --rom "rom/Efficus - Kono Omoi o Kimi ni... (Japan).cue" --warp tools/debug/warp.lua --out work/states --jobs 2 --sav-cases "work/saves/*.mcd" --sav-route "1400 -;6 start;350 -;6 start;250 -" --sav-flag 0x800ABCD6=0x01` (21 scenes + `clear.mcd`; string viewer: `tools/debug/string_viewer.lua` with `emu.py --debugger`)
 - Marker:   `python -X utf8 tools/build.py --marker` -> build/efficus_marker.cue (every string shows its id, as wide as its box); `python -X utf8 tools/debug/box_shots.py [name ...]` photographs the boxes of `docs/boxes.tsv` on it (~2 min)

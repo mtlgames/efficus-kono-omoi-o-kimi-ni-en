@@ -15,7 +15,7 @@ NAME_FULL  equ 0x800AC510
 
 ; ---- draw the next character(s) of the running text task; always returns 1 (the index is advanced here) ----
 .org 0x80046E7C
-.area 0x800471B4 - .
+.area 0x800471B4 - ., 0
 draw_char:
     addiu   sp, sp, -0x28
     sw      ra, 0x24(sp)
@@ -246,7 +246,7 @@ op43_done:                          ; v1 = script state, s0 = next word: go on o
 
 ; ---- name plate: 0x6C = plate width in 16 px units, measured in pixels and rounded up ----
 .org 0x8004952C
-.area 0x80049668 - .
+.area 0x80049668 - ., 0
 plate_init:
     lui     v1, hi(TASK)
     lw      v1, lo(TASK)(v1)

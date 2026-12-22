@@ -26,7 +26,7 @@ SLOTS      equ 28
 
 ; ---- helpers, in the kanji page's drawing code (its state 4 is never entered now) ----
 .org 0x800613C8
-.area 0x80061578 - .
+.area 0x80061578 - ., 0
 ; a0 = slot -> v0 field 0..2, v1 address of its byte, a2 position in the field, a1 x in pixels from slot 0
 name_pos:
     move    a2, a0

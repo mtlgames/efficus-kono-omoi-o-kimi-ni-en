@@ -1,0 +1,223 @@
+"""The built English disc against the dump, file by file and record by record: only what the build means to write changes."""
+from __future__ import annotations
+
+import filecmp
+import json
+import re
+import struct
+import sys
+import tempfile
+from pathlib import Path
+from types import SimpleNamespace
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import build as disc_build
+import dialogue
+import fad
+import font
+import gfx
+import insert
+import romdiff
+import sprites
+
+EXE_BASE = 0x8001F800  # RAM address of file offset 0
+CODE = (0x8000, 0x79000)  # file offsets of the EXE's code; before and after it is data
+JP = re.compile("[\u3041-\u3096\u30a1-\u30fa\u4e00-\u9fff]")
+# Japanese strings that stay in the build because the game never draws them.
+KEPT = {
+    # The phone code builds these three with sprintf from slps:01F64, :01F84 and :01FA0 into 0x800D4DF8 and draws that.
+    "files_18:1146C", "files_18:11520", "files_18:1158C",
+}
+
+
+@pytest.fixture(scope="module")
+def disc():
+    if not list((ROOT / "rom").glob("*.bin")):
+        pytest.skip("no dump in rom/")
+    with tempfile.TemporaryDirectory(prefix="efficus_test_") as tmp:
+        work = Path(tmp)
+        out, cue, _ = disc_build.build(out_bin=work / "en.bin", work_dir=work / "src")
+        disc_build.unpack_disc(cue, work / "new")
+        out.unlink()
+        d = SimpleNamespace(src=work / "src", new=work / "new")
+        for name, folder in (("jp", d.src / "pristine"), ("en", d.new / "disc")):
+            exe = (folder / "SLPS_015.49").read_bytes()
+            recs = {a: fad.unpack_archive((folder / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
+                    for a in ("SCENA.FAD", "FILES.FAD")}
+            setattr(d, name, SimpleNamespace(exe=exe, recs=recs))
+        d.man = json.loads((insert.SCRIPT / "manifest.json").read_text(encoding="utf-8"))
+        d.script, d.boxes, d.text = insert.load_script(), dialogue.load(), insert.translated()
+        d.hooks = hook_spans(work, len(d.jp.exe))
+        yield d
+
+
+def hook_spans(work: Path, size: int) -> list[tuple[int, int]]:
+    """File ranges the assembler writes: the bytes it changes in an image of zeros or in one of FFs."""
+    hit = bytearray(size)
+    for fill in (0, 0xFF):
+        image = work / f"blank_{fill:02x}.exe"
+        image.write_bytes(bytes([fill]) * size)
+        insert.assemble(image)
+        for i, b in enumerate(image.read_bytes()):
+            hit[i] |= b != fill
+    return [m.span() for m in re.finditer(b"\x01+", hit)]
+
+
+def differences(old: bytes, new: bytes, allowed: list[tuple[int, int]]) -> list[str]:
+    return romdiff.check(old, new, [range(a, b) for a, b in allowed], [])[0]
+
+
+def slots(entries: list[dict]) -> list[tuple[int, int]]:
+    return [(e["offset"], e["offset"] + e["slot_len"]) for e in entries]
+
+
+def test_other_files_are_untouched(disc):
+    names = sorted(p.relative_to(disc.src / "disc") for p in (disc.src / "disc").rglob("*") if p.is_file())
+    assert names == sorted(p.relative_to(disc.new / "disc") for p in (disc.new / "disc").rglob("*") if p.is_file())
+    for n in names:  # the patched files too: what was packed is what a player's console reads
+        assert filecmp.cmp(disc.src / "disc" / n, disc.new / "disc" / n, shallow=False), n
+    changed = [str(n) for n in names if (disc.src / "pristine" / n).is_file()]
+    assert sorted(changed) == sorted(insert.PATCHED)
+
+
+def test_exe_changes_only_text_tables_and_hooks(disc):
+    allowed = slots(disc.script["slps_015_49"]) + disc.hooks
+    for a in ("SCENA.FAD", "FILES.FAD"):
+        off, count = fad.ARCHIVE_TABLES[a]
+        allowed.append((off, off + 4 * count))
+    for row in gfx.labels():
+        if row["record"] != "-":
+            where, _, cut = row["record"].partition(" ")
+            record, part = where.split(".")
+            at = int(record, 16) + 16 * int(part)
+            allowed.append((at, at + sprites.PART.size + (2 if cut else 0)))
+    assert not differences(disc.jp.exe, disc.en.exe, allowed)
+    for a, b in disc.hooks:
+        assert CODE[0] <= a and b <= CODE[1], f"hook at {a:X} is outside the code"
+
+
+def test_nothing_jumps_into_a_hook(disc):
+    """No branch, call or pointer left from the original lands past the first word of code the patch replaced."""
+    inside = {EXE_BASE + o for a, b in disc.hooks for o in range(a & ~3, b, 4)}
+    entry = {EXE_BASE + (a & ~3) for a, _ in disc.hooks}
+    bad = []
+    for o in range(0x800, len(disc.en.exe) - 3, 4):
+        pc, w = EXE_BASE + o, struct.unpack_from("<I", disc.en.exe, o)[0]
+        if pc in inside:
+            continue
+        op = w >> 26
+        if not CODE[0] <= o < CODE[1]:
+            to = w
+        elif op in (2, 3):
+            to = pc & 0xF0000000 | (w & 0x3FFFFFF) << 2
+        elif op in (1, 4, 5, 6, 7):
+            to = pc + 4 + ((w & 0xFFFF ^ 0x8000) - 0x8000) * 4
+        else:
+            continue
+        if to in inside - entry:
+            bad.append(f"{pc:08X} -> {to:08X}")
+    assert not bad
+
+
+def test_records_change_only_text_and_labels(disc):
+    man, allowed = disc.man, {}
+    for meta in man["scena_scripts"] + man["files_scripts"]:
+        stem = meta["file"][:-5]
+        words = {r for e in disc.script[stem] for r in e["refs"]}
+        words |= {o + 4 * i for b in disc.boxes[stem] for o in b["at"] for i in range(b["n"])}
+        assert max(words) < meta["code_end"], stem
+        allowed[meta["archive"], meta["record"], meta["entry"]] = \
+            [(r, r + 4) for r in words] + [(meta["code_end"], meta["str_end"]), (meta["size"], insert.SCRIPT_END - insert.SCRIPT_BASE)]
+    scripts = set(allowed)
+    for name, meta in man["files_tables"].items():
+        allowed["FILES.FAD", meta["record"], meta["entry"]] = slots(disc.script[name[:-5]]) if name != "files_19.json" else \
+            [(o + r * 12, o + r * 12 + 12) for o in (0xB7, 0x19B, 0x27F) for r in range(19)]
+    allowed["FILES.FAD", 40, 0] += [(0x100, 0x100 + 2 * man["files_tables"]["files_40.json"]["count"])]
+    allowed["FILES.FAD", 0, 1] = [(font.CHARSET_CUT * 2, font.WIDTHS_OFF + font.CODES)]
+    cells = disc.jp.recs["FILES.FAD"][0].entries[3].dest_addr
+    allowed["FILES.FAD", 0, 3] = [(insert.OVERFLOW - cells, insert.OVERFLOW_END - cells),
+                                  ((font.GLYPH_K + 0x20) * font.CELL, (font.GLYPH_K + font.CODES) * font.CELL)]
+    rows = gfx.labels()
+    for sheet, copies in gfx.SHEETS.items():
+        for rec, ent in copies:
+            r = disc.jp.recs["FILES.FAD"][rec]
+            stride = struct.unpack_from("<H", r.raw if ent is None else r.entries[ent].data, 4)[0] * 2
+            allowed["FILES.FAD", rec, ent] = [
+                (8 + line * stride + x // 2, 8 + line * stride + (x + w + 1) // 2)
+                for row in rows if row["sheet"] == sheet for x, y, w, h in (row["rect"], *row["below"]) for line in range(y, y + h)]
+    x, y, w, h = gfx.TITLE_EN[2]
+    allowed["FILES.FAD", 11, 0] = [(8 + (line * 320 + x0) * 2, 8 + (line * 320 + x1) * 2)
+                                   for x0, y0, x1, y1 in (*gfx.TITLE_JP, (x, y, x + w, y + h)) for line in range(y0, y1)]
+    seen = set()
+    for archive, old in disc.jp.recs.items():
+        new = disc.en.recs[archive]
+        assert len(old) == len(new)
+        for i, (a, b) in enumerate(zip(old, new)):
+            assert a.is_raw == b.is_raw, (archive, i)
+            if a.is_raw:
+                leaves = [(None, a.raw, b.raw)]
+            else:
+                assert [e.dest_addr for e in a.entries] == [e.dest_addr for e in b.entries], (archive, i)
+                leaves = [(n, p.data, q.data) for n, (p, q) in enumerate(zip(a.entries, b.entries))]
+            for n, p, q in leaves:
+                key = archive, i, n
+                assert not differences(p, q, allowed.get(key, [])), key
+                assert len(p) == len(q) or key in scripts, key
+                if p != q:
+                    seen.add(key)
+    assert seen == set(allowed), "a record the build should write is unchanged"
+
+
+def test_every_field_holds_its_english(disc):
+    """No table skipped: each fixed field with English reads back as that English."""
+    fields = 0
+    text = disc.text | insert.NAME_HINT
+    for stem, blob in [("slps_015_49", disc.en.exe)] + [
+            (name[:-5], r.raw if m["entry"] is None else r.entries[m["entry"]].data)
+            for name, m in disc.man["files_tables"].items() for r in [disc.en.recs["FILES.FAD"][m["record"]]]]:
+        for e in disc.script[stem]:
+            if e["group"] == "name_grid":
+                continue
+            if e["id"] not in text:
+                assert e["id"] in KEPT or not JP.search(e["jp"]), f"{e['id']} is still Japanese: {e['jp']}"
+                continue
+            want = font.encode(text[e["id"]], e["slot_len"]) + b"\0"
+            assert blob[e["offset"]:e["offset"] + len(want)] == want, e["id"]
+            fields += 1
+    assert fields > 1000
+
+
+def test_scripts_draw_no_japanese(disc):
+    """Every string a script word points at is English, and its two-byte characters still have their glyph."""
+    charset = disc.en.recs["FILES.FAD"][0].entries[1].data
+    glyph = {struct.pack("<H", c): i for i, c in enumerate(struct.unpack_from(f"<{font.CHARSET_CUT}H", charset))}
+    lost = (insert.OVERFLOW - disc.en.recs["FILES.FAD"][0].entries[3].dest_addr) // font.CELL  # first overwritten cell
+    cells = disc.en.recs["FILES.FAD"][0].entries[3]
+    extra = cells.data[insert.OVERFLOW - cells.dest_addr:insert.OVERFLOW_END - cells.dest_addr]
+    drawn = 0
+    for meta in disc.man["scena_scripts"] + disc.man["files_scripts"]:
+        blob = disc.en.recs[meta["archive"]][meta["record"]].entries[meta["entry"]].data
+        for o in range(0, meta["code_end"], 4):
+            w = struct.unpack_from("<I", blob, o)[0]
+            if w >> 24 not in (0x42, 0x43, 0x47):
+                continue
+            off = (w & 0xFFFFFF ^ 0x800000) - 0x800000
+            src, at = (blob, off) if off >= 0 else (extra, off - (insert.OVERFLOW - insert.SCRIPT_BASE))
+            where = f"{meta['file']} word {o:X}"
+            assert 0 <= at < len(src), where
+            assert off < 0 or off >= meta["code_end"], where
+            s = src[at:src.index(0, at)]
+            i = 0
+            while i < len(s):
+                if 0x81 <= s[i] < 0xA0 or s[i] >= 0xE0:
+                    pair = s[i:i + 2]
+                    assert not JP.search(pair.decode("cp932")), f"{where}: {s.hex(' ')}"
+                    assert glyph[pair] < lost, f"{where}: the glyph of {pair.decode('cp932')} is overwritten"
+                    i += 2
+                else:
+                    i += 1
+            drawn += 1
+    assert drawn > 50000
