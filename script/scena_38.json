@@ -1,0 +1,37 @@
+[
+ {
+  "id": "scena_38:001C",
+  "offset": 28,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   8
+  ],
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_38:0020",
+  "offset": 32,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   12
+  ],
+  "speaker": "{first}",
+  "jp": "誰もいないなぁ……{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]

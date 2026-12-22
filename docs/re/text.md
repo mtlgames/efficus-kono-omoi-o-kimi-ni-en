@@ -5,7 +5,7 @@ All text across `SCENA.FAD`, `FILES.FAD`, and `SLPS_015.49` is **uncompressed Sh
 
 ## Custom font (`FILES.FAD[0]`, verified: parsed + rendered glyphs)
 - **Charset lookup table:** `FILES.FAD[0]` entry 1, file offset `0x8050`, size `0xF90` (1,992 x `u16` little-endian Shift-JIS entries), loaded to RAM **`0x8011F000`**.
-  - `1,977` used entries (`0x000..0x7B8`), followed by `15` free `0xFFFF` slots.
+  - `1,977` used entries (`0x000..0x7B8`), `1,970` unique Shift-JIS codes (`0x8140` fullwidth space x7, `0x8F9C` `除` at indices 865 and 1946), followed by `15` free `0xFFFF` slots.
   - Fullwidth ASCII already exists at indices `161..222` (`0..9`, `A..Z`, `a..z`).
 - **Font bitmap:** `FILES.FAD[0]` entry 3, file offset `0x10FE8`, size `0x3E800` (256,000 B = **2,000 x 128 B**), loaded to RAM **`0x800E0000`**.
   - Format: **16x16, 4bpp** (128 bytes/glyph, low nibble = left pixel). Only palette indices `0..4` are used (0 = transparent, 1 = white fill, 2..4 = antialiased blue-white shading).
@@ -46,7 +46,7 @@ Because this is a custom bitmap font with a single lookup routine, Phase 5 can a
 | `0xF7` (247) | `0x818F` | `￥` | **Player LAST name** | 133 | RAM `0x800AC538`, max 4 chars |
 | `0xF8` (248) | `0x8184` | `＞` | **Player FULL name / nickname** | 35 | RAM `0x800AC510` |
 
-Note: `0x8193` (`％`, 5), `0x8144` (`．`, 4), `0x8146` (`：`, 3), `0x8195` (`＆`, 2) also occur in `SCENA.FAD` and are valid font glyphs.
+Note: `0x8193` (`％`, 5), `0x8144` (`．`, 4), `0x8146` (`：`, 3), `0x8195` (`＆`, 2) also occur in `SCENA.FAD` and are valid font glyphs. Single-byte ASCII `km` (`0x6B`, `0x6D`) occurs in 4 `SCENA` lines (`SCENA[19]`, `SCENA[21]`). Five Shift-JIS symbols appear in EXE/`FILES` text outside the font table: `0x8151` (`＿`, blank spacer in EXE menus and `FILES[12]e7[29]`), plus credits markers `0x8192` (`￡`, 11), `0x8182` (`≠`, 10), `0x8191` (`￠`, 9), and `0x8159` (`〆`, 1) in `FILES[37]e2`.
 
 ## `SCENA.FAD` bytecode & string layout (verified across all 42 records)
 Each record loads to `0x801E8000` and has 3 contiguous sections (all offsets relative to payload start `0`):
@@ -60,9 +60,9 @@ Each record loads to `0x801E8000` and has 3 contiguous sections (all offsets rel
 2. **String pool** (`code_end .. tail_start`): even-aligned null-terminated Shift-JIS strings.
 3. **Tail data** (`tail_start .. end`): 4-byte records referenced by `0x37`.
 
-Total across `SCENA.FAD`:
-- 42 records total (`SCENA[29]` is binary data, no `0x42`/`0x43`/`0x47` strings; `SCENA[2]`, `[38]`, `[39]` are tiny 2-string stubs).
-- **30,277 unique referenced strings**, **677,508 raw text bytes** (includes `0x42` speaker names, `0x43` dialogue, `0x47` choices — exact non-name line count to be finalized in Phase 4).
+Total across `SCENA.FAD` + `FILES[20..22].e2` (verified by `tests/test_extract.py` with 0 gaps, 0 overlaps, 0 anomalies):
+- 42 `SCENA` records (`SCENA[29]` is pure non-text animation/camera bytecode, `0x1ACC` B; `SCENA[28]` has trailing binary metadata with no `0x37` refs).
+- **30,883 unique pointer-strings** across 44 bytecode scripts (41 `SCENA` + 3 `FILES`), 53,654 instruction refs (`0x43`-only: 28,301; `0x47`: 2,314; `0x42`-only: 231; shared `0x42`+`0x43`: 37). All 1,681 unique 2-byte Shift-JIS chars exist in the font table.
 - Route overview:
   - `[0]` Morning walk to school
   - `[1]`, `[2]`, `[38]`, `[39]` Short stubs
@@ -77,19 +77,20 @@ Total across `SCENA.FAD`:
 ## Other text locations (verified)
 | Source | Dest RAM | Size | Content |
 |---|---|---|---|
-| `FILES[12]` e7 | `0x8018E900` | `0xDA8` | Janitor (市井悦子) fixed-width null-padded strings (~40 B/slot, 92 chunks) |
+| `FILES[12]` e7 | `0x8018E900` | `0xDA8` | Janitor (市井悦子) fixed-width null-padded strings (`92 x 38 B` exact) |
+| `FILES[19]` e45 | `0x00000000` | `0x364` | Name-entry character grid (73 null-separated chunks, 5 chars/row; trailing `0x1A` EOF byte) |
 | `FILES[20]` e2 | `0x801E8000` | `0x35DC` | Bytecode script (prologue; `0x42`=260, `0x43`=375, `0x47`=4, `0x37`=93) |
 | `FILES[21]` e2 | `0x801E8000` | `0x608` | Bytecode script (part-time job; `0x42`=44, `0x43`=41) |
 | `FILES[22]` e2 | `0x801E8000` | `0x26AC` | Bytecode script (end of term; `0x42`=208, `0x43`=289, `0x47`=2) |
-| `FILES[23]` e0 | `0x8019F000` | `0x5C0` | Date location names (`水族館`, `銀座デパート`, `ペットショップ`, ...) |
-| `FILES[26]` e0 | `0x80178000` | `0x3834` | Omake / Gallery labels (`制　服　：基本`, `私服Ａ　：怒り`, ... 456 chunks) |
-| `FILES[37]` e2 | `0x80178000` | `0xF4C` | Credits (`エグゼクティブプロデューサー`, ..., 103 chunks) |
-| `FILES[40]` e0 | `0x80190000` | `0x6E0` | Date spot menu (`映画・カラオケ`, `クラブ`, `パ＊コンショップ`, ...) |
-| `FILES[41]` e0 | `0x80160000` | `0x61C` | Memory card messages (41 chunks) |
-| `SLPS_015.49` `0x01224..0x02130` | `0x80020A24..` | ~`0xF00` | UI, menus (`始めから`/`続きから`), mobile/phone/date strings, save titles, name prompt |
-| `SLPS_015.49` `0x811D0..0x81810` | `0x800A09D0..` | ~`0x640` | Part-time job prompts, hallway/random encounter lines |
-| `SLPS_015.49` `0x86948..0x86A60` | `0x800A6148..` | ~`0x118` | Default player name (`堂田` / `元気` / `げんきくん`, Dota Genki / Genki-kun) + hiragana name-entry grid (`あいうえお`..`らりるれろ`) |
-| `SLPS_015.49` `0x8C388` | `0x800ABB88` | - | `おまけ` (Extras/Omake menu label) |
+| `FILES[23]` e0 | `0x8019F000` | `0x5C0` | Date location records (`24 x 48 B`: 32 B name + 16 B cost/meta) + binary matrix at `0x480` |
+| `FILES[26]` e0 | `0x80178000` | `0x3834` | Omake / Gallery labels (`654 x 22 B` exact, 456 non-empty) |
+| `FILES[37]` e2 | `0x80178000` | `0xF4C` | Credits (`103 x 38 B` + 2 trailing zero bytes; markers `￡`/`≠`/`￠`/`〆`) |
+| `FILES[40]` e0 | `0x80190000` | `0x6E0` | Header table (`0x000..0x17F`) + Date spot menu (`43 x 32 B` at `0x180`) |
+| `FILES[41]` e0 | `0x80160000` | `0x61C` | Memory card messages (`41 x 38 B` + 6 trailing zero bytes) |
+| `SLPS_015.49` `0x01224..0x02125` | `0x80020A24..` | ~`0xF00` | UI, menus (`始めから`/`続きから`), profile labels, heroine names (short/call/full/wide), mobile/phone/date strings, save titles, name prompt |
+| `SLPS_015.49` `0x811D0..0x8181D` | `0x800A09D0..` | ~`0x640` | Part-time job prompts, hallway encounters (`15 x 0x32 B` at `0x81380`), random event lines |
+| `SLPS_015.49` `0x86948..0x86A4B` | `0x800A6148..` | ~`0x104` | Default player name (`堂田` / `元気` / `げんきくん`, Dota Genki / Genki-kun) + hiragana name-entry grid (`9 x 20 B` at `0x869A0`) |
+| `SLPS_015.49` `0x8C388..0x8C3ED` | `0x800ABB88..` | ~`0x66` | `.sdata` labels (`おまけ`, `郊外`, `住宅地`, `Ｔ`/`？？`/`Ｂ`/`Ｗ`/`Ｈ`/`１..５`, `寝る`) |
 
 Save-card strings (`SLPS_015.49`): `BISLPS-01549efcsclr`, `BISLPS-01549efficus` (ASCII IDs — do NOT translate!), `エフィカス　シナリオデータ`, `エフィカス　クリアデータ`.
 

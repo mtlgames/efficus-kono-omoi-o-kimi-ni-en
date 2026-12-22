@@ -1,0 +1,1213 @@
+[
+ {
+  "id": "scena_41:034C",
+  "offset": 844,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   24,
+   48,
+   68,
+   92,
+   124,
+   152,
+   196,
+   228,
+   244,
+   288,
+   312,
+   348,
+   380,
+   412,
+   528,
+   544,
+   560,
+   576,
+   592,
+   608,
+   624,
+   640,
+   656,
+   672,
+   780,
+   820
+  ],
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0350",
+  "offset": 848,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   28
+  ],
+  "speaker": "{first}",
+  "jp": "今日はクリスマスか………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:036C",
+  "offset": 876,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   32
+  ],
+  "speaker": "{first}",
+  "jp": "暇だなぁ……………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0382",
+  "offset": 898,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   36
+  ],
+  "speaker": "{first}",
+  "jp": "ふう…………………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0398",
+  "offset": 920,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   52
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、電話だ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:03AA",
+  "offset": 938,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   56
+  ],
+  "speaker": "{first}",
+  "jp": "誰だろう？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:03B8",
+  "offset": 952,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   72
+  ],
+  "speaker": "{first}",
+  "jp": "はい、{last}ですが。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:03CC",
+  "offset": 972,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   80,
+   108,
+   136,
+   164,
+   180,
+   208,
+   300,
+   332,
+   360,
+   396,
+   432,
+   692,
+   724,
+   752,
+   800
+  ],
+  "jp": "中村",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:03D2",
+  "offset": 978,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   84
+  ],
+  "speaker": "中村",
+  "jp": "…………{last}か？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:03E4",
+  "offset": 996,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   96
+  ],
+  "speaker": "{first}",
+  "jp": "はい、そうですが………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:03FE",
+  "offset": 1022,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   100
+  ],
+  "speaker": "{first}",
+  "jp": "もしかして、中村さん？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0418",
+  "offset": 1048,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   112
+  ],
+  "speaker": "中村",
+  "jp": "ああ……そうだよ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:042E",
+  "offset": 1070,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   116
+  ],
+  "speaker": "中村",
+  "jp": "お前、今日は暇か？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0444",
+  "offset": 1092,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   128
+  ],
+  "speaker": "{first}",
+  "jp": "え、ええ、一応…………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:045E",
+  "offset": 1118,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   140
+  ],
+  "speaker": "中村",
+  "jp": "そうか……お前もか{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0476",
+  "offset": 1142,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   144
+  ],
+  "speaker": "中村",
+  "jp": "お互い、寂しいなぁ………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0494",
+  "offset": 1172,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   156
+  ],
+  "speaker": "{first}",
+  "jp": "…………………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:04A6",
+  "offset": 1190,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   168
+  ],
+  "speaker": "中村",
+  "jp": "こんな日に………ちくしょう{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:04C6",
+  "offset": 1222,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   172
+  ],
+  "speaker": "中村",
+  "jp": "世間の奴等め、浮かれやがって{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:04E8",
+  "offset": 1256,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   184
+  ],
+  "speaker": "中村",
+  "jp": "いいか、今日は俺に付き合え！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0508",
+  "offset": 1288,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   188
+  ],
+  "speaker": "中村",
+  "jp": "寂しい者同士、酒でも飲もう{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0528",
+  "offset": 1320,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   200
+  ],
+  "speaker": "{first}",
+  "jp": "えっ、俺は未成年ですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0544",
+  "offset": 1348,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   212
+  ],
+  "speaker": "中村",
+  "jp": "いいから！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0552",
+  "offset": 1362,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   216
+  ],
+  "speaker": "中村",
+  "jp": "じゃ、そういう事でな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:056C",
+  "offset": 1388,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   232
+  ],
+  "speaker": "{first}",
+  "jp": "時間も場所も告げずに、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0586",
+  "offset": 1414,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   236
+  ],
+  "speaker": "{first}",
+  "jp": "切ってしまった。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:059A",
+  "offset": 1434,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   248
+  ],
+  "speaker": "{first}",
+  "jp": "もしかして、酔ってるのかな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:05BA",
+  "offset": 1466,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   252
+  ],
+  "speaker": "{first}",
+  "jp": "やれやれ…………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:05CE",
+  "offset": 1486,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   292
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、やっぱりここにいた{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:05EC",
+  "offset": 1516,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   304
+  ],
+  "speaker": "中村",
+  "jp": "{last}{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:05F4",
+  "offset": 1524,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   316
+  ],
+  "speaker": "{first}",
+  "jp": "ほら、中村さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0608",
+  "offset": 1544,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   320
+  ],
+  "speaker": "{first}",
+  "jp": "いつまでもこんな所にいると、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0628",
+  "offset": 1576,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   324
+  ],
+  "speaker": "{first}",
+  "jp": "よけい惨めですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:063E",
+  "offset": 1598,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   336
+  ],
+  "speaker": "中村",
+  "jp": "うっ、うっ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:064E",
+  "offset": 1614,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   340
+  ],
+  "speaker": "中村",
+  "jp": "ちくしょう…………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0666",
+  "offset": 1638,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   352
+  ],
+  "speaker": "{first}",
+  "jp": "さ、帰りましょう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:067C",
+  "offset": 1660,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   364
+  ],
+  "speaker": "中村",
+  "jp": "うう{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0686",
+  "offset": 1670,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   368
+  ],
+  "speaker": "中村",
+  "jp": "お前は悲しくないのか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:06A0",
+  "offset": 1696,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   372
+  ],
+  "speaker": "中村",
+  "jp": "悔しくないのかぁ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:06B6",
+  "offset": 1718,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   384
+  ],
+  "speaker": "{first}",
+  "jp": "えっ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:06C0",
+  "offset": 1728,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   388
+  ],
+  "speaker": "{first}",
+  "jp": "そりゃあ、少しは………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:06DA",
+  "offset": 1754,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   400
+  ],
+  "speaker": "中村",
+  "jp": "じゃあ、俺と一緒に叫ぼう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:06F8",
+  "offset": 1784,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   404
+  ],
+  "speaker": "中村",
+  "jp": "叫んで、全てを忘れよう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0714",
+  "offset": 1812,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   416
+  ],
+  "speaker": "{first}",
+  "jp": "そ、それじゃぁ、少し………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0732",
+  "offset": 1842,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   436
+  ],
+  "speaker": "中村",
+  "jp": "バッカヤロー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:074C",
+  "offset": 1868,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   532
+  ],
+  "speaker": "{first}",
+  "jp": "柊子のバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0766",
+  "offset": 1894,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   548
+  ],
+  "speaker": "{first}",
+  "jp": "智恵のバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0780",
+  "offset": 1920,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   564
+  ],
+  "speaker": "{first}",
+  "jp": "朱美のバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:079A",
+  "offset": 1946,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   580
+  ],
+  "speaker": "{first}",
+  "jp": "夏樹のバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:07B4",
+  "offset": 1972,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   596
+  ],
+  "speaker": "{first}",
+  "jp": "恵さんのバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:07D0",
+  "offset": 2000,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   612
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんのバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:07EC",
+  "offset": 2028,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   628
+  ],
+  "speaker": "{first}",
+  "jp": "遥ちゃんのバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:080A",
+  "offset": 2058,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   644
+  ],
+  "speaker": "{first}",
+  "jp": "絵美ちゃんのバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:082A",
+  "offset": 2090,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   660
+  ],
+  "speaker": "{first}",
+  "jp": "まりあ先生のバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:084A",
+  "offset": 2122,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   676
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さんのバカー！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0868",
+  "offset": 2152,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   696
+  ],
+  "speaker": "中村",
+  "jp": "えっ！？　お前も泉さんを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0884",
+  "offset": 2180,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   700,
+   732,
+   760,
+   808
+  ],
+  "speaker": "中村",
+  "jp": "ねらってたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:0896",
+  "offset": 2198,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   704
+  ],
+  "speaker": "中村",
+  "jp": "ちょっと、詳しく聞こうか{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:08B4",
+  "offset": 2228,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   728
+  ],
+  "speaker": "中村",
+  "jp": "えっ！？　お前、遥ちゃんを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:08D2",
+  "offset": 2258,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   736,
+   764
+  ],
+  "speaker": "中村",
+  "jp": "………………ロリコン{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:08EC",
+  "offset": 2284,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   756
+  ],
+  "speaker": "中村",
+  "jp": "えっ！？　お前、絵美ちゃんを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:090C",
+  "offset": 2316,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   784
+  ],
+  "speaker": "{first}",
+  "jp": "グサッ！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:091E",
+  "offset": 2334,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   804
+  ],
+  "speaker": "中村",
+  "jp": "えっ！？　お前悦子さんを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:093A",
+  "offset": 2362,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   812
+  ],
+  "speaker": "中村",
+  "jp": "豪気だねぇ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_41:094A",
+  "offset": 2378,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   824
+  ],
+  "speaker": "{first}",
+  "jp": "ほっといてください{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]

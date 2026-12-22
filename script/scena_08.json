@@ -1,0 +1,12915 @@
+[
+ {
+  "id": "scena_08:27C8",
+  "offset": 10184,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1760
+  ],
+  "jp": "{first}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27D0",
+  "offset": 10192,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1772
+  ],
+  "jp": "{last}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27D8",
+  "offset": 10200,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1788
+  ],
+  "jp": "{first}くん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27E0",
+  "offset": 10208,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1804,
+   1888
+  ],
+  "jp": "{full}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27E4",
+  "offset": 10212,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x42",
+   "0x43"
+  ],
+  "refs": [
+   1816,
+   2044,
+   2076,
+   2152,
+   2240,
+   2348,
+   2416,
+   2484,
+   2548,
+   2644,
+   2720,
+   2800,
+   2856,
+   2900,
+   2980,
+   3016,
+   3056,
+   3112,
+   3144,
+   3260,
+   3356,
+   3392,
+   3488,
+   3568,
+   3608,
+   3636,
+   3708,
+   3740,
+   3824,
+   3900,
+   3940,
+   4012,
+   4048,
+   4128,
+   4212,
+   4288,
+   4336,
+   4424,
+   4464,
+   4532,
+   4564,
+   4596,
+   4648,
+   4684,
+   4736,
+   4780,
+   4852,
+   4892,
+   4932,
+   5008,
+   5052,
+   5104,
+   5156,
+   5236,
+   5272,
+   5308,
+   5364,
+   5400,
+   5436,
+   5488,
+   5564,
+   5644,
+   5680,
+   5732,
+   5760,
+   5816,
+   5848,
+   5900,
+   5932,
+   5972,
+   6052,
+   6128,
+   6188,
+   6284,
+   6316,
+   6368,
+   6428,
+   6488,
+   6520,
+   6552,
+   6604,
+   6640,
+   6676,
+   6728,
+   6768,
+   6820,
+   6860,
+   6936,
+   6964,
+   7040,
+   7084,
+   7132,
+   7176,
+   7212,
+   7264,
+   7312,
+   7412,
+   7468,
+   7508,
+   7580,
+   7640,
+   7744,
+   7792,
+   7856,
+   7892,
+   7924,
+   7996,
+   8032,
+   8092,
+   8124,
+   8196,
+   8228,
+   8284,
+   8356,
+   8440,
+   8472,
+   8536,
+   8592,
+   8668,
+   8724,
+   8804,
+   8880,
+   8948,
+   9024,
+   9112,
+   9196,
+   9252,
+   9292,
+   9320,
+   9396,
+   9432,
+   9464,
+   9560,
+   9612,
+   9672,
+   9716,
+   9756,
+   9812,
+   9868,
+   9900,
+   9964,
+   10024,
+   10096
+  ],
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27E8",
+  "offset": 10216,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1832,
+   1844,
+   1872,
+   1900,
+   1992,
+   2000
+  ],
+  "jp": "{last}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27EE",
+  "offset": 10222,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1860,
+   1912
+  ],
+  "jp": "{first}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27F4",
+  "offset": 10228,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1928
+  ],
+  "jp": "{first}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:27FC",
+  "offset": 10236,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1940,
+   1980
+  ],
+  "jp": "先輩",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2802",
+  "offset": 10242,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1956
+  ],
+  "jp": "お兄ちゃん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:280E",
+  "offset": 10254,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1968
+  ],
+  "jp": "{last}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2816",
+  "offset": 10262,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   2020,
+   2056,
+   2088,
+   2124,
+   2176,
+   2216,
+   2256,
+   2276,
+   2320,
+   2364,
+   2404,
+   2444,
+   2464,
+   2500,
+   2532,
+   2572,
+   2624,
+   2664,
+   2700,
+   2736,
+   2780,
+   2820,
+   2872,
+   2916,
+   2956,
+   3000,
+   3036,
+   3088,
+   3128,
+   3160,
+   3192,
+   3232,
+   3280,
+   3300,
+   3336,
+   3372,
+   3408,
+   3440,
+   3472,
+   3504,
+   3552,
+   3592,
+   3620,
+   3652,
+   3688,
+   3720,
+   3764,
+   3804,
+   3844,
+   3880,
+   3920,
+   3952,
+   3992,
+   4032,
+   4068,
+   4108,
+   4144,
+   4184,
+   4232,
+   4252,
+   4304,
+   4352,
+   4392,
+   4444,
+   4476,
+   4544,
+   4580,
+   4628,
+   4664,
+   4696,
+   4748,
+   4796,
+   4832,
+   4868,
+   4912,
+   4948,
+   4988,
+   5032,
+   5084,
+   5120,
+   5140,
+   5176,
+   5212,
+   5256,
+   5288,
+   5340,
+   5384,
+   5416,
+   5468,
+   5508,
+   5544,
+   5588,
+   5624,
+   5656,
+   5712,
+   5744,
+   5792,
+   5836,
+   5868,
+   5888,
+   5952,
+   5992,
+   6028,
+   6068,
+   6088,
+   6148,
+   6172,
+   6212,
+   6248,
+   6264,
+   6296,
+   6352,
+   6392,
+   6412,
+   6444,
+   6476,
+   6500,
+   6536,
+   6584,
+   6620,
+   6660,
+   6708,
+   6748,
+   6780,
+   6840,
+   6876,
+   6916,
+   6948,
+   6984,
+   7020,
+   7064,
+   7100,
+   7156,
+   7196,
+   7244,
+   7280,
+   7328,
+   7356,
+   7388,
+   7428,
+   7488,
+   7524,
+   7560,
+   7600,
+   7660,
+   7684,
+   7720,
+   7760,
+   7776,
+   7808,
+   7840,
+   7872,
+   7908,
+   7956,
+   7980,
+   8016,
+   8048,
+   8080,
+   8104,
+   8136,
+   8168,
+   8212,
+   8264,
+   8300,
+   8332,
+   8380,
+   8420,
+   8456,
+   8488,
+   8520,
+   8552,
+   8576,
+   8608,
+   8648,
+   8688,
+   8708,
+   8740,
+   8780,
+   8820,
+   8860,
+   8896,
+   8932,
+   8964,
+   9004,
+   9044,
+   9084,
+   9136,
+   9172,
+   9220,
+   9264,
+   9304,
+   9332,
+   9372,
+   9416,
+   9448,
+   9484,
+   9516,
+   9536,
+   9576,
+   9592,
+   9628,
+   9660,
+   9688,
+   9736,
+   9792,
+   9828,
+   9848,
+   9884,
+   9932,
+   9984,
+   10004,
+   10060,
+   10116,
+   10160
+  ],
+  "jp": "泉",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:281A",
+  "offset": 10266,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2024,
+   2128,
+   2876,
+   2960,
+   4752,
+   4836,
+   4992,
+   6588,
+   6712,
+   6920,
+   7724,
+   7960,
+   8172,
+   8652,
+   9796
+  ],
+  "speaker": "泉",
+  "jp": "あら、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2822",
+  "offset": 10274,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2032,
+   2228,
+   2332,
+   2884,
+   2968,
+   3100,
+   3244,
+   3700,
+   4004,
+   4120,
+   4196,
+   4404,
+   4760,
+   5000,
+   5556,
+   5636,
+   6720,
+   6928,
+   7028,
+   7732,
+   7968,
+   8180,
+   8344,
+   8660,
+   8788,
+   9096,
+   9276,
+   9944,
+   10072
+  ],
+  "speaker": "泉",
+  "jp": "。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2828",
+  "offset": 10280,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2036,
+   8792
+  ],
+  "speaker": "泉",
+  "jp": "どう、調子は？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:283A",
+  "offset": 10298,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2048
+  ],
+  "speaker": "{first}",
+  "jp": "まだこれからって感じですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:285A",
+  "offset": 10330,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2060
+  ],
+  "speaker": "泉",
+  "jp": "そうよねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:286A",
+  "offset": 10346,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2064
+  ],
+  "speaker": "泉",
+  "jp": "まだここに来て{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:287C",
+  "offset": 10364,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2068
+  ],
+  "speaker": "泉",
+  "jp": "１週間たってないものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2898",
+  "offset": 10392,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2080
+  ],
+  "speaker": "{first}",
+  "jp": "ええ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:28A2",
+  "offset": 10402,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2092
+  ],
+  "speaker": "泉",
+  "jp": "早く慣れるといいね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:28BA",
+  "offset": 10426,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2096,
+   3964,
+   4960,
+   6304
+  ],
+  "speaker": "泉",
+  "jp": "それじゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:28CC",
+  "offset": 10444,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2136,
+   4636,
+   4844,
+   5724,
+   6040,
+   9804
+  ],
+  "speaker": "泉",
+  "jp": "じゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:28DA",
+  "offset": 10458,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2140
+  ],
+  "speaker": "泉",
+  "jp": "もしかして道に迷ったのかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:28FA",
+  "offset": 10490,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2144
+  ],
+  "speaker": "泉",
+  "jp": "案内してあげようか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2912",
+  "offset": 10514,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2156
+  ],
+  "speaker": "{first}",
+  "jp": "あ、泉さんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2928",
+  "offset": 10536,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2160
+  ],
+  "speaker": "{first}",
+  "jp": "い、いえ別に迷った訳じゃ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2944",
+  "offset": 10564,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2164
+  ],
+  "speaker": "{first}",
+  "jp": "ないですよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2954",
+  "offset": 10580,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2180,
+   6216,
+   7432,
+   8384
+  ],
+  "speaker": "泉",
+  "jp": "あら、そうなの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2968",
+  "offset": 10600,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2184
+  ],
+  "speaker": "泉",
+  "jp": "でも、わからないことがあったら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:298A",
+  "offset": 10634,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2188
+  ],
+  "speaker": "泉",
+  "jp": "いろいろ聞いてちょうだい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:29A8",
+  "offset": 10664,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2220,
+   2324,
+   3092,
+   3996,
+   4112,
+   4396,
+   5348,
+   6032,
+   8336,
+   9088,
+   10064
+  ],
+  "speaker": "泉",
+  "jp": "あ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:29AE",
+  "offset": 10670,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2232
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐ体育祭みたいね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:29CA",
+  "offset": 10698,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2244
+  ],
+  "speaker": "{first}",
+  "jp": "泉さん達は体育祭とかは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:29E4",
+  "offset": 10724,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2248,
+   8956
+  ],
+  "speaker": "{first}",
+  "jp": "ないんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:29F6",
+  "offset": 10742,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2260
+  ],
+  "speaker": "泉",
+  "jp": "私達はそういうイベントは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2A12",
+  "offset": 10770,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2264
+  ],
+  "speaker": "泉",
+  "jp": "ないから、いつもどうりよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2A30",
+  "offset": 10800,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2280
+  ],
+  "speaker": "泉",
+  "jp": "でも、私はああいうのって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2A4C",
+  "offset": 10828,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2284
+  ],
+  "speaker": "泉",
+  "jp": "好きだからまたやってみたいな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2A6E",
+  "offset": 10862,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2288
+  ],
+  "speaker": "泉",
+  "jp": "な～んて、冗談よ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2A84",
+  "offset": 10884,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2292,
+   2928,
+   3204,
+   4504,
+   4708
+  ],
+  "speaker": "泉",
+  "jp": "それじゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2A92",
+  "offset": 10898,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2336
+  ],
+  "speaker": "泉",
+  "jp": "どう調子は？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2AA2",
+  "offset": 10914,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2340
+  ],
+  "speaker": "泉",
+  "jp": "皆と仲良くやっている？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2ABC",
+  "offset": 10940,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2352
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、なんとか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2AD0",
+  "offset": 10960,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2368
+  ],
+  "speaker": "泉",
+  "jp": "良いことじゃないの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2AE8",
+  "offset": 10984,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2372
+  ],
+  "speaker": "泉",
+  "jp": "これからもその調子でね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2B04",
+  "offset": 11012,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2376
+  ],
+  "speaker": "泉",
+  "jp": "じゃあね{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2B10",
+  "offset": 11024,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2408,
+   3476
+  ],
+  "speaker": "泉",
+  "jp": "あら、どうしたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2B26",
+  "offset": 11046,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2420
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんって俺のことを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2B3E",
+  "offset": 11070,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2424
+  ],
+  "speaker": "{first}",
+  "jp": "すぐにおぼえてくれましたよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2B60",
+  "offset": 11104,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2428
+  ],
+  "speaker": "{first}",
+  "jp": "普通ならあまりおぼえて{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2B7A",
+  "offset": 11130,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2432
+  ],
+  "speaker": "{first}",
+  "jp": "くれないかなって思うんですけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2B9E",
+  "offset": 11166,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2448
+  ],
+  "speaker": "泉",
+  "jp": "なあんだ、そんなことか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2BBA",
+  "offset": 11194,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2452
+  ],
+  "speaker": "泉",
+  "jp": "エフィカス学園って男の人が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2BD8",
+  "offset": 11224,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2456
+  ],
+  "speaker": "泉",
+  "jp": "少ないでしょ。やっぱ目立つしね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2BFC",
+  "offset": 11260,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2468
+  ],
+  "speaker": "泉",
+  "jp": "それに柊子ちゃん達の友達で、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2C1C",
+  "offset": 11292,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2472
+  ],
+  "speaker": "泉",
+  "jp": "恵とも知り合いなんだから{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2C38",
+  "offset": 11320,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2476
+  ],
+  "speaker": "泉",
+  "jp": "嫌でもおぼえるわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2C50",
+  "offset": 11344,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2488
+  ],
+  "speaker": "{first}",
+  "jp": "あ、なるほど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2C62",
+  "offset": 11362,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2492
+  ],
+  "speaker": "{first}",
+  "jp": "そう言われればそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2C80",
+  "offset": 11392,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2504,
+   7104
+  ],
+  "speaker": "泉",
+  "jp": "そういうこと。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2C92",
+  "offset": 11410,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2536
+  ],
+  "speaker": "泉",
+  "jp": "どう、勉強頑張ってる？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2CAC",
+  "offset": 11436,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2540
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐ中間テストでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2CCA",
+  "offset": 11466,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2552,
+   2724,
+   3744
+  ],
+  "speaker": "{first}",
+  "jp": "そうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2CDA",
+  "offset": 11482,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2556
+  ],
+  "speaker": "{first}",
+  "jp": "そうだ、泉さん勉強を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2CF2",
+  "offset": 11506,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2560
+  ],
+  "speaker": "{first}",
+  "jp": "教えてくださいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2D08",
+  "offset": 11528,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2576,
+   3040
+  ],
+  "speaker": "泉",
+  "jp": "私？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2D10",
+  "offset": 11536,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2580
+  ],
+  "speaker": "泉",
+  "jp": "う～ん、教えてあげらんない{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2D2E",
+  "offset": 11566,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2584
+  ],
+  "speaker": "泉",
+  "jp": "ことはないんだけど………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2D4A",
+  "offset": 11594,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2588
+  ],
+  "speaker": "泉",
+  "jp": "やっぱりダメかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2D60",
+  "offset": 11616,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2592
+  ],
+  "speaker": "泉",
+  "jp": "最近いそがしいのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2D7A",
+  "offset": 11642,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2596,
+   4764
+  ],
+  "speaker": "泉",
+  "jp": "ごめんね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2D88",
+  "offset": 11656,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2628
+  ],
+  "speaker": "泉",
+  "jp": "ねえ、もうすぐテストでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2DA8",
+  "offset": 11688,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2632
+  ],
+  "speaker": "泉",
+  "jp": "この時期になると騒がしくなって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2DCA",
+  "offset": 11722,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2636
+  ],
+  "speaker": "泉",
+  "jp": "面白いでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2DDC",
+  "offset": 11740,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2648
+  ],
+  "speaker": "{first}",
+  "jp": "へっ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2DE6",
+  "offset": 11750,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2652
+  ],
+  "speaker": "{first}",
+  "jp": "普通は静かになると{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2DFC",
+  "offset": 11772,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2656
+  ],
+  "speaker": "{first}",
+  "jp": "思うんですけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2E10",
+  "offset": 11792,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2668
+  ],
+  "speaker": "泉",
+  "jp": "ふふ、柊子ちゃんに会えば{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2E2C",
+  "offset": 11820,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2672
+  ],
+  "speaker": "泉",
+  "jp": "わかるわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2E3C",
+  "offset": 11836,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2704
+  ],
+  "speaker": "泉",
+  "jp": "テスト終わったんでしょ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2E58",
+  "offset": 11864,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2708
+  ],
+  "speaker": "泉",
+  "jp": "だったら今度、遊びに行かない？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2E7A",
+  "offset": 11898,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2712
+  ],
+  "speaker": "泉",
+  "jp": "たまには息抜きしないとね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2E98",
+  "offset": 11928,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2728
+  ],
+  "speaker": "{first}",
+  "jp": "また、後で連絡しますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2EB4",
+  "offset": 11956,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2740
+  ],
+  "speaker": "泉",
+  "jp": "ふふふ、そうね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2EC8",
+  "offset": 11976,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2744
+  ],
+  "speaker": "泉",
+  "jp": "無理に誘っている訳じゃないから{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2EEA",
+  "offset": 12010,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2748
+  ],
+  "speaker": "泉",
+  "jp": "気が向いたらでいいわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2F06",
+  "offset": 12038,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2752
+  ],
+  "speaker": "泉",
+  "jp": "じゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2F14",
+  "offset": 12052,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2784
+  ],
+  "speaker": "泉",
+  "jp": "さあ、もう１０月も終わりね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2F34",
+  "offset": 12084,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2788
+  ],
+  "speaker": "泉",
+  "jp": "１１月になると学園のイベントが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2F56",
+  "offset": 12118,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2792
+  ],
+  "speaker": "泉",
+  "jp": "多いから大変よ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2F6A",
+  "offset": 12138,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2804
+  ],
+  "speaker": "{first}",
+  "jp": "文化祭とか修学旅行とか{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2F84",
+  "offset": 12164,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2808
+  ],
+  "speaker": "{first}",
+  "jp": "ありますからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2F98",
+  "offset": 12184,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2824
+  ],
+  "speaker": "泉",
+  "jp": "でも、楽しいんじゃないかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2FB8",
+  "offset": 12216,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2828
+  ],
+  "speaker": "泉",
+  "jp": "そういったイベントばかりだものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2FDE",
+  "offset": 12254,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2860,
+   3712,
+   4740,
+   5012,
+   5568,
+   5648,
+   6132,
+   7136,
+   9256
+  ],
+  "speaker": "{first}",
+  "jp": "あ、泉さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:2FEE",
+  "offset": 12270,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2888
+  ],
+  "speaker": "泉",
+  "jp": "ごめんね、今ちょっと急いでいるの{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3014",
+  "offset": 12308,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2892
+  ],
+  "speaker": "泉",
+  "jp": "また今度、ね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3026",
+  "offset": 12326,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2904,
+   6320
+  ],
+  "speaker": "{first}",
+  "jp": "あ、はい{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3034",
+  "offset": 12340,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2920
+  ],
+  "speaker": "泉",
+  "jp": "よかったら、また後で{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:304C",
+  "offset": 12364,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2924
+  ],
+  "speaker": "泉",
+  "jp": "連絡をちょうだい{heart}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3062",
+  "offset": 12386,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2972
+  ],
+  "speaker": "泉",
+  "jp": "ん～、なにをしているのかな～？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3084",
+  "offset": 12420,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2984
+  ],
+  "speaker": "{first}",
+  "jp": "え？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:308C",
+  "offset": 12428,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2988
+  ],
+  "speaker": "{first}",
+  "jp": "これといってないですけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:30AA",
+  "offset": 12458,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3004
+  ],
+  "speaker": "泉",
+  "jp": "んもう、ダメじゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:30C4",
+  "offset": 12484,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3008
+  ],
+  "speaker": "泉",
+  "jp": "いい若い者がブラブラしてちゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:30E6",
+  "offset": 12518,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3020
+  ],
+  "speaker": "{first}",
+  "jp": "そういう泉さんは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:30FA",
+  "offset": 12538,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3024
+  ],
+  "speaker": "{first}",
+  "jp": "今なにをしているんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3116",
+  "offset": 12566,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3044
+  ],
+  "speaker": "泉",
+  "jp": "私はこれから恵と遊びに行くのよ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:313A",
+  "offset": 12602,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3048
+  ],
+  "speaker": "泉",
+  "jp": "じゃ、そういうことで。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3154",
+  "offset": 12628,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3060
+  ],
+  "speaker": "{first}",
+  "jp": "………………{sweat}{sweat}{sweat}{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:316C",
+  "offset": 12652,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3104,
+   8348
+  ],
+  "speaker": "泉",
+  "jp": "ねえねえ、恵知らない？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3186",
+  "offset": 12678,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3116
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、見かけていませんけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:31A6",
+  "offset": 12710,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3132
+  ],
+  "speaker": "泉",
+  "jp": "おっかしいなあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:31BA",
+  "offset": 12730,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3136
+  ],
+  "speaker": "泉",
+  "jp": "待ち合わせ場所間違えたのかな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:31DC",
+  "offset": 12764,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3148
+  ],
+  "speaker": "{first}",
+  "jp": "恵さんと待ち合わせですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:31FA",
+  "offset": 12794,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3164,
+   9692
+  ],
+  "speaker": "泉",
+  "jp": "ん？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3202",
+  "offset": 12802,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3168
+  ],
+  "speaker": "泉",
+  "jp": "ああ、ごめんね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3216",
+  "offset": 12822,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3172,
+   4148,
+   6880
+  ],
+  "speaker": "泉",
+  "jp": "そうなのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3226",
+  "offset": 12838,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3176
+  ],
+  "speaker": "泉",
+  "jp": "待ち合わせ場所に行っても{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3242",
+  "offset": 12866,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3180
+  ],
+  "speaker": "泉",
+  "jp": "恵がいなくて{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3254",
+  "offset": 12884,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3196
+  ],
+  "speaker": "泉",
+  "jp": "しょうがないなあ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:326A",
+  "offset": 12906,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3200
+  ],
+  "speaker": "泉",
+  "jp": "もう少し探すか{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:327E",
+  "offset": 12926,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3236,
+   4188
+  ],
+  "speaker": "泉",
+  "jp": "ねえねえ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:328A",
+  "offset": 12938,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3248,
+   4200
+  ],
+  "speaker": "泉",
+  "jp": "たまには大学部にも遊びに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:32A6",
+  "offset": 12966,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3252,
+   4204
+  ],
+  "speaker": "泉",
+  "jp": "きなさいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:32B6",
+  "offset": 12982,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3264,
+   4216
+  ],
+  "speaker": "{first}",
+  "jp": "泉さん、それはマズイですよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:32D6",
+  "offset": 13014,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3268,
+   4220
+  ],
+  "speaker": "{first}",
+  "jp": "まりあ先生にも立ち入り禁止だって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:32FA",
+  "offset": 13050,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3272,
+   4224
+  ],
+  "speaker": "{first}",
+  "jp": "言われていますし{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3310",
+  "offset": 13072,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3284,
+   4236
+  ],
+  "speaker": "泉",
+  "jp": "そっか、残念。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3322",
+  "offset": 13090,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3288,
+   4240
+  ],
+  "speaker": "泉",
+  "jp": "楽しいと思うのにな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:333A",
+  "offset": 13114,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3304,
+   4256
+  ],
+  "speaker": "泉",
+  "jp": "ま、気が向いたらいつでも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3356",
+  "offset": 13142,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3308,
+   4260
+  ],
+  "speaker": "泉",
+  "jp": "いらっしゃい。歓迎するわよ{heart}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3376",
+  "offset": 13174,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3340
+  ],
+  "speaker": "泉",
+  "jp": "ねえねえ、高等部って{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:338E",
+  "offset": 13198,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3344
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐ文化祭だよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:33A8",
+  "offset": 13224,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3348
+  ],
+  "speaker": "泉",
+  "jp": "うふふ、楽しみ楽しみ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:33C2",
+  "offset": 13250,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3360
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんも文化祭に来るんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:33E4",
+  "offset": 13284,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3376
+  ],
+  "speaker": "泉",
+  "jp": "当然よ～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:33F2",
+  "offset": 13298,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3380
+  ],
+  "speaker": "泉",
+  "jp": "こんなお祭り黙って{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3408",
+  "offset": 13320,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3384
+  ],
+  "speaker": "泉",
+  "jp": "見過ごす訳がないでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3424",
+  "offset": 13348,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3396
+  ],
+  "speaker": "{first}",
+  "jp": "じゃあ、きっと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3436",
+  "offset": 13366,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3400
+  ],
+  "speaker": "{first}",
+  "jp": "恵さんと一緒ですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:344E",
+  "offset": 13390,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3412,
+   5036
+  ],
+  "speaker": "泉",
+  "jp": "あら、よくわかったわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:346A",
+  "offset": 13418,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3416
+  ],
+  "speaker": "泉",
+  "jp": "でも、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3472",
+  "offset": 13426,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3424
+  ],
+  "speaker": "泉",
+  "jp": "と{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3478",
+  "offset": 13432,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3428
+  ],
+  "speaker": "泉",
+  "jp": "一緒に行ってもよかったかな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3498",
+  "offset": 13464,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3444
+  ],
+  "speaker": "泉",
+  "jp": "うふふ、それじゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:34AE",
+  "offset": 13486,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3480
+  ],
+  "speaker": "泉",
+  "jp": "なにか楽しそうじゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:34CA",
+  "offset": 13514,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3492
+  ],
+  "speaker": "{first}",
+  "jp": "もうすぐ、修学旅行ですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:34EC",
+  "offset": 13548,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3496
+  ],
+  "speaker": "{first}",
+  "jp": "そうだ、お土産買ってきますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:350E",
+  "offset": 13582,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3508
+  ],
+  "speaker": "泉",
+  "jp": "嬉しいこと言うじゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:352A",
+  "offset": 13610,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3512
+  ],
+  "speaker": "泉",
+  "jp": "でも、そんなに気を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3540",
+  "offset": 13632,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3516
+  ],
+  "speaker": "泉",
+  "jp": "使わなくてもいいわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:355A",
+  "offset": 13658,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3520
+  ],
+  "speaker": "泉",
+  "jp": "しかし、もうそんな季節なのね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:357C",
+  "offset": 13692,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3524
+  ],
+  "speaker": "泉",
+  "jp": "寒くなる訳よね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3590",
+  "offset": 13712,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3556
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:35A0",
+  "offset": 13728,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3560
+  ],
+  "speaker": "泉",
+  "jp": "修学旅行。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:35AE",
+  "offset": 13742,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3572
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、楽しみですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:35C6",
+  "offset": 13766,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3576
+  ],
+  "speaker": "{first}",
+  "jp": "そういえば泉さんの頃の{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:35E0",
+  "offset": 13792,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3580
+  ],
+  "speaker": "{first}",
+  "jp": "修学旅行って、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:35F2",
+  "offset": 13810,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3584
+  ],
+  "speaker": "{first}",
+  "jp": "どこに行ったんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:360C",
+  "offset": 13836,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3596
+  ],
+  "speaker": "泉",
+  "jp": "そうねえ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:361A",
+  "offset": 13850,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3600
+  ],
+  "speaker": "泉",
+  "jp": "たしか京都だったかしら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3636",
+  "offset": 13878,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3612
+  ],
+  "speaker": "{first}",
+  "jp": "なんだ、同じ場所なんですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3656",
+  "offset": 13910,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3624
+  ],
+  "speaker": "泉",
+  "jp": "変わってないのねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:366E",
+  "offset": 13934,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3628
+  ],
+  "speaker": "泉",
+  "jp": "違う所にすればいいのにね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:368C",
+  "offset": 13964,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3640
+  ],
+  "speaker": "{first}",
+  "jp": "俺は初めてだから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:36A2",
+  "offset": 13986,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3644
+  ],
+  "speaker": "{first}",
+  "jp": "今から楽しみですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:36BA",
+  "offset": 14010,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3656
+  ],
+  "speaker": "泉",
+  "jp": "ふうん、そうなんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:36D2",
+  "offset": 14034,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3660
+  ],
+  "speaker": "泉",
+  "jp": "じゃ、別にかまわないか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:36EE",
+  "offset": 14062,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3692
+  ],
+  "speaker": "泉",
+  "jp": "やほ～、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:36F8",
+  "offset": 14072,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3724
+  ],
+  "speaker": "泉",
+  "jp": "修学旅行も終わって、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3710",
+  "offset": 14096,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3728
+  ],
+  "speaker": "泉",
+  "jp": "また学園がにぎやかに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3728",
+  "offset": 14120,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3732
+  ],
+  "speaker": "泉",
+  "jp": "なったわね～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:373A",
+  "offset": 14138,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3748
+  ],
+  "speaker": "{first}",
+  "jp": "それにもうすぐ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:374C",
+  "offset": 14156,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3752
+  ],
+  "speaker": "{first}",
+  "jp": "球技大会がありますから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3768",
+  "offset": 14184,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3768,
+   4668
+  ],
+  "speaker": "泉",
+  "jp": "あ、なるほどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:377C",
+  "offset": 14204,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3772
+  ],
+  "speaker": "泉",
+  "jp": "それで柊子ちゃんって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3794",
+  "offset": 14228,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3776
+  ],
+  "speaker": "泉",
+  "jp": "あんなに張り切っていたんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:37B4",
+  "offset": 14260,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3808,
+   5472
+  ],
+  "speaker": "泉",
+  "jp": "うう、寒い、寒い。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:37CA",
+  "offset": 14282,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3812,
+   5476
+  ],
+  "speaker": "泉",
+  "jp": "こんな日は早く家に帰って、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:37E8",
+  "offset": 14312,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3816,
+   5480
+  ],
+  "speaker": "泉",
+  "jp": "暖まりたいわ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:37FA",
+  "offset": 14330,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3828,
+   5492
+  ],
+  "speaker": "{first}",
+  "jp": "そうですよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:380C",
+  "offset": 14348,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3832,
+   5496
+  ],
+  "speaker": "{first}",
+  "jp": "最近めっきり冷え込んで{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3826",
+  "offset": 14374,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3836,
+   5500
+  ],
+  "speaker": "{first}",
+  "jp": "きましたからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:383A",
+  "offset": 14394,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3848,
+   5512
+  ],
+  "speaker": "泉",
+  "jp": "本当よね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3848",
+  "offset": 14408,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3852,
+   5516
+  ],
+  "speaker": "泉",
+  "jp": "あー、やだやだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:385C",
+  "offset": 14428,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3884
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐ球技大会でしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3878",
+  "offset": 14456,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3888
+  ],
+  "speaker": "泉",
+  "jp": "しかし、あなた達も大変ねえ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3896",
+  "offset": 14486,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3892
+  ],
+  "speaker": "泉",
+  "jp": "今月はいろいろとイベントがあって。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:38BC",
+  "offset": 14524,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3904
+  ],
+  "speaker": "{first}",
+  "jp": "いや、そうでもないですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:38DA",
+  "offset": 14554,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3908
+  ],
+  "speaker": "{first}",
+  "jp": "結構、楽しいし。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:38EE",
+  "offset": 14574,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3924,
+   8824
+  ],
+  "speaker": "泉",
+  "jp": "そうよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:38FC",
+  "offset": 14588,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3928
+  ],
+  "speaker": "泉",
+  "jp": "別にテストがある訳じゃないものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3922",
+  "offset": 14626,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3932
+  ],
+  "speaker": "泉",
+  "jp": "私もあの頃はそうだったものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3944",
+  "offset": 14660,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3944,
+   5976
+  ],
+  "speaker": "{first}",
+  "jp": "へえ、そうだったんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3962",
+  "offset": 14690,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3956,
+   4072
+  ],
+  "speaker": "泉",
+  "jp": "まあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:396E",
+  "offset": 14702,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3960
+  ],
+  "speaker": "泉",
+  "jp": "あっと、そろそろ時間かな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:398C",
+  "offset": 14732,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4016
+  ],
+  "speaker": "{first}",
+  "jp": "泉さん、どうしたんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:39AA",
+  "offset": 14762,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4020
+  ],
+  "speaker": "{first}",
+  "jp": "むずかしい顔して。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:39C0",
+  "offset": 14784,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4036
+  ],
+  "speaker": "泉",
+  "jp": "別にたいしたことじゃないのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:39E2",
+  "offset": 14818,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4040
+  ],
+  "speaker": "泉",
+  "jp": "ちょっと恵に頼まれごとをね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3A02",
+  "offset": 14850,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4052,
+   6864,
+   9028
+  ],
+  "speaker": "{first}",
+  "jp": "へえ、そうなんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3A1C",
+  "offset": 14876,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4056
+  ],
+  "speaker": "{first}",
+  "jp": "恵さんが頼みごとするなんて{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3A3A",
+  "offset": 14906,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4060
+  ],
+  "speaker": "{first}",
+  "jp": "珍しいですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3A4C",
+  "offset": 14924,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4076
+  ],
+  "speaker": "泉",
+  "jp": "でも、大したことじゃ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3A64",
+  "offset": 14948,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4080
+  ],
+  "speaker": "泉",
+  "jp": "ないし。なんとかなるわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3A82",
+  "offset": 14978,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4132
+  ],
+  "speaker": "{first}",
+  "jp": "泉さん、なんか忙しそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3AA4",
+  "offset": 15012,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4152
+  ],
+  "speaker": "泉",
+  "jp": "友達にいろいろ頼まれちゃってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3AC8",
+  "offset": 15048,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4156
+  ],
+  "speaker": "泉",
+  "jp": "ごめんね、それじゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3AE0",
+  "offset": 15072,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4292
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、泉さん{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3AF0",
+  "offset": 15088,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4296
+  ],
+  "speaker": "{first}",
+  "jp": "調子でも悪いんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B0A",
+  "offset": 15114,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4308
+  ],
+  "speaker": "泉",
+  "jp": "ん、ああ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B16",
+  "offset": 15126,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4316,
+   5356,
+   9704
+  ],
+  "speaker": "泉",
+  "jp": "か。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B1E",
+  "offset": 15134,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4320
+  ],
+  "speaker": "泉",
+  "jp": "ちょっとね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B2E",
+  "offset": 15150,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4324
+  ],
+  "speaker": "泉",
+  "jp": "今日は恵の料理を食べに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B48",
+  "offset": 15176,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4328
+  ],
+  "speaker": "泉",
+  "jp": "行くことになっているから{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B66",
+  "offset": 15206,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4340
+  ],
+  "speaker": "{first}",
+  "jp": "へえ、俺にはうらやましく{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B82",
+  "offset": 15234,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4344
+  ],
+  "speaker": "{first}",
+  "jp": "聞こえますけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3B96",
+  "offset": 15254,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4356
+  ],
+  "speaker": "泉",
+  "jp": "知らないってことは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3BAC",
+  "offset": 15276,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4360
+  ],
+  "speaker": "泉",
+  "jp": "良いことかもね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3BC0",
+  "offset": 15296,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4364
+  ],
+  "speaker": "泉",
+  "jp": "はあ…それじゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3BD4",
+  "offset": 15316,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4408
+  ],
+  "speaker": "泉",
+  "jp": "まりあ先生がすごい形相で{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3BF0",
+  "offset": 15344,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4412
+  ],
+  "speaker": "泉",
+  "jp": "歩いていたけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3C04",
+  "offset": 15364,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4416
+  ],
+  "speaker": "泉",
+  "jp": "なにかあったの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3C18",
+  "offset": 15384,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4428
+  ],
+  "speaker": "{first}",
+  "jp": "テストが近いですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3C34",
+  "offset": 15412,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4432
+  ],
+  "speaker": "{first}",
+  "jp": "それでだと思いますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3C4E",
+  "offset": 15438,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4448
+  ],
+  "speaker": "泉",
+  "jp": "あはは、まりあ先生って{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3C68",
+  "offset": 15464,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4452
+  ],
+  "speaker": "泉",
+  "jp": "勉強には厳しいものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3C82",
+  "offset": 15490,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4456
+  ],
+  "speaker": "泉",
+  "jp": "わからなくもないわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3C9C",
+  "offset": 15516,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4468
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんは違うんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3CB6",
+  "offset": 15542,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4480
+  ],
+  "speaker": "泉",
+  "jp": "私はまりあ先生とは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3CCC",
+  "offset": 15564,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4484
+  ],
+  "speaker": "泉",
+  "jp": "仲がよかったもの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3CE2",
+  "offset": 15586,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4488
+  ],
+  "speaker": "泉",
+  "jp": "まあ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3CEA",
+  "offset": 15594,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4496
+  ],
+  "speaker": "泉",
+  "jp": "も{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3CF0",
+  "offset": 15600,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4500
+  ],
+  "speaker": "泉",
+  "jp": "怒られないようにしないとね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3D10",
+  "offset": 15632,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4536
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、泉さん今日は嬉しそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3D36",
+  "offset": 15670,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4548
+  ],
+  "speaker": "泉",
+  "jp": "わかる？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3D42",
+  "offset": 15682,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4552
+  ],
+  "speaker": "泉",
+  "jp": "今日は恵と一緒にお鍋でも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3D5E",
+  "offset": 15710,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4556
+  ],
+  "speaker": "泉",
+  "jp": "食べようって話をしていたのよ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3D80",
+  "offset": 15744,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4568,
+   8200
+  ],
+  "speaker": "{first}",
+  "jp": "あ、いいですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3D94",
+  "offset": 15764,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4572
+  ],
+  "speaker": "{first}",
+  "jp": "俺も行きたいな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3DA8",
+  "offset": 15784,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4584
+  ],
+  "speaker": "泉",
+  "jp": "いいわよ、一緒に来る？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3DC2",
+  "offset": 15810,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4588
+  ],
+  "speaker": "泉",
+  "jp": "でも、居酒屋で食べるんだけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3DE4",
+  "offset": 15844,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4600
+  ],
+  "speaker": "{first}",
+  "jp": "やっぱり、やめときます{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3E00",
+  "offset": 15872,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4640
+  ],
+  "speaker": "泉",
+  "jp": "どうしたの、浮かない顔して。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3E20",
+  "offset": 15904,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4652
+  ],
+  "speaker": "{first}",
+  "jp": "あ、どうも泉さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3E36",
+  "offset": 15926,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4656
+  ],
+  "speaker": "{first}",
+  "jp": "もうすぐ期末テストですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3E58",
+  "offset": 15960,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4672
+  ],
+  "speaker": "泉",
+  "jp": "それで柊子ちゃん達{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3E6E",
+  "offset": 15982,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4676
+  ],
+  "speaker": "泉",
+  "jp": "暗かったんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3E80",
+  "offset": 16000,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4688
+  ],
+  "speaker": "{first}",
+  "jp": "この時期は皆そうですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3E9C",
+  "offset": 16028,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4700
+  ],
+  "speaker": "泉",
+  "jp": "それじゃあ、邪魔しちゃ悪いわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3EC0",
+  "offset": 16064,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4704
+  ],
+  "speaker": "泉",
+  "jp": "テスト頑張ってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3ED6",
+  "offset": 16086,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4768
+  ],
+  "speaker": "泉",
+  "jp": "私はこれから恵と買い物に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3EF2",
+  "offset": 16114,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4772
+  ],
+  "speaker": "泉",
+  "jp": "行く約束があるのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3F0A",
+  "offset": 16138,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4784
+  ],
+  "speaker": "{first}",
+  "jp": "あ、いいですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3F1E",
+  "offset": 16158,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4788
+  ],
+  "speaker": "{first}",
+  "jp": "俺もテスト前ですし。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3F36",
+  "offset": 16182,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4800
+  ],
+  "speaker": "泉",
+  "jp": "あ、そうか、そうよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3F50",
+  "offset": 16208,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4804
+  ],
+  "speaker": "泉",
+  "jp": "じゃ、テスト頑張ってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3F6C",
+  "offset": 16236,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4856
+  ],
+  "speaker": "{first}",
+  "jp": "どうも泉さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3F7E",
+  "offset": 16254,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4872
+  ],
+  "speaker": "泉",
+  "jp": "さあ、もうすぐ冬休みねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3F9C",
+  "offset": 16284,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4880
+  ],
+  "speaker": "泉",
+  "jp": "は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3FA4",
+  "offset": 16292,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4884
+  ],
+  "speaker": "泉",
+  "jp": "冬休みってどうするの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3FBE",
+  "offset": 16318,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4896
+  ],
+  "speaker": "{first}",
+  "jp": "う～ん、そうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3FD6",
+  "offset": 16342,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4900
+  ],
+  "speaker": "{first}",
+  "jp": "特に考えてなかったから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:3FF2",
+  "offset": 16370,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4916
+  ],
+  "speaker": "泉",
+  "jp": "そんなことでどうするのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4010",
+  "offset": 16400,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4920
+  ],
+  "speaker": "泉",
+  "jp": "女の子でも誘って遊びに行くとか{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4032",
+  "offset": 16434,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4924
+  ],
+  "speaker": "泉",
+  "jp": "すればいいのに。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4046",
+  "offset": 16454,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4936
+  ],
+  "speaker": "{first}",
+  "jp": "え、俺は別にそんな{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:405E",
+  "offset": 16478,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4952
+  ],
+  "speaker": "泉",
+  "jp": "あはは、なに照れているのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:407E",
+  "offset": 16510,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4956
+  ],
+  "speaker": "泉",
+  "jp": "冗談よ、冗談。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4090",
+  "offset": 16528,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5016
+  ],
+  "speaker": "{first}",
+  "jp": "なんかいい匂いさせてますね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:40B0",
+  "offset": 16560,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5020
+  ],
+  "speaker": "{first}",
+  "jp": "もしかして焼きイモですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:40CE",
+  "offset": 16590,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5040
+  ],
+  "speaker": "泉",
+  "jp": "一本あげるから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:40E2",
+  "offset": 16610,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5044
+  ],
+  "speaker": "泉",
+  "jp": "皆にはナイショね{heart}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:40F8",
+  "offset": 16632,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5056
+  ],
+  "speaker": "{first}",
+  "jp": "あはは、わかりました。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4112",
+  "offset": 16658,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5088
+  ],
+  "speaker": "泉",
+  "jp": "ふう、寒くなってきたわねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4132",
+  "offset": 16690,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5092
+  ],
+  "speaker": "泉",
+  "jp": "こう寒いと、ミカンでも食べながら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4156",
+  "offset": 16726,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5096
+  ],
+  "speaker": "泉",
+  "jp": "コタツで丸まっていたいわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4176",
+  "offset": 16758,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5108
+  ],
+  "speaker": "{first}",
+  "jp": "まるで年寄りみたいですね{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4194",
+  "offset": 16788,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5124
+  ],
+  "speaker": "泉",
+  "jp": "もう！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:419E",
+  "offset": 16798,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5128
+  ],
+  "speaker": "泉",
+  "jp": "年寄りって言わないでよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:41BA",
+  "offset": 16826,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5144
+  ],
+  "speaker": "泉",
+  "jp": "私って結構、冷え性なのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:41D8",
+  "offset": 16856,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5148
+  ],
+  "speaker": "泉",
+  "jp": "だから寒いとこたえるのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:41F8",
+  "offset": 16888,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5160,
+   9200
+  ],
+  "speaker": "{first}",
+  "jp": "そうなんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:420C",
+  "offset": 16908,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5164
+  ],
+  "speaker": "{first}",
+  "jp": "すみません{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:421C",
+  "offset": 16924,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5180
+  ],
+  "speaker": "泉",
+  "jp": "あはは、謝らなくてもいいわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:423E",
+  "offset": 16958,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5184
+  ],
+  "speaker": "泉",
+  "jp": "気にしてないから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4254",
+  "offset": 16980,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5220
+  ],
+  "speaker": "泉",
+  "jp": "って、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:425E",
+  "offset": 16990,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5224
+  ],
+  "speaker": "泉",
+  "jp": "あまり厚着しないのね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4278",
+  "offset": 17016,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5228
+  ],
+  "speaker": "泉",
+  "jp": "寒くないの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4288",
+  "offset": 17032,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5240
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、１年の時に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:429C",
+  "offset": 17052,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5244
+  ],
+  "speaker": "{first}",
+  "jp": "鍛えられましたから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:42B4",
+  "offset": 17076,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5248
+  ],
+  "speaker": "{first}",
+  "jp": "このくらいなら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:42C8",
+  "offset": 17096,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5260
+  ],
+  "speaker": "泉",
+  "jp": "そういや、前は男子校なんだっけ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:42EC",
+  "offset": 17132,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5264
+  ],
+  "speaker": "泉",
+  "jp": "今とはまったく逆だったんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:430C",
+  "offset": 17164,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5276
+  ],
+  "speaker": "{first}",
+  "jp": "あまり思い出したくないですけどね{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4332",
+  "offset": 17202,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5292
+  ],
+  "speaker": "泉",
+  "jp": "でも、そのおかげで{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4348",
+  "offset": 17224,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5296
+  ],
+  "speaker": "泉",
+  "jp": "丈夫になったんでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4362",
+  "offset": 17250,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5300
+  ],
+  "speaker": "泉",
+  "jp": "なら、いいじゃないの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:437C",
+  "offset": 17276,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5312
+  ],
+  "speaker": "{first}",
+  "jp": "は…ははは………{sweat}{sweat}{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4396",
+  "offset": 17302,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5344
+  ],
+  "speaker": "泉",
+  "jp": "う～、ね、眠い～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:43AC",
+  "offset": 17324,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5368
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんじゃないですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:43C6",
+  "offset": 17350,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5372,
+   9680
+  ],
+  "speaker": "{first}",
+  "jp": "どうしたんです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:43DA",
+  "offset": 17370,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5376
+  ],
+  "speaker": "{first}",
+  "jp": "なんか眠たそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:43F4",
+  "offset": 17396,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5388
+  ],
+  "speaker": "泉",
+  "jp": "ちょっとね～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4406",
+  "offset": 17414,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5392
+  ],
+  "speaker": "泉",
+  "jp": "昨日徹夜したものだから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4422",
+  "offset": 17442,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5404
+  ],
+  "speaker": "{first}",
+  "jp": "へえ、やっぱ論文とかを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:443C",
+  "offset": 17468,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5408
+  ],
+  "speaker": "{first}",
+  "jp": "まとめたりしてたんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:445A",
+  "offset": 17498,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5420
+  ],
+  "speaker": "泉",
+  "jp": "……ゲームしてたの{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4472",
+  "offset": 17522,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5424
+  ],
+  "speaker": "泉",
+  "jp": "おかげでもう眠くて{sweat}{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:448C",
+  "offset": 17548,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5428
+  ],
+  "speaker": "泉",
+  "jp": "それじゃあね…。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:44A0",
+  "offset": 17568,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5440
+  ],
+  "speaker": "{first}",
+  "jp": "き、気をつけてくださいね{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:44BE",
+  "offset": 17598,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5548
+  ],
+  "speaker": "泉",
+  "jp": "なにをしているのかな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:44D8",
+  "offset": 17624,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5572
+  ],
+  "speaker": "{first}",
+  "jp": "散歩みたいなものかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:44F2",
+  "offset": 17650,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5576
+  ],
+  "speaker": "{first}",
+  "jp": "早く慣れようと思って。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:450C",
+  "offset": 17676,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5592
+  ],
+  "speaker": "泉",
+  "jp": "なるほどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:451C",
+  "offset": 17692,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5596
+  ],
+  "speaker": "泉",
+  "jp": "早く慣れるといいわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4536",
+  "offset": 17718,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5628
+  ],
+  "speaker": "泉",
+  "jp": "はーい、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4540",
+  "offset": 17728,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5660
+  ],
+  "speaker": "泉",
+  "jp": "まだ、わからない{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4554",
+  "offset": 17748,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5664
+  ],
+  "speaker": "泉",
+  "jp": "ことが多いでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:456A",
+  "offset": 17770,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5668
+  ],
+  "speaker": "泉",
+  "jp": "遊びに誘ってくれたら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4582",
+  "offset": 17794,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5672
+  ],
+  "speaker": "泉",
+  "jp": "その時に色々と教えてあげるわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:45A6",
+  "offset": 17830,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5684
+  ],
+  "speaker": "{first}",
+  "jp": "はは、その時はお願いします。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:45C6",
+  "offset": 17862,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5716
+  ],
+  "speaker": "泉",
+  "jp": "あれ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:45CE",
+  "offset": 17870,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5736
+  ],
+  "speaker": "{first}",
+  "jp": "どうも、泉さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:45E2",
+  "offset": 17890,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5748
+  ],
+  "speaker": "泉",
+  "jp": "皆とうまくやってる？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:45FA",
+  "offset": 17914,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5752
+  ],
+  "speaker": "泉",
+  "jp": "仲良くやっていかなきゃダメだぞ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:461E",
+  "offset": 17950,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5764
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、もちろんですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4638",
+  "offset": 17976,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5796
+  ],
+  "speaker": "泉",
+  "jp": "そういえばさ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4648",
+  "offset": 17992,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5804,
+   7400
+  ],
+  "speaker": "泉",
+  "jp": "は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:464E",
+  "offset": 17998,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5808
+  ],
+  "speaker": "泉",
+  "jp": "体育祭の種目って何に出るの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:466E",
+  "offset": 18030,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5820
+  ],
+  "speaker": "{first}",
+  "jp": "俺の出る種目ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4686",
+  "offset": 18054,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5824
+  ],
+  "speaker": "{first}",
+  "jp": "１５００ｍですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:469C",
+  "offset": 18076,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5840
+  ],
+  "speaker": "泉",
+  "jp": "ふうん、走るの得意なんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:46BA",
+  "offset": 18106,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5852
+  ],
+  "speaker": "{first}",
+  "jp": "そういうわけじゃないんですけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:46E0",
+  "offset": 18144,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5856
+  ],
+  "speaker": "{first}",
+  "jp": "たまたま選ばれてっていうか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4700",
+  "offset": 18176,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5872
+  ],
+  "speaker": "泉",
+  "jp": "あら、そうだったの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4718",
+  "offset": 18200,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5876
+  ],
+  "speaker": "泉",
+  "jp": "でも選ばれたんなら頑張んなきゃね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:473E",
+  "offset": 18238,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5892
+  ],
+  "speaker": "泉",
+  "jp": "応援しているわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4754",
+  "offset": 18260,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5904
+  ],
+  "speaker": "{first}",
+  "jp": "はは、ありがとうございます。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4774",
+  "offset": 18292,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5936
+  ],
+  "speaker": "{first}",
+  "jp": "そういや、泉さんって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:478C",
+  "offset": 18316,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5940
+  ],
+  "speaker": "{first}",
+  "jp": "運動はできる方なんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:47AA",
+  "offset": 18346,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5956
+  ],
+  "speaker": "泉",
+  "jp": "ふふ、運動は得意よ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:47C2",
+  "offset": 18370,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5960
+  ],
+  "speaker": "泉",
+  "jp": "私も高等部の時代には{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:47DA",
+  "offset": 18394,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5964
+  ],
+  "speaker": "泉",
+  "jp": "運動会で大活躍したんだから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:47FA",
+  "offset": 18426,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5980
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんやるじゃないですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4818",
+  "offset": 18456,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5996
+  ],
+  "speaker": "泉",
+  "jp": "でも柊子ちゃんには{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:482E",
+  "offset": 18478,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6000,
+   6992
+  ],
+  "speaker": "泉",
+  "jp": "負けるけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4840",
+  "offset": 18496,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6044
+  ],
+  "speaker": "泉",
+  "jp": "ん、どうしたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4854",
+  "offset": 18516,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6056
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、恵さんを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4866",
+  "offset": 18534,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6060
+  ],
+  "speaker": "{first}",
+  "jp": "見かけないなと思って。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4880",
+  "offset": 18560,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6072
+  ],
+  "speaker": "泉",
+  "jp": "そういえば今日はあまり{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:489A",
+  "offset": 18586,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6076
+  ],
+  "speaker": "泉",
+  "jp": "あってないわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:48AE",
+  "offset": 18606,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6092
+  ],
+  "speaker": "泉",
+  "jp": "ま、いつも一緒って{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:48C4",
+  "offset": 18628,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6096
+  ],
+  "speaker": "泉",
+  "jp": "わけじゃないからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:48DC",
+  "offset": 18652,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6100
+  ],
+  "speaker": "泉",
+  "jp": "たまにはこういうこともあるわ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:48FE",
+  "offset": 18686,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6136
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんって恵さんと仲が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4918",
+  "offset": 18712,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6140
+  ],
+  "speaker": "{first}",
+  "jp": "いいんですよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:492C",
+  "offset": 18732,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6152
+  ],
+  "speaker": "泉",
+  "jp": "そうねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:493A",
+  "offset": 18746,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6156
+  ],
+  "speaker": "泉",
+  "jp": "結構、似た者同士な所が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4954",
+  "offset": 18772,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6160
+  ],
+  "speaker": "泉",
+  "jp": "あるからかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4966",
+  "offset": 18790,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6176
+  ],
+  "speaker": "泉",
+  "jp": "一緒にいると楽しいのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4984",
+  "offset": 18820,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6180
+  ],
+  "speaker": "泉",
+  "jp": "でも、それがどうかしたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:49A2",
+  "offset": 18850,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6192
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、別に深い理由が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:49BA",
+  "offset": 18874,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6196
+  ],
+  "speaker": "{first}",
+  "jp": "あるわけじゃないんです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:49D6",
+  "offset": 18902,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6200
+  ],
+  "speaker": "{first}",
+  "jp": "ただなんとなく{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:49EA",
+  "offset": 18922,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6220
+  ],
+  "speaker": "泉",
+  "jp": "まぁ、とりあえずそういう事よ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4A0C",
+  "offset": 18956,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6252,
+   9520
+  ],
+  "speaker": "泉",
+  "jp": "あれ、泉さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4A1E",
+  "offset": 18974,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6256
+  ],
+  "speaker": "泉",
+  "jp": "なにをしているんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4A3A",
+  "offset": 19002,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6268
+  ],
+  "speaker": "泉",
+  "jp": "んー、ちょっと物思いに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4A54",
+  "offset": 19028,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6272
+  ],
+  "speaker": "泉",
+  "jp": "ふけっていただけよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4A6C",
+  "offset": 19052,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6276
+  ],
+  "speaker": "泉",
+  "jp": "別に呆けていた訳じゃないのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4A8E",
+  "offset": 19086,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6288
+  ],
+  "speaker": "{first}",
+  "jp": "あ、じゃあ、お邪魔でしたか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4AAE",
+  "offset": 19118,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6300
+  ],
+  "speaker": "泉",
+  "jp": "そんなことないわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4AC6",
+  "offset": 19142,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6308
+  ],
+  "speaker": "泉",
+  "jp": "ふわぁー、眠いなぁ…{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4ADE",
+  "offset": 19166,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6324
+  ],
+  "speaker": "{first}",
+  "jp": "（やっぱり呆けていたんじゃ{sweat}）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4B00",
+  "offset": 19200,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6356
+  ],
+  "speaker": "泉",
+  "jp": "なんか暗い顔しているわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4B1E",
+  "offset": 19230,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6360
+  ],
+  "speaker": "泉",
+  "jp": "もっと明るくしなきゃダメじゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4B44",
+  "offset": 19268,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6372
+  ],
+  "speaker": "{first}",
+  "jp": "暗くしているつもりはないんですが。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4B6A",
+  "offset": 19306,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6376
+  ],
+  "speaker": "{first}",
+  "jp": "試験が近いですからね、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4B84",
+  "offset": 19332,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6380
+  ],
+  "speaker": "{first}",
+  "jp": "真剣にもなりますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4B9C",
+  "offset": 19356,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6396
+  ],
+  "speaker": "泉",
+  "jp": "あ、そうだったわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4BB4",
+  "offset": 19380,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6400
+  ],
+  "speaker": "泉",
+  "jp": "じゃあ、頑張らないとね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4BD0",
+  "offset": 19408,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6416
+  ],
+  "speaker": "泉",
+  "jp": "成績悪いと、まりあ先生が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4BEC",
+  "offset": 19436,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6420
+  ],
+  "speaker": "泉",
+  "jp": "怒って追いかけてくるわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4C0A",
+  "offset": 19466,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6432
+  ],
+  "speaker": "{first}",
+  "jp": "おどかさないでくださいよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4C28",
+  "offset": 19496,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6448
+  ],
+  "speaker": "泉",
+  "jp": "アハハ、ごめんね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4C3E",
+  "offset": 19518,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6480
+  ],
+  "speaker": "泉",
+  "jp": "ふふ、頑張ってるみたいね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4C5C",
+  "offset": 19548,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6492
+  ],
+  "speaker": "{first}",
+  "jp": "泉さん達は試験とかないんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4C80",
+  "offset": 19584,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6504
+  ],
+  "speaker": "泉",
+  "jp": "テスト？ないわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4C96",
+  "offset": 19606,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6508
+  ],
+  "speaker": "泉",
+  "jp": "まあ、あってもそんなに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4CB0",
+  "offset": 19632,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6512
+  ],
+  "speaker": "泉",
+  "jp": "あせるわけでもないし。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4CCA",
+  "offset": 19658,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6524
+  ],
+  "speaker": "{first}",
+  "jp": "なんか余裕があっていいですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4CEC",
+  "offset": 19692,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6540
+  ],
+  "speaker": "泉",
+  "jp": "別に余裕があるわけじゃないのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D10",
+  "offset": 19728,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6544
+  ],
+  "speaker": "泉",
+  "jp": "そういう性格なだけよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D2A",
+  "offset": 19754,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6556
+  ],
+  "speaker": "{first}",
+  "jp": "な、なるほど{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D3C",
+  "offset": 19772,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6596
+  ],
+  "speaker": "泉",
+  "jp": "♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D42",
+  "offset": 19778,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6608,
+   9676
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、泉さん、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D54",
+  "offset": 19796,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6612
+  ],
+  "speaker": "{first}",
+  "jp": "なんか機嫌がいいですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D70",
+  "offset": 19824,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6624
+  ],
+  "speaker": "泉",
+  "jp": "ふふ、新しいゲームソフトを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D8E",
+  "offset": 19854,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6628
+  ],
+  "speaker": "泉",
+  "jp": "買ったのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4D9E",
+  "offset": 19870,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6632
+  ],
+  "speaker": "泉",
+  "jp": "これがなかなか面白くてね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4DBC",
+  "offset": 19900,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6644
+  ],
+  "speaker": "{first}",
+  "jp": "へえ、泉さんってゲームを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4DD8",
+  "offset": 19928,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6648
+  ],
+  "speaker": "{first}",
+  "jp": "するんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4DEA",
+  "offset": 19946,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6664
+  ],
+  "speaker": "泉",
+  "jp": "もちろんよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4DFA",
+  "offset": 19962,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6668
+  ],
+  "speaker": "泉",
+  "jp": "ストレス解消にはもってこいよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4E1E",
+  "offset": 19998,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6680,
+   7216
+  ],
+  "speaker": "{first}",
+  "jp": "うーん、そうだったのか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4E3A",
+  "offset": 20026,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6732
+  ],
+  "speaker": "{first}",
+  "jp": "あ、泉さんじゃないですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4E58",
+  "offset": 20056,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6736
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、なんか湿布くさくないですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4E7E",
+  "offset": 20094,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6752
+  ],
+  "speaker": "泉",
+  "jp": "あ、やっぱりそう思う。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4E98",
+  "offset": 20120,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6756
+  ],
+  "speaker": "泉",
+  "jp": "テニスやってて、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4EAC",
+  "offset": 20140,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6760
+  ],
+  "speaker": "泉",
+  "jp": "少し筋肉痛なのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4EC4",
+  "offset": 20164,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6772
+  ],
+  "speaker": "{first}",
+  "jp": "じゃあ、しょうがないですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4EE4",
+  "offset": 20196,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6784
+  ],
+  "speaker": "泉",
+  "jp": "うーん、でもなんか{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4EFA",
+  "offset": 20218,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6788
+  ],
+  "speaker": "泉",
+  "jp": "恥ずかしいなあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4F0E",
+  "offset": 20238,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6792
+  ],
+  "speaker": "泉",
+  "jp": "はがしちゃおうかなあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4F28",
+  "offset": 20264,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6824
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、泉さん。どこか{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4F40",
+  "offset": 20288,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6828
+  ],
+  "speaker": "{first}",
+  "jp": "出かけるんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4F56",
+  "offset": 20310,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6844
+  ],
+  "speaker": "泉",
+  "jp": "ちょっとね、テニスシューズが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4F76",
+  "offset": 20342,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6848
+  ],
+  "speaker": "泉",
+  "jp": "古くなったから新しいのが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4F92",
+  "offset": 20370,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6852
+  ],
+  "speaker": "泉",
+  "jp": "欲しいかなって思って。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4FAC",
+  "offset": 20396,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6884
+  ],
+  "speaker": "泉",
+  "jp": "あ、恵を待たせているから{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4FC8",
+  "offset": 20424,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6888
+  ],
+  "speaker": "泉",
+  "jp": "もう行くわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4FDA",
+  "offset": 20442,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6940
+  ],
+  "speaker": "{first}",
+  "jp": "あっ、こんにちは、泉さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:4FF8",
+  "offset": 20472,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6952
+  ],
+  "speaker": "泉",
+  "jp": "どう？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5002",
+  "offset": 20482,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6956
+  ],
+  "speaker": "泉",
+  "jp": "元気にやってる？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5016",
+  "offset": 20502,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6968
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、もちろん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:502A",
+  "offset": 20522,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6972
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんも元気そうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5046",
+  "offset": 20550,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6988
+  ],
+  "speaker": "泉",
+  "jp": "うふふ、柊子ちゃん達には{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5062",
+  "offset": 20578,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7032
+  ],
+  "speaker": "泉",
+  "jp": "なにやっているのかな～？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:507E",
+  "offset": 20606,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7044
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、これといっては。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5098",
+  "offset": 20632,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7048
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんは恵さんとは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:50AE",
+  "offset": 20654,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7052
+  ],
+  "speaker": "{first}",
+  "jp": "一緒じゃないんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:50C8",
+  "offset": 20680,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7068
+  ],
+  "speaker": "泉",
+  "jp": "やあね。いくら仲が良いからって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:50EA",
+  "offset": 20714,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7072
+  ],
+  "speaker": "泉",
+  "jp": "ずっと一緒にいるわけ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5102",
+  "offset": 20738,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7076
+  ],
+  "speaker": "泉",
+  "jp": "ないじゃないの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5116",
+  "offset": 20758,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7088
+  ],
+  "speaker": "{first}",
+  "jp": "それはそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:512C",
+  "offset": 20780,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7140
+  ],
+  "speaker": "{first}",
+  "jp": "肩に毛虫がついてますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5148",
+  "offset": 20808,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7144
+  ],
+  "speaker": "{first}",
+  "jp": "早くとらないと{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:515C",
+  "offset": 20828,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7160
+  ],
+  "speaker": "泉",
+  "jp": "え？あら、本当だわ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5174",
+  "offset": 20852,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7164
+  ],
+  "speaker": "泉",
+  "jp": "もう、しょうがないわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5190",
+  "offset": 20880,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7168
+  ],
+  "speaker": "泉",
+  "jp": "（ポイッ）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:519E",
+  "offset": 20894,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7180
+  ],
+  "speaker": "{first}",
+  "jp": "あ、あれ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:51AC",
+  "offset": 20908,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7184
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんは虫とかは平気なんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:51D0",
+  "offset": 20944,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7200
+  ],
+  "speaker": "泉",
+  "jp": "そうねえ、別に嫌いって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:51EA",
+  "offset": 20970,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7204
+  ],
+  "speaker": "泉",
+  "jp": "わけじゃないから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5200",
+  "offset": 20992,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7248
+  ],
+  "speaker": "泉",
+  "jp": "文化祭かあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5210",
+  "offset": 21008,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7252
+  ],
+  "speaker": "泉",
+  "jp": "私の時は確か喫茶店を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5228",
+  "offset": 21032,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7256
+  ],
+  "speaker": "泉",
+  "jp": "やってたわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:523A",
+  "offset": 21050,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7268
+  ],
+  "speaker": "{first}",
+  "jp": "定番ですねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:524C",
+  "offset": 21068,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7284
+  ],
+  "speaker": "泉",
+  "jp": "甘いわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:525A",
+  "offset": 21082,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7288
+  ],
+  "speaker": "泉",
+  "jp": "感じのいい飾り付けに、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5274",
+  "offset": 21108,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7292
+  ],
+  "speaker": "泉",
+  "jp": "本格的な紅茶やコーヒーを作って、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5298",
+  "offset": 21144,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7296
+  ],
+  "speaker": "泉",
+  "jp": "私や恵がウエイトレスをしたりして{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:52BC",
+  "offset": 21180,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7300
+  ],
+  "speaker": "泉",
+  "jp": "学園内でも１・２を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:52D2",
+  "offset": 21202,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7304
+  ],
+  "speaker": "泉",
+  "jp": "争う人気だったのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:52EA",
+  "offset": 21226,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7316
+  ],
+  "speaker": "{first}",
+  "jp": "なんだかすごいですね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5304",
+  "offset": 21252,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7332
+  ],
+  "speaker": "泉",
+  "jp": "そうでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5314",
+  "offset": 21268,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7336
+  ],
+  "speaker": "泉",
+  "jp": "評判が良かったから、それからの{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5336",
+  "offset": 21302,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7340
+  ],
+  "speaker": "泉",
+  "jp": "文化祭では私達がやった喫茶店を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5358",
+  "offset": 21336,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7344
+  ],
+  "speaker": "泉",
+  "jp": "受け継いでやっているみたいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:537A",
+  "offset": 21370,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7360
+  ],
+  "speaker": "泉",
+  "jp": "今年もやっているんじゃないかしら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:53A0",
+  "offset": 21408,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7392
+  ],
+  "speaker": "泉",
+  "jp": "そういえば、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:53AE",
+  "offset": 21422,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7404
+  ],
+  "speaker": "泉",
+  "jp": "文化祭ではなにをやるの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:53CA",
+  "offset": 21450,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7416
+  ],
+  "speaker": "{first}",
+  "jp": "いや、これといって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:53E0",
+  "offset": 21472,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7420
+  ],
+  "speaker": "{first}",
+  "jp": "やらないんですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:53F6",
+  "offset": 21494,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7436
+  ],
+  "speaker": "泉",
+  "jp": "残念ね、見に行こうと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:540E",
+  "offset": 21518,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7440
+  ],
+  "speaker": "泉",
+  "jp": "思っていたのに。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5422",
+  "offset": 21538,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7472
+  ],
+  "speaker": "{first}",
+  "jp": "１１月ですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5434",
+  "offset": 21556,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7476
+  ],
+  "speaker": "{first}",
+  "jp": "もうすぐ寒さも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5446",
+  "offset": 21574,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7480
+  ],
+  "speaker": "{first}",
+  "jp": "本格的になってきますね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5462",
+  "offset": 21602,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7492
+  ],
+  "speaker": "泉",
+  "jp": "そうなのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5474",
+  "offset": 21620,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7496
+  ],
+  "speaker": "泉",
+  "jp": "もう私の家はコタツに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:548C",
+  "offset": 21644,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7500
+  ],
+  "speaker": "泉",
+  "jp": "ヒーターが全開で動いているわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:54B0",
+  "offset": 21680,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7512
+  ],
+  "speaker": "{first}",
+  "jp": "準備が早いですねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:54C8",
+  "offset": 21704,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7528
+  ],
+  "speaker": "泉",
+  "jp": "ふふ、私が寒がりな{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:54DE",
+  "offset": 21726,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7532
+  ],
+  "speaker": "泉",
+  "jp": "だけなんだけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:54F4",
+  "offset": 21748,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7564
+  ],
+  "speaker": "泉",
+  "jp": "文化祭の次は修学旅行ね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5510",
+  "offset": 21776,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7568
+  ],
+  "speaker": "泉",
+  "jp": "今までにぎやかだったのに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:552C",
+  "offset": 21804,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7572
+  ],
+  "speaker": "泉",
+  "jp": "急に静かになるわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5544",
+  "offset": 21828,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7584
+  ],
+  "speaker": "{first}",
+  "jp": "またすぐに、にぎやかに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:555E",
+  "offset": 21854,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7588
+  ],
+  "speaker": "{first}",
+  "jp": "なりますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:556E",
+  "offset": 21870,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7604
+  ],
+  "speaker": "泉",
+  "jp": "それもそうね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5580",
+  "offset": 21888,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7608
+  ],
+  "speaker": "泉",
+  "jp": "じゃあ、その間は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5594",
+  "offset": 21908,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7612
+  ],
+  "speaker": "泉",
+  "jp": "静かな学園生活を楽しみますか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:55B6",
+  "offset": 21942,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7644
+  ],
+  "speaker": "{first}",
+  "jp": "そういえば泉さんって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:55CE",
+  "offset": 21966,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7648
+  ],
+  "speaker": "{first}",
+  "jp": "ゲームセンターとかには{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:55E8",
+  "offset": 21992,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7652
+  ],
+  "speaker": "{first}",
+  "jp": "いかないですよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:55FE",
+  "offset": 22014,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7664
+  ],
+  "speaker": "泉",
+  "jp": "そうね。嫌いじゃないんだけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5622",
+  "offset": 22050,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7668
+  ],
+  "speaker": "泉",
+  "jp": "恵があまり興味をもってないし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5644",
+  "offset": 22084,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7672
+  ],
+  "speaker": "泉",
+  "jp": "それでかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5654",
+  "offset": 22100,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7688
+  ],
+  "speaker": "泉",
+  "jp": "それに家でやっている方が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5670",
+  "offset": 22128,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7692
+  ],
+  "speaker": "泉",
+  "jp": "じっくりとできるものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:568C",
+  "offset": 22156,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7736
+  ],
+  "speaker": "泉",
+  "jp": "もう、旅行の準備は出来てるの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:56AE",
+  "offset": 22190,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7748
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、バッチリですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:56C8",
+  "offset": 22216,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7764
+  ],
+  "speaker": "泉",
+  "jp": "そう、それならいいわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:56E4",
+  "offset": 22244,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7780
+  ],
+  "speaker": "泉",
+  "jp": "私が高校の頃は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:56F8",
+  "offset": 22264,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7784
+  ],
+  "speaker": "泉",
+  "jp": "前日まで支度をしてたのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5716",
+  "offset": 22294,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7796
+  ],
+  "speaker": "{first}",
+  "jp": "男は、荷物が少ないですから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5736",
+  "offset": 22326,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7812
+  ],
+  "speaker": "泉",
+  "jp": "そうね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5742",
+  "offset": 22338,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7844
+  ],
+  "speaker": "泉",
+  "jp": "ねえ、柊子ちゃんも、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:575A",
+  "offset": 22362,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7848
+  ],
+  "speaker": "泉",
+  "jp": "一緒に旅行に行くのよね？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5776",
+  "offset": 22390,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7860
+  ],
+  "speaker": "{first}",
+  "jp": "そりゃまあ、同学年ですから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5796",
+  "offset": 22422,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7876
+  ],
+  "speaker": "泉",
+  "jp": "そうよね………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:57A8",
+  "offset": 22440,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7880
+  ],
+  "speaker": "泉",
+  "jp": "でも、柊子ちゃん、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:57BE",
+  "offset": 22462,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7884
+  ],
+  "speaker": "泉",
+  "jp": "まだ支度してないのよ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:57D8",
+  "offset": 22488,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7896
+  ],
+  "speaker": "{first}",
+  "jp": "ええっ{sigh}　まだ出来てないの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:57F8",
+  "offset": 22520,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7912
+  ],
+  "speaker": "泉",
+  "jp": "一応、鉄アレイとエアロバイクが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:581A",
+  "offset": 22554,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7916
+  ],
+  "speaker": "泉",
+  "jp": "用意してあったけど………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5836",
+  "offset": 22582,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7928
+  ],
+  "speaker": "{first}",
+  "jp": "何処に行く気だ、柊子は………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5858",
+  "offset": 22616,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7984
+  ],
+  "speaker": "泉",
+  "jp": "もうじき修学旅行だけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5874",
+  "offset": 22644,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7988
+  ],
+  "speaker": "泉",
+  "jp": "夜ばいなんか、かけちゃダメよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5896",
+  "offset": 22678,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8000
+  ],
+  "speaker": "{first}",
+  "jp": "しませんって{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:58A8",
+  "offset": 22696,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8004
+  ],
+  "speaker": "{first}",
+  "jp": "俺が、そんな男に見えますか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:58C8",
+  "offset": 22728,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8020
+  ],
+  "speaker": "泉",
+  "jp": "少なくとも、しないようには{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:58E6",
+  "offset": 22758,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8024
+  ],
+  "speaker": "泉",
+  "jp": "見えないわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:58F8",
+  "offset": 22776,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8036
+  ],
+  "speaker": "{first}",
+  "jp": "おーい………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:590A",
+  "offset": 22794,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8052
+  ],
+  "speaker": "泉",
+  "jp": "なんてね、冗談よ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5920",
+  "offset": 22816,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8084
+  ],
+  "speaker": "泉",
+  "jp": "うーん。困った。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5934",
+  "offset": 22836,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8096
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんどうしたんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:594E",
+  "offset": 22862,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8108
+  ],
+  "speaker": "泉",
+  "jp": "んー、ゲームでつまっちゃってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5972",
+  "offset": 22898,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8112
+  ],
+  "speaker": "泉",
+  "jp": "まあ、たいしたことじゃ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:598C",
+  "offset": 22924,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8116
+  ],
+  "speaker": "泉",
+  "jp": "ないんだけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:599E",
+  "offset": 22942,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8128
+  ],
+  "speaker": "{first}",
+  "jp": "あ、そうなんですか{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:59B6",
+  "offset": 22966,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8140
+  ],
+  "speaker": "泉",
+  "jp": "んー、それじゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:59CE",
+  "offset": 22990,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8184
+  ],
+  "speaker": "泉",
+  "jp": "ちょうど今から飲み物を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:59E8",
+  "offset": 23016,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8188
+  ],
+  "speaker": "泉",
+  "jp": "買いに行くところなのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A04",
+  "offset": 23044,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8216
+  ],
+  "speaker": "泉",
+  "jp": "一緒に来る？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A14",
+  "offset": 23060,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8220
+  ],
+  "speaker": "泉",
+  "jp": "おごってあげるわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A2C",
+  "offset": 23084,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8232
+  ],
+  "speaker": "{first}",
+  "jp": "本当ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A3C",
+  "offset": 23100,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8236
+  ],
+  "speaker": "{first}",
+  "jp": "行きます、行きます。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A54",
+  "offset": 23124,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8240
+  ],
+  "speaker": "{first}",
+  "jp": "ラッキー！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A64",
+  "offset": 23140,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8268
+  ],
+  "speaker": "泉",
+  "jp": "はい、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A6C",
+  "offset": 23148,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8276
+  ],
+  "speaker": "泉",
+  "jp": "のよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A76",
+  "offset": 23158,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8288
+  ],
+  "speaker": "{first}",
+  "jp": "どうもありがとうございます。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5A96",
+  "offset": 23190,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8304
+  ],
+  "speaker": "泉",
+  "jp": "いいって、いいって。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5AAE",
+  "offset": 23214,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8360
+  ],
+  "speaker": "{first}",
+  "jp": "はい？恵さんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5AC6",
+  "offset": 23238,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8364
+  ],
+  "speaker": "{first}",
+  "jp": "この近くにはいないと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5ADE",
+  "offset": 23262,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8368
+  ],
+  "speaker": "{first}",
+  "jp": "思いますけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5AF0",
+  "offset": 23280,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8388
+  ],
+  "speaker": "泉",
+  "jp": "ちょっと用事があったんだけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5B12",
+  "offset": 23314,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8392
+  ],
+  "speaker": "泉",
+  "jp": "もう少し探してみるかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5B2E",
+  "offset": 23342,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8424
+  ],
+  "speaker": "泉",
+  "jp": "高等部は球技大会かあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5B48",
+  "offset": 23368,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8432
+  ],
+  "speaker": "泉",
+  "jp": "は参加するのかな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5B5E",
+  "offset": 23390,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8444
+  ],
+  "speaker": "{first}",
+  "jp": "実はまだ考えてないんですよね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5B80",
+  "offset": 23424,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8460
+  ],
+  "speaker": "泉",
+  "jp": "そうなんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5B90",
+  "offset": 23440,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8464
+  ],
+  "speaker": "泉",
+  "jp": "私なら喜んで参加するけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5BB0",
+  "offset": 23472,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8476
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんって、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5BC0",
+  "offset": 23488,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8480
+  ],
+  "speaker": "{first}",
+  "jp": "なんか柊子みたいですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5BDC",
+  "offset": 23516,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8492
+  ],
+  "speaker": "泉",
+  "jp": "あはは、案外そうかもね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5BF8",
+  "offset": 23544,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8524
+  ],
+  "speaker": "泉",
+  "jp": "球技大会って野球をするんでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5C1C",
+  "offset": 23580,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8528
+  ],
+  "speaker": "泉",
+  "jp": "野球も楽しいのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5C34",
+  "offset": 23604,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8540
+  ],
+  "speaker": "{first}",
+  "jp": "ソフトボールですけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5C50",
+  "offset": 23632,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8544
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんって野球もするんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5C72",
+  "offset": 23666,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8556
+  ],
+  "speaker": "泉",
+  "jp": "そんなにやらないけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5C8E",
+  "offset": 23694,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8560
+  ],
+  "speaker": "泉",
+  "jp": "でも、球を打つってところは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5CAC",
+  "offset": 23724,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8564
+  ],
+  "speaker": "泉",
+  "jp": "テニスと同じよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5CC2",
+  "offset": 23746,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8580
+  ],
+  "speaker": "泉",
+  "jp": "ラケットで打っていいんなら、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5CE2",
+  "offset": 23778,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8584
+  ],
+  "speaker": "泉",
+  "jp": "高打率の自信があるわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5CFE",
+  "offset": 23806,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8596
+  ],
+  "speaker": "{first}",
+  "jp": "それじゃあ反則ですよ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5D18",
+  "offset": 23832,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8600
+  ],
+  "speaker": "{first}",
+  "jp": "それにラケットを壊しちゃいますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5D3E",
+  "offset": 23870,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8612
+  ],
+  "speaker": "泉",
+  "jp": "冗談に決まってるじゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5D5C",
+  "offset": 23900,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8616
+  ],
+  "speaker": "泉",
+  "jp": "でも、ラケットが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5D70",
+  "offset": 23920,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8620
+  ],
+  "speaker": "泉",
+  "jp": "壊れるのは勘弁よね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5D88",
+  "offset": 23944,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8672
+  ],
+  "speaker": "{first}",
+  "jp": "こんにちは泉さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5D9E",
+  "offset": 23966,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8676
+  ],
+  "speaker": "{first}",
+  "jp": "めずらしいですね、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5DB4",
+  "offset": 23988,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8680
+  ],
+  "speaker": "{first}",
+  "jp": "参考書かなにかですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5DCE",
+  "offset": 24014,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8692
+  ],
+  "speaker": "泉",
+  "jp": "ええ、そうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5DE0",
+  "offset": 24032,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8696
+  ],
+  "speaker": "泉",
+  "jp": "ちょっと調べ物でね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5DF8",
+  "offset": 24056,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8712
+  ],
+  "speaker": "泉",
+  "jp": "でも、めずらしいは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5E0E",
+  "offset": 24078,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8716
+  ],
+  "speaker": "泉",
+  "jp": "ないんじゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5E22",
+  "offset": 24098,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8728
+  ],
+  "speaker": "{first}",
+  "jp": "あ、すみません{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5E36",
+  "offset": 24118,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8744
+  ],
+  "speaker": "泉",
+  "jp": "でも、確かにめずらしいかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5E56",
+  "offset": 24150,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8748
+  ],
+  "speaker": "泉",
+  "jp": "私って、いつもはそんな{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5E70",
+  "offset": 24176,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8752
+  ],
+  "speaker": "泉",
+  "jp": "感じじゃないものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5E88",
+  "offset": 24200,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8796
+  ],
+  "speaker": "泉",
+  "jp": "１１月はいろいろと大変でしょ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5EAA",
+  "offset": 24234,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8808
+  ],
+  "speaker": "{first}",
+  "jp": "学園のイベントが多いですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5ECE",
+  "offset": 24270,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8812
+  ],
+  "speaker": "{first}",
+  "jp": "でも楽しいですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5EE4",
+  "offset": 24292,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8828
+  ],
+  "speaker": "泉",
+  "jp": "準備が大変だけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5EFA",
+  "offset": 24314,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8832
+  ],
+  "speaker": "泉",
+  "jp": "その分、楽しいものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5F14",
+  "offset": 24340,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8864
+  ],
+  "speaker": "泉",
+  "jp": "本格的に寒くなってきたわねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5F36",
+  "offset": 24374,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8868
+  ],
+  "speaker": "泉",
+  "jp": "こんな日は熱々の日本酒が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5F52",
+  "offset": 24402,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8872
+  ],
+  "speaker": "泉",
+  "jp": "恋しくなるのよねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5F6A",
+  "offset": 24426,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8884
+  ],
+  "speaker": "{first}",
+  "jp": "泉さん、おやじくさいですよ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5F8A",
+  "offset": 24458,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8900
+  ],
+  "speaker": "泉",
+  "jp": "そうかな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5F98",
+  "offset": 24472,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8904
+  ],
+  "speaker": "泉",
+  "jp": "私はそうは思わないんだけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5FBA",
+  "offset": 24506,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8936
+  ],
+  "speaker": "泉",
+  "jp": "今年のクリスマスは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5FD0",
+  "offset": 24528,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8940
+  ],
+  "speaker": "泉",
+  "jp": "どうしようかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5FE4",
+  "offset": 24548,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8952
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、泉さんは予定は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:5FFC",
+  "offset": 24572,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8968
+  ],
+  "speaker": "泉",
+  "jp": "ないことはないんだけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:601A",
+  "offset": 24602,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8972
+  ],
+  "speaker": "泉",
+  "jp": "あんまり乗り気じゃないのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:603A",
+  "offset": 24634,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8976
+  ],
+  "speaker": "泉",
+  "jp": "今年は家でのんびりしてようかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:605E",
+  "offset": 24670,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9008
+  ],
+  "speaker": "泉",
+  "jp": "ねえねえ、聞いて。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6074",
+  "offset": 24692,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9012
+  ],
+  "speaker": "泉",
+  "jp": "今までやっていたゲームが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6090",
+  "offset": 24720,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9016
+  ],
+  "speaker": "泉",
+  "jp": "やっと終わったのよ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:60A8",
+  "offset": 24744,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9032
+  ],
+  "speaker": "{first}",
+  "jp": "面白かったですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:60BE",
+  "offset": 24766,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9048
+  ],
+  "speaker": "泉",
+  "jp": "ええ、楽しかったわ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:60D6",
+  "offset": 24790,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9052
+  ],
+  "speaker": "泉",
+  "jp": "エンディングも最高だったわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:60F8",
+  "offset": 24824,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9056
+  ],
+  "speaker": "泉",
+  "jp": "よければ今度、貸してあげるわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:611C",
+  "offset": 24860,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9100
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐ今年最後の{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6132",
+  "offset": 24882,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9104
+  ],
+  "speaker": "泉",
+  "jp": "テストなんでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6148",
+  "offset": 24904,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9116
+  ],
+  "speaker": "{first}",
+  "jp": "そうなんですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:615C",
+  "offset": 24924,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9120
+  ],
+  "speaker": "{first}",
+  "jp": "これが終われば冬休みですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6180",
+  "offset": 24960,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9124
+  ],
+  "speaker": "{first}",
+  "jp": "頑張りますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6192",
+  "offset": 24978,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9140
+  ],
+  "speaker": "泉",
+  "jp": "お、張り切っているわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:61AE",
+  "offset": 25006,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9144
+  ],
+  "speaker": "泉",
+  "jp": "じゃあ、頑張ってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:61C6",
+  "offset": 25030,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9176
+  ],
+  "speaker": "泉",
+  "jp": "テストっていえば恵の家のことを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:61E8",
+  "offset": 25064,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9180
+  ],
+  "speaker": "泉",
+  "jp": "思い出しちゃうわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6200",
+  "offset": 25088,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9184
+  ],
+  "speaker": "泉",
+  "jp": "柊子ちゃんと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6210",
+  "offset": 25104,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9188
+  ],
+  "speaker": "泉",
+  "jp": "遥ちゃんが大騒ぎするって。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:622E",
+  "offset": 25134,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9204
+  ],
+  "speaker": "{first}",
+  "jp": "しかし、いつもにぎやかな{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:624A",
+  "offset": 25162,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9208
+  ],
+  "speaker": "{first}",
+  "jp": "イメージがあるからなあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6266",
+  "offset": 25190,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9224
+  ],
+  "speaker": "泉",
+  "jp": "あはは、そうかもしれなわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6286",
+  "offset": 25222,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9268
+  ],
+  "speaker": "泉",
+  "jp": "う～、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:628E",
+  "offset": 25230,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9280
+  ],
+  "speaker": "泉",
+  "jp": "使い捨てカイロとか持ってない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:62B0",
+  "offset": 25264,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9284
+  ],
+  "speaker": "泉",
+  "jp": "寒くて、寒くて…{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:62C4",
+  "offset": 25284,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9296
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、持ってないですけど{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:62E2",
+  "offset": 25314,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9308
+  ],
+  "speaker": "泉",
+  "jp": "失敗したわ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:62F2",
+  "offset": 25330,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9312
+  ],
+  "speaker": "泉",
+  "jp": "こんなに寒くなるなんて…{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:630E",
+  "offset": 25358,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9324
+  ],
+  "speaker": "{first}",
+  "jp": "すみません、役に立てなくて{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:632E",
+  "offset": 25390,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9336
+  ],
+  "speaker": "泉",
+  "jp": "別に謝らなくてもいいわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:634C",
+  "offset": 25420,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9340
+  ],
+  "speaker": "泉",
+  "jp": "私が悪いんだし。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6360",
+  "offset": 25440,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9344
+  ],
+  "speaker": "泉",
+  "jp": "うーん、恵に助けをもとめるかあ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6384",
+  "offset": 25476,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9376
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐ年末ねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:639A",
+  "offset": 25498,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9384
+  ],
+  "speaker": "泉",
+  "jp": "は、お正月は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:63AA",
+  "offset": 25514,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9388
+  ],
+  "speaker": "泉",
+  "jp": "予定とかあるのかな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:63C2",
+  "offset": 25538,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9400
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、これといって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:63D8",
+  "offset": 25560,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9404
+  ],
+  "speaker": "{first}",
+  "jp": "ないですけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:63EA",
+  "offset": 25578,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9420
+  ],
+  "speaker": "泉",
+  "jp": "じゃあさ、一緒に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:63FE",
+  "offset": 25598,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9424
+  ],
+  "speaker": "泉",
+  "jp": "初もうでにいかない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6416",
+  "offset": 25622,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9436
+  ],
+  "speaker": "{first}",
+  "jp": "泉さんと２人でですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6430",
+  "offset": 25648,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9440
+  ],
+  "speaker": "{first}",
+  "jp": "もちろん行きますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6448",
+  "offset": 25672,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9452
+  ],
+  "speaker": "泉",
+  "jp": "残念でした。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6458",
+  "offset": 25688,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9456
+  ],
+  "speaker": "泉",
+  "jp": "恵や柊子ちゃん達と一緒よ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6476",
+  "offset": 25718,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9468
+  ],
+  "speaker": "{first}",
+  "jp": "うーん、そうなんですか{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6492",
+  "offset": 25746,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9472
+  ],
+  "speaker": "{first}",
+  "jp": "でも、にぎやかそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:64B0",
+  "offset": 25776,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9488
+  ],
+  "speaker": "泉",
+  "jp": "ええ、きっと面白いわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:64CC",
+  "offset": 25804,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9524
+  ],
+  "speaker": "泉",
+  "jp": "考え事ですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:64DE",
+  "offset": 25822,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9540
+  ],
+  "speaker": "泉",
+  "jp": "もうすぐ冬休みでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:64F8",
+  "offset": 25848,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9544
+  ],
+  "speaker": "泉",
+  "jp": "この時期は面白いゲームが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6514",
+  "offset": 25876,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9548
+  ],
+  "speaker": "泉",
+  "jp": "いろいろと発売されるから{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6530",
+  "offset": 25904,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9552
+  ],
+  "speaker": "泉",
+  "jp": "私も迷っちゃうのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:654A",
+  "offset": 25930,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9564
+  ],
+  "speaker": "{first}",
+  "jp": "そういうことですか{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6562",
+  "offset": 25954,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9580
+  ],
+  "speaker": "泉",
+  "jp": "本当はそれだけじゃないんだけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6588",
+  "offset": 25992,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9596
+  ],
+  "speaker": "泉",
+  "jp": "冬のバーゲンセールとかもあるし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:65AC",
+  "offset": 26028,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9600
+  ],
+  "speaker": "泉",
+  "jp": "計画立てないとあっという間に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:65CC",
+  "offset": 26060,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9604
+  ],
+  "speaker": "泉",
+  "jp": "お金がなくなるものね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:65E6",
+  "offset": 26086,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9616
+  ],
+  "speaker": "{first}",
+  "jp": "なんか大変ですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:65FC",
+  "offset": 26108,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9632
+  ],
+  "speaker": "泉",
+  "jp": "ま、たいしたことじゃないわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:661E",
+  "offset": 26142,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9664
+  ],
+  "speaker": "泉",
+  "jp": "うーん、どうしようかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:663A",
+  "offset": 26170,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9696
+  ],
+  "speaker": "泉",
+  "jp": "ああ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6642",
+  "offset": 26178,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9708
+  ],
+  "speaker": "泉",
+  "jp": "別にたいしたことじゃないわよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6664",
+  "offset": 26212,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9720
+  ],
+  "speaker": "{first}",
+  "jp": "俺にできることなら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:667A",
+  "offset": 26234,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9724
+  ],
+  "speaker": "{first}",
+  "jp": "なんでも手伝いますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6694",
+  "offset": 26260,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9740
+  ],
+  "speaker": "泉",
+  "jp": "本当にたいしたことじゃないのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:66B8",
+  "offset": 26296,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9744
+  ],
+  "speaker": "泉",
+  "jp": "ヤキイモを買おうかで{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:66D0",
+  "offset": 26320,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9748
+  ],
+  "speaker": "泉",
+  "jp": "考えてただけなんだから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:66EC",
+  "offset": 26348,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9760
+  ],
+  "speaker": "{first}",
+  "jp": "あ、そうなんですか…{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6704",
+  "offset": 26372,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9764
+  ],
+  "speaker": "{first}",
+  "jp": "（本当にたいしたことじゃないな{sweat}）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:672A",
+  "offset": 26410,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9816
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、ちょっと声が変ですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:674A",
+  "offset": 26442,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9820
+  ],
+  "speaker": "{first}",
+  "jp": "風邪ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:675A",
+  "offset": 26458,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9832
+  ],
+  "speaker": "泉",
+  "jp": "あらそう？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6768",
+  "offset": 26472,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9836
+  ],
+  "speaker": "泉",
+  "jp": "別にそうは感じないんだけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6788",
+  "offset": 26504,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9852
+  ],
+  "speaker": "泉",
+  "jp": "でも、用心に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6798",
+  "offset": 26520,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9856
+  ],
+  "speaker": "泉",
+  "jp": "こしたことはないわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:67B2",
+  "offset": 26546,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9860
+  ],
+  "speaker": "泉",
+  "jp": "今日は早めに帰ろうかしら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:67D0",
+  "offset": 26576,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9872
+  ],
+  "speaker": "{first}",
+  "jp": "そうした方が良いですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:67EC",
+  "offset": 26604,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9888
+  ],
+  "speaker": "泉",
+  "jp": "じゃあ、家で玉子酒でも作って{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:680C",
+  "offset": 26636,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9892
+  ],
+  "speaker": "泉",
+  "jp": "のんびりしようかな♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6824",
+  "offset": 26660,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9904
+  ],
+  "speaker": "{first}",
+  "jp": "そ、そうですね{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6838",
+  "offset": 26680,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9936
+  ],
+  "speaker": "泉",
+  "jp": "ねぇ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6840",
+  "offset": 26688,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9952
+  ],
+  "speaker": "泉",
+  "jp": "は、大学部に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6850",
+  "offset": 26704,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9956
+  ],
+  "speaker": "泉",
+  "jp": "進学するの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6860",
+  "offset": 26720,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9968
+  ],
+  "speaker": "{first}",
+  "jp": "一応そのつもりですけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:687C",
+  "offset": 26748,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9972
+  ],
+  "speaker": "{first}",
+  "jp": "まだ何とも………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6892",
+  "offset": 26770,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9988
+  ],
+  "speaker": "泉",
+  "jp": "だめよ、今のうちから{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:68AA",
+  "offset": 26794,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9992
+  ],
+  "speaker": "泉",
+  "jp": "ちゃんと決めないと。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:68C2",
+  "offset": 26818,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10008
+  ],
+  "speaker": "泉",
+  "jp": "それじゃぁ、しっかりね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:68DE",
+  "offset": 26846,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10028
+  ],
+  "speaker": "{first}",
+  "jp": "うーん………大学かぁ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:68F8",
+  "offset": 26872,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10032
+  ],
+  "speaker": "{first}",
+  "jp": "柊子達も、進学するんだろうか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:691A",
+  "offset": 26906,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   10084,
+   10140
+  ],
+  "jp": "恵",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:691E",
+  "offset": 26910,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10088
+  ],
+  "speaker": "恵",
+  "jp": "あら、どうしたの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6934",
+  "offset": 26932,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10100
+  ],
+  "speaker": "{first}",
+  "jp": "泉さん、それに恵さんも。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:6950",
+  "offset": 26960,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10104
+  ],
+  "speaker": "{first}",
+  "jp": "なにしているんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:696A",
+  "offset": 26986,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10120
+  ],
+  "speaker": "泉",
+  "jp": "これからなにか食べに行こうってね{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:698E",
+  "offset": 27022,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10124
+  ],
+  "speaker": "泉",
+  "jp": "相談していたところなのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:69AC",
+  "offset": 27052,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10128
+  ],
+  "speaker": "泉",
+  "jp": "ね、恵。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:69B8",
+  "offset": 27064,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10144
+  ],
+  "speaker": "恵",
+  "jp": "もう、泉ったら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:69CC",
+  "offset": 27084,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10148
+  ],
+  "speaker": "恵",
+  "jp": "ええ、そうなのよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:69E2",
+  "offset": 27106,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10164
+  ],
+  "speaker": "泉",
+  "jp": "じゃ、そういうことでね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_08:69FE",
+  "offset": 27134,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10168
+  ],
+  "speaker": "泉",
+  "jp": "またね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]

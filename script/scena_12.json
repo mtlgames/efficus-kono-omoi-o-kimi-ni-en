@@ -1,0 +1,12291 @@
+[
+ {
+  "id": "scena_12:3374",
+  "offset": 13172,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2256
+  ],
+  "jp": "{first}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:337C",
+  "offset": 13180,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2268
+  ],
+  "jp": "{last}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3384",
+  "offset": 13188,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2284
+  ],
+  "jp": "{first}くん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:338C",
+  "offset": 13196,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2300,
+   2384
+  ],
+  "jp": "{full}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3390",
+  "offset": 13200,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x42",
+   "0x43"
+  ],
+  "refs": [
+   2312,
+   2540,
+   2580,
+   2692,
+   2772,
+   2804,
+   2876,
+   2924,
+   2956,
+   3024,
+   3096,
+   3140,
+   3216,
+   3276,
+   3312,
+   3332,
+   3380,
+   3416,
+   3472,
+   3512,
+   3584,
+   3616,
+   3676,
+   3708,
+   3760,
+   3808,
+   3880,
+   3916,
+   3984,
+   4012,
+   4092,
+   4128,
+   4184,
+   4216,
+   4276,
+   4392,
+   4428,
+   4460,
+   4492,
+   4536,
+   4596,
+   4692,
+   4724,
+   4760,
+   4832,
+   4920,
+   4964,
+   5004,
+   5052,
+   5116,
+   5176,
+   5208,
+   5256,
+   5288,
+   5364,
+   5428,
+   5500,
+   5532,
+   5604,
+   5704,
+   5732,
+   5764,
+   5824,
+   5860,
+   5952,
+   6000,
+   6028,
+   6068,
+   6104,
+   6136,
+   6172,
+   6252,
+   6288,
+   6368,
+   6400,
+   6472,
+   6516,
+   6560,
+   6616,
+   6716,
+   6772,
+   6816,
+   6892,
+   6940,
+   6984,
+   7044,
+   7072,
+   7132,
+   7164,
+   7216,
+   7280,
+   7312,
+   7340,
+   7392,
+   7464,
+   7540,
+   7596,
+   7644,
+   7680,
+   7736,
+   7764,
+   7832,
+   7884,
+   7928,
+   7960,
+   8032,
+   8068,
+   8144,
+   8176,
+   8232,
+   8288,
+   8348,
+   8376,
+   8428,
+   8480,
+   8512,
+   8580,
+   8612,
+   8668,
+   8716,
+   8748,
+   8800,
+   8840,
+   8872,
+   8924,
+   8960,
+   9004,
+   9092,
+   9128,
+   9188,
+   9288,
+   9316,
+   9368,
+   9404,
+   9432,
+   9472,
+   9520,
+   9552,
+   9580,
+   9616,
+   9644,
+   9724,
+   9764,
+   9840,
+   9892,
+   9948,
+   9980,
+   10020,
+   10092,
+   10124,
+   10172,
+   10192,
+   10216,
+   10248,
+   10280,
+   10312,
+   10344,
+   10380,
+   10416,
+   10460,
+   10548,
+   10584,
+   10688,
+   10736,
+   10876,
+   10904,
+   10972,
+   11064,
+   11128,
+   11168,
+   11248,
+   11328,
+   11364,
+   11484,
+   11520,
+   11664,
+   11692,
+   11756,
+   11848,
+   11912,
+   11952,
+   12032,
+   12112,
+   12152,
+   12272,
+   12304,
+   12444,
+   12472,
+   12536,
+   12628,
+   12688,
+   12728,
+   12808,
+   12888,
+   12924,
+   13024,
+   13064,
+   13116,
+   13152
+  ],
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3394",
+  "offset": 13204,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2328,
+   2340,
+   2368,
+   2396,
+   2488,
+   2496
+  ],
+  "jp": "{last}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:339A",
+  "offset": 13210,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2356,
+   2408
+  ],
+  "jp": "{first}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33A0",
+  "offset": 13216,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2424
+  ],
+  "jp": "{first}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33A8",
+  "offset": 13224,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2436,
+   2476
+  ],
+  "jp": "先輩",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33AE",
+  "offset": 13230,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2452
+  ],
+  "jp": "お兄ちゃん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33BA",
+  "offset": 13242,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2464
+  ],
+  "jp": "{last}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33C2",
+  "offset": 13250,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   2516,
+   2556,
+   2596,
+   2616,
+   2632,
+   2664,
+   2704,
+   2744,
+   2784,
+   2816,
+   2852,
+   2892,
+   2908,
+   2940,
+   2972,
+   3008,
+   3040,
+   3080,
+   3120,
+   3160,
+   3196,
+   3236,
+   3292,
+   3364,
+   3396,
+   3448,
+   3488,
+   3524,
+   3568,
+   3600,
+   3632,
+   3664,
+   3692,
+   3740,
+   3792,
+   3824,
+   3860,
+   3896,
+   3932,
+   3968,
+   3996,
+   4028,
+   4060,
+   4108,
+   4164,
+   4196,
+   4248,
+   4300,
+   4320,
+   4360,
+   4376,
+   4408,
+   4444,
+   4508,
+   4572,
+   4612,
+   4632,
+   4664,
+   4708,
+   4748,
+   4792,
+   4816,
+   4848,
+   4868,
+   4888,
+   4940,
+   4992,
+   5036,
+   5064,
+   5080,
+   5100,
+   5148,
+   5192,
+   5240,
+   5272,
+   5320,
+   5344,
+   5376,
+   5392,
+   5412,
+   5440,
+   5472,
+   5516,
+   5548,
+   5584,
+   5624,
+   5644,
+   5680,
+   5716,
+   5744,
+   5796,
+   5840,
+   5876,
+   5908,
+   5932,
+   5968,
+   6012,
+   6044,
+   6084,
+   6124,
+   6204,
+   6220,
+   6236,
+   6268,
+   6320,
+   6344,
+   6412,
+   6448,
+   6488,
+   6504,
+   6532,
+   6592,
+   6636,
+   6656,
+   6688,
+   6732,
+   6788,
+   6832,
+   6880,
+   6912,
+   6956,
+   7016,
+   7056,
+   7108,
+   7148,
+   7256,
+   7292,
+   7328,
+   7356,
+   7404,
+   7440,
+   7480,
+   7500,
+   7520,
+   7572,
+   7612,
+   7628,
+   7668,
+   7712,
+   7752,
+   7796,
+   7820,
+   7848,
+   7904,
+   7948,
+   7980,
+   8012,
+   8048,
+   8088,
+   8120,
+   8160,
+   8208,
+   8248,
+   8268,
+   8320,
+   8360,
+   8408,
+   8444,
+   8460,
+   8532,
+   8560,
+   8596,
+   8644,
+   8680,
+   8700,
+   8732,
+   8780,
+   8820,
+   8856,
+   8904,
+   8940,
+   8984,
+   9020,
+   9036,
+   9072,
+   9112,
+   9152,
+   9168,
+   9208,
+   9248,
+   9272,
+   9300,
+   9356,
+   9416,
+   9448,
+   9488,
+   9504,
+   9540,
+   9628,
+   9684,
+   9708,
+   9740,
+   9796,
+   9816,
+   9856,
+   9872,
+   9908,
+   9924,
+   10000,
+   10036,
+   10068,
+   10108,
+   10144,
+   10204,
+   10228,
+   10296,
+   10328,
+   10368,
+   10396,
+   10440,
+   10492,
+   10536,
+   10564,
+   10600,
+   10636,
+   10676,
+   10704,
+   10724,
+   10748,
+   10788,
+   10824,
+   10920,
+   11004,
+   11104,
+   11148,
+   11188,
+   11220,
+   11304,
+   11344,
+   11380,
+   11400,
+   11432,
+   11472,
+   11500,
+   11536,
+   11576,
+   11612,
+   11708,
+   11788,
+   11888,
+   11932,
+   11972,
+   12004,
+   12088,
+   12132,
+   12164,
+   12184,
+   12216,
+   12260,
+   12284,
+   12316,
+   12356,
+   12392,
+   12488,
+   12568,
+   12664,
+   12708,
+   12748,
+   12780,
+   12864,
+   12904,
+   12940,
+   12960,
+   13008,
+   13084,
+   13136
+  ],
+  "jp": "悦子",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33C8",
+  "offset": 13256,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2520
+  ],
+  "speaker": "悦子",
+  "jp": "よお、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33D0",
+  "offset": 13264,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2528,
+   2676,
+   6924,
+   8792,
+   9084,
+   10836,
+   11116,
+   11316,
+   11624,
+   11900,
+   12100,
+   12404,
+   12676,
+   12876
+  ],
+  "speaker": "悦子",
+  "jp": "かい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33DA",
+  "offset": 13274,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2532
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい。元気でやってるかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:33FC",
+  "offset": 13308,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2544
+  ],
+  "speaker": "{first}",
+  "jp": "あ{sigh}　どうも悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3416",
+  "offset": 13334,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2560
+  ],
+  "speaker": "悦子",
+  "jp": "あんた、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3422",
+  "offset": 13346,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2564
+  ],
+  "speaker": "悦子",
+  "jp": "以前は男子校だったんだって。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3442",
+  "offset": 13378,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2568
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、この学園は？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:345C",
+  "offset": 13404,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2572
+  ],
+  "speaker": "悦子",
+  "jp": "女の子がいっぱいで楽しいだろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3480",
+  "offset": 13440,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2584
+  ],
+  "speaker": "{first}",
+  "jp": "え、いや、その{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3494",
+  "offset": 13460,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2600
+  ],
+  "speaker": "悦子",
+  "jp": "あっはっは。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:34A4",
+  "offset": 13476,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2604
+  ],
+  "speaker": "悦子",
+  "jp": "冗談だよ。面白い子だねぇ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:34C2",
+  "offset": 13506,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2620
+  ],
+  "speaker": "悦子",
+  "jp": "ま、しっかりと頑張りな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:34DE",
+  "offset": 13534,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2636
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃあ、失礼するよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:34FA",
+  "offset": 13562,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2668,
+   2748,
+   10072,
+   11308,
+   12092,
+   12868
+  ],
+  "speaker": "悦子",
+  "jp": "お、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3500",
+  "offset": 13568,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2680
+  ],
+  "speaker": "悦子",
+  "jp": "その様子じゃあ、もうここには{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3520",
+  "offset": 13600,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2684
+  ],
+  "speaker": "悦子",
+  "jp": "慣れたみたいだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3536",
+  "offset": 13622,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2696
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、そこそこには。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:354E",
+  "offset": 13646,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2708
+  ],
+  "speaker": "悦子",
+  "jp": "うん、いいことだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3566",
+  "offset": 13670,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2712
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃ、あたしゃ用事が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3582",
+  "offset": 13698,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2716
+  ],
+  "speaker": "悦子",
+  "jp": "あるから行かせてもらうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:35A0",
+  "offset": 13728,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2756,
+   3460,
+   3872,
+   4260,
+   4584,
+   4676,
+   4804,
+   4952,
+   5160,
+   5356,
+   5484,
+   5596,
+   5692,
+   5808,
+   5920,
+   6332,
+   6604,
+   6800,
+   7028,
+   7120,
+   7268,
+   7584,
+   7724,
+   7808,
+   7916,
+   8024,
+   8132,
+   8220,
+   8332,
+   8544,
+   8656,
+   8916,
+   9260,
+   9696,
+   10864,
+   10956,
+   11280,
+   11652,
+   11748,
+   12064,
+   12432,
+   12528,
+   12840,
+   13052
+  ],
+  "speaker": "悦子",
+  "jp": "。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:35A6",
+  "offset": 13734,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2760
+  ],
+  "speaker": "悦子",
+  "jp": "もうすぐ体育祭だね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:35BE",
+  "offset": 13758,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2764
+  ],
+  "speaker": "悦子",
+  "jp": "あんたはどの種目に出るんだい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:35E0",
+  "offset": 13792,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2776
+  ],
+  "speaker": "{first}",
+  "jp": "一応１５００ｍに出るつもりですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3606",
+  "offset": 13830,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2788
+  ],
+  "speaker": "悦子",
+  "jp": "ほう、あんなしんどい{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:361E",
+  "offset": 13854,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2792
+  ],
+  "speaker": "悦子",
+  "jp": "種目に出るのかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3634",
+  "offset": 13876,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2796
+  ],
+  "speaker": "悦子",
+  "jp": "あんたも物好きだねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:364E",
+  "offset": 13902,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2808
+  ],
+  "speaker": "{first}",
+  "jp": "そうでもないと思いますが{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:366C",
+  "offset": 13932,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2820
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、いいさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3680",
+  "offset": 13952,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2824
+  ],
+  "speaker": "悦子",
+  "jp": "じゃあ、頑張んな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3696",
+  "offset": 13974,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2860
+  ],
+  "speaker": "悦子",
+  "jp": "、元気かい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:36A6",
+  "offset": 13990,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2864
+  ],
+  "speaker": "悦子",
+  "jp": "最近は友達とかも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:36BA",
+  "offset": 14010,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2868
+  ],
+  "speaker": "悦子",
+  "jp": "できたみたいじゃないかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:36D8",
+  "offset": 14040,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2880,
+   3620,
+   4280,
+   7076,
+   8236,
+   8752
+  ],
+  "speaker": "{first}",
+  "jp": "そうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:36E8",
+  "offset": 14056,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2896
+  ],
+  "speaker": "悦子",
+  "jp": "いいことだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:36FA",
+  "offset": 14074,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2912
+  ],
+  "speaker": "悦子",
+  "jp": "なにか知りたいことがあれば{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3718",
+  "offset": 14104,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2916
+  ],
+  "speaker": "悦子",
+  "jp": "聞きにきな。教えてやるよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3736",
+  "offset": 14134,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2928
+  ],
+  "speaker": "{first}",
+  "jp": "やっぱり、お金を取られるんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:375C",
+  "offset": 14172,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2944
+  ],
+  "speaker": "悦子",
+  "jp": "当たり前さね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:376E",
+  "offset": 14190,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2948
+  ],
+  "speaker": "悦子",
+  "jp": "世の中そんなに甘くないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:378C",
+  "offset": 14220,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2960
+  ],
+  "speaker": "{first}",
+  "jp": "やっぱり{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:379A",
+  "offset": 14234,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2976
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:37A8",
+  "offset": 14248,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2980
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃ行かせてもらうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:37C6",
+  "offset": 14278,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3012
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、もうすぐテストだろ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:37E8",
+  "offset": 14312,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3016
+  ],
+  "speaker": "悦子",
+  "jp": "頑張って勉強してるかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3804",
+  "offset": 14340,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3028
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、それなりに。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:381A",
+  "offset": 14362,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3044,
+   3492,
+   3604,
+   3828,
+   5068,
+   6836
+  ],
+  "speaker": "悦子",
+  "jp": "そうかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3828",
+  "offset": 14376,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3048
+  ],
+  "speaker": "悦子",
+  "jp": "ま、学生はそうでなきゃね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3846",
+  "offset": 14406,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3052
+  ],
+  "speaker": "悦子",
+  "jp": "頑張んな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3854",
+  "offset": 14420,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3084
+  ],
+  "speaker": "悦子",
+  "jp": "おや、あんたも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3866",
+  "offset": 14438,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3088
+  ],
+  "speaker": "悦子",
+  "jp": "まりあから逃亡中かい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3880",
+  "offset": 14464,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3100
+  ],
+  "speaker": "{first}",
+  "jp": "え？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3888",
+  "offset": 14472,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3104
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、別に逃げちゃいませんが。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:38AA",
+  "offset": 14506,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3108,
+   10552,
+   10692,
+   11488,
+   12276
+  ],
+  "speaker": "{first}",
+  "jp": "どうしたんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:38BE",
+  "offset": 14526,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3124
+  ],
+  "speaker": "悦子",
+  "jp": "なんだそうなのかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:38D6",
+  "offset": 14550,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3128
+  ],
+  "speaker": "悦子",
+  "jp": "この時期になると別の意味で{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:38F4",
+  "offset": 14580,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3132
+  ],
+  "speaker": "悦子",
+  "jp": "慌ただしくなって面白いんだけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:391A",
+  "offset": 14618,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3144
+  ],
+  "speaker": "{first}",
+  "jp": "う～ん、わかったような、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3936",
+  "offset": 14646,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3148
+  ],
+  "speaker": "{first}",
+  "jp": "わからないような。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:394C",
+  "offset": 14668,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3164
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、その内わかるさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3968",
+  "offset": 14696,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3168,
+   3540,
+   10608
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:397A",
+  "offset": 14714,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3200
+  ],
+  "speaker": "悦子",
+  "jp": "ん、どうしたんだい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3992",
+  "offset": 14738,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3204
+  ],
+  "speaker": "悦子",
+  "jp": "深見ちゃんと朱美ちゃんなら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:39B0",
+  "offset": 14768,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3208
+  ],
+  "speaker": "悦子",
+  "jp": "ここにはいないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:39C6",
+  "offset": 14790,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3220
+  ],
+  "speaker": "{first}",
+  "jp": "へ？どうしたんです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:39DE",
+  "offset": 14814,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3224
+  ],
+  "speaker": "{first}",
+  "jp": "いったい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:39EC",
+  "offset": 14828,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3240
+  ],
+  "speaker": "悦子",
+  "jp": "あー、知らないんなら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3A04",
+  "offset": 14852,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3244
+  ],
+  "speaker": "悦子",
+  "jp": "それでいいんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3A1A",
+  "offset": 14874,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3248
+  ],
+  "speaker": "悦子",
+  "jp": "さあ、あっち行った。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3A32",
+  "offset": 14898,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3280,
+   4924,
+   7888,
+   8516
+  ],
+  "speaker": "{first}",
+  "jp": "あっ、悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3A46",
+  "offset": 14918,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3296,
+   4112,
+   4512
+  ],
+  "speaker": "悦子",
+  "jp": "あー、すまないね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3A5C",
+  "offset": 14940,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3300,
+   4116,
+   4516
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃ、今忙しいんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3A78",
+  "offset": 14968,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3304,
+   4120,
+   4520
+  ],
+  "speaker": "悦子",
+  "jp": "また、後にしておくれ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3A92",
+  "offset": 14994,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3316,
+   4132,
+   4540
+  ],
+  "speaker": "{first}",
+  "jp": "そ、そうですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3AA6",
+  "offset": 15014,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3336
+  ],
+  "speaker": "{first}",
+  "jp": "行ってしまった{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3ABA",
+  "offset": 15034,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3368
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、調子は？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3AD0",
+  "offset": 15056,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3372
+  ],
+  "speaker": "悦子",
+  "jp": "もうすぐ文化祭で大変だろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3AF0",
+  "offset": 15088,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3384
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、男子の方はこれといって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3B10",
+  "offset": 15120,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3388
+  ],
+  "speaker": "{first}",
+  "jp": "やらないもんで。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3B24",
+  "offset": 15140,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3400
+  ],
+  "speaker": "悦子",
+  "jp": "あれま、そうなのかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3B3E",
+  "offset": 15166,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3404
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、しょうがないか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3B58",
+  "offset": 15192,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3408
+  ],
+  "speaker": "悦子",
+  "jp": "男は数えるくらいしかいないからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3B7E",
+  "offset": 15230,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3420
+  ],
+  "speaker": "{first}",
+  "jp": "そういうことです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3B94",
+  "offset": 15252,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3452,
+   6792
+  ],
+  "speaker": "悦子",
+  "jp": "おお、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3B9C",
+  "offset": 15260,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3464
+  ],
+  "speaker": "悦子",
+  "jp": "元気にしているかい♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3BB4",
+  "offset": 15284,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3476
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さん、今日はご機嫌ですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3BD6",
+  "offset": 15318,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3496
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、もうすぐ文化祭だからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3BF8",
+  "offset": 15352,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3500
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3C06",
+  "offset": 15366,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3504
+  ],
+  "speaker": "悦子",
+  "jp": "毎年楽しみにしてるんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3C24",
+  "offset": 15396,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3516,
+   9192,
+   10588
+  ],
+  "speaker": "{first}",
+  "jp": "そうなんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3C38",
+  "offset": 15416,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3528
+  ],
+  "speaker": "悦子",
+  "jp": "そうさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3C46",
+  "offset": 15430,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3532
+  ],
+  "speaker": "悦子",
+  "jp": "いろんな差し入れとかもあるしね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3C6A",
+  "offset": 15466,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3536
+  ],
+  "speaker": "悦子",
+  "jp": "本当、楽しみだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3C80",
+  "offset": 15488,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3572
+  ],
+  "speaker": "悦子",
+  "jp": "あんたもうすぐ修学旅行だろ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3CA0",
+  "offset": 15520,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3576
+  ],
+  "speaker": "悦子",
+  "jp": "今年はどこに行くんだい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3CBC",
+  "offset": 15548,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3588
+  ],
+  "speaker": "{first}",
+  "jp": "えーと、たしか京都ですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3CDA",
+  "offset": 15578,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3608
+  ],
+  "speaker": "悦子",
+  "jp": "そりゃ楽しみだろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3CF2",
+  "offset": 15602,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3636
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、楽しんできな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3D0A",
+  "offset": 15626,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3668
+  ],
+  "speaker": "悦子",
+  "jp": "いいねえ、修学旅行かい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3D26",
+  "offset": 15654,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3680
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さんは行かないんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3D46",
+  "offset": 15686,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3696
+  ],
+  "speaker": "悦子",
+  "jp": "なにバカなこと言ってんだい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3D66",
+  "offset": 15718,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3700
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃ用務員だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3D7E",
+  "offset": 15742,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3712,
+   11956,
+   12732
+  ],
+  "speaker": "{first}",
+  "jp": "あ、そうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3D92",
+  "offset": 15762,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3716
+  ],
+  "speaker": "{first}",
+  "jp": "用務員のオバサンじゃ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3DAA",
+  "offset": 15786,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3720
+  ],
+  "speaker": "{first}",
+  "jp": "行けないですよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3DC0",
+  "offset": 15808,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3744
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃまだそんなに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3DD8",
+  "offset": 15832,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3748
+  ],
+  "speaker": "悦子",
+  "jp": "歳取っちゃいないよ！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3DF0",
+  "offset": 15856,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3752
+  ],
+  "speaker": "悦子",
+  "jp": "まだ２８だっていってるだろう！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3E12",
+  "offset": 15890,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3764
+  ],
+  "speaker": "{first}",
+  "jp": "す、すみません。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3E26",
+  "offset": 15910,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3796
+  ],
+  "speaker": "悦子",
+  "jp": "いよいよだねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3E3A",
+  "offset": 15930,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3800
+  ],
+  "speaker": "悦子",
+  "jp": "来週は寂しくなるね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3E52",
+  "offset": 15954,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3812
+  ],
+  "speaker": "{first}",
+  "jp": "ははは、お土産を買ってきますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3E76",
+  "offset": 15990,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3832
+  ],
+  "speaker": "悦子",
+  "jp": "じゃあ、楽しみに待っていようかね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3E9C",
+  "offset": 16028,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3864,
+   4252
+  ],
+  "speaker": "悦子",
+  "jp": "おっ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3EA4",
+  "offset": 16036,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3884
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さん、なんか嬉しそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3EC8",
+  "offset": 16072,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3900
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、修学旅行のお土産ですって{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3EEA",
+  "offset": 16106,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3904
+  ],
+  "speaker": "悦子",
+  "jp": "いろんな娘から土産を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F02",
+  "offset": 16130,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3908
+  ],
+  "speaker": "悦子",
+  "jp": "もらったからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F16",
+  "offset": 16150,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3920
+  ],
+  "speaker": "{first}",
+  "jp": "へえ、そうだったんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F34",
+  "offset": 16180,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3936
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、あたしゃ嬉しくてね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F52",
+  "offset": 16210,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3940
+  ],
+  "speaker": "悦子",
+  "jp": "そいじゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F64",
+  "offset": 16228,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3976,
+   5280,
+   6056,
+   6460,
+   6700,
+   7452,
+   8420,
+   9460,
+   10080
+  ],
+  "speaker": "悦子",
+  "jp": "じゃないか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F74",
+  "offset": 16244,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3988,
+   4096,
+   4496,
+   6776,
+   8804,
+   9096,
+   10096
+  ],
+  "speaker": "{first}",
+  "jp": "あ、悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F86",
+  "offset": 16262,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4000
+  ],
+  "speaker": "悦子",
+  "jp": "もうすぐ球技大会が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3F9C",
+  "offset": 16284,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4004
+  ],
+  "speaker": "悦子",
+  "jp": "あるみたいだねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3FB2",
+  "offset": 16306,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4016
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、柊子が張り切ってましたよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3FD6",
+  "offset": 16342,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4032,
+   6736
+  ],
+  "speaker": "悦子",
+  "jp": "はっはっは。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:3FE6",
+  "offset": 16358,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4036
+  ],
+  "speaker": "悦子",
+  "jp": "深見ちゃんはこういった時は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4004",
+  "offset": 16388,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4040
+  ],
+  "speaker": "悦子",
+  "jp": "元気が良いからねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:401C",
+  "offset": 16412,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4044
+  ],
+  "speaker": "悦子",
+  "jp": "はたから見ていてもわかり{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4038",
+  "offset": 16440,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4048
+  ],
+  "speaker": "悦子",
+  "jp": "やすくていいさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:404E",
+  "offset": 16462,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4064
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、あんたも頑張んな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:406A",
+  "offset": 16490,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4136,
+   4544
+  ],
+  "speaker": "{first}",
+  "jp": "（いってしまった{sweat}）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4082",
+  "offset": 16514,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4168
+  ],
+  "speaker": "悦子",
+  "jp": "また、あわただしくなってきたねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:40A8",
+  "offset": 16552,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4172
+  ],
+  "speaker": "悦子",
+  "jp": "てえことはテストが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:40BE",
+  "offset": 16574,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4176
+  ],
+  "speaker": "悦子",
+  "jp": "近いってことだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:40D4",
+  "offset": 16596,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4188
+  ],
+  "speaker": "{first}",
+  "jp": "良く分かりますね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:40EA",
+  "offset": 16618,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4200
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、深見ちゃんや朱美ちゃんが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:410C",
+  "offset": 16652,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4204
+  ],
+  "speaker": "悦子",
+  "jp": "ドタバタし始めたからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4128",
+  "offset": 16680,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4208
+  ],
+  "speaker": "悦子",
+  "jp": "一発でわかるさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:413E",
+  "offset": 16702,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4220
+  ],
+  "speaker": "{first}",
+  "jp": "な、なるほど{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4150",
+  "offset": 16720,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4264
+  ],
+  "speaker": "悦子",
+  "jp": "期末テスト頑張んなよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:416A",
+  "offset": 16746,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4268
+  ],
+  "speaker": "悦子",
+  "jp": "もうそろそろだろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4182",
+  "offset": 16770,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4284
+  ],
+  "speaker": "{first}",
+  "jp": "あんまり悪い成績には{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:419A",
+  "offset": 16794,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4288
+  ],
+  "speaker": "{first}",
+  "jp": "なりたくないですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:41B6",
+  "offset": 16822,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4304
+  ],
+  "speaker": "悦子",
+  "jp": "はっはっは、そりゃそうだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:41D4",
+  "offset": 16852,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4308
+  ],
+  "speaker": "悦子",
+  "jp": "誰だってそうだろうね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:41EE",
+  "offset": 16878,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4324
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃ、あんまりじゃましても{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4210",
+  "offset": 16912,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4328
+  ],
+  "speaker": "悦子",
+  "jp": "いけないからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4224",
+  "offset": 16932,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4332
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃ行こうかね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:423C",
+  "offset": 16956,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4364
+  ],
+  "speaker": "悦子",
+  "jp": "さあ、もうすぐ冬休みだねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:425C",
+  "offset": 16988,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4380
+  ],
+  "speaker": "悦子",
+  "jp": "休みになるとあんた達が来なく{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:427C",
+  "offset": 17020,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4384
+  ],
+  "speaker": "悦子",
+  "jp": "なるから寂しいねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4294",
+  "offset": 17044,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4396
+  ],
+  "speaker": "{first}",
+  "jp": "休みの間も来るんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:42B0",
+  "offset": 17072,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4412
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、これで結構やることが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:42CE",
+  "offset": 17102,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4416
+  ],
+  "speaker": "悦子",
+  "jp": "多いからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:42DE",
+  "offset": 17118,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4420
+  ],
+  "speaker": "悦子",
+  "jp": "いつもと同じさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:42F4",
+  "offset": 17140,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4432
+  ],
+  "speaker": "{first}",
+  "jp": "へえ、頑張ってくださいね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4312",
+  "offset": 17170,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4448
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、そうだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4326",
+  "offset": 17190,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4452
+  ],
+  "speaker": "悦子",
+  "jp": "あんたも暇があったら遊びにおいで。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:434C",
+  "offset": 17228,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4464
+  ],
+  "speaker": "{first}",
+  "jp": "あはは、そうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4364",
+  "offset": 17252,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4576,
+   4668,
+   4796,
+   4944,
+   5152,
+   5348,
+   5476,
+   5588,
+   5684,
+   5800,
+   5912,
+   6324,
+   6452,
+   6596,
+   6692,
+   7020,
+   7112,
+   7260,
+   7444,
+   7576,
+   7716,
+   7800,
+   7908,
+   8016,
+   8124,
+   8212,
+   8324,
+   8536,
+   8784,
+   8908,
+   9076,
+   9252,
+   9452,
+   9688,
+   9820,
+   10828,
+   11108,
+   11616,
+   11892,
+   12396,
+   12668
+  ],
+  "speaker": "悦子",
+  "jp": "おや、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:436C",
+  "offset": 17260,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4588,
+   8660
+  ],
+  "speaker": "悦子",
+  "jp": "元気でやってるかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4384",
+  "offset": 17284,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4600
+  ],
+  "speaker": "{first}",
+  "jp": "はあ、一応………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:439A",
+  "offset": 17306,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4616
+  ],
+  "speaker": "悦子",
+  "jp": "若いんだから、もっとシャキっと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:43BC",
+  "offset": 17340,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4620
+  ],
+  "speaker": "悦子",
+  "jp": "しなくちゃだめだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:43D4",
+  "offset": 17364,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4636
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃ、もう行くからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:43F2",
+  "offset": 17394,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4680
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、気になる女の子は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4410",
+  "offset": 17424,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4684,
+   5044
+  ],
+  "speaker": "悦子",
+  "jp": "いたかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:441E",
+  "offset": 17438,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4696
+  ],
+  "speaker": "{first}",
+  "jp": "いや、その………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4434",
+  "offset": 17460,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4712
+  ],
+  "speaker": "悦子",
+  "jp": "なんだい、あたしとか言うんじゃ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4456",
+  "offset": 17494,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4716
+  ],
+  "speaker": "悦子",
+  "jp": "ないだろうね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4468",
+  "offset": 17512,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4728
+  ],
+  "speaker": "{first}",
+  "jp": "ご冗談を………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:447C",
+  "offset": 17532,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4752
+  ],
+  "speaker": "悦子",
+  "jp": "ぶん殴られたいのかい！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:449A",
+  "offset": 17562,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4764
+  ],
+  "speaker": "{first}",
+  "jp": "………もう、殴られてます{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:44B8",
+  "offset": 17592,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4820
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、この学園は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:44D2",
+  "offset": 17618,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4824
+  ],
+  "speaker": "悦子",
+  "jp": "女の子がたくさんいるだろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:44F2",
+  "offset": 17650,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4836
+  ],
+  "speaker": "{first}",
+  "jp": "ええ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:44FC",
+  "offset": 17660,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4852
+  ],
+  "speaker": "悦子",
+  "jp": "気にいった女の子がいたら、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:451A",
+  "offset": 17690,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4856
+  ],
+  "speaker": "悦子",
+  "jp": "とにかく、会って話すことだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:453C",
+  "offset": 17724,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4872
+  ],
+  "speaker": "悦子",
+  "jp": "もっとも、ストーカーみたいに、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:455E",
+  "offset": 17758,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4876
+  ],
+  "speaker": "悦子",
+  "jp": "ついて回るんじゃないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:457A",
+  "offset": 17786,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4892
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃ、しっかりやんな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4598",
+  "offset": 17816,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4928,
+   7892,
+   8520
+  ],
+  "speaker": "{first}",
+  "jp": "こんにちは。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:45A8",
+  "offset": 17832,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4956
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、いい娘はいたかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:45C8",
+  "offset": 17864,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4968,
+   8036
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さん………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:45DA",
+  "offset": 17882,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4972
+  ],
+  "speaker": "{first}",
+  "jp": "ポン引きみたいですよ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:45F4",
+  "offset": 17908,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4996,
+   10452
+  ],
+  "speaker": "悦子",
+  "jp": "一言多いよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4604",
+  "offset": 17924,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5008
+  ],
+  "speaker": "{first}",
+  "jp": "はい………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4614",
+  "offset": 17940,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5040
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、仲良くなれそうな子は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4636",
+  "offset": 17974,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5056,
+   7836
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、なんとか{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:464A",
+  "offset": 17994,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5084
+  ],
+  "speaker": "悦子",
+  "jp": "でも、その子だけを狙っても、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:466A",
+  "offset": 18026,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5088
+  ],
+  "speaker": "悦子",
+  "jp": "上手くはいかないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4682",
+  "offset": 18050,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5104
+  ],
+  "speaker": "悦子",
+  "jp": "ちゃんと、グループ単位で{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:469E",
+  "offset": 18078,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5108
+  ],
+  "speaker": "悦子",
+  "jp": "仲良くならないとね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:46B6",
+  "offset": 18102,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5120
+  ],
+  "speaker": "{first}",
+  "jp": "はあ、なるほど………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:46CE",
+  "offset": 18126,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5164
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい、ちゃんとデートを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:46EC",
+  "offset": 18156,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5168
+  ],
+  "speaker": "悦子",
+  "jp": "してるかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:46FC",
+  "offset": 18172,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5180
+  ],
+  "speaker": "{first}",
+  "jp": "ちゃんとって、言われても{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:471A",
+  "offset": 18202,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5196
+  ],
+  "speaker": "悦子",
+  "jp": "仲良くなるには、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:472E",
+  "offset": 18222,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5200
+  ],
+  "speaker": "悦子",
+  "jp": "やっぱりデートが一番だからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4750",
+  "offset": 18256,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5212
+  ],
+  "speaker": "{first}",
+  "jp": "ははは……がんばります{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:476C",
+  "offset": 18284,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5244
+  ],
+  "speaker": "悦子",
+  "jp": "そろそろ体育祭だけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4786",
+  "offset": 18310,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5248
+  ],
+  "speaker": "悦子",
+  "jp": "あんたは心配なさそうだねぇ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:47A6",
+  "offset": 18342,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5260
+  ],
+  "speaker": "{first}",
+  "jp": "えっ、どうしてですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:47C0",
+  "offset": 18368,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5276
+  ],
+  "speaker": "悦子",
+  "jp": "いつも、元気に走り回ってる{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:47DE",
+  "offset": 18398,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5292
+  ],
+  "speaker": "{first}",
+  "jp": "たしかに、そうですけど{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:47FA",
+  "offset": 18426,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5324
+  ],
+  "speaker": "悦子",
+  "jp": "………また、何かあったら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4816",
+  "offset": 18454,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5328
+  ],
+  "speaker": "悦子",
+  "jp": "電話しとくれ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4828",
+  "offset": 18472,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5332
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:483A",
+  "offset": 18490,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5368
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さん、携帯電話ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4858",
+  "offset": 18520,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5380,
+   9744
+  ],
+  "speaker": "悦子",
+  "jp": "そうだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4866",
+  "offset": 18534,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5396
+  ],
+  "speaker": "悦子",
+  "jp": "何処でも電話できるってのは、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4886",
+  "offset": 18566,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5400
+  ],
+  "speaker": "悦子",
+  "jp": "便利なもんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:489A",
+  "offset": 18586,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5416
+  ],
+  "speaker": "悦子",
+  "jp": "あんたも、持ってた方が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:48B4",
+  "offset": 18612,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5420
+  ],
+  "speaker": "悦子",
+  "jp": "便利じゃないのかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:48CC",
+  "offset": 18636,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5432
+  ],
+  "speaker": "{first}",
+  "jp": "そうですね………考えておきます。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:48F0",
+  "offset": 18672,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5444
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、それじゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4908",
+  "offset": 18696,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5488
+  ],
+  "speaker": "悦子",
+  "jp": "デートの場所は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:491C",
+  "offset": 18716,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5492
+  ],
+  "speaker": "悦子",
+  "jp": "ちゃんと考えてるかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4936",
+  "offset": 18742,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5504
+  ],
+  "speaker": "{first}",
+  "jp": "考えてるって？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4948",
+  "offset": 18760,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5520
+  ],
+  "speaker": "悦子",
+  "jp": "ちゃんと、相手が好きな場所を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4968",
+  "offset": 18792,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5524
+  ],
+  "speaker": "悦子",
+  "jp": "選ばなくちゃだめだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4982",
+  "offset": 18818,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5536
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、一応は考えてます{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:499E",
+  "offset": 18846,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5552,
+   7296,
+   8052,
+   8164,
+   10372
+  ],
+  "speaker": "悦子",
+  "jp": "そうかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:49AC",
+  "offset": 18860,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5556
+  ],
+  "speaker": "悦子",
+  "jp": "まぁ、しっかりやんなよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:49C8",
+  "offset": 18888,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5608
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さん、その格好は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:49E0",
+  "offset": 18912,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5612
+  ],
+  "speaker": "{first}",
+  "jp": "どうしたんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:49F6",
+  "offset": 18934,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5628
+  ],
+  "speaker": "悦子",
+  "jp": "いや何ね、ちょっと古い知り合いに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4A1A",
+  "offset": 18970,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5632
+  ],
+  "speaker": "悦子",
+  "jp": "会ってきたんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4A30",
+  "offset": 18992,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5648
+  ],
+  "speaker": "悦子",
+  "jp": "さて、さっさと着替えようかね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4A52",
+  "offset": 19026,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5652
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃ、またね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4A68",
+  "offset": 19048,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5696
+  ],
+  "speaker": "悦子",
+  "jp": "なんか用かい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4A7A",
+  "offset": 19066,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5708
+  ],
+  "speaker": "{first}",
+  "jp": "………すごい格好ですね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4A96",
+  "offset": 19094,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5720
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、これかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4AAA",
+  "offset": 19114,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5724
+  ],
+  "speaker": "悦子",
+  "jp": "これは、あたしの仕事服だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4ACA",
+  "offset": 19146,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5736
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、いつもの服は？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4AE2",
+  "offset": 19170,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5748
+  ],
+  "speaker": "悦子",
+  "jp": "あれは、制服さね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4AF8",
+  "offset": 19192,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5768
+  ],
+  "speaker": "{first}",
+  "jp": "………そうだったのか{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4B12",
+  "offset": 19218,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5812
+  ],
+  "speaker": "悦子",
+  "jp": "そういえば、デートの場所は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4B32",
+  "offset": 19250,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5816
+  ],
+  "speaker": "悦子",
+  "jp": "ちゃんと、毎回変えてるかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4B52",
+  "offset": 19282,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5828
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、まあ………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4B68",
+  "offset": 19304,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5844
+  ],
+  "speaker": "悦子",
+  "jp": "それならいいけどさ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4B80",
+  "offset": 19328,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5848
+  ],
+  "speaker": "悦子",
+  "jp": "同じ場所ばっかりだと、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4B9A",
+  "offset": 19354,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5852
+  ],
+  "speaker": "悦子",
+  "jp": "相手もつまらないからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4BB6",
+  "offset": 19382,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5864
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、気をつけます{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4BCE",
+  "offset": 19406,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5880
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、しっかりやんなよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4BEA",
+  "offset": 19434,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5936
+  ],
+  "speaker": "悦子",
+  "jp": "あんたも学生なんだから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4C06",
+  "offset": 19462,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5940
+  ],
+  "speaker": "悦子",
+  "jp": "この時期くらいは、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4C1C",
+  "offset": 19484,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5944
+  ],
+  "speaker": "悦子",
+  "jp": "ちゃんと勉強しなよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4C34",
+  "offset": 19508,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5956
+  ],
+  "speaker": "{first}",
+  "jp": "はは、わかってますよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4C4E",
+  "offset": 19534,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   5972
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃ、しっかりね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4C68",
+  "offset": 19560,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6004
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、悦子さんがいない………？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4C8A",
+  "offset": 19594,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6016
+  ],
+  "speaker": "悦子",
+  "jp": "こちらラビット、こちらラビット。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4CAE",
+  "offset": 19630,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6020
+  ],
+  "speaker": "悦子",
+  "jp": "オオカミは狩り場へ向かった………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4CD2",
+  "offset": 19666,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6032
+  ],
+  "speaker": "{first}",
+  "jp": "………何を連絡しているんだろう？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4CF6",
+  "offset": 19702,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6048
+  ],
+  "speaker": "悦子",
+  "jp": "おやまぁ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4D02",
+  "offset": 19714,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6060
+  ],
+  "speaker": "悦子",
+  "jp": "何してたんだい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4D16",
+  "offset": 19734,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6072
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さんこそ、何をしてたんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4D3A",
+  "offset": 19770,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6088
+  ],
+  "speaker": "悦子",
+  "jp": "いや、何ね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4D4A",
+  "offset": 19786,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6092,
+   9508
+  ],
+  "speaker": "悦子",
+  "jp": "遥ちゃんに、柊子ちゃんのいる場所を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4D70",
+  "offset": 19824,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6096,
+   9512
+  ],
+  "speaker": "悦子",
+  "jp": "教えてたのさ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4D82",
+  "offset": 19842,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6108
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、テスト期間ですからね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4DA2",
+  "offset": 19874,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6112,
+   9528
+  ],
+  "speaker": "{first}",
+  "jp": "それにしても………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4DB8",
+  "offset": 19896,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6128,
+   9544,
+   10332
+  ],
+  "speaker": "悦子",
+  "jp": "なんだい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4DC6",
+  "offset": 19910,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6140
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さん、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4DD4",
+  "offset": 19924,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6144
+  ],
+  "speaker": "{first}",
+  "jp": "ラビットは似合いませんよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4DF2",
+  "offset": 19954,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6176
+  ],
+  "speaker": "{first}",
+  "jp": "一言、多かった………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4E0C",
+  "offset": 19980,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6208
+  ],
+  "speaker": "悦子",
+  "jp": "あれ、悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4E20",
+  "offset": 20000,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6212
+  ],
+  "speaker": "悦子",
+  "jp": "何かあったんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4E38",
+  "offset": 20024,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6224
+  ],
+  "speaker": "悦子",
+  "jp": "いや、気にすることはないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4E58",
+  "offset": 20056,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6240
+  ],
+  "speaker": "悦子",
+  "jp": "ちょっと、情報収集を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4E70",
+  "offset": 20080,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6244
+  ],
+  "speaker": "悦子",
+  "jp": "していたんでね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4E84",
+  "offset": 20100,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6256
+  ],
+  "speaker": "{first}",
+  "jp": "はあ………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4E94",
+  "offset": 20116,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6272
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃ、もう行くよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4EAE",
+  "offset": 20142,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6292
+  ],
+  "speaker": "{first}",
+  "jp": "謎の多い人だ………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4EC6",
+  "offset": 20166,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6348,
+   9712
+  ],
+  "speaker": "悦子",
+  "jp": "悪いね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4ED2",
+  "offset": 20178,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6352,
+   9716
+  ],
+  "speaker": "悦子",
+  "jp": "今、ちょっと急いでるんだよ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4EF2",
+  "offset": 20210,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6372
+  ],
+  "speaker": "{first}",
+  "jp": "あれれ………行っちゃった{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4F10",
+  "offset": 20240,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6404
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、悦子さんは………？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4F2C",
+  "offset": 20268,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6420,
+   7412
+  ],
+  "speaker": "悦子",
+  "jp": "の情報だね、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4F3C",
+  "offset": 20284,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6424,
+   7416
+  ],
+  "speaker": "悦子",
+  "jp": "ちょっと待ってな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4F52",
+  "offset": 20306,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6428,
+   7420
+  ],
+  "speaker": "悦子",
+  "jp": "…………………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4F64",
+  "offset": 20324,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6432,
+   7424
+  ],
+  "speaker": "悦子",
+  "jp": "はいよ、送っておいたよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4F80",
+  "offset": 20352,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6436,
+   7428,
+   7524
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4F90",
+  "offset": 20368,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6464,
+   7456,
+   9464
+  ],
+  "speaker": "悦子",
+  "jp": "どうしたんだい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4FA4",
+  "offset": 20388,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6476
+  ],
+  "speaker": "{first}",
+  "jp": "あの……今、何を？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4FBA",
+  "offset": 20410,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6492
+  ],
+  "speaker": "悦子",
+  "jp": "細かい事を気にするんじゃないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:4FDE",
+  "offset": 20446,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6508
+  ],
+  "speaker": "悦子",
+  "jp": "それより、あんた結構モテるんだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5004",
+  "offset": 20484,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6520
+  ],
+  "speaker": "{first}",
+  "jp": "そうなんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5018",
+  "offset": 20504,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6536
+  ],
+  "speaker": "悦子",
+  "jp": "まぁ、女子部に出入りする{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5034",
+  "offset": 20532,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6540
+  ],
+  "speaker": "悦子",
+  "jp": "唯一の男だからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:504A",
+  "offset": 20554,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6544
+  ],
+  "speaker": "悦子",
+  "jp": "みんな興味があるのさ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5064",
+  "offset": 20580,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6564
+  ],
+  "speaker": "{first}",
+  "jp": "そうなのか………？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:507A",
+  "offset": 20602,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6608
+  ],
+  "speaker": "悦子",
+  "jp": "あたしに、何か用かい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5094",
+  "offset": 20628,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6620
+  ],
+  "speaker": "{first}",
+  "jp": "いやぁ………女の子の情報の事{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:50B4",
+  "offset": 20660,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6624
+  ],
+  "speaker": "{first}",
+  "jp": "なんですけど{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:50C6",
+  "offset": 20678,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6640
+  ],
+  "speaker": "悦子",
+  "jp": "そんな事、ここじゃぁダメだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:50E8",
+  "offset": 20712,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6644
+  ],
+  "speaker": "悦子",
+  "jp": "後で、電話しとくれ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5100",
+  "offset": 20736,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6660
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃぁね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5112",
+  "offset": 20754,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6704
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5120",
+  "offset": 20768,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6708
+  ],
+  "speaker": "悦子",
+  "jp": "よろしくやってるかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:513A",
+  "offset": 20794,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6720
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、なんとか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:514E",
+  "offset": 20814,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6740
+  ],
+  "speaker": "悦子",
+  "jp": "そうかい、そうかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5166",
+  "offset": 20838,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6744
+  ],
+  "speaker": "悦子",
+  "jp": "その調子で頑張んな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:517E",
+  "offset": 20862,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6804,
+   10840,
+   11120,
+   11628,
+   11904,
+   12408,
+   12680
+  ],
+  "speaker": "悦子",
+  "jp": "どうしたんだい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5192",
+  "offset": 20882,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6808
+  ],
+  "speaker": "悦子",
+  "jp": "なにか相談ごとかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:51AA",
+  "offset": 20906,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6820
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、そういうわけじゃ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:51C4",
+  "offset": 20932,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6824
+  ],
+  "speaker": "{first}",
+  "jp": "ないんですけど{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:51D8",
+  "offset": 20952,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6840
+  ],
+  "speaker": "悦子",
+  "jp": "ま、悩みがないのは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:51EE",
+  "offset": 20974,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6844
+  ],
+  "speaker": "悦子",
+  "jp": "良いことさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5200",
+  "offset": 20992,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6848
+  ],
+  "speaker": "悦子",
+  "jp": "なにかあったらいつでも来な。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5220",
+  "offset": 21024,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6852
+  ],
+  "speaker": "悦子",
+  "jp": "話ぐらいは聞いてやるよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:523C",
+  "offset": 21052,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6884
+  ],
+  "speaker": "悦子",
+  "jp": "あ～忙しい、忙しい{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5254",
+  "offset": 21076,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6896,
+   9984
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、悦子さんじゃないですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5276",
+  "offset": 21110,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6900
+  ],
+  "speaker": "{first}",
+  "jp": "なんか忙しそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5290",
+  "offset": 21136,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6916
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5298",
+  "offset": 21144,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6928
+  ],
+  "speaker": "悦子",
+  "jp": "ちょっといま忙しくてね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:52B4",
+  "offset": 21172,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6932
+  ],
+  "speaker": "悦子",
+  "jp": "また後にしてくんないかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:52D2",
+  "offset": 21202,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6944
+  ],
+  "speaker": "{first}",
+  "jp": "手伝いましょうか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:52E8",
+  "offset": 21224,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6960
+  ],
+  "speaker": "悦子",
+  "jp": "はは、あんたじゃ無理だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5306",
+  "offset": 21254,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6964
+  ],
+  "speaker": "悦子",
+  "jp": "かえって足手まといになるだけさ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:532A",
+  "offset": 21290,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6968
+  ],
+  "speaker": "悦子",
+  "jp": "気持ちだけもらっとくよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5346",
+  "offset": 21318,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   6988
+  ],
+  "speaker": "{first}",
+  "jp": "行ってしまった。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:535A",
+  "offset": 21338,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7032
+  ],
+  "speaker": "悦子",
+  "jp": "そういえば、あんたはまだ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5378",
+  "offset": 21368,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7036
+  ],
+  "speaker": "悦子",
+  "jp": "部活には入ってないんだよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5398",
+  "offset": 21400,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7048
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、そうですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:53AE",
+  "offset": 21422,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7060
+  ],
+  "speaker": "悦子",
+  "jp": "そろそろ文化祭だし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:53C6",
+  "offset": 21446,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7064
+  ],
+  "speaker": "悦子",
+  "jp": "色々と見てみるといいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:53E2",
+  "offset": 21474,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7080
+  ],
+  "speaker": "{first}",
+  "jp": "考えておきます{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:53F6",
+  "offset": 21494,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7124
+  ],
+  "speaker": "悦子",
+  "jp": "もう、１１月に入っちまったねぇ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:541A",
+  "offset": 21530,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7136
+  ],
+  "speaker": "{first}",
+  "jp": "早いものですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:542E",
+  "offset": 21550,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7152
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃ、寒いのはどうも苦手でね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5454",
+  "offset": 21588,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7156
+  ],
+  "speaker": "悦子",
+  "jp": "早く、春が来ないかねぇ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5474",
+  "offset": 21620,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7168
+  ],
+  "speaker": "{first}",
+  "jp": "そんなにお肉があるのに、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5490",
+  "offset": 21648,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7172
+  ],
+  "speaker": "{first}",
+  "jp": "寒さが苦手なんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:54AA",
+  "offset": 21674,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7220
+  ],
+  "speaker": "{first}",
+  "jp": "イタタタタタタタ………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:54C6",
+  "offset": 21702,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7224
+  ],
+  "speaker": "{first}",
+  "jp": "どうしてこう、余計なことを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:54E4",
+  "offset": 21732,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7228
+  ],
+  "speaker": "{first}",
+  "jp": "言っちゃうのかな{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:54FA",
+  "offset": 21754,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7272
+  ],
+  "speaker": "悦子",
+  "jp": "この一ヶ月、どうだったね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5518",
+  "offset": 21784,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7284
+  ],
+  "speaker": "{first}",
+  "jp": "そうですね、楽しいですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5536",
+  "offset": 21814,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7300
+  ],
+  "speaker": "悦子",
+  "jp": "でも、異性がいると、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:554E",
+  "offset": 21838,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7304
+  ],
+  "speaker": "悦子",
+  "jp": "色々と気を使わないかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:556A",
+  "offset": 21866,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7316
+  ],
+  "speaker": "{first}",
+  "jp": "それも楽しいですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5582",
+  "offset": 21890,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7332
+  ],
+  "speaker": "悦子",
+  "jp": "へえ、あんた、意外と大物だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:55A4",
+  "offset": 21924,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7344,
+   9292
+  ],
+  "speaker": "{first}",
+  "jp": "そうですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:55B4",
+  "offset": 21940,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7360
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、あたしが言うんだから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:55D4",
+  "offset": 21972,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7364
+  ],
+  "speaker": "悦子",
+  "jp": "間違いないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:55E6",
+  "offset": 21990,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7396
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、悦子さん………？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5600",
+  "offset": 22016,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7468
+  ],
+  "speaker": "{first}",
+  "jp": "あの………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:560E",
+  "offset": 22030,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7484
+  ],
+  "speaker": "悦子",
+  "jp": "あんた、若いんだからね、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:562A",
+  "offset": 22058,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7488
+  ],
+  "speaker": "悦子",
+  "jp": "細かいことを気にしちゃだめだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:564E",
+  "offset": 22094,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7504
+  ],
+  "speaker": "悦子",
+  "jp": "まぁ、今度ラーメンでも、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:566A",
+  "offset": 22122,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7508
+  ],
+  "speaker": "悦子",
+  "jp": "おごってあげるよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5680",
+  "offset": 22144,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7544
+  ],
+  "speaker": "{first}",
+  "jp": "うーむ………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5692",
+  "offset": 22162,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7588
+  ],
+  "speaker": "悦子",
+  "jp": "どうかしたかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:56A6",
+  "offset": 22182,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7600
+  ],
+  "speaker": "{first}",
+  "jp": "その服、似合いますね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:56C0",
+  "offset": 22208,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7616
+  ],
+  "speaker": "悦子",
+  "jp": "そうだろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:56D0",
+  "offset": 22224,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7632
+  ],
+  "speaker": "悦子",
+  "jp": "これは、あたしの{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:56E4",
+  "offset": 22244,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7636
+  ],
+  "speaker": "悦子",
+  "jp": "お気に入りなんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:56FC",
+  "offset": 22268,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7648
+  ],
+  "speaker": "{first}",
+  "jp": "でも、でかい腹が目立ちますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:571E",
+  "offset": 22302,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7672
+  ],
+  "speaker": "悦子",
+  "jp": "あんたは、どうしていつもそう………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5744",
+  "offset": 22340,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7684
+  ],
+  "speaker": "{first}",
+  "jp": "一言、多いですね………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5760",
+  "offset": 22368,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7728
+  ],
+  "speaker": "悦子",
+  "jp": "旅行の支度は、出来てるのかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5782",
+  "offset": 22402,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7740
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、もう大体は出来てますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:57A4",
+  "offset": 22436,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7756
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃ、はりきって行ってきなよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:57CA",
+  "offset": 22474,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7768
+  ],
+  "speaker": "{first}",
+  "jp": "はは、行ってきます。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:57E2",
+  "offset": 22498,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7824
+  ],
+  "speaker": "悦子",
+  "jp": "こんな所で、遊んでていいのかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5806",
+  "offset": 22534,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7852
+  ],
+  "speaker": "悦子",
+  "jp": "ちゃんと、楽しい思い出を作りなよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:582C",
+  "offset": 22572,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7856
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:583C",
+  "offset": 22588,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7920
+  ],
+  "speaker": "悦子",
+  "jp": "もうじき、京都に出発だね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:585A",
+  "offset": 22618,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7932
+  ],
+  "speaker": "{first}",
+  "jp": "ええ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5864",
+  "offset": 22628,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7936
+  ],
+  "speaker": "{first}",
+  "jp": "お土産は、何がいいですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5882",
+  "offset": 22658,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7952
+  ],
+  "speaker": "悦子",
+  "jp": "そうさね、八つ橋あたりでいいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:58A6",
+  "offset": 22694,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7964
+  ],
+  "speaker": "{first}",
+  "jp": "はは{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:58B0",
+  "offset": 22704,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7968
+  ],
+  "speaker": "{first}",
+  "jp": "じゃあ、それを買ってきます。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:58D0",
+  "offset": 22736,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   7984
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃ、よろしくね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:58EA",
+  "offset": 22762,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8040
+  ],
+  "speaker": "{first}",
+  "jp": "その格好は、なんだか怪しいですね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5910",
+  "offset": 22800,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8056
+  ],
+  "speaker": "悦子",
+  "jp": "あたしの知り合いの中では、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:592E",
+  "offset": 22830,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8060
+  ],
+  "speaker": "悦子",
+  "jp": "おとなしい方だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5944",
+  "offset": 22852,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8072
+  ],
+  "speaker": "{first}",
+  "jp": "普段、どういう人たちと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:595E",
+  "offset": 22878,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8076
+  ],
+  "speaker": "{first}",
+  "jp": "付き合ってるんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5976",
+  "offset": 22902,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8092
+  ],
+  "speaker": "悦子",
+  "jp": "それは、秘密さね{heart}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:598C",
+  "offset": 22924,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8136
+  ],
+  "speaker": "悦子",
+  "jp": "球技大会に向けて、練習中かい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:59AE",
+  "offset": 22958,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8148
+  ],
+  "speaker": "{first}",
+  "jp": "いや、そんな事はないですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:59CE",
+  "offset": 22990,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8168
+  ],
+  "speaker": "悦子",
+  "jp": "走ってたから、練習中かと思ったよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:59F4",
+  "offset": 23028,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8180
+  ],
+  "speaker": "{first}",
+  "jp": "それは、いつもの事ですよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5A12",
+  "offset": 23058,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8224
+  ],
+  "speaker": "悦子",
+  "jp": "そろそろ球技大会だね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5A2C",
+  "offset": 23084,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8252
+  ],
+  "speaker": "悦子",
+  "jp": "さっき、遥ちゃんが、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5A44",
+  "offset": 23108,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8256
+  ],
+  "speaker": "悦子",
+  "jp": "苦手なりに、一生懸命練習してたよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5A6A",
+  "offset": 23146,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8272
+  ],
+  "speaker": "悦子",
+  "jp": "がんばるねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5A7C",
+  "offset": 23164,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8292
+  ],
+  "speaker": "{first}",
+  "jp": "遥ちゃんも、がんばってるなぁ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5A9E",
+  "offset": 23198,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8336
+  ],
+  "speaker": "悦子",
+  "jp": "そういえば、さっき絵美ちゃんが、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5AC2",
+  "offset": 23234,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8340
+  ],
+  "speaker": "悦子",
+  "jp": "遥ちゃんと一緒に練習してたよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5AE4",
+  "offset": 23268,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8352
+  ],
+  "speaker": "{first}",
+  "jp": "もうすぐ球技大会ですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5B04",
+  "offset": 23300,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8364
+  ],
+  "speaker": "悦子",
+  "jp": "あんたも、少しは練習したら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5B22",
+  "offset": 23330,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8368
+  ],
+  "speaker": "悦子",
+  "jp": "どうだい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5B30",
+  "offset": 23344,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8380
+  ],
+  "speaker": "{first}",
+  "jp": "はは……考えておきます{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5B4C",
+  "offset": 23372,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8412
+  ],
+  "speaker": "悦子",
+  "jp": "おや、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5B56",
+  "offset": 23382,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8432
+  ],
+  "speaker": "{first}",
+  "jp": "こんにちは、悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5B70",
+  "offset": 23408,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8448
+  ],
+  "speaker": "悦子",
+  "jp": "さっき、朱美ちゃんに会ったよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5B92",
+  "offset": 23442,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8464
+  ],
+  "speaker": "悦子",
+  "jp": "球技大会が近いってのに、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5BAE",
+  "offset": 23470,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8468
+  ],
+  "speaker": "悦子",
+  "jp": "あの子は相変わらず{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5BC4",
+  "offset": 23492,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8472
+  ],
+  "speaker": "悦子",
+  "jp": "マイペースだねぇ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5BDA",
+  "offset": 23514,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8484
+  ],
+  "speaker": "{first}",
+  "jp": "朱美らしい………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5BF0",
+  "offset": 23536,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8548
+  ],
+  "speaker": "悦子",
+  "jp": "もうすぐ球技大会だね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5C0A",
+  "offset": 23562,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8564
+  ],
+  "speaker": "悦子",
+  "jp": "さっき、智恵ちゃんとも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5C24",
+  "offset": 23588,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8568
+  ],
+  "speaker": "悦子",
+  "jp": "話したんだけどねぇ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5C3C",
+  "offset": 23612,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8572
+  ],
+  "speaker": "悦子",
+  "jp": "柊子ちゃんは相変わらず燃えてるね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5C62",
+  "offset": 23650,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8584
+  ],
+  "speaker": "{first}",
+  "jp": "スポーツですからね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5C7A",
+  "offset": 23674,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8600
+  ],
+  "speaker": "悦子",
+  "jp": "あんたも、彼女らに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5C90",
+  "offset": 23696,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8604
+  ],
+  "speaker": "悦子",
+  "jp": "負けないようにしなよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5CAA",
+  "offset": 23722,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8616
+  ],
+  "speaker": "{first}",
+  "jp": "はは、がんばりますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5CC4",
+  "offset": 23748,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8648
+  ],
+  "speaker": "悦子",
+  "jp": "おんや、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5CCE",
+  "offset": 23758,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8672
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、元気ですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5CE4",
+  "offset": 23780,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8684
+  ],
+  "speaker": "悦子",
+  "jp": "そうだ、向こうで夏樹ちゃんに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5D04",
+  "offset": 23812,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8688
+  ],
+  "speaker": "悦子",
+  "jp": "会ったんだけどね、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5D1A",
+  "offset": 23834,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8704
+  ],
+  "speaker": "悦子",
+  "jp": "彼女、まだ何に出るか、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5D34",
+  "offset": 23860,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8708
+  ],
+  "speaker": "悦子",
+  "jp": "決まってないみたいだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5D50",
+  "offset": 23888,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8720
+  ],
+  "speaker": "{first}",
+  "jp": "うーん、どうするんだろう？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5D6E",
+  "offset": 23918,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8736
+  ],
+  "speaker": "悦子",
+  "jp": "まぁ、当日までには、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5D86",
+  "offset": 23942,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8740
+  ],
+  "speaker": "悦子",
+  "jp": "はっきりするさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5D9C",
+  "offset": 23964,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8808
+  ],
+  "speaker": "{first}",
+  "jp": "もうすっかり秋ですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5DB6",
+  "offset": 23990,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8824
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、まったく嫌な季節だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5DD6",
+  "offset": 24022,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8828
+  ],
+  "speaker": "悦子",
+  "jp": "落ち葉のせいでいくら{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5DEE",
+  "offset": 24046,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8832
+  ],
+  "speaker": "悦子",
+  "jp": "掃除してもキリがないからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5E0E",
+  "offset": 24078,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8844
+  ],
+  "speaker": "{first}",
+  "jp": "はあ、そういうもんですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5E2C",
+  "offset": 24108,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8860
+  ],
+  "speaker": "悦子",
+  "jp": "そういうもんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5E42",
+  "offset": 24130,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8864
+  ],
+  "speaker": "悦子",
+  "jp": "なんなら一度やってみるかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5E62",
+  "offset": 24162,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8876
+  ],
+  "speaker": "{first}",
+  "jp": "あ、いや、遠慮しておきます{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5E82",
+  "offset": 24194,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8928
+  ],
+  "speaker": "{first}",
+  "jp": "あ、悦子さんじゃないですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5EA2",
+  "offset": 24226,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8932
+  ],
+  "speaker": "{first}",
+  "jp": "なんかヒマそうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5EBC",
+  "offset": 24252,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8944
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、散歩中ってところだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5EDC",
+  "offset": 24284,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8948
+  ],
+  "speaker": "悦子",
+  "jp": "タマにはこういうのも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5EF4",
+  "offset": 24308,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8952
+  ],
+  "speaker": "悦子",
+  "jp": "良いかと思ってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5F0A",
+  "offset": 24330,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8964
+  ],
+  "speaker": "{first}",
+  "jp": "いつもそうだと思ってましたけど{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5F2E",
+  "offset": 24366,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8988
+  ],
+  "speaker": "悦子",
+  "jp": "なんてことを言うんだい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5F4A",
+  "offset": 24394,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8992
+  ],
+  "speaker": "悦子",
+  "jp": "これでもあたしゃ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5F60",
+  "offset": 24416,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   8996
+  ],
+  "speaker": "悦子",
+  "jp": "いつも忙しいんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5F78",
+  "offset": 24440,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9008,
+   10464
+  ],
+  "speaker": "{first}",
+  "jp": "す、すみません{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5F8C",
+  "offset": 24460,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9024
+  ],
+  "speaker": "悦子",
+  "jp": "わかれば、いいんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5FA6",
+  "offset": 24486,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9040
+  ],
+  "speaker": "悦子",
+  "jp": "さて、あたしゃ散歩の{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5FBE",
+  "offset": 24510,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9044
+  ],
+  "speaker": "悦子",
+  "jp": "続きでもしようかね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5FD6",
+  "offset": 24534,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9100
+  ],
+  "speaker": "{first}",
+  "jp": "１つ聞いていいですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5FF0",
+  "offset": 24560,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9116
+  ],
+  "speaker": "悦子",
+  "jp": "あん？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:5FFA",
+  "offset": 24570,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9120
+  ],
+  "speaker": "悦子",
+  "jp": "なんだい、言ってみな{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6012",
+  "offset": 24594,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9132
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さんがいつも持っている{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6030",
+  "offset": 24624,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9136
+  ],
+  "speaker": "{first}",
+  "jp": "手帳ってなにが書いてあるんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6056",
+  "offset": 24662,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9140
+  ],
+  "speaker": "{first}",
+  "jp": "なんか興味があるんですけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6076",
+  "offset": 24694,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9156
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、これかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:608A",
+  "offset": 24714,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9172
+  ],
+  "speaker": "悦子",
+  "jp": "悪いね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6096",
+  "offset": 24726,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9176
+  ],
+  "speaker": "悦子",
+  "jp": "企業機密だから{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:60A8",
+  "offset": 24744,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9180
+  ],
+  "speaker": "悦子",
+  "jp": "教えてやれないねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:60C0",
+  "offset": 24768,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9196
+  ],
+  "speaker": "{first}",
+  "jp": "なんか気になるなあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:60D8",
+  "offset": 24792,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9212
+  ],
+  "speaker": "悦子",
+  "jp": "あきらめな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:60E8",
+  "offset": 24808,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9216
+  ],
+  "speaker": "悦子",
+  "jp": "世の中、知らない方が{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6100",
+  "offset": 24832,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9220
+  ],
+  "speaker": "悦子",
+  "jp": "良いってこともあるからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:611E",
+  "offset": 24862,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9276
+  ],
+  "speaker": "悦子",
+  "jp": "もう、１２月だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6134",
+  "offset": 24884,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9280
+  ],
+  "speaker": "悦子",
+  "jp": "やんなっちゃうねぇ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:614C",
+  "offset": 24908,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9304
+  ],
+  "speaker": "悦子",
+  "jp": "ああ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6156",
+  "offset": 24918,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9308
+  ],
+  "speaker": "悦子",
+  "jp": "こう寒いと、関節が痛んでねぇ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6178",
+  "offset": 24952,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9320
+  ],
+  "speaker": "{first}",
+  "jp": "ははは、もう若くないですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:619C",
+  "offset": 24988,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9360
+  ],
+  "speaker": "悦子",
+  "jp": "もう一発、いくかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:61B4",
+  "offset": 25012,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9372
+  ],
+  "speaker": "{first}",
+  "jp": "い、いえ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:61C6",
+  "offset": 25030,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9376
+  ],
+  "speaker": "{first}",
+  "jp": "結構です………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:61DA",
+  "offset": 25050,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9408
+  ],
+  "speaker": "{first}",
+  "jp": "あれれ、悦子さーん………{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:61F8",
+  "offset": 25080,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9420
+  ],
+  "speaker": "悦子",
+  "jp": "こちらタートル、こちらタートル。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:621C",
+  "offset": 25116,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9424
+  ],
+  "speaker": "悦子",
+  "jp": "オオカミは穴へもぐった………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:623C",
+  "offset": 25148,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9436
+  ],
+  "speaker": "{first}",
+  "jp": "………何の連絡なんだろう？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:625A",
+  "offset": 25178,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9476
+  ],
+  "speaker": "{first}",
+  "jp": "何の連絡ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:626E",
+  "offset": 25198,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9492
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、いつもの事さね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6288",
+  "offset": 25224,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9524
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、そんな時期ですからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:62A8",
+  "offset": 25256,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9556
+  ],
+  "speaker": "{first}",
+  "jp": "タートルとは、似合ってますね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:62CA",
+  "offset": 25290,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9584
+  ],
+  "speaker": "{first}",
+  "jp": "余計なことを、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:62DC",
+  "offset": 25308,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9588
+  ],
+  "speaker": "{first}",
+  "jp": "言わなきゃよかったなぁ………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:62FE",
+  "offset": 25342,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9620
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、たしかにいたと思ったのに？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6322",
+  "offset": 25378,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9632
+  ],
+  "speaker": "悦子",
+  "jp": "クリムゾンツーからチェイサーへ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6346",
+  "offset": 25414,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9636
+  ],
+  "speaker": "悦子",
+  "jp": "クリムゾンツーからチェイサーへ……{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:636C",
+  "offset": 25452,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9648
+  ],
+  "speaker": "{first}",
+  "jp": "通信中か{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:637A",
+  "offset": 25466,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9652
+  ],
+  "speaker": "{first}",
+  "jp": "邪魔しちゃ悪いし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6390",
+  "offset": 25488,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9656
+  ],
+  "speaker": "{first}",
+  "jp": "また今度にしよう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:63A6",
+  "offset": 25510,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9728
+  ],
+  "speaker": "{first}",
+  "jp": "情報収集ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:63BA",
+  "offset": 25530,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9748
+  ],
+  "speaker": "悦子",
+  "jp": "この時期は、色々とあってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:63DA",
+  "offset": 25562,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9768
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さん………何をしているやら{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:63FE",
+  "offset": 25598,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9800
+  ],
+  "speaker": "悦子",
+  "jp": "………それじゃ、よろしく頼んだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6424",
+  "offset": 25636,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9804
+  ],
+  "speaker": "悦子",
+  "jp": "じゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6432",
+  "offset": 25650,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9828
+  ],
+  "speaker": "悦子",
+  "jp": "じゃないかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6444",
+  "offset": 25668,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9832
+  ],
+  "speaker": "悦子",
+  "jp": "いつからいたんだい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:645C",
+  "offset": 25692,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9844
+  ],
+  "speaker": "{first}",
+  "jp": "いや、ついさっきからですけど{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:647E",
+  "offset": 25726,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9848
+  ],
+  "speaker": "{first}",
+  "jp": "誰と電話していたんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:649A",
+  "offset": 25754,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9860
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、朱美ちゃんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:64B4",
+  "offset": 25780,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9876
+  ],
+  "speaker": "悦子",
+  "jp": "なにね、あたしのゴーグルが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:64D2",
+  "offset": 25810,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9880
+  ],
+  "speaker": "悦子",
+  "jp": "壊れちゃったんでね、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:64EA",
+  "offset": 25834,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9884
+  ],
+  "speaker": "悦子",
+  "jp": "修理を頼んでたんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6504",
+  "offset": 25860,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9896
+  ],
+  "speaker": "{first}",
+  "jp": "へえ………朱美にですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6520",
+  "offset": 25888,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9912
+  ],
+  "speaker": "悦子",
+  "jp": "あの子も器用なもんだよねぇ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6540",
+  "offset": 25920,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9928
+  ],
+  "speaker": "悦子",
+  "jp": "あんたのモバイルも、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6558",
+  "offset": 25944,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9932
+  ],
+  "speaker": "悦子",
+  "jp": "壊れたら直してもらうといいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:657A",
+  "offset": 25978,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9952
+  ],
+  "speaker": "{first}",
+  "jp": "大事に使ってるから、大丈夫さ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:659C",
+  "offset": 26012,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   9988
+  ],
+  "speaker": "{first}",
+  "jp": "なんか元気がないですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:65B8",
+  "offset": 26040,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10004
+  ],
+  "speaker": "悦子",
+  "jp": "こう寒くっちゃね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:65CE",
+  "offset": 26062,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10008
+  ],
+  "speaker": "悦子",
+  "jp": "元気もなくなるってもんさ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:65EC",
+  "offset": 26092,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10012
+  ],
+  "speaker": "悦子",
+  "jp": "早く暖かくならないもんかね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:660C",
+  "offset": 26124,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10024
+  ],
+  "speaker": "{first}",
+  "jp": "まだまだ先じゃないですか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:662A",
+  "offset": 26154,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10040
+  ],
+  "speaker": "悦子",
+  "jp": "まったく嫌になっちゃうね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6648",
+  "offset": 26184,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10084
+  ],
+  "speaker": "悦子",
+  "jp": "ちょうどいいところに来たね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6668",
+  "offset": 26216,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10100
+  ],
+  "speaker": "{first}",
+  "jp": "俺になにか用ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6680",
+  "offset": 26240,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10112
+  ],
+  "speaker": "悦子",
+  "jp": "なにも言わずにちょっと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:669A",
+  "offset": 26266,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10116
+  ],
+  "speaker": "悦子",
+  "jp": "この器具を身に付けておくれ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:66BA",
+  "offset": 26298,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10128
+  ],
+  "speaker": "{first}",
+  "jp": "なんです、これ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:66CE",
+  "offset": 26318,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10132
+  ],
+  "speaker": "{first}",
+  "jp": "腹巻きみたいですけど？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:66E8",
+  "offset": 26344,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10136
+  ],
+  "speaker": "{first}",
+  "jp": "このコードはなんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6704",
+  "offset": 26372,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10148
+  ],
+  "speaker": "悦子",
+  "jp": "いいかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6712",
+  "offset": 26386,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10152
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃあいくよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6728",
+  "offset": 26408,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10156
+  ],
+  "speaker": "悦子",
+  "jp": "（カチリ）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6736",
+  "offset": 26422,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10176
+  ],
+  "speaker": "{first}",
+  "jp": "ぎょえぇぇぇぇぇぇぇぇぇぇ！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:675C",
+  "offset": 26460,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10196
+  ],
+  "speaker": "{first}",
+  "jp": "どひーーーーーーー！！！！！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6782",
+  "offset": 26498,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10208
+  ],
+  "speaker": "悦子",
+  "jp": "むう、失敗みたいだねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:679E",
+  "offset": 26526,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10220
+  ],
+  "speaker": "{first}",
+  "jp": "な、なんですかこれ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:67B6",
+  "offset": 26550,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10232
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、遥ちゃんに電気腹巻きの{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:67D6",
+  "offset": 26582,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10236
+  ],
+  "speaker": "悦子",
+  "jp": "モニターを頼まれてね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:67F0",
+  "offset": 26608,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10240
+  ],
+  "speaker": "悦子",
+  "jp": "ダメだったって報告しとかなきゃね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6816",
+  "offset": 26646,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10252
+  ],
+  "speaker": "{first}",
+  "jp": "ひ、ひでえ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6826",
+  "offset": 26662,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10284
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さんどうしたんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6842",
+  "offset": 26690,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10288
+  ],
+  "speaker": "{first}",
+  "jp": "むずかしい顔して？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6858",
+  "offset": 26712,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10300
+  ],
+  "speaker": "悦子",
+  "jp": "ん～、ダイエット{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:686C",
+  "offset": 26732,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10304
+  ],
+  "speaker": "悦子",
+  "jp": "しようかと思ってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6884",
+  "offset": 26756,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10316
+  ],
+  "speaker": "{first}",
+  "jp": "ぷぷっ、悦子さんがですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:68A2",
+  "offset": 26786,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10336
+  ],
+  "speaker": "悦子",
+  "jp": "そんなにおかしいかい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:68BC",
+  "offset": 26812,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10348
+  ],
+  "speaker": "{first}",
+  "jp": "あ、すみません{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:68D0",
+  "offset": 26832,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10352
+  ],
+  "speaker": "{first}",
+  "jp": "でも、ムリしてやせなくても{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:68EE",
+  "offset": 26862,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10356
+  ],
+  "speaker": "{first}",
+  "jp": "いいと思いますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6904",
+  "offset": 26884,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10384
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、今のままがいいですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6924",
+  "offset": 26916,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10400
+  ],
+  "speaker": "悦子",
+  "jp": "そういってくれると嬉しいねえ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6946",
+  "offset": 26950,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10404
+  ],
+  "speaker": "悦子",
+  "jp": "まあこんな事で悩んでも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6960",
+  "offset": 26976,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10408
+  ],
+  "speaker": "悦子",
+  "jp": "しょうがないしね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6976",
+  "offset": 26998,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10420
+  ],
+  "speaker": "{first}",
+  "jp": "そうですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6986",
+  "offset": 27014,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10424
+  ],
+  "speaker": "{first}",
+  "jp": "それにスマートな悦子さんなんて{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:69A8",
+  "offset": 27048,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10428
+  ],
+  "speaker": "{first}",
+  "jp": "想像できないですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:69C0",
+  "offset": 27072,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10496,
+   10640,
+   11436,
+   12220
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、そんじゃ頑張んな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:69DC",
+  "offset": 27100,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   10508,
+   10652,
+   11448,
+   12232
+  ],
+  "jp": "智恵",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:69E2",
+  "offset": 27106,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10512,
+   10656,
+   11452,
+   12236
+  ],
+  "speaker": "智恵",
+  "jp": "ありがとうございます。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:69FC",
+  "offset": 27132,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10516
+  ],
+  "speaker": "智恵",
+  "jp": "悦子さん。それでは。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6A14",
+  "offset": 27156,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10540,
+   10680,
+   11476,
+   12264
+  ],
+  "speaker": "悦子",
+  "jp": "あいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6A20",
+  "offset": 27168,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10568
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、朱美ちゃんが{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6A36",
+  "offset": 27190,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10572
+  ],
+  "speaker": "悦子",
+  "jp": "どこにいるかってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6A4E",
+  "offset": 27214,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10576
+  ],
+  "speaker": "悦子",
+  "jp": "いつものことさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6A64",
+  "offset": 27236,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10604
+  ],
+  "speaker": "悦子",
+  "jp": "そういうこと。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6A76",
+  "offset": 27254,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10660,
+   11456,
+   12240
+  ],
+  "speaker": "智恵",
+  "jp": "悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6A84",
+  "offset": 27268,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10708,
+   11504,
+   12288
+  ],
+  "speaker": "悦子",
+  "jp": "なに、ちょっとした相談さね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6AA4",
+  "offset": 27300,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10712,
+   11508,
+   11716,
+   12292,
+   12496
+  ],
+  "speaker": "悦子",
+  "jp": "気にしなさんな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6AB8",
+  "offset": 27320,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10728,
+   11512,
+   12296
+  ],
+  "speaker": "悦子",
+  "jp": "それよりなにか用かい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6AD2",
+  "offset": 27346,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10740,
+   11524,
+   12308
+  ],
+  "speaker": "{first}",
+  "jp": "いえ、これといってないです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6AF2",
+  "offset": 27378,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10752,
+   11540,
+   12320
+  ],
+  "speaker": "悦子",
+  "jp": "そうなのかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B04",
+  "offset": 27396,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10756,
+   11544,
+   12324
+  ],
+  "speaker": "悦子",
+  "jp": "それじゃ、わたしも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B1A",
+  "offset": 27418,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10760,
+   11548,
+   12328
+  ],
+  "speaker": "悦子",
+  "jp": "行かせてもらうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B30",
+  "offset": 27440,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10792,
+   11580,
+   12360
+  ],
+  "speaker": "悦子",
+  "jp": "ほう、そうなのかい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B48",
+  "offset": 27464,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   10804,
+   10852,
+   10892,
+   10940,
+   11592,
+   11640,
+   11680,
+   11732,
+   12372,
+   12420,
+   12460,
+   12512,
+   12992,
+   13040,
+   13100
+  ],
+  "jp": "朱美",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B4E",
+  "offset": 27470,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10808,
+   11596,
+   12376
+  ],
+  "speaker": "朱美",
+  "jp": "へへ～、そうなんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B68",
+  "offset": 27496,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10812,
+   11600,
+   12380
+  ],
+  "speaker": "朱美",
+  "jp": "でね、でね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B78",
+  "offset": 27512,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10856
+  ],
+  "speaker": "朱美",
+  "jp": "あっ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B80",
+  "offset": 27520,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10868,
+   11656,
+   12436
+  ],
+  "speaker": "朱美",
+  "jp": "やほ～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6B8C",
+  "offset": 27532,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10880,
+   11668,
+   12448
+  ],
+  "speaker": "{first}",
+  "jp": "なに話してんの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6BA0",
+  "offset": 27552,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10896,
+   11684,
+   12464
+  ],
+  "speaker": "朱美",
+  "jp": "へへ～、な・い・しょ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6BBA",
+  "offset": 27578,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10908,
+   11696,
+   12476
+  ],
+  "speaker": "{first}",
+  "jp": "なんだよ、気になるな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6BD4",
+  "offset": 27604,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10924
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、気にしなさんな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6BEE",
+  "offset": 27630,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10928,
+   11720,
+   12500
+  ],
+  "speaker": "悦子",
+  "jp": "じゃ、朱美ちゃん行こうか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C0C",
+  "offset": 27660,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10944,
+   11736,
+   12516
+  ],
+  "speaker": "朱美",
+  "jp": "うん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C16",
+  "offset": 27670,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10948,
+   11740,
+   12520
+  ],
+  "speaker": "朱美",
+  "jp": "じゃあね～、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C24",
+  "offset": 27684,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   10976
+  ],
+  "speaker": "{first}",
+  "jp": "う～ん、気になる。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C3A",
+  "offset": 27706,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11008,
+   11792,
+   12572
+  ],
+  "speaker": "悦子",
+  "jp": "じゃあ、しっかりやんな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C56",
+  "offset": 27734,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   11020,
+   11040,
+   11080,
+   11804,
+   11824,
+   11864,
+   12584,
+   12604,
+   12640
+  ],
+  "jp": "柊子",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C5C",
+  "offset": 27740,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11024,
+   11808,
+   12588
+  ],
+  "speaker": "柊子",
+  "jp": "うん、ありがとう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C72",
+  "offset": 27762,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11028,
+   11812,
+   12592
+  ],
+  "speaker": "柊子",
+  "jp": "じゃあね、悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C8A",
+  "offset": 27786,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11044,
+   11828,
+   12608
+  ],
+  "speaker": "柊子",
+  "jp": "あれ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C92",
+  "offset": 27794,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11052,
+   11836,
+   12616
+  ],
+  "speaker": "柊子",
+  "jp": "も{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6C98",
+  "offset": 27800,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11056,
+   11840,
+   12620
+  ],
+  "speaker": "柊子",
+  "jp": "悦子さんに相談？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6CAC",
+  "offset": 27820,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11068,
+   11852,
+   12632
+  ],
+  "speaker": "{first}",
+  "jp": "いや、そうじゃないけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6CC8",
+  "offset": 27848,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11084
+  ],
+  "speaker": "柊子",
+  "jp": "あっ、もう行かなきゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6CE2",
+  "offset": 27874,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11088,
+   11872,
+   12648
+  ],
+  "speaker": "柊子",
+  "jp": "じゃあね～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6CF2",
+  "offset": 27890,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11132,
+   11916,
+   12692
+  ],
+  "speaker": "{first}",
+  "jp": "悦子さんから新しい情報でも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6D10",
+  "offset": 27920,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11136,
+   11920,
+   12696
+  ],
+  "speaker": "{first}",
+  "jp": "ないかなと思って。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6D26",
+  "offset": 27942,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11152
+  ],
+  "speaker": "悦子",
+  "jp": "ないこともないけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6D3E",
+  "offset": 27966,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11156,
+   11940,
+   12716
+  ],
+  "speaker": "悦子",
+  "jp": "ここじゃいつもの様にいかないね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6D62",
+  "offset": 28002,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11160,
+   11944,
+   12720
+  ],
+  "speaker": "悦子",
+  "jp": "また、家からでも連絡をおくれ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6D84",
+  "offset": 28036,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11172
+  ],
+  "speaker": "{first}",
+  "jp": "あっ、そうですね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6D9A",
+  "offset": 28058,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11176,
+   11960,
+   12736
+  ],
+  "speaker": "{first}",
+  "jp": "それじゃ、悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6DB2",
+  "offset": 28082,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11192,
+   11976,
+   12752
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、そんじゃあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6DCA",
+  "offset": 28106,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11224,
+   12008,
+   12784
+  ],
+  "speaker": "悦子",
+  "jp": "いいかい、しっかりすんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6DEA",
+  "offset": 28138,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   11236,
+   11268,
+   12020,
+   12052,
+   12796,
+   12828
+  ],
+  "jp": "夏樹",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6DF0",
+  "offset": 28144,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11240,
+   12024,
+   12800
+  ],
+  "speaker": "夏樹",
+  "jp": "うん、ありがとう悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6E0E",
+  "offset": 28174,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11252,
+   12036,
+   12812
+  ],
+  "speaker": "{first}",
+  "jp": "どうも、悦子さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6E24",
+  "offset": 28196,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11256,
+   12040,
+   12816
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、夏樹も来てたんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6E40",
+  "offset": 28224,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11272,
+   11644,
+   12056,
+   12424,
+   12832
+  ],
+  "speaker": "夏樹",
+  "jp": "あ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6E46",
+  "offset": 28230,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11284,
+   12068,
+   12844
+  ],
+  "speaker": "夏樹",
+  "jp": "あ、あの、なんでもないんだよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6E68",
+  "offset": 28264,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11288,
+   12072,
+   12848
+  ],
+  "speaker": "夏樹",
+  "jp": "じゃあ、私は行くね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6E80",
+  "offset": 28288,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11320,
+   12104,
+   12880
+  ],
+  "speaker": "悦子",
+  "jp": "噂をすればなんとやらだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6E9E",
+  "offset": 28318,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11332,
+   12116,
+   12892
+  ],
+  "speaker": "{first}",
+  "jp": "え、どういうことですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6EBA",
+  "offset": 28346,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11336,
+   12120,
+   12896
+  ],
+  "speaker": "{first}",
+  "jp": "俺の変な噂でもしていたんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6EDE",
+  "offset": 28382,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11348,
+   12136,
+   12908
+  ],
+  "speaker": "悦子",
+  "jp": "そんなことないさ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6EF4",
+  "offset": 28404,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11352,
+   12140,
+   12912
+  ],
+  "speaker": "悦子",
+  "jp": "あんたも、まんざらじゃ{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6F0E",
+  "offset": 28430,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11356,
+   12144,
+   12916
+  ],
+  "speaker": "悦子",
+  "jp": "ないねってことさね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6F26",
+  "offset": 28454,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11368,
+   12156,
+   12928
+  ],
+  "speaker": "{first}",
+  "jp": "さっぱりわからん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6F3C",
+  "offset": 28476,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11384,
+   12168,
+   12944
+  ],
+  "speaker": "悦子",
+  "jp": "あははは。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6F4A",
+  "offset": 28490,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11388,
+   12172,
+   12948
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、その内わかるかもしんないね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6F70",
+  "offset": 28528,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11404,
+   12188,
+   12964
+  ],
+  "speaker": "悦子",
+  "jp": "そんじゃあね。頑張んな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6F8C",
+  "offset": 28556,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11712,
+   12492
+  ],
+  "speaker": "悦子",
+  "jp": "まあ、そういうこと。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6FA4",
+  "offset": 28580,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11760,
+   12540
+  ],
+  "speaker": "{first}",
+  "jp": "う～ん気になる。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6FB8",
+  "offset": 28600,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11868,
+   12644
+  ],
+  "speaker": "柊子",
+  "jp": "あ、もう行かなきゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6FD0",
+  "offset": 28624,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   11936,
+   12712
+  ],
+  "speaker": "悦子",
+  "jp": "ないことはないけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:6FE8",
+  "offset": 28648,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   12996
+  ],
+  "speaker": "朱美",
+  "jp": "………やっぱり、遥ちゃんにも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7008",
+  "offset": 28680,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13000
+  ],
+  "speaker": "朱美",
+  "jp": "協力してもらおうか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7020",
+  "offset": 28704,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13012
+  ],
+  "speaker": "悦子",
+  "jp": "それがいいね、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7032",
+  "offset": 28722,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13016
+  ],
+  "speaker": "悦子",
+  "jp": "そろそろ煮詰まってきたしねぇ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7054",
+  "offset": 28756,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13028
+  ],
+  "speaker": "{first}",
+  "jp": "何がです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7062",
+  "offset": 28770,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13044
+  ],
+  "speaker": "朱美",
+  "jp": "あれ……",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:706C",
+  "offset": 28780,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13056
+  ],
+  "speaker": "朱美",
+  "jp": "いつからいたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7080",
+  "offset": 28800,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13068
+  ],
+  "speaker": "{first}",
+  "jp": "つい、さっきから{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7096",
+  "offset": 28822,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13072
+  ],
+  "speaker": "{first}",
+  "jp": "それで、二人とも何をしてるの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:70B8",
+  "offset": 28856,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13088
+  ],
+  "speaker": "悦子",
+  "jp": "手製のモバイルを作ろうと思ってね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:70DE",
+  "offset": 28894,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13104
+  ],
+  "speaker": "朱美",
+  "jp": "いろんな、ジャンクパーツを{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:70FC",
+  "offset": 28924,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13108
+  ],
+  "speaker": "朱美",
+  "jp": "集めてさ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:710A",
+  "offset": 28938,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13120
+  ],
+  "speaker": "{first}",
+  "jp": "へえ………面白そうだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7126",
+  "offset": 28966,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13124
+  ],
+  "speaker": "{first}",
+  "jp": "完成したら、見せてよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7140",
+  "offset": 28992,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13140
+  ],
+  "speaker": "悦子",
+  "jp": "ああ、いいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7152",
+  "offset": 29010,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13144
+  ],
+  "speaker": "悦子",
+  "jp": "完成は、来年になるだろうけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_12:7176",
+  "offset": 29046,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   13156
+  ],
+  "speaker": "{first}",
+  "jp": "はは、楽しみに待ってますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]

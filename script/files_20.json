@@ -1,0 +1,6683 @@
+[
+ {
+  "id": "files_20:11A0",
+  "offset": 4512,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x42",
+   "0x43"
+  ],
+  "refs": [
+   24,
+   48,
+   64,
+   84,
+   104,
+   124,
+   164,
+   180,
+   216,
+   264,
+   304,
+   380,
+   392,
+   412,
+   432,
+   484,
+   568,
+   708,
+   764,
+   840,
+   932,
+   976,
+   1008,
+   1096,
+   1128,
+   1244,
+   1260,
+   1412,
+   1448,
+   1524,
+   1564,
+   1632,
+   1688,
+   1728,
+   1848,
+   1968,
+   2004,
+   2040,
+   2076,
+   2112,
+   2176,
+   2228,
+   2244,
+   2260,
+   2280,
+   2292,
+   2312,
+   2328,
+   2372,
+   2440,
+   2500,
+   2588,
+   2632,
+   2668,
+   2780,
+   2884,
+   2972,
+   3036,
+   3096,
+   3132,
+   3192,
+   3232,
+   3308,
+   3564,
+   3608,
+   3664,
+   3692,
+   3780,
+   3856,
+   3876,
+   3900,
+   3984,
+   4000,
+   4032,
+   4064,
+   4148,
+   4176,
+   4204,
+   4320
+  ],
+  "speaker": "{first}",
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "files_20:11A4",
+  "offset": 4516,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   28
+  ],
+  "speaker": "{first}",
+  "jp": "夏も終わり………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:11B8",
+  "offset": 4536,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   32
+  ],
+  "speaker": "{first}",
+  "jp": "これから、めっきり寒くなる季節。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:11DC",
+  "offset": 4572,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   36
+  ],
+  "speaker": "{first}",
+  "jp": "俺は突然、両親の都合で転校する事に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1202",
+  "offset": 4610,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   40
+  ],
+  "speaker": "{first}",
+  "jp": "なった。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:120E",
+  "offset": 4622,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   52
+  ],
+  "speaker": "{first}",
+  "jp": "あまりに急な話に、驚きはしたが、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1232",
+  "offset": 4658,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   56
+  ],
+  "speaker": "{first}",
+  "jp": "俺自信、反対する気はなかった。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1254",
+  "offset": 4692,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   68
+  ],
+  "speaker": "{first}",
+  "jp": "教師の勧めるままに入った高校は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1278",
+  "offset": 4728,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   72
+  ],
+  "speaker": "{first}",
+  "jp": "よりによって体育会系の{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1292",
+  "offset": 4754,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   76
+  ],
+  "speaker": "{first}",
+  "jp": "男子校だったし。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:12A6",
+  "offset": 4774,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   88
+  ],
+  "speaker": "{first}",
+  "jp": "このまま空しく{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:12B8",
+  "offset": 4792,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   92
+  ],
+  "speaker": "{first}",
+  "jp": "３年間が過ぎていくのかと、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:12D6",
+  "offset": 4822,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   96
+  ],
+  "speaker": "{first}",
+  "jp": "悩んでた時期だったからな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:12F4",
+  "offset": 4852,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   108
+  ],
+  "speaker": "{first}",
+  "jp": "二つ返事で、転校に賛成して、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1314",
+  "offset": 4884,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   112
+  ],
+  "speaker": "{first}",
+  "jp": "結局、俺は今こうして、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:132E",
+  "offset": 4910,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   116
+  ],
+  "speaker": "{first}",
+  "jp": "見知らぬ学校の前にいるわけだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1350",
+  "offset": 4944,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   128
+  ],
+  "speaker": "{first}",
+  "jp": "今度こそ、楽しい高校生活を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:136E",
+  "offset": 4974,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   132
+  ],
+  "speaker": "{first}",
+  "jp": "過ごせるといいけど………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:138A",
+  "offset": 5002,
+  "len": 6,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   148,
+   200,
+   244,
+   504,
+   524,
+   544,
+   608,
+   628,
+   1144,
+   1164,
+   1220,
+   1744,
+   1764,
+   2712,
+   2756,
+   3080,
+   3112,
+   3148,
+   4020,
+   4044,
+   4076,
+   4100,
+   4116
+  ],
+  "jp": "？？？",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1392",
+  "offset": 5010,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   156
+  ],
+  "speaker": "？？？",
+  "jp": "何をしてるのですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:13AA",
+  "offset": 5034,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   168
+  ],
+  "speaker": "{first}",
+  "jp": "えっ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:13B4",
+  "offset": 5044,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   172
+  ],
+  "speaker": "{first}",
+  "jp": "あ、ああ。ちょっと、考え事を………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:13DA",
+  "offset": 5082,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   184
+  ],
+  "speaker": "{first}",
+  "jp": "（ちっちゃい子だな。小学生かな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:13FE",
+  "offset": 5118,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   188
+  ],
+  "speaker": "{first}",
+  "jp": "　でも、たしかこの制服は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:141C",
+  "offset": 5148,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   192
+  ],
+  "speaker": "{first}",
+  "jp": "　中等部だったような気がするけど）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1442",
+  "offset": 5186,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   208
+  ],
+  "speaker": "？？？",
+  "jp": "怪しい人ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1456",
+  "offset": 5206,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   220
+  ],
+  "speaker": "{first}",
+  "jp": "いや、全然怪しくない{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1470",
+  "offset": 5232,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   224
+  ],
+  "speaker": "{first}",
+  "jp": "明日から、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:147E",
+  "offset": 5246,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   228
+  ],
+  "speaker": "{first}",
+  "jp": "ここに通う事になったんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:149C",
+  "offset": 5276,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   232
+  ],
+  "speaker": "{first}",
+  "jp": "一応、高等部の二年生だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:14BA",
+  "offset": 5306,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   252
+  ],
+  "speaker": "？？？",
+  "jp": "では、遥の先輩になるですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:14DA",
+  "offset": 5338,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   256
+  ],
+  "speaker": "？？？",
+  "jp": "遥は、深見遥というです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:14F6",
+  "offset": 5366,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   268
+  ],
+  "speaker": "{first}",
+  "jp": "うん、俺は{last}{first}。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:150A",
+  "offset": 5386,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   272
+  ],
+  "speaker": "{first}",
+  "jp": "よろしくね、遥ちゃん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1524",
+  "offset": 5412,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   280,
+   316,
+   360,
+   464,
+   588,
+   676,
+   1952,
+   2152
+  ],
+  "jp": "遥",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1528",
+  "offset": 5416,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   288,
+   684
+  ],
+  "speaker": "遥",
+  "jp": "はいです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1536",
+  "offset": 5430,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   292
+  ],
+  "speaker": "遥",
+  "jp": "先輩は、この学園に来たのは{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1554",
+  "offset": 5460,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   296
+  ],
+  "speaker": "遥",
+  "jp": "はじめてですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1568",
+  "offset": 5480,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   308,
+   384,
+   2908
+  ],
+  "speaker": "{first}",
+  "jp": "うん、そうだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:157C",
+  "offset": 5500,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   324
+  ],
+  "speaker": "遥",
+  "jp": "では、遥が学園を案内するです♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:159E",
+  "offset": 5534,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   368
+  ],
+  "speaker": "遥",
+  "jp": "先輩は、高等部ですから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:15BA",
+  "offset": 5562,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   372
+  ],
+  "speaker": "遥",
+  "jp": "男子部の校舎に通うですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:15D8",
+  "offset": 5592,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   396
+  ],
+  "speaker": "{first}",
+  "jp": "（エフィカス学園は、中等部、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:15F8",
+  "offset": 5624,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   400
+  ],
+  "speaker": "{first}",
+  "jp": "　高等部、大学部の３つが、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1616",
+  "offset": 5654,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   404
+  ],
+  "speaker": "{first}",
+  "jp": "　１つの敷地内に在る大きな学園だ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:163C",
+  "offset": 5692,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   416
+  ],
+  "speaker": "{first}",
+  "jp": "　ずっと男子禁制だったが、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:165A",
+  "offset": 5722,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   420
+  ],
+  "speaker": "{first}",
+  "jp": "　数年前から、段々と共学に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1678",
+  "offset": 5752,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   424
+  ],
+  "speaker": "{first}",
+  "jp": "　変わっているそうだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1692",
+  "offset": 5778,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   436
+  ],
+  "speaker": "{first}",
+  "jp": "　とはいえ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:16A2",
+  "offset": 5794,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   440
+  ],
+  "speaker": "{first}",
+  "jp": "　完全に共学なのは中等部のみで、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:16C6",
+  "offset": 5830,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   444
+  ],
+  "speaker": "{first}",
+  "jp": "　高等部は男女で校舎が別れてるし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:16EC",
+  "offset": 5868,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   448
+  ],
+  "speaker": "{first}",
+  "jp": "　比率としても圧倒的に女子が多い。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1712",
+  "offset": 5906,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   452
+  ],
+  "speaker": "{first}",
+  "jp": "　大学部はいまだ女子大だそうだし{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1738",
+  "offset": 5944,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   472
+  ],
+  "speaker": "遥",
+  "jp": "でも、遥は男子部に入ったことがない{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:175E",
+  "offset": 5982,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   476
+  ],
+  "speaker": "遥",
+  "jp": "ですから、中等部を案内するです♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1782",
+  "offset": 6018,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   488
+  ],
+  "speaker": "{first}",
+  "jp": "お～い………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1794",
+  "offset": 6036,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   492
+  ],
+  "speaker": "{first}",
+  "jp": "（俺は中学に通うわけでは無いぞ{sigh}）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:17BA",
+  "offset": 6074,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   512
+  ],
+  "speaker": "？？？",
+  "jp": "何をしているのです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:17D2",
+  "offset": 6098,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   532,
+   656
+  ],
+  "speaker": "？？？",
+  "jp": "遥さん、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:17DE",
+  "offset": 6110,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   536
+  ],
+  "speaker": "？？？",
+  "jp": "そろそろ授業が始まりますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:17FE",
+  "offset": 6142,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   552
+  ],
+  "speaker": "？？？",
+  "jp": "それに、あなたは誰ですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:181C",
+  "offset": 6172,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   556
+  ],
+  "speaker": "？？？",
+  "jp": "見たところ、私服のようですが、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:183E",
+  "offset": 6206,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   560
+  ],
+  "speaker": "？？？",
+  "jp": "学校はどうなさったの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1858",
+  "offset": 6232,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   572
+  ],
+  "speaker": "{first}",
+  "jp": "え～っと{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1866",
+  "offset": 6246,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   576
+  ],
+  "speaker": "{first}",
+  "jp": "俺は、明日からここに通う事に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1886",
+  "offset": 6278,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   580
+  ],
+  "speaker": "{first}",
+  "jp": "なりました{last}{first}です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:189E",
+  "offset": 6302,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   596
+  ],
+  "speaker": "遥",
+  "jp": "遥は、先輩を案内してるです{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:18BE",
+  "offset": 6334,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   616
+  ],
+  "speaker": "？？？",
+  "jp": "あら、あなたでしたの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:18D8",
+  "offset": 6360,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   620
+  ],
+  "speaker": "？？？",
+  "jp": "転校生の事は聞いていますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:18F8",
+  "offset": 6392,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   636
+  ],
+  "speaker": "？？？",
+  "jp": "私は、高等部で英語を担当している{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:191C",
+  "offset": 6428,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   640
+  ],
+  "speaker": "？？？",
+  "jp": "倉田まりあです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1930",
+  "offset": 6448,
+  "len": 6,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   648,
+   724,
+   744,
+   776,
+   820,
+   852,
+   892,
+   908,
+   952,
+   988,
+   1048,
+   1072,
+   1108,
+   1180,
+   1200,
+   1324
+  ],
+  "jp": "まりあ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1938",
+  "offset": 6456,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   660
+  ],
+  "speaker": "まりあ",
+  "jp": "彼は私が案内しますから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1954",
+  "offset": 6484,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   664
+  ],
+  "speaker": "まりあ",
+  "jp": "あなたは授業に行きなさい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1972",
+  "offset": 6514,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   688
+  ],
+  "speaker": "遥",
+  "jp": "では先輩、遥は行くですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1990",
+  "offset": 6544,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   712
+  ],
+  "speaker": "{first}",
+  "jp": "ずいぶんと小さな子ですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:19AE",
+  "offset": 6574,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   716
+  ],
+  "speaker": "{first}",
+  "jp": "彼女、中学生なんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:19CA",
+  "offset": 6602,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   732
+  ],
+  "speaker": "まりあ",
+  "jp": "見た目は小さいですけどね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:19E8",
+  "offset": 6632,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   736
+  ],
+  "speaker": "まりあ",
+  "jp": "あれでも天才少女といわれています。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1A0E",
+  "offset": 6670,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   752
+  ],
+  "speaker": "まりあ",
+  "jp": "おそらく、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1A1C",
+  "offset": 6684,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   756
+  ],
+  "speaker": "まりあ",
+  "jp": "あなたよりも学力は上でしょう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1A3E",
+  "offset": 6718,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   768
+  ],
+  "speaker": "{first}",
+  "jp": "ずばっと言いますね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1A56",
+  "offset": 6742,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   784
+  ],
+  "speaker": "まりあ",
+  "jp": "事実です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1A64",
+  "offset": 6756,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   788
+  ],
+  "speaker": "まりあ",
+  "jp": "さ、行きますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1A78",
+  "offset": 6776,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   828
+  ],
+  "speaker": "まりあ",
+  "jp": "ここが、あなたの通う男子部です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1A9C",
+  "offset": 6812,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   832
+  ],
+  "speaker": "まりあ",
+  "jp": "さっ、次に行きますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1AB6",
+  "offset": 6838,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   844
+  ],
+  "speaker": "{first}",
+  "jp": "えっ、もう終わり？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1ACC",
+  "offset": 6860,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   860
+  ],
+  "speaker": "まりあ",
+  "jp": "行きますよ！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1ADC",
+  "offset": 6876,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   900
+  ],
+  "speaker": "まりあ",
+  "jp": "ここが、女子部の校舎です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1AFA",
+  "offset": 6906,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   916
+  ],
+  "speaker": "まりあ",
+  "jp": "校舎も性別も違いますが、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1B16",
+  "offset": 6934,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   920
+  ],
+  "speaker": "まりあ",
+  "jp": "同じ高校生同士、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1B2A",
+  "offset": 6954,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   924
+  ],
+  "speaker": "まりあ",
+  "jp": "仲良くしてくださいね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1B44",
+  "offset": 6980,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   936
+  ],
+  "speaker": "{first}",
+  "jp": "なんで、校舎が別れてるんですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1B68",
+  "offset": 7016,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   940
+  ],
+  "speaker": "{first}",
+  "jp": "クラスが同じの方が、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1B80",
+  "offset": 7040,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   944
+  ],
+  "speaker": "{first}",
+  "jp": "仲良くできると思うけど？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1B9C",
+  "offset": 7068,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   960
+  ],
+  "speaker": "まりあ",
+  "jp": "今の男女比のまま、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1BB2",
+  "offset": 7090,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   964
+  ],
+  "speaker": "まりあ",
+  "jp": "同じクラスにしたら、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1BCA",
+  "offset": 7114,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   968
+  ],
+  "speaker": "まりあ",
+  "jp": "どうなると思いますか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1BE4",
+  "offset": 7140,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   980
+  ],
+  "speaker": "{first}",
+  "jp": "そりゃあ、天国？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1BF8",
+  "offset": 7160,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   996
+  ],
+  "speaker": "まりあ",
+  "jp": "あなた、なかなか大物ですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1C18",
+  "offset": 7192,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1000
+  ],
+  "speaker": "まりあ",
+  "jp": "ですが、現実は厳しいですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1C38",
+  "offset": 7224,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1012
+  ],
+  "speaker": "{first}",
+  "jp": "へえ～………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1C48",
+  "offset": 7240,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1056
+  ],
+  "speaker": "まりあ",
+  "jp": "美術室や音楽室など、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1C60",
+  "offset": 7264,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1060
+  ],
+  "speaker": "まりあ",
+  "jp": "必要なものはすべて、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1C78",
+  "offset": 7288,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1064
+  ],
+  "speaker": "まりあ",
+  "jp": "この校舎にそろっています。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1C96",
+  "offset": 7318,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1080
+  ],
+  "speaker": "まりあ",
+  "jp": "ですからそれらの部屋を使うときは、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1CBC",
+  "offset": 7356,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1084
+  ],
+  "speaker": "まりあ",
+  "jp": "こちらの校舎に移動することに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1CDC",
+  "offset": 7388,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1088
+  ],
+  "speaker": "まりあ",
+  "jp": "なります。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1CEA",
+  "offset": 7402,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1100
+  ],
+  "speaker": "{first}",
+  "jp": "男子部のほうには何があるんです？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1D0E",
+  "offset": 7438,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1116
+  ],
+  "speaker": "まりあ",
+  "jp": "あれはプレハブのようなものです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1D32",
+  "offset": 7474,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1120
+  ],
+  "speaker": "まりあ",
+  "jp": "教室以外は、何もありません。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1D52",
+  "offset": 7506,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1132
+  ],
+  "speaker": "{first}",
+  "jp": "そうですか………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1D66",
+  "offset": 7526,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1152
+  ],
+  "speaker": "？？？",
+  "jp": "あっれ～、誰、それ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1D7E",
+  "offset": 7550,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1172
+  ],
+  "speaker": "？？？",
+  "jp": "誰かの父兄さん？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1D92",
+  "offset": 7570,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1188
+  ],
+  "speaker": "まりあ",
+  "jp": "深見さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1DA0",
+  "offset": 7584,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1192
+  ],
+  "speaker": "まりあ",
+  "jp": "人に対して「それ」とはなんですか！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1DC6",
+  "offset": 7622,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1208
+  ],
+  "speaker": "まりあ",
+  "jp": "彼は明日からここに通う生徒です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1DEA",
+  "offset": 7658,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1212
+  ],
+  "speaker": "まりあ",
+  "jp": "あなたと同じ、２年生ですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1E0A",
+  "offset": 7690,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1228,
+   1436
+  ],
+  "speaker": "？？？",
+  "jp": "そうなんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1E1A",
+  "offset": 7706,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1232
+  ],
+  "speaker": "？？？",
+  "jp": "ボクは深見柊子だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1E32",
+  "offset": 7730,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1236
+  ],
+  "speaker": "？？？",
+  "jp": "よろしくね♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1E42",
+  "offset": 7746,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1248
+  ],
+  "speaker": "{first}",
+  "jp": "{last}{first}です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1E50",
+  "offset": 7760,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1252
+  ],
+  "speaker": "{first}",
+  "jp": "よろしくね、深見さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1E6A",
+  "offset": 7786,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1264
+  ],
+  "speaker": "{first}",
+  "jp": "（あれ………深見？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1E80",
+  "offset": 7808,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1268
+  ],
+  "speaker": "{first}",
+  "jp": "　さっきの子も、深見だったな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1EA2",
+  "offset": 7842,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1272
+  ],
+  "speaker": "{first}",
+  "jp": "　そんなに多い名字なのかな？）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1EC4",
+  "offset": 7876,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   1280,
+   1300,
+   1356,
+   1396,
+   1428,
+   1548,
+   1592,
+   1612,
+   1648,
+   1672,
+   1704,
+   1788,
+   1812,
+   1900,
+   1984,
+   2020,
+   2060,
+   2088,
+   2128,
+   2460,
+   2484,
+   2544,
+   2564,
+   2612,
+   2648,
+   2732,
+   2816,
+   2864,
+   2900,
+   2988,
+   3528,
+   3548,
+   3588,
+   3624
+  ],
+  "jp": "柊子",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1ECA",
+  "offset": 7882,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1288
+  ],
+  "speaker": "柊子",
+  "jp": "ボクの事は柊子でいいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1EE6",
+  "offset": 7910,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1308
+  ],
+  "speaker": "柊子",
+  "jp": "それよりさ、転校生なんでしょ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1F08",
+  "offset": 7944,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1312
+  ],
+  "speaker": "柊子",
+  "jp": "ボクが案内してあげるよ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1F24",
+  "offset": 7972,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1332
+  ],
+  "speaker": "まりあ",
+  "jp": "そうですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1F34",
+  "offset": 7988,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1336
+  ],
+  "speaker": "まりあ",
+  "jp": "同年代のほうがやりやすいでしょう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1F5A",
+  "offset": 8026,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1340
+  ],
+  "speaker": "まりあ",
+  "jp": "では、お願いしますよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1F74",
+  "offset": 8052,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1364
+  ],
+  "speaker": "柊子",
+  "jp": "さぁ、行こう♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1F86",
+  "offset": 8070,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1404
+  ],
+  "speaker": "柊子",
+  "jp": "ねえ、どうして転校してきたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1FA8",
+  "offset": 8104,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1416
+  ],
+  "speaker": "{first}",
+  "jp": "親が転勤した都合で、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1FC0",
+  "offset": 8128,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1420
+  ],
+  "speaker": "{first}",
+  "jp": "俺も転校したんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1FD8",
+  "offset": 8152,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1440
+  ],
+  "speaker": "柊子",
+  "jp": "前の学校って、どんな所だったの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:1FFC",
+  "offset": 8188,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1452
+  ],
+  "speaker": "{first}",
+  "jp": "前の学校か…………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2012",
+  "offset": 8210,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   1464,
+   1484,
+   1504,
+   2396,
+   2416
+  ],
+  "jp": "男",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2016",
+  "offset": 8214,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1468
+  ],
+  "speaker": "男",
+  "jp": "我らがタチバラ高校は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2030",
+  "offset": 8240,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1472
+  ],
+  "speaker": "男",
+  "jp": "女人禁制じゃぁ～！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2048",
+  "offset": 8264,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1476,
+   1496,
+   1512,
+   2408,
+   2428
+  ],
+  "speaker": "男",
+  "jp": "がははははははははは！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2066",
+  "offset": 8294,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1488
+  ],
+  "speaker": "男",
+  "jp": "先輩の命令には絶対服従じゃい！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2088",
+  "offset": 8328,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1492
+  ],
+  "speaker": "男",
+  "jp": "パン買って来いや～！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:20A4",
+  "offset": 8356,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1508
+  ],
+  "speaker": "男",
+  "jp": "男は筋肉じゃぁーーー！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:20C0",
+  "offset": 8384,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1528
+  ],
+  "speaker": "{first}",
+  "jp": "前の学校は、体育会系の男子校でね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:20E6",
+  "offset": 8422,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1532
+  ],
+  "speaker": "{first}",
+  "jp": "そりゃあもう、男の匂いが充満した、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:210C",
+  "offset": 8460,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1536
+  ],
+  "speaker": "{first}",
+  "jp": "無法地帯だったよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2122",
+  "offset": 8482,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1556
+  ],
+  "speaker": "柊子",
+  "jp": "面白そうじゃない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2138",
+  "offset": 8504,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1568
+  ],
+  "speaker": "{first}",
+  "jp": "いや、全然{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2148",
+  "offset": 8520,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1572
+  ],
+  "speaker": "{first}",
+  "jp": "右を向いても左を向いても、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2166",
+  "offset": 8550,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1576
+  ],
+  "speaker": "{first}",
+  "jp": "男しかいない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2178",
+  "offset": 8568,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1580
+  ],
+  "speaker": "{first}",
+  "jp": "異常な世界だよ、あれは。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2194",
+  "offset": 8596,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1600
+  ],
+  "speaker": "柊子",
+  "jp": "ふう～ん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:21A2",
+  "offset": 8610,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1604
+  ],
+  "speaker": "柊子",
+  "jp": "でも、ここも似たようなものだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:21C6",
+  "offset": 8646,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1620
+  ],
+  "speaker": "柊子",
+  "jp": "基本的には、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:21D6",
+  "offset": 8662,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1624
+  ],
+  "speaker": "柊子",
+  "jp": "女の子しかいないからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:21F2",
+  "offset": 8690,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1636
+  ],
+  "speaker": "{first}",
+  "jp": "男子部から、遊びに来るような人は{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2216",
+  "offset": 8726,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1640
+  ],
+  "speaker": "{first}",
+  "jp": "いないの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2224",
+  "offset": 8740,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1656
+  ],
+  "speaker": "柊子",
+  "jp": "そんな勇者はいないよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:223E",
+  "offset": 8766,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1660
+  ],
+  "speaker": "柊子",
+  "jp": "基本的には男子校と女子校が、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:225E",
+  "offset": 8798,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1664
+  ],
+  "speaker": "柊子",
+  "jp": "１つの敷地に在るようなものかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2282",
+  "offset": 8834,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1680
+  ],
+  "speaker": "柊子",
+  "jp": "ほとんど、お互いの交流はないの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:22A6",
+  "offset": 8870,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1692
+  ],
+  "speaker": "{first}",
+  "jp": "（そ、それは嫌だ………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:22C2",
+  "offset": 8898,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1696
+  ],
+  "speaker": "{first}",
+  "jp": "　俺は、勇者になろう！！！）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:22E2",
+  "offset": 8930,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1712
+  ],
+  "speaker": "柊子",
+  "jp": "どうしたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:22F2",
+  "offset": 8946,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1716
+  ],
+  "speaker": "柊子",
+  "jp": "何かを決意したような目を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:230E",
+  "offset": 8974,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1720
+  ],
+  "speaker": "柊子",
+  "jp": "してるけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:231E",
+  "offset": 8990,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1732
+  ],
+  "speaker": "{first}",
+  "jp": "いや、なんでもない。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2336",
+  "offset": 9014,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1752
+  ],
+  "speaker": "？？？",
+  "jp": "あれ、柊子？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2346",
+  "offset": 9030,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1772
+  ],
+  "speaker": "？？？",
+  "jp": "誰、それ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2354",
+  "offset": 9044,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1776
+  ],
+  "speaker": "？？？",
+  "jp": "従兄弟？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2360",
+  "offset": 9056,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1780
+  ],
+  "speaker": "？？？",
+  "jp": "それとも、拾ったの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2378",
+  "offset": 9080,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1796
+  ],
+  "speaker": "柊子",
+  "jp": "あ、紹介するよ。　彼は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2394",
+  "offset": 9108,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1800
+  ],
+  "speaker": "柊子",
+  "jp": "転校生の{last}{first}君。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:23A8",
+  "offset": 9128,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1804
+  ],
+  "speaker": "柊子",
+  "jp": "今、学校を案内してるの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:23C4",
+  "offset": 9156,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1820
+  ],
+  "speaker": "柊子",
+  "jp": "こっちは朱美。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:23D6",
+  "offset": 9174,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1824
+  ],
+  "speaker": "柊子",
+  "jp": "同級生なんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:23E8",
+  "offset": 9192,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   1832,
+   1860,
+   2956,
+   3012,
+   3708,
+   3732,
+   3756,
+   3792,
+   3808
+  ],
+  "jp": "朱美",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:23EE",
+  "offset": 9198,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1840
+  ],
+  "speaker": "朱美",
+  "jp": "よろしくね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:23FE",
+  "offset": 9214,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1852
+  ],
+  "speaker": "{first}",
+  "jp": "こちらこそよろしく。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2416",
+  "offset": 9238,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1868
+  ],
+  "speaker": "朱美",
+  "jp": "それじゃ、あたしは用事があるから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:243C",
+  "offset": 9276,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1872
+  ],
+  "speaker": "朱美",
+  "jp": "今度、暇なときにでも、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2456",
+  "offset": 9302,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1876
+  ],
+  "speaker": "朱美",
+  "jp": "遊びに来てね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2468",
+  "offset": 9320,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1908
+  ],
+  "speaker": "柊子",
+  "jp": "それじゃ、次に行こう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2482",
+  "offset": 9346,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1960
+  ],
+  "speaker": "遥",
+  "jp": "あっ、先輩です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2496",
+  "offset": 9366,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1972
+  ],
+  "speaker": "{first}",
+  "jp": "やあ、遥ちゃん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:24AA",
+  "offset": 9386,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1992
+  ],
+  "speaker": "柊子",
+  "jp": "あれ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:24B4",
+  "offset": 9396,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1996
+  ],
+  "speaker": "柊子",
+  "jp": "遥を知ってるの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:24C8",
+  "offset": 9416,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2008
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、今日、校門で会ったんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:24EC",
+  "offset": 9452,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2012
+  ],
+  "speaker": "{first}",
+  "jp": "そういえば、名字が一緒だけど？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:250E",
+  "offset": 9486,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2028,
+   2136
+  ],
+  "speaker": "柊子",
+  "jp": "うん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2518",
+  "offset": 9496,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2032
+  ],
+  "speaker": "柊子",
+  "jp": "遥は、ボクの妹だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2530",
+  "offset": 9520,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2044
+  ],
+  "speaker": "{first}",
+  "jp": "へえ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:253E",
+  "offset": 9534,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2048
+  ],
+  "speaker": "{first}",
+  "jp": "（似てない姉妹だなぁ……）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:255C",
+  "offset": 9564,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2068
+  ],
+  "speaker": "柊子",
+  "jp": "あっ、そろそろ、行かないと{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:257C",
+  "offset": 9596,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2080
+  ],
+  "speaker": "{first}",
+  "jp": "うん、大体わかったから大丈夫。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:259E",
+  "offset": 9630,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2096
+  ],
+  "speaker": "柊子",
+  "jp": "そお？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:25A8",
+  "offset": 9640,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2100
+  ],
+  "speaker": "柊子",
+  "jp": "ねえ、明日から、普通に登校だよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:25CE",
+  "offset": 9678,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2104
+  ],
+  "speaker": "柊子",
+  "jp": "昼とか放課後にでも、遊びに来てよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:25F4",
+  "offset": 9716,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2116
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、そうさせてもらうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2612",
+  "offset": 9746,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2140
+  ],
+  "speaker": "柊子",
+  "jp": "それじゃ、明日ね～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:262A",
+  "offset": 9770,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2160
+  ],
+  "speaker": "遥",
+  "jp": "それでは、遥も行くですね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2648",
+  "offset": 9800,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2180
+  ],
+  "speaker": "{first}",
+  "jp": "明日から新しい学園生活か………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:266A",
+  "offset": 9834,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2184
+  ],
+  "speaker": "{first}",
+  "jp": "よし、がんばろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2680",
+  "offset": 9856,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2232
+  ],
+  "speaker": "{first}",
+  "jp": "う～ん………………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2696",
+  "offset": 9878,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2248
+  ],
+  "speaker": "{first}",
+  "jp": "もう起きる時間か………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:26B0",
+  "offset": 9904,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2264
+  ],
+  "speaker": "{first}",
+  "jp": "はいはい…………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:26C4",
+  "offset": 9924,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2284
+  ],
+  "speaker": "{first}",
+  "jp": "…………………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:26D6",
+  "offset": 9942,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2296
+  ],
+  "speaker": "{first}",
+  "jp": "ここは………何処だ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:26EE",
+  "offset": 9966,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2300
+  ],
+  "speaker": "{first}",
+  "jp": "そうだ、俺の新しい部屋だよ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:270E",
+  "offset": 9998,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2304
+  ],
+  "speaker": "{first}",
+  "jp": "慌ただしく引越ししたからなぁ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2734",
+  "offset": 10036,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2316
+  ],
+  "speaker": "{first}",
+  "jp": "まぁ、もうしばらくも生活すれば、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2758",
+  "offset": 10072,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2320
+  ],
+  "speaker": "{first}",
+  "jp": "次第に慣れていくさ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2770",
+  "offset": 10096,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2332
+  ],
+  "speaker": "{first}",
+  "jp": "おっと、いいかげん、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2788",
+  "offset": 10120,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2336
+  ],
+  "speaker": "{first}",
+  "jp": "学校に行かないと。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:279E",
+  "offset": 10142,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2376
+  ],
+  "speaker": "{first}",
+  "jp": "今日から学校か。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:27B2",
+  "offset": 10162,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2380
+  ],
+  "speaker": "{first}",
+  "jp": "不安と期待でドキドキだな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:27D0",
+  "offset": 10192,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2384
+  ],
+  "speaker": "{first}",
+  "jp": "自己紹介とか、するんだろうか………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:27F6",
+  "offset": 10230,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2400
+  ],
+  "speaker": "男",
+  "jp": "我ら、タチバラ高校の自己紹介は、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:281A",
+  "offset": 10266,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2404
+  ],
+  "speaker": "男",
+  "jp": "全員裸で挨拶じゃーい！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2836",
+  "offset": 10294,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2420
+  ],
+  "speaker": "男",
+  "jp": "声がちいさーい！！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2850",
+  "offset": 10320,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2424
+  ],
+  "speaker": "男",
+  "jp": "罰として１０ｋｍ走ってこいや！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2874",
+  "offset": 10356,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2444
+  ],
+  "speaker": "{first}",
+  "jp": "………嫌なことを思い出した{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2894",
+  "offset": 10388,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2468
+  ],
+  "speaker": "柊子",
+  "jp": "おっはよ～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:28A4",
+  "offset": 10404,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2472
+  ],
+  "speaker": "柊子",
+  "jp": "今日から登校するんだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:28C0",
+  "offset": 10432,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2492
+  ],
+  "speaker": "柊子",
+  "jp": "ねぇ、緊張してる？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:28D6",
+  "offset": 10454,
+  "len": 14,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   2508
+  ],
+  "jp": "緊張しまくり{sigh}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:28E6",
+  "offset": 10470,
+  "len": 8,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   2512
+  ],
+  "jp": "全然平気",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:28F0",
+  "offset": 10480,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2552
+  ],
+  "speaker": "柊子",
+  "jp": "やっぱり♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:28FE",
+  "offset": 10494,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2572
+  ],
+  "speaker": "柊子",
+  "jp": "でも、そんなに緊張しなくても{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:291E",
+  "offset": 10526,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2576
+  ],
+  "speaker": "柊子",
+  "jp": "大丈夫だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:292E",
+  "offset": 10542,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2580
+  ],
+  "speaker": "柊子",
+  "jp": "さぁ、早く行こうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2946",
+  "offset": 10566,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2592,
+   2672,
+   3568
+  ],
+  "speaker": "{first}",
+  "jp": "ああ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2950",
+  "offset": 10576,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2620
+  ],
+  "speaker": "柊子",
+  "jp": "ホントに～♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2960",
+  "offset": 10592,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2624
+  ],
+  "speaker": "柊子",
+  "jp": "体、がちがちだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2976",
+  "offset": 10614,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2636
+  ],
+  "speaker": "{first}",
+  "jp": "そ、そう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2984",
+  "offset": 10628,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2640
+  ],
+  "speaker": "{first}",
+  "jp": "ちょっと、ドキドキしてるかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:29A6",
+  "offset": 10662,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2656
+  ],
+  "speaker": "柊子",
+  "jp": "緊張しなくても平気だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:29C2",
+  "offset": 10690,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2660
+  ],
+  "speaker": "柊子",
+  "jp": "さぁ、行こう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:29D4",
+  "offset": 10708,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2720
+  ],
+  "speaker": "？？？",
+  "jp": "あら、仲良く登校？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:29EA",
+  "offset": 10730,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2724
+  ],
+  "speaker": "？？？",
+  "jp": "柊子にしては、珍しいわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2A08",
+  "offset": 10760,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2740
+  ],
+  "speaker": "柊子",
+  "jp": "あっ、恵姉さん{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2A1C",
+  "offset": 10780,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2744
+  ],
+  "speaker": "柊子",
+  "jp": "彼が、きのう話した転校生だよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2A3E",
+  "offset": 10814,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2748
+  ],
+  "speaker": "柊子",
+  "jp": "今日から、登校なんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2A58",
+  "offset": 10840,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2764
+  ],
+  "speaker": "？？？",
+  "jp": "ふぅん…………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2A6A",
+  "offset": 10858,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2768
+  ],
+  "speaker": "？？？",
+  "jp": "はじめまして。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2A7C",
+  "offset": 10876,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2772
+  ],
+  "speaker": "？？？",
+  "jp": "柊子の姉の、恵です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2A94",
+  "offset": 10900,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2784
+  ],
+  "speaker": "{first}",
+  "jp": "あ、は、はじめまして。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2AAE",
+  "offset": 10926,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2788
+  ],
+  "speaker": "{first}",
+  "jp": "（奇麗な人だな………）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2AC8",
+  "offset": 10952,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   2796,
+   2832
+  ],
+  "jp": "恵",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2ACC",
+  "offset": 10956,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2804
+  ],
+  "speaker": "恵",
+  "jp": "妹は見ての通りおてんばだけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2AEE",
+  "offset": 10990,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2808
+  ],
+  "speaker": "恵",
+  "jp": "仲良くしてあげてね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2B06",
+  "offset": 11014,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2824
+  ],
+  "speaker": "柊子",
+  "jp": "恵姉さん{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2B14",
+  "offset": 11028,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2840
+  ],
+  "speaker": "恵",
+  "jp": "それじゃ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2B22",
+  "offset": 11042,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2872
+  ],
+  "speaker": "柊子",
+  "jp": "め、恵姉さんのいうことは、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2B40",
+  "offset": 11072,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2876
+  ],
+  "speaker": "柊子",
+  "jp": "気にしないでね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2B54",
+  "offset": 11092,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2888
+  ],
+  "speaker": "{first}",
+  "jp": "あ、ああ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2B62",
+  "offset": 11106,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2892
+  ],
+  "speaker": "{first}",
+  "jp": "それにしても、３人姉妹なんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2B84",
+  "offset": 11140,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2912
+  ],
+  "speaker": "柊子",
+  "jp": "みんな、エフィカス学園に{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2BA0",
+  "offset": 11168,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2916
+  ],
+  "speaker": "柊子",
+  "jp": "通ってるんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2BB2",
+  "offset": 11186,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2964
+  ],
+  "speaker": "朱美",
+  "jp": "あっ、おはよ～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2BC6",
+  "offset": 11206,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2976
+  ],
+  "speaker": "{first}",
+  "jp": "おはよう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2BD4",
+  "offset": 11220,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2996
+  ],
+  "speaker": "柊子",
+  "jp": "それじゃ、ボク達は向こうだから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2BF8",
+  "offset": 11256,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3000
+  ],
+  "speaker": "柊子",
+  "jp": "昼休みにでも、遊びに来てね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2C18",
+  "offset": 11288,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3020
+  ],
+  "speaker": "朱美",
+  "jp": "じゃね♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2C24",
+  "offset": 11300,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3040
+  ],
+  "speaker": "{first}",
+  "jp": "さて、俺はあっちか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2C3C",
+  "offset": 11324,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3088
+  ],
+  "speaker": "？？？",
+  "jp": "おや、見なれない顔だね？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2C58",
+  "offset": 11352,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3100
+  ],
+  "speaker": "{first}",
+  "jp": "え、え～と………転校生です{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2C78",
+  "offset": 11384,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3104
+  ],
+  "speaker": "{first}",
+  "jp": "（だ、誰だ？）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2C8A",
+  "offset": 11402,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3120
+  ],
+  "speaker": "？？？",
+  "jp": "転校生ってことは………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2CA4",
+  "offset": 11428,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3124
+  ],
+  "speaker": "？？？",
+  "jp": "{last}{first}だね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2CB2",
+  "offset": 11442,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3136
+  ],
+  "speaker": "{first}",
+  "jp": "よくご存知で{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2CC4",
+  "offset": 11460,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3156
+  ],
+  "speaker": "？？？",
+  "jp": "この学園で、あたしにわからないこと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2CEA",
+  "offset": 11498,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3160
+  ],
+  "speaker": "？？？",
+  "jp": "はないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2CF8",
+  "offset": 11512,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   3168,
+   3216,
+   3248,
+   3272
+  ],
+  "jp": "悦子",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2CFE",
+  "offset": 11518,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3176
+  ],
+  "speaker": "悦子",
+  "jp": "おっとあたしゃ、ここで用務員を{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2D20",
+  "offset": 11552,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3180
+  ],
+  "speaker": "悦子",
+  "jp": "やってる市井悦子ってもんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2D42",
+  "offset": 11586,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3184
+  ],
+  "speaker": "悦子",
+  "jp": "よろしく。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2D50",
+  "offset": 11600,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3196
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、用務員のおばさんでしたか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2D74",
+  "offset": 11636,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3224
+  ],
+  "speaker": "悦子",
+  "jp": "あたしゃ、まだ２８だよ！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2D94",
+  "offset": 11668,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3236
+  ],
+  "speaker": "{first}",
+  "jp": "は、はい………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2DA6",
+  "offset": 11686,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3256
+  ],
+  "speaker": "悦子",
+  "jp": "まっ、それはそうとして、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2DC2",
+  "offset": 11714,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3260
+  ],
+  "speaker": "悦子",
+  "jp": "転校したばかりじゃ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2DDA",
+  "offset": 11738,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3264
+  ],
+  "speaker": "悦子",
+  "jp": "知らないことも多いだろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2DF8",
+  "offset": 11768,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3280
+  ],
+  "speaker": "悦子",
+  "jp": "聞きたいことがあったら、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2E14",
+  "offset": 11796,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3284
+  ],
+  "speaker": "悦子",
+  "jp": "いつでも来なよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2E28",
+  "offset": 11816,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3288
+  ],
+  "speaker": "悦子",
+  "jp": "じゃぁね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2E36",
+  "offset": 11830,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3312
+  ],
+  "speaker": "{first}",
+  "jp": "おっと、急ごう{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2E4A",
+  "offset": 11850,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3536
+  ],
+  "speaker": "柊子",
+  "jp": "あ、来た来た。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2E5C",
+  "offset": 11868,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3556
+  ],
+  "speaker": "柊子",
+  "jp": "絶対に、来ると思ってたよ♪",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2E78",
+  "offset": 11896,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3572
+  ],
+  "speaker": "{first}",
+  "jp": "それにしても、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2E8A",
+  "offset": 11914,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3576
+  ],
+  "speaker": "{first}",
+  "jp": "この校舎は女の子ばっかりだね{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2EAC",
+  "offset": 11948,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3596
+  ],
+  "speaker": "柊子",
+  "jp": "でしょ？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2EB8",
+  "offset": 11960,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3600
+  ],
+  "speaker": "柊子",
+  "jp": "でも、気兼ねなく来てよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2ED6",
+  "offset": 11990,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3612
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、そうするよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2EEC",
+  "offset": 12012,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3632
+  ],
+  "speaker": "柊子",
+  "jp": "うん、楽しみにしてるよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F08",
+  "offset": 12040,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3636
+  ],
+  "speaker": "柊子",
+  "jp": "まったねー♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F18",
+  "offset": 12056,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3672
+  ],
+  "speaker": "{first}",
+  "jp": "あ……たしか",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F26",
+  "offset": 12070,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3680
+  ],
+  "speaker": "{first}",
+  "jp": "だよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F32",
+  "offset": 12082,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3684
+  ],
+  "speaker": "{first}",
+  "jp": "柊子に用事？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F42",
+  "offset": 12098,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3696
+  ],
+  "speaker": "{first}",
+  "jp": "いや、朱美さんに会いに来たんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F66",
+  "offset": 12134,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3716
+  ],
+  "speaker": "朱美",
+  "jp": "あたしに？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F74",
+  "offset": 12148,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3720
+  ],
+  "speaker": "朱美",
+  "jp": "悪い気はしないわね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2F8C",
+  "offset": 12172,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3740
+  ],
+  "speaker": "朱美",
+  "jp": "ここは女の子ばっかりでしょ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2FAC",
+  "offset": 12204,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3744
+  ],
+  "speaker": "朱美",
+  "jp": "悪くはないけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2FC0",
+  "offset": 12224,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3748
+  ],
+  "speaker": "朱美",
+  "jp": "面白味にかけるのよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2FDA",
+  "offset": 12250,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3764
+  ],
+  "speaker": "朱美",
+  "jp": "ちょっと用があるから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:2FF4",
+  "offset": 12276,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3768
+  ],
+  "speaker": "朱美",
+  "jp": "そろそろ行くけど、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:300A",
+  "offset": 12298,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3772
+  ],
+  "speaker": "朱美",
+  "jp": "また遊びに来てよね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3022",
+  "offset": 12322,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3784
+  ],
+  "speaker": "{first}",
+  "jp": "ああ。",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:302A",
+  "offset": 12330,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3800
+  ],
+  "speaker": "朱美",
+  "jp": "あっ、それと。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:303C",
+  "offset": 12348,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3816
+  ],
+  "speaker": "朱美",
+  "jp": "同学年なんだしさ、あたしのことは、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3062",
+  "offset": 12386,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3820
+  ],
+  "speaker": "朱美",
+  "jp": "朱美って呼んでくれていいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3082",
+  "offset": 12418,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3824
+  ],
+  "speaker": "朱美",
+  "jp": "それじゃね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3092",
+  "offset": 12434,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3860
+  ],
+  "speaker": "{first}",
+  "jp": "あれ、ポストに何か入ってら？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:30B2",
+  "offset": 12466,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3864
+  ],
+  "speaker": "{first}",
+  "jp": "………なんだ、ピザ屋のチラシか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:30D6",
+  "offset": 12502,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3868
+  ],
+  "speaker": "{first}",
+  "jp": "どれどれ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:30E8",
+  "offset": 12520,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3880
+  ],
+  "speaker": "{first}",
+  "jp": "「臨時アルバイト募集{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3100",
+  "offset": 12544,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3884
+  ],
+  "speaker": "{first}",
+  "jp": "　３：００～９：００過ぎまで。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3122",
+  "offset": 12578,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3888
+  ],
+  "speaker": "{first}",
+  "jp": "　１時間１０００円。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:313A",
+  "offset": 12602,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3892
+  ],
+  "speaker": "{first}",
+  "jp": "　登録すればその日から働けます。」{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3160",
+  "offset": 12640,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3904
+  ],
+  "speaker": "{first}",
+  "jp": "………バイトねぇ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3176",
+  "offset": 12662,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3908
+  ],
+  "speaker": "{first}",
+  "jp": "小遣いだけじゃ心もとないし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3196",
+  "offset": 12694,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3912
+  ],
+  "speaker": "{first}",
+  "jp": "とりあえず、明日にでも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:31B0",
+  "offset": 12720,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3916
+  ],
+  "speaker": "{first}",
+  "jp": "登録してみようかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:31C8",
+  "offset": 12744,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3988
+  ],
+  "speaker": "{first}",
+  "jp": "ここがチラシにあったピザ屋か。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:31EA",
+  "offset": 12778,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4004
+  ],
+  "speaker": "{first}",
+  "jp": "すみませーん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:31FC",
+  "offset": 12796,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4008
+  ],
+  "speaker": "{first}",
+  "jp": "バイトの募集をみてきたんですが……{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3222",
+  "offset": 12834,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4024
+  ],
+  "speaker": "？？？",
+  "jp": "おお、バイト希望の人かい？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3240",
+  "offset": 12864,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4036
+  ],
+  "speaker": "{first}",
+  "jp": "ええ、まあ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3250",
+  "offset": 12880,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4048
+  ],
+  "speaker": "？？？",
+  "jp": "そいつはありがたい！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3268",
+  "offset": 12904,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4052
+  ],
+  "speaker": "？？？",
+  "jp": "今、猫の手も借りたい状態なんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:328C",
+  "offset": 12940,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4056
+  ],
+  "speaker": "？？？",
+  "jp": "早速はじめてくれ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:32A2",
+  "offset": 12962,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4068
+  ],
+  "speaker": "{first}",
+  "jp": "えっ！今からですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:32BA",
+  "offset": 12986,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4080
+  ],
+  "speaker": "？？？",
+  "jp": "ああ、よろしく頼むよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:32D4",
+  "offset": 13012,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4104
+  ],
+  "speaker": "？？？",
+  "jp": "おつかれさま。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:32E6",
+  "offset": 13030,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4108
+  ],
+  "speaker": "？？？",
+  "jp": "大変だっただろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:32FC",
+  "offset": 13052,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4120
+  ],
+  "speaker": "？？？",
+  "jp": "そうそう、自己紹介がまだだったな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3322",
+  "offset": 13090,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4124
+  ],
+  "speaker": "？？？",
+  "jp": "俺は中村彰義。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3334",
+  "offset": 13108,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4128
+  ],
+  "speaker": "？？？",
+  "jp": "一応、チーフをやってる。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3350",
+  "offset": 13136,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   4136,
+   4160,
+   4188
+  ],
+  "jp": "中村",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3356",
+  "offset": 13142,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4140
+  ],
+  "speaker": "中村",
+  "jp": "よろしくな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3366",
+  "offset": 13158,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4152
+  ],
+  "speaker": "{first}",
+  "jp": "はい、よろしくお願いします。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3386",
+  "offset": 13190,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4164
+  ],
+  "speaker": "中村",
+  "jp": "時間は３時から９時過ぎまでだから、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:33AC",
+  "offset": 13228,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4168
+  ],
+  "speaker": "中村",
+  "jp": "これからもよろしく頼むよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:33CA",
+  "offset": 13258,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4180
+  ],
+  "speaker": "{first}",
+  "jp": "はーい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:33D6",
+  "offset": 13270,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4192
+  ],
+  "speaker": "中村",
+  "jp": "そうだ、休日は１０時から{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:33F2",
+  "offset": 13298,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4196
+  ],
+  "speaker": "中村",
+  "jp": "バイトできるからな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:340A",
+  "offset": 13322,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4208
+  ],
+  "speaker": "{first}",
+  "jp": "はい、わかりました。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3422",
+  "offset": 13346,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4264
+  ],
+  "speaker": "{first}",
+  "jp": "{first}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:342A",
+  "offset": 13354,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4276
+  ],
+  "speaker": "{first}",
+  "jp": "{last}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3432",
+  "offset": 13362,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4292
+  ],
+  "speaker": "{first}",
+  "jp": "{first}くん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:343A",
+  "offset": 13370,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4308,
+   4392
+  ],
+  "speaker": "{first}",
+  "jp": "{full}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "files_20:343E",
+  "offset": 13374,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4336,
+   4348,
+   4376,
+   4404,
+   4496,
+   4504
+  ],
+  "speaker": "{first}",
+  "jp": "{last}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3444",
+  "offset": 13380,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4364,
+   4416
+  ],
+  "speaker": "{first}",
+  "jp": "{first}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:344A",
+  "offset": 13386,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4432
+  ],
+  "speaker": "{first}",
+  "jp": "{first}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3452",
+  "offset": 13394,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4444,
+   4484
+  ],
+  "speaker": "{first}",
+  "jp": "先輩",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3458",
+  "offset": 13400,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4460
+  ],
+  "speaker": "{first}",
+  "jp": "お兄ちゃん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_20:3464",
+  "offset": 13412,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4472
+  ],
+  "speaker": "{first}",
+  "jp": "{last}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]

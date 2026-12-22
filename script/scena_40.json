@@ -1,0 +1,4139 @@
+[
+ {
+  "id": "scena_40:10AC",
+  "offset": 4268,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x42",
+   "0x43"
+  ],
+  "refs": [
+   40,
+   104,
+   148,
+   196,
+   252,
+   308,
+   348,
+   396,
+   448,
+   504,
+   548,
+   624,
+   692,
+   772,
+   824,
+   868,
+   912,
+   976,
+   1048,
+   1104,
+   1148,
+   1192,
+   1252,
+   1332,
+   1384,
+   1432,
+   1476,
+   1524,
+   1560,
+   1668,
+   1836,
+   1900,
+   1952,
+   1980,
+   2040,
+   2340,
+   2360,
+   2428,
+   2464,
+   2480,
+   2780,
+   3032,
+   3372,
+   3864,
+   4076
+  ],
+  "speaker": "朱美",
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:10B0",
+  "offset": 4272,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   44
+  ],
+  "speaker": "{first}",
+  "jp": "ふぁーあ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:10C2",
+  "offset": 4290,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   48
+  ],
+  "speaker": "{first}",
+  "jp": "そうだよ、今日は中間テストだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:10E4",
+  "offset": 4324,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   52
+  ],
+  "speaker": "{first}",
+  "jp": "遅刻するわけにもいかないなぁ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1106",
+  "offset": 4358,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   108
+  ],
+  "speaker": "{first}",
+  "jp": "これから悪夢の３日間か{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1122",
+  "offset": 4386,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   112
+  ],
+  "speaker": "{first}",
+  "jp": "がんばろー{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1132",
+  "offset": 4402,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   152
+  ],
+  "speaker": "{first}",
+  "jp": "うーん、ぼちぼちかなぁ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:114E",
+  "offset": 4430,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   156
+  ],
+  "speaker": "{first}",
+  "jp": "少なくとも、赤点ではないだろう{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1172",
+  "offset": 4466,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   200,
+   400,
+   916,
+   1196
+  ],
+  "speaker": "{first}",
+  "jp": "やれやれ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1184",
+  "offset": 4484,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   204,
+   404,
+   920,
+   1200
+  ],
+  "speaker": "{first}",
+  "jp": "一夜づけとはいえ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:119A",
+  "offset": 4506,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   208,
+   408,
+   924,
+   1204
+  ],
+  "speaker": "{first}",
+  "jp": "少しは勉強しておこう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:11B4",
+  "offset": 4532,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   256
+  ],
+  "speaker": "{first}",
+  "jp": "今日もテストだ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:11C8",
+  "offset": 4552,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   260
+  ],
+  "speaker": "{first}",
+  "jp": "あー、面倒くさい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:11DE",
+  "offset": 4574,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   312
+  ],
+  "speaker": "{first}",
+  "jp": "早く終わってくれないかな………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1200",
+  "offset": 4608,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   352
+  ],
+  "speaker": "{first}",
+  "jp": "なんとか……かな？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1216",
+  "offset": 4630,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   356
+  ],
+  "speaker": "{first}",
+  "jp": "結果が出ないと、わからないや。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1238",
+  "offset": 4664,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   452
+  ],
+  "speaker": "{first}",
+  "jp": "今日でようやく、テストも終わりだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:125E",
+  "offset": 4702,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   456
+  ],
+  "speaker": "{first}",
+  "jp": "さて、がんばろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1274",
+  "offset": 4724,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   508
+  ],
+  "speaker": "{first}",
+  "jp": "あとちょっとだし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:128A",
+  "offset": 4746,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   512
+  ],
+  "speaker": "{first}",
+  "jp": "気合いを入れて行こう！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:12A4",
+  "offset": 4772,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   552
+  ],
+  "speaker": "{first}",
+  "jp": "お、終わった………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:12BA",
+  "offset": 4794,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   556
+  ],
+  "speaker": "{first}",
+  "jp": "さらばテストよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:12CE",
+  "offset": 4814,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   560
+  ],
+  "speaker": "{first}",
+  "jp": "もう、帰って来なくていいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:12EE",
+  "offset": 4846,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   628,
+   1480
+  ],
+  "speaker": "{first}",
+  "jp": "明日からは、またゆっくり遊べるな♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1314",
+  "offset": 4884,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   632,
+   1484
+  ],
+  "speaker": "{first}",
+  "jp": "さて、今日はもう寝てしまおう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1336",
+  "offset": 4918,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   696
+  ],
+  "speaker": "{first}",
+  "jp": "むむ……もしかして、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:134E",
+  "offset": 4942,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   700
+  ],
+  "speaker": "{first}",
+  "jp": "今日は期末テストか…………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:136E",
+  "offset": 4974,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   704
+  ],
+  "speaker": "{first}",
+  "jp": "これは困った{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1380",
+  "offset": 4992,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   748,
+   1024,
+   1308
+  ],
+  "jp": "遥",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1384",
+  "offset": 4996,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   752
+  ],
+  "speaker": "遥",
+  "jp": "おっはようでーす♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:139A",
+  "offset": 5018,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   756
+  ],
+  "speaker": "遥",
+  "jp": "今日は期末テストですよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:13B6",
+  "offset": 5046,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   760
+  ],
+  "speaker": "遥",
+  "jp": "張り切って行きましょー♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:13D2",
+  "offset": 5074,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   776
+  ],
+  "speaker": "{first}",
+  "jp": "まずい………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:13E4",
+  "offset": 5092,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   780
+  ],
+  "speaker": "{first}",
+  "jp": "全然、勉強してないや{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:13FE",
+  "offset": 5118,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   828
+  ],
+  "speaker": "{first}",
+  "jp": "やばいなー………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1412",
+  "offset": 5138,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   832
+  ],
+  "speaker": "{first}",
+  "jp": "冬休みの補習だけは避けないと{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1434",
+  "offset": 5172,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   872
+  ],
+  "speaker": "{first}",
+  "jp": "とりあえずセーフ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:144A",
+  "offset": 5194,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   876
+  ],
+  "speaker": "{first}",
+  "jp": "たぶん、大丈夫だろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1464",
+  "offset": 5220,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   980
+  ],
+  "speaker": "{first}",
+  "jp": "うーん、休みたい…………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1482",
+  "offset": 5250,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1028
+  ],
+  "speaker": "遥",
+  "jp": "ちゃんと勉強してるですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:14A0",
+  "offset": 5280,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1032
+  ],
+  "speaker": "遥",
+  "jp": "今日は期末テストの２日目です。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:14C2",
+  "offset": 5314,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1036
+  ],
+  "speaker": "遥",
+  "jp": "がんばりましょー♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:14D8",
+  "offset": 5336,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1052
+  ],
+  "speaker": "{first}",
+  "jp": "うむー……ここさえ越えれば、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:14F8",
+  "offset": 5368,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1056
+  ],
+  "speaker": "{first}",
+  "jp": "後はゆっくり休めるか………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1516",
+  "offset": 5398,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1060
+  ],
+  "speaker": "{first}",
+  "jp": "がんばって行こう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:152C",
+  "offset": 5420,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1108
+  ],
+  "speaker": "{first}",
+  "jp": "予想が当たれば、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1540",
+  "offset": 5440,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1112
+  ],
+  "speaker": "{first}",
+  "jp": "それなりの点は取れるだろう………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1564",
+  "offset": 5476,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1152
+  ],
+  "speaker": "{first}",
+  "jp": "………全滅{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1574",
+  "offset": 5492,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1156
+  ],
+  "speaker": "{first}",
+  "jp": "これはピンチだ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:158C",
+  "offset": 5516,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1256
+  ],
+  "speaker": "{first}",
+  "jp": "今日で地獄も終わりだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:15A6",
+  "offset": 5542,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1260
+  ],
+  "speaker": "{first}",
+  "jp": "もうじきクリスマスだし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:15C2",
+  "offset": 5570,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1264
+  ],
+  "speaker": "{first}",
+  "jp": "がんばろー。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:15D2",
+  "offset": 5586,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1312
+  ],
+  "speaker": "遥",
+  "jp": "起きてるですか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:15E6",
+  "offset": 5606,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1316
+  ],
+  "speaker": "遥",
+  "jp": "今日でテストも終わりです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1604",
+  "offset": 5636,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1320
+  ],
+  "speaker": "遥",
+  "jp": "がんばるですよ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1618",
+  "offset": 5656,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1336
+  ],
+  "speaker": "{first}",
+  "jp": "うん……がんばる。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:162E",
+  "offset": 5678,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1340
+  ],
+  "speaker": "{first}",
+  "jp": "さて、もう起きよう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1646",
+  "offset": 5702,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1388
+  ],
+  "speaker": "{first}",
+  "jp": "下手をすると、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1658",
+  "offset": 5720,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1392
+  ],
+  "speaker": "{first}",
+  "jp": "冬休みも勉強しに来る{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1670",
+  "offset": 5744,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1396
+  ],
+  "speaker": "{first}",
+  "jp": "勤勉少年なりかねないなぁ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:168E",
+  "offset": 5774,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1436
+  ],
+  "speaker": "{first}",
+  "jp": "終わったーーーーー{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:16A6",
+  "offset": 5798,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1440
+  ],
+  "speaker": "{first}",
+  "jp": "後はもう、遊ぶだけだな♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:16C2",
+  "offset": 5826,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1528
+  ],
+  "speaker": "{first}",
+  "jp": "あれ？　夏樹ちゃん、どうしたの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:16E6",
+  "offset": 5862,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   1536,
+   1576,
+   1776,
+   1876,
+   2016,
+   2220,
+   2320,
+   2636,
+   2720,
+   2944,
+   3348,
+   3432,
+   3456,
+   3508,
+   3536,
+   3564,
+   3664,
+   3708,
+   3732
+  ],
+  "jp": "夏樹",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:16EC",
+  "offset": 5868,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1548,
+   3148,
+   3748
+  ],
+  "speaker": "夏樹",
+  "jp": "。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:16F2",
+  "offset": 5874,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1552
+  ],
+  "speaker": "夏樹",
+  "jp": "柊子ちゃん達知らない？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:170C",
+  "offset": 5900,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1564
+  ],
+  "speaker": "{first}",
+  "jp": "いや、見てないけど。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1724",
+  "offset": 5924,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1568
+  ],
+  "speaker": "{first}",
+  "jp": "なにかあったの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1738",
+  "offset": 5944,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1584
+  ],
+  "speaker": "夏樹",
+  "jp": "やっと試験も終わったし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1754",
+  "offset": 5972,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1588
+  ],
+  "speaker": "夏樹",
+  "jp": "遊びに行こうって誘われて。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1772",
+  "offset": 6002,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1592
+  ],
+  "speaker": "夏樹",
+  "jp": "でも、途中ではぐれちゃったの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1794",
+  "offset": 6036,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   1600,
+   1620,
+   1648,
+   1740,
+   1756,
+   1816,
+   1856,
+   1932,
+   1964,
+   1992,
+   2140,
+   2252,
+   2660,
+   2704,
+   2820,
+   2972,
+   2992,
+   3084,
+   3200,
+   3268,
+   3684
+  ],
+  "jp": "柊子",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:179A",
+  "offset": 6042,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1608,
+   2912
+  ],
+  "speaker": "柊子",
+  "jp": "夏樹ちゃん！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:17AA",
+  "offset": 6058,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1628
+  ],
+  "speaker": "柊子",
+  "jp": "どこ行ってたの？　探したよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:17CA",
+  "offset": 6090,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1632,
+   2120
+  ],
+  "speaker": "柊子",
+  "jp": "あっ、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:17D2",
+  "offset": 6098,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1640
+  ],
+  "speaker": "柊子",
+  "jp": "も一緒なんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:17E4",
+  "offset": 6116,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1656
+  ],
+  "speaker": "柊子",
+  "jp": "私たちこれからカラオケに行くの。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1808",
+  "offset": 6152,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1660
+  ],
+  "speaker": "柊子",
+  "jp": "よかったら行かない？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1820",
+  "offset": 6176,
+  "len": 10,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   1676
+  ],
+  "jp": "行く行く！",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:182C",
+  "offset": 6188,
+  "len": 16,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   1680
+  ],
+  "jp": "今日は忙しいんだ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:183E",
+  "offset": 6206,
+  "len": 26,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   1684
+  ],
+  "jp": "これから二人でデートしよう",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:185A",
+  "offset": 6234,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1748
+  ],
+  "speaker": "柊子",
+  "jp": "そうこなくっちゃね！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1872",
+  "offset": 6258,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1764
+  ],
+  "speaker": "柊子",
+  "jp": "朱美と智恵も来てるんだよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1890",
+  "offset": 6288,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1784
+  ],
+  "speaker": "夏樹",
+  "jp": "本当？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:189A",
+  "offset": 6298,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1788
+  ],
+  "speaker": "夏樹",
+  "jp": "嬉しいな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:18A8",
+  "offset": 6312,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1796
+  ],
+  "speaker": "夏樹",
+  "jp": "、早く行こ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:18B8",
+  "offset": 6328,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1824
+  ],
+  "speaker": "柊子",
+  "jp": "そっかぁ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:18C6",
+  "offset": 6342,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1828
+  ],
+  "speaker": "柊子",
+  "jp": "それじゃ、しょうがないね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:18E4",
+  "offset": 6372,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1840
+  ],
+  "speaker": "{first}",
+  "jp": "ごめんね。また今度。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:18FC",
+  "offset": 6396,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1844
+  ],
+  "speaker": "{first}",
+  "jp": "それじゃ、柊子、夏樹ちゃん、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:191C",
+  "offset": 6428,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1848
+  ],
+  "speaker": "{first}",
+  "jp": "バイバイ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:192A",
+  "offset": 6442,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1864
+  ],
+  "speaker": "柊子",
+  "jp": "バイバーイ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:193A",
+  "offset": 6458,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1884,
+   2024
+  ],
+  "speaker": "夏樹",
+  "jp": "それじゃあね、さよなら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1956",
+  "offset": 6486,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1904
+  ],
+  "speaker": "{first}",
+  "jp": "さって、これからどうしよう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1976",
+  "offset": 6518,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1940
+  ],
+  "speaker": "柊子",
+  "jp": "ねえ、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1980",
+  "offset": 6528,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1944
+  ],
+  "speaker": "柊子",
+  "jp": "頭にウジわいてる？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1996",
+  "offset": 6550,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1956
+  ],
+  "speaker": "{first}",
+  "jp": "……………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:19A4",
+  "offset": 6564,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1972
+  ],
+  "speaker": "柊子",
+  "jp": "さっ、ボクたちはカラオケに行こー。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:19CA",
+  "offset": 6602,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   1984
+  ],
+  "speaker": "{first}",
+  "jp": "お、俺は？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:19D8",
+  "offset": 6616,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2000
+  ],
+  "speaker": "柊子",
+  "jp": "悦子さんでも誘ったら？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:19F2",
+  "offset": 6642,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2004
+  ],
+  "speaker": "柊子",
+  "jp": "じゃねー。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A00",
+  "offset": 6656,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2044
+  ],
+  "speaker": "{first}",
+  "jp": "誰もいない………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A14",
+  "offset": 6676,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2048
+  ],
+  "speaker": "{first}",
+  "jp": "さびしいなぁ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A26",
+  "offset": 6694,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   2088,
+   2180,
+   2200,
+   2236,
+   2268,
+   2304,
+   2408,
+   2440,
+   2560,
+   2760,
+   2844,
+   2868,
+   2924,
+   3108,
+   3240,
+   3284,
+   3828,
+   3904
+  ],
+  "jp": "朱美",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A2C",
+  "offset": 6700,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2096
+  ],
+  "speaker": "朱美",
+  "jp": "遅いぞ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A38",
+  "offset": 6712,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2100
+  ],
+  "speaker": "朱美",
+  "jp": "早く入ろうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A4A",
+  "offset": 6730,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   2112,
+   2284,
+   2592,
+   2744,
+   2904,
+   3136,
+   3220,
+   3300,
+   3848,
+   3880
+  ],
+  "jp": "智恵",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A50",
+  "offset": 6736,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2128
+  ],
+  "speaker": "智恵",
+  "jp": "も来たんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A60",
+  "offset": 6752,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2148
+  ],
+  "speaker": "柊子",
+  "jp": "それじゃぁ５人で、レッツゴー♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1A82",
+  "offset": 6786,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2188
+  ],
+  "speaker": "朱美",
+  "jp": "さあ！盛り上がってまいりました！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1AA6",
+  "offset": 6822,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2192
+  ],
+  "speaker": "朱美",
+  "jp": "お次は！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1AB2",
+  "offset": 6834,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2208
+  ],
+  "speaker": "朱美",
+  "jp": "われらがアイドル、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1AC8",
+  "offset": 6856,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2212
+  ],
+  "speaker": "朱美",
+  "jp": "柊子ちゃんでーす！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1AE0",
+  "offset": 6880,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2228
+  ],
+  "speaker": "夏樹",
+  "jp": "柊子ちゃん～、素敵～。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1AFA",
+  "offset": 6906,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2244
+  ],
+  "speaker": "朱美",
+  "jp": "ひゅーひゅー。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1B0C",
+  "offset": 6924,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2260
+  ],
+  "speaker": "柊子",
+  "jp": "いっくよー！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1B20",
+  "offset": 6944,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2276
+  ],
+  "speaker": "朱美",
+  "jp": "智恵、たまにはあんたも歌いなよ。",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1B42",
+  "offset": 6978,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2292
+  ],
+  "speaker": "智恵",
+  "jp": "あ、あはは………。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1B58",
+  "offset": 7000,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2296
+  ],
+  "speaker": "智恵",
+  "jp": "いつもなに歌おうか迷っちゃって{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1B7C",
+  "offset": 7036,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2312
+  ],
+  "speaker": "朱美",
+  "jp": "今日は歌ってもらうからね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1B9A",
+  "offset": 7066,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2328
+  ],
+  "speaker": "夏樹",
+  "jp": "きゃはは、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1BA8",
+  "offset": 7080,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2332
+  ],
+  "speaker": "夏樹",
+  "jp": "柊子ちゃん、うまい、うまい♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1BC8",
+  "offset": 7112,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2344
+  ],
+  "speaker": "{first}",
+  "jp": "（盛り上がってるなあ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1BE6",
+  "offset": 7142,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2348
+  ],
+  "speaker": "{first}",
+  "jp": "　柊子と朱美はノリノリだし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1C06",
+  "offset": 7174,
+  "len": 36,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2352
+  ],
+  "speaker": "{first}",
+  "jp": "　夏樹ちゃんも珍しくはしゃいでら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1C2C",
+  "offset": 7212,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2364
+  ],
+  "speaker": "{first}",
+  "jp": "　智恵は………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1C3E",
+  "offset": 7230,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2368
+  ],
+  "speaker": "{first}",
+  "jp": "　難しそうな顔してるけど{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1C5C",
+  "offset": 7260,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2372
+  ],
+  "speaker": "{first}",
+  "jp": "　まっ、テストも終わったし、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1C7C",
+  "offset": 7292,
+  "len": 38,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2376
+  ],
+  "speaker": "{first}",
+  "jp": "　こうやって羽を伸ばすのもいいな。）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1CA4",
+  "offset": 7332,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2420
+  ],
+  "speaker": "朱美",
+  "jp": "、楽しんでるぅ～？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1CBA",
+  "offset": 7354,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2432
+  ],
+  "speaker": "{first}",
+  "jp": "あ、ああ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1CC8",
+  "offset": 7368,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2448
+  ],
+  "speaker": "朱美",
+  "jp": "こうやって美女４人と{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1CE0",
+  "offset": 7392,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2452
+  ],
+  "speaker": "朱美",
+  "jp": "カラオケなんて、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1CF4",
+  "offset": 7412,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2456
+  ],
+  "speaker": "朱美",
+  "jp": "君は幸せ者だぞぉ～♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1D0C",
+  "offset": 7436,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2468
+  ],
+  "speaker": "{first}",
+  "jp": "はは、ははははは。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1D22",
+  "offset": 7458,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2472
+  ],
+  "speaker": "{first}",
+  "jp": "どれ、俺も何か歌おうかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1D40",
+  "offset": 7488,
+  "len": 32,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   2488
+  ],
+  "jp": "Ｄｒｅｍｉｎ　Ｗｉｔｈ　Ｙｏｕ♪",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1D62",
+  "offset": 7522,
+  "len": 14,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   2492
+  ],
+  "jp": "ガンダーロボ♪",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1D72",
+  "offset": 7538,
+  "len": 14,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   2496
+  ],
+  "jp": "帝国のマーチ♪",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1D82",
+  "offset": 7554,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2568
+  ],
+  "speaker": "朱美",
+  "jp": "おっ！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1D8C",
+  "offset": 7564,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2572
+  ],
+  "speaker": "朱美",
+  "jp": "最新の歌じゃん♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1DA0",
+  "offset": 7584,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2580
+  ],
+  "speaker": "朱美",
+  "jp": "も、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1DA8",
+  "offset": 7592,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2584
+  ],
+  "speaker": "朱美",
+  "jp": "けっこう通ってるねー。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1DC2",
+  "offset": 7618,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2600
+  ],
+  "speaker": "智恵",
+  "jp": "この歌、私も好きです。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1DDC",
+  "offset": 7644,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2644
+  ],
+  "speaker": "夏樹",
+  "jp": "あ、この歌、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1DEC",
+  "offset": 7660,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2648
+  ],
+  "speaker": "夏樹",
+  "jp": "子供のころに聞いたことある♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1E0C",
+  "offset": 7692,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2652
+  ],
+  "speaker": "夏樹",
+  "jp": "たしか、ロボットアニメの曲ね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1E2E",
+  "offset": 7726,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2668
+  ],
+  "speaker": "柊子",
+  "jp": "ははっ、ノリのいい曲だねー。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1E4E",
+  "offset": 7758,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2712
+  ],
+  "speaker": "柊子",
+  "jp": "何の曲？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1E5A",
+  "offset": 7770,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2728
+  ],
+  "speaker": "夏樹",
+  "jp": "？？？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1E64",
+  "offset": 7780,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2732
+  ],
+  "speaker": "夏樹",
+  "jp": "わからないわ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1E76",
+  "offset": 7798,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2736
+  ],
+  "speaker": "夏樹",
+  "jp": "テンポはいい曲なんだけど？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1E94",
+  "offset": 7828,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2752
+  ],
+  "speaker": "智恵",
+  "jp": "これって、たしか軍歌じゃない？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1EB6",
+  "offset": 7862,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2768
+  ],
+  "speaker": "朱美",
+  "jp": "うわっ、アナクロ！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1ECC",
+  "offset": 7884,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2772
+  ],
+  "speaker": "朱美",
+  "jp": "サイテー！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1EDE",
+  "offset": 7902,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2784
+  ],
+  "speaker": "{first}",
+  "jp": "（しまった！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1EEE",
+  "offset": 7918,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2788
+  ],
+  "speaker": "{first}",
+  "jp": "　うけなかったか………{sweat}）{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1F0C",
+  "offset": 7948,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2828
+  ],
+  "speaker": "柊子",
+  "jp": "さー、お次はわれらが朱美ちゃん！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1F30",
+  "offset": 7984,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2832
+  ],
+  "speaker": "柊子",
+  "jp": "エントリーナンバー４７、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1F4C",
+  "offset": 8012,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2836
+  ],
+  "speaker": "柊子",
+  "jp": "Ｓｏｍｅｄａｙですー！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1F68",
+  "offset": 8040,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2852
+  ],
+  "speaker": "朱美",
+  "jp": "まっかしてー♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1F7A",
+  "offset": 8058,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2876
+  ],
+  "speaker": "朱美",
+  "jp": "えっっ！！！{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1F8A",
+  "offset": 8074,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2932
+  ],
+  "speaker": "朱美",
+  "jp": "夏樹！　大丈夫？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1F9E",
+  "offset": 8094,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2952
+  ],
+  "speaker": "夏樹",
+  "jp": "ええ、大丈夫………。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1FB6",
+  "offset": 8118,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2956
+  ],
+  "speaker": "夏樹",
+  "jp": "ごめんね、ちょっと{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1FCC",
+  "offset": 8140,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2960
+  ],
+  "speaker": "夏樹",
+  "jp": "はしゃぎすぎちゃったみたい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:1FEC",
+  "offset": 8172,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2980
+  ],
+  "speaker": "柊子",
+  "jp": "いきなり倒れたから{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2002",
+  "offset": 8194,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   2984
+  ],
+  "speaker": "柊子",
+  "jp": "ビックリしちゃったよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:201C",
+  "offset": 8220,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3000
+  ],
+  "speaker": "柊子",
+  "jp": "夏樹ちゃん、大丈夫？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2034",
+  "offset": 8244,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3004
+  ],
+  "speaker": "柊子",
+  "jp": "家まで送っていこうか？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:204E",
+  "offset": 8270,
+  "len": 16,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   3040
+  ],
+  "jp": "僕もついてくよ。",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2060",
+  "offset": 8288,
+  "len": 16,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   3044
+  ],
+  "jp": "柊子にまかせる。",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2072",
+  "offset": 8306,
+  "len": 24,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   3048
+  ],
+  "jp": "僕が夏樹を送っていくよ。",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:208C",
+  "offset": 8332,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3092
+  ],
+  "speaker": "柊子",
+  "jp": "じゃあ、まかせるから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:20A6",
+  "offset": 8358,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3120
+  ],
+  "speaker": "朱美",
+  "jp": "、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:20AC",
+  "offset": 8364,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3124
+  ],
+  "speaker": "朱美",
+  "jp": "送り狼になるんじゃないよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:20CA",
+  "offset": 8394,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3152
+  ],
+  "speaker": "智恵",
+  "jp": "夏樹ちゃんをよろしくね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:20E6",
+  "offset": 8422,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3208
+  ],
+  "speaker": "柊子",
+  "jp": "じゃあ、私達、送っていくから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2108",
+  "offset": 8456,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3228
+  ],
+  "speaker": "智恵",
+  "jp": "二人いれば大丈夫だよね？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2124",
+  "offset": 8484,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3248
+  ],
+  "speaker": "朱美",
+  "jp": "夏樹、またね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2136",
+  "offset": 8502,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3276
+  ],
+  "speaker": "柊子",
+  "jp": "じゃあ、私送っていくから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2154",
+  "offset": 8532,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3292
+  ],
+  "speaker": "朱美",
+  "jp": "気をつけてね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2166",
+  "offset": 8550,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3308
+  ],
+  "speaker": "智恵",
+  "jp": "柊子。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2170",
+  "offset": 8560,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3312
+  ],
+  "speaker": "智恵",
+  "jp": "夏樹ちゃんのこと、よろしくね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2192",
+  "offset": 8594,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3356
+  ],
+  "speaker": "夏樹",
+  "jp": "どうもありがとう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:21A8",
+  "offset": 8616,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3360,
+   3672
+  ],
+  "speaker": "夏樹",
+  "jp": "ごめんね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:21B6",
+  "offset": 8630,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3364,
+   3676
+  ],
+  "speaker": "夏樹",
+  "jp": "せっかく盛り上がってたのに………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:21DA",
+  "offset": 8666,
+  "len": 12,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   3380
+  ],
+  "jp": "気にするなよ",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:21E8",
+  "offset": 8680,
+  "len": 16,
+  "group": "choice",
+  "op": [
+   "0x47"
+  ],
+  "refs": [
+   3384
+  ],
+  "jp": "それより大丈夫？",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:21FA",
+  "offset": 8698,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3440
+  ],
+  "speaker": "夏樹",
+  "jp": "私、あまり体が強くないから………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:221E",
+  "offset": 8734,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3444
+  ],
+  "speaker": "夏樹",
+  "jp": "柊子ちゃんがうらやましいな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:223E",
+  "offset": 8766,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3464
+  ],
+  "speaker": "夏樹",
+  "jp": "本当に、ごめんね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2254",
+  "offset": 8788,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3472
+  ],
+  "speaker": "夏樹",
+  "jp": "、今日はありがとう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:226C",
+  "offset": 8812,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3476,
+   3572
+  ],
+  "speaker": "夏樹",
+  "jp": "それじゃあ、おやすみ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2286",
+  "offset": 8838,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3516,
+   3716
+  ],
+  "speaker": "夏樹",
+  "jp": "ええ、もう大丈夫だから。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:22A2",
+  "offset": 8866,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3524
+  ],
+  "speaker": "夏樹",
+  "jp": "ってやさしいね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:22B6",
+  "offset": 8886,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3544
+  ],
+  "speaker": "夏樹",
+  "jp": "今日はね、みんなに{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:22CC",
+  "offset": 8908,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3548
+  ],
+  "speaker": "夏樹",
+  "jp": "迷惑かけちゃったけど{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:22E4",
+  "offset": 8932,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3552
+  ],
+  "speaker": "夏樹",
+  "jp": "………また、行きたいな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2300",
+  "offset": 8960,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3692
+  ],
+  "speaker": "柊子",
+  "jp": "そんなこと気にしなくていいよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2322",
+  "offset": 8994,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3696
+  ],
+  "speaker": "柊子",
+  "jp": "それより、もう大丈夫なの？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2340",
+  "offset": 9024,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3720
+  ],
+  "speaker": "夏樹",
+  "jp": "明日、朱美ちゃんと智恵ちゃんにも{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2364",
+  "offset": 9060,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3724
+  ],
+  "speaker": "夏樹",
+  "jp": "謝らなきゃ………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2378",
+  "offset": 9080,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3740
+  ],
+  "speaker": "夏樹",
+  "jp": "柊子ちゃん、",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2386",
+  "offset": 9094,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3752
+  ],
+  "speaker": "夏樹",
+  "jp": "今日は本当にありがとう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:23A2",
+  "offset": 9122,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3756
+  ],
+  "speaker": "夏樹",
+  "jp": "それじゃあ、おやすみなさい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:23C2",
+  "offset": 9154,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3836
+  ],
+  "speaker": "朱美",
+  "jp": "いやー、でもびっくりしたね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:23E2",
+  "offset": 9186,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3856
+  ],
+  "speaker": "智恵",
+  "jp": "夏樹ちゃん、大丈夫かしら？{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2400",
+  "offset": 9216,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3868
+  ],
+  "speaker": "{first}",
+  "jp": "とりあえず、ここは柊子に任せて{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2422",
+  "offset": 9250,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3872
+  ],
+  "speaker": "{first}",
+  "jp": "俺達も帰ろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2434",
+  "offset": 9268,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3888
+  ],
+  "speaker": "智恵",
+  "jp": "そうね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2440",
+  "offset": 9280,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3892
+  ],
+  "speaker": "智恵",
+  "jp": "それじゃ、さよなら。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2458",
+  "offset": 9304,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   3912
+  ],
+  "speaker": "朱美",
+  "jp": "じゃあねー。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2468",
+  "offset": 9320,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4020
+  ],
+  "speaker": "朱美",
+  "jp": "{first}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2470",
+  "offset": 9328,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4032
+  ],
+  "speaker": "朱美",
+  "jp": "{last}クン",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2478",
+  "offset": 9336,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4048
+  ],
+  "speaker": "朱美",
+  "jp": "{first}くん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2480",
+  "offset": 9344,
+  "len": 2,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4064,
+   4148
+  ],
+  "speaker": "朱美",
+  "jp": "{full}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2484",
+  "offset": 9348,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4092,
+   4104,
+   4132,
+   4160,
+   4252,
+   4260
+  ],
+  "speaker": "朱美",
+  "jp": "{last}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:248A",
+  "offset": 9354,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4120,
+   4172
+  ],
+  "speaker": "朱美",
+  "jp": "{first}君",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2490",
+  "offset": 9360,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4188
+  ],
+  "speaker": "朱美",
+  "jp": "{first}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:2498",
+  "offset": 9368,
+  "len": 4,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4200,
+   4240
+  ],
+  "speaker": "朱美",
+  "jp": "先輩",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:249E",
+  "offset": 9374,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4216
+  ],
+  "speaker": "朱美",
+  "jp": "お兄ちゃん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_40:24AA",
+  "offset": 9386,
+  "len": 6,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   4228
+  ],
+  "speaker": "朱美",
+  "jp": "{last}さん",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]

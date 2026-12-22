@@ -1,0 +1,683 @@
+[
+ {
+  "id": "files_21:033C",
+  "offset": 828,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   112,
+   188,
+   244,
+   288,
+   328,
+   748,
+   792
+  ],
+  "jp": "中村",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0342",
+  "offset": 834,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   116
+  ],
+  "speaker": "中村",
+  "jp": "おっ、来たな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0354",
+  "offset": 852,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   120
+  ],
+  "speaker": "中村",
+  "jp": "早速はじめてくれ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:036A",
+  "offset": 874,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   128,
+   156,
+   200,
+   228,
+   260,
+   300,
+   344,
+   420,
+   464,
+   508,
+   564,
+   604,
+   652,
+   680,
+   764,
+   808
+  ],
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "files_21:036E",
+  "offset": 878,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   132,
+   264,
+   304,
+   348,
+   496,
+   812
+  ],
+  "speaker": "{first}",
+  "jp": "はーい。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:037A",
+  "offset": 890,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   160
+  ],
+  "speaker": "{first}",
+  "jp": "ふぅ、終わった、終わった。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0398",
+  "offset": 920,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   164
+  ],
+  "speaker": "{first}",
+  "jp": "そろそろ帰ろっと。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:03AE",
+  "offset": 942,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   192
+  ],
+  "speaker": "中村",
+  "jp": "よお、今日もしっかり頼むぞ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:03CE",
+  "offset": 974,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   204
+  ],
+  "speaker": "{first}",
+  "jp": "はい、任しといてください。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:03EC",
+  "offset": 1004,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   232
+  ],
+  "speaker": "{first}",
+  "jp": "うーん、やっと終わった。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0408",
+  "offset": 1032,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   248,
+   796
+  ],
+  "speaker": "中村",
+  "jp": "お疲れさん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0418",
+  "offset": 1048,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   252,
+   800
+  ],
+  "speaker": "中村",
+  "jp": "また頼むよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0428",
+  "offset": 1064,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   292
+  ],
+  "speaker": "中村",
+  "jp": "おっ、今日もがんばってくれよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:044A",
+  "offset": 1098,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   332
+  ],
+  "speaker": "中村",
+  "jp": "ご苦労さん。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:045A",
+  "offset": 1114,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   336
+  ],
+  "speaker": "中村",
+  "jp": "また来いよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:046A",
+  "offset": 1130,
+  "len": 4,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   408,
+   448,
+   492,
+   536,
+   552,
+   592,
+   632,
+   668
+  ],
+  "jp": "朱美",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0470",
+  "offset": 1136,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   412
+  ],
+  "speaker": "朱美",
+  "jp": "や、今日もがんばろうね♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:048C",
+  "offset": 1164,
+  "len": 8,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   424
+  ],
+  "speaker": "{first}",
+  "jp": "ああ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0496",
+  "offset": 1174,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   452
+  ],
+  "speaker": "朱美",
+  "jp": "お疲れさま。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:04A6",
+  "offset": 1190,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   456,
+   672
+  ],
+  "speaker": "朱美",
+  "jp": "さ、帰ろうよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:04B8",
+  "offset": 1208,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   468
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、そうしよう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:04CE",
+  "offset": 1230,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   500
+  ],
+  "speaker": "朱美",
+  "jp": "今日もしっかりね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:04E4",
+  "offset": 1252,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   512
+  ],
+  "speaker": "{first}",
+  "jp": "朱美もな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:04F2",
+  "offset": 1266,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   540
+  ],
+  "speaker": "朱美",
+  "jp": "おっつかれさまー♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0508",
+  "offset": 1288,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   556
+  ],
+  "speaker": "朱美",
+  "jp": "さて、あたしはそろそろ帰るね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:052A",
+  "offset": 1322,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   568
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、俺も帰ろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0540",
+  "offset": 1344,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   596
+  ],
+  "speaker": "朱美",
+  "jp": "あ、来た来た。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0552",
+  "offset": 1362,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   608
+  ],
+  "speaker": "{first}",
+  "jp": "やあ、今日もがんばろうな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0570",
+  "offset": 1392,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   636
+  ],
+  "speaker": "朱美",
+  "jp": "いやー、疲れた。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:0584",
+  "offset": 1412,
+  "len": 20,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   640
+  ],
+  "speaker": "朱美",
+  "jp": "もうクタクタよぉ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:059A",
+  "offset": 1434,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   644
+  ],
+  "speaker": "朱美",
+  "jp": "お金稼ぐって、大変だわ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:05B6",
+  "offset": 1462,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   656
+  ],
+  "speaker": "{first}",
+  "jp": "まあね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:05C2",
+  "offset": 1474,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   684
+  ],
+  "speaker": "{first}",
+  "jp": "ああ、そうだね。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:05D6",
+  "offset": 1494,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   752
+  ],
+  "speaker": "中村",
+  "jp": "何やってんだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:05E8",
+  "offset": 1512,
+  "len": 10,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   756
+  ],
+  "speaker": "中村",
+  "jp": "遅いぞ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "files_21:05F4",
+  "offset": 1524,
+  "len": 16,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   768
+  ],
+  "speaker": "{first}",
+  "jp": "す、すみません{sigh}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]

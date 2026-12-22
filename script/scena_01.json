@@ -1,0 +1,595 @@
+[
+ {
+  "id": "scena_01:02B0",
+  "offset": 688,
+  "len": 2,
+  "group": "speaker",
+  "op": [
+   "0x42"
+  ],
+  "refs": [
+   136,
+   156,
+   184,
+   212,
+   228,
+   260,
+   288,
+   300,
+   332,
+   360,
+   392,
+   420,
+   448,
+   540,
+   564,
+   588,
+   616,
+   640,
+   664
+  ],
+  "jp": "{first}",
+  "en": "",
+  "max": null,
+  "status": "data",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:02B4",
+  "offset": 692,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   140
+  ],
+  "speaker": "{first}",
+  "jp": "はあ………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:02C4",
+  "offset": 708,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   144
+  ],
+  "speaker": "{first}",
+  "jp": "朝っぱらから男に囲まれて………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:02E6",
+  "offset": 742,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   148
+  ],
+  "speaker": "{first}",
+  "jp": "やだなぁ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:02F4",
+  "offset": 756,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   160
+  ],
+  "speaker": "{first}",
+  "jp": "さて、授業が始まるな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:030E",
+  "offset": 782,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   188
+  ],
+  "speaker": "{first}",
+  "jp": "ふぅ、今日も１日の始まりだ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:032E",
+  "offset": 814,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   216
+  ],
+  "speaker": "{first}",
+  "jp": "ふわぁ～あ{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:033E",
+  "offset": 830,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   220
+  ],
+  "speaker": "{first}",
+  "jp": "眠い…………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:034E",
+  "offset": 846,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   232
+  ],
+  "speaker": "{first}",
+  "jp": "もう授業時間か。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0362",
+  "offset": 866,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   236
+  ],
+  "speaker": "{first}",
+  "jp": "今日は、寝てようかな………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0380",
+  "offset": 896,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   264
+  ],
+  "speaker": "{first}",
+  "jp": "早く昼休みにならないかな………{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:03A2",
+  "offset": 930,
+  "len": 30,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   292
+  ],
+  "speaker": "{first}",
+  "jp": "今日１日は、何をしようかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:03C2",
+  "offset": 962,
+  "len": 12,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   304
+  ],
+  "speaker": "{first}",
+  "jp": "そうだな、{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:03D0",
+  "offset": 976,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   308
+  ],
+  "speaker": "{first}",
+  "jp": "昼になってから考えよう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:03EC",
+  "offset": 1004,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   336
+  ],
+  "speaker": "{first}",
+  "jp": "さて、残りの時間もがんばろう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:040E",
+  "offset": 1038,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   364
+  ],
+  "speaker": "{first}",
+  "jp": "なんだか、腹が減ってしまった。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0430",
+  "offset": 1072,
+  "len": 34,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   368
+  ],
+  "speaker": "{first}",
+  "jp": "ちゃんと昼は食べたんだけどなぁ{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0454",
+  "offset": 1108,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   396
+  ],
+  "speaker": "{first}",
+  "jp": "授業が終わったら何しようかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0476",
+  "offset": 1142,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   424
+  ],
+  "speaker": "{first}",
+  "jp": "早く終わらないかな………{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0494",
+  "offset": 1172,
+  "len": 32,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   452
+  ],
+  "speaker": "{first}",
+  "jp": "退屈な時間が過ぎ去ってゆく……{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:04B6",
+  "offset": 1206,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   544
+  ],
+  "speaker": "{first}",
+  "jp": "よし、終わった終わった♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:04D2",
+  "offset": 1234,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   548
+  ],
+  "speaker": "{first}",
+  "jp": "早速、遊びに行こう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:04EA",
+  "offset": 1258,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   568
+  ],
+  "speaker": "{first}",
+  "jp": "ふーーーーーー{sigh}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:04FE",
+  "offset": 1278,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   572
+  ],
+  "speaker": "{first}",
+  "jp": "今日は、なんだか疲れたな{sweat}{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:051C",
+  "offset": 1308,
+  "len": 18,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   592
+  ],
+  "speaker": "{first}",
+  "jp": "やっと昼休みか。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0530",
+  "offset": 1328,
+  "len": 28,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   596
+  ],
+  "speaker": "{first}",
+  "jp": "早く、この男だけの世界から{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:054E",
+  "offset": 1358,
+  "len": 14,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   600
+  ],
+  "speaker": "{first}",
+  "jp": "抜け出そう。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:055E",
+  "offset": 1374,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   620
+  ],
+  "speaker": "{first}",
+  "jp": "やっと開放されたよ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0576",
+  "offset": 1398,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   624
+  ],
+  "speaker": "{first}",
+  "jp": "さて、何処に行こうかな♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:0592",
+  "offset": 1426,
+  "len": 22,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   644
+  ],
+  "speaker": "{first}",
+  "jp": "よし、これで自由だ。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:05AA",
+  "offset": 1450,
+  "len": 26,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   648
+  ],
+  "speaker": "{first}",
+  "jp": "今日は、何をしようかな。{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ },
+ {
+  "id": "scena_01:05C6",
+  "offset": 1478,
+  "len": 24,
+  "group": "dialogue",
+  "op": [
+   "0x43"
+  ],
+  "refs": [
+   668
+  ],
+  "speaker": "{first}",
+  "jp": "待ちに待った放課後だ♪{nl}",
+  "en": "",
+  "max": null,
+  "status": "todo",
+  "notes": ""
+ }
+]
