@@ -127,7 +127,7 @@ def centred(text: str) -> str:
 
 # The kana index under the name-entry tabs (3 columns of 3 rows; the text runs across the empty columns).
 NAME_HINT = dict(zip((f"slps:{0x869A0 + 20 * i:05X}" for i in range(9)),
-                     ("Choose ABC", "to type.", " ", "Choose OK", "when done.", " ", "L2/R2:", "move cursor", " ")))
+                     ("Choose ABC", "to type.", " ", "Choose OK", "when done.", " ", "L2/R2", "to move.", " ")))
 
 
 def name_grid(blob: bytearray) -> None:

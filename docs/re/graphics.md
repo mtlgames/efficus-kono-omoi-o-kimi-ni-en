@@ -20,6 +20,8 @@ All `FILES.FAD` VRAM sheets and `WALL.FAD` were rendered and visually inspected 
 | G10 | Signs in backgrounds | `KBG[19]`, `[34]`, `[44]`, `[53]`, `[55]` | 8bpp `320x240` | `港南公園`, `OA-サプライ`, `和平`, `元祖 たこ焼`, `焼ソバ`, `エフィカスまんじゅう` | one copy each | redrawn (`tools/signs.py`, `gfx/signs.tsv`) |
 | G11 | Scenery writing that can't be read or is cut off | `EVENT[5]`, `[46]`, `[47]`, `[101]`, `[102]` (cut signs, `サービス`), `[116]` (letters behind Izumi), `[143]`, `[155]`; `KBG[20]` (night), `[115]`; notices, book spines, shelf labels in 40 others | - | strokes, lanterns behind hair, letters cut by the picture's edge | - | kept Japanese (D13) |
 
+To see any of them in the running game, load `tools/debug/picture.lua` after `warp.lua` (`EV=30 KBG=19`); all 12 redrawn ones
+were seen that way on 2026-12-22 (`work/qa/shots/signs/sheet.png`).
 All 161 `EVENT.FAD` pictures and 118 `KBG.FAD` backgrounds were read by the review agent on 2026-12-22 (`work/qa/bg/out_*.md`);
 G9..G11 are what it found.
 
