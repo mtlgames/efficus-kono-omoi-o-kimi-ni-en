@@ -41,38 +41,51 @@ OP_NAMES = {
 
 # Explicit, verified SLPS_015.49 text ranges: (start, end, group, fixed_stride_or_None, default_status)
 EXE_RANGES: list[tuple[int, int, str, int | None, str]] = [
-    (0x01224, 0x01307, "exe_ui", None, "todo"),
-    (0x01904, 0x01919, "exe_ui", None, "todo"),
-    (0x01980, 0x019AA, "exe_ui", None, "todo"),
-    (0x019D0, 0x019DF, "exe_ui", None, "todo"),
+    (0x01224, 0x01307, "exe_talk", None, "todo"),
+    (0x01904, 0x01919, "title_menu", None, "todo"),
+    (0x01980, 0x01990,"map_area", None, "todo"),
+    (0x01990, 0x019AA, "save_title", None, "todo"),
+    (0x019D0, 0x019DF, "yes_no", None, "todo"),
     (0x019E0, 0x01A2F, "exe_name_short", 8, "todo"),
     (0x01A30, 0x01AE0, "exe_phone", 16, "data"),
     (0x01AE0, 0x01B57, "exe_name_call", 12, "todo"),
-    (0x01B58, 0x01B67, "exe_ui", None, "data"),  # '４', '１１', '？'
-    (0x01B6C, 0x01BCE, "exe_ui", None, "todo"),
+    (0x01B58, 0x01B67, "profile_date", None, "data"),  # '４', '１１', '？'
+    (0x01B6C, 0x01BCE, "profile_label", None, "todo"),
     (0x01BD0, 0x01C5A, "exe_name_full", None, "todo"),
-    (0x01C5C, 0x01C6F, "exe_ui", None, "todo"),
-    (0x01C94, 0x01D51, "exe_ui", None, "todo"),
-    (0x01DF4, 0x01FB7, "exe_ui", None, "todo"),
-    (0x01FD4, 0x0204F, "exe_ui", None, "todo"),
+    (0x01C5C, 0x01C6F, "profile_date", None, "todo"),
+    (0x01C94, 0x01D24, "exe_talk", None, "todo"),
+    (0x01D24, 0x01D3C, "room_menu", None, "todo"),
+    (0x01D3C, 0x01D51, "exe_talk", None, "todo"),
+    (0x01DF4, 0x01E34, "save_slot", None, "todo"),
+    (0x01E34, 0x01E50, "save_title", None, "todo"),
+    (0x01E50, 0x01FB7, "exe_talk", None, "todo"),
+    (0x01FD4, 0x0200C, "exe_talk", None, "todo"),
+    (0x0200C, 0x02038, "calendar_plan", None, "todo"),
+    (0x02038, 0x0204F, "name_prompt", None, "todo"),
     (0x02070, 0x0210F, "exe_name_wide", 16, "todo"),
-    (0x02110, 0x02125, "exe_ui", None, "todo"),
-    (0x811D0, 0x81289, "exe_job", None, "todo"),
-    (0x81380, 0x8166D, "exe_hallway", 0x32, "todo"),
-    (0x816C8, 0x81711, "exe_event", None, "todo"),
-    (0x81758, 0x81761, "exe_event", None, "todo"),
-    (0x817B0, 0x8181D, "exe_event", None, "todo"),
+    (0x02110, 0x02125, "pause_menu", None, "todo"),
+    (0x811D0, 0x81204, "exe_talk", None, "todo"),
+    (0x81204, 0x81224, "choice", None, "todo"),
+    (0x81224, 0x81254, "exe_talk", None, "todo"),
+    (0x81254, 0x8126C, "choice", None, "todo"),
+    (0x8126C, 0x81289, "exe_talk", None, "todo"),
+    (0x81380, 0x8166D, "exe_talk", 0x32, "todo"),
+    (0x816C8, 0x81711, "exe_talk", None, "todo"),
+    (0x81758, 0x81761, "exe_talk", None, "todo"),
+    (0x817B0, 0x8181D, "exe_talk", None, "todo"),
     (0x86948, 0x86970, "exe_default_name", None, "todo"),
-    (0x869A0, 0x86A4B, "exe_name_grid", 20, "todo"),
-    (0x8C388, 0x8C39F, "exe_sdata", None, "todo"),  # おまけ, 郊外, 住宅地
-    (0x8C3A8, 0x8C3B0, "exe_sdata", None, "data"),  # Ｔ, ？？
-    (0x8C3B4, 0x8C3BE, "exe_sdata", None, "data"),  # Ｂ, Ｗ, Ｈ
-    (0x8C3C8, 0x8C3DA, "exe_sdata", None, "data"),  # １..５
-    (0x8C3E8, 0x8C3ED, "exe_sdata", None, "todo"),  # 寝る
+    (0x869A0, 0x86A4B, "exe_name_grid", 20, "data"),  # insert.NAME_HINT replaces it
+    (0x8C388, 0x8C390,"title_menu", None, "todo"),  # おまけ
+    (0x8C390, 0x8C39F, "map_area", None, "todo"),  # 郊外, 住宅地
+    (0x8C3A8, 0x8C3B0, "profile_size", None, "data"),  # Ｔ, ？？
+    (0x8C3B4, 0x8C3BE, "profile_size", None, "data"),  # Ｂ, Ｗ, Ｈ
+    (0x8C3C8, 0x8C3DA, "profile_size", None, "data"),  # １..５
+    (0x8C3E8, 0x8C3ED, "room_menu", None, "todo"),  # 寝る
 ]
 
 # Non-translatable single-token strings in credits / speaker / spacer cells
 CREDITS_DATA_TOKENS = {"￡", "≠", "￠", "〆"}
+PHONE_DATA_TOKENS = {"｜", "￣", "￠", "￡", "　"}  # end-of-branch marks the phone code compares, never drawn
 NON_JP_TOKENS = {"{first}", "{last}", "{full}", "{nl}", "＿", "　", " "}
 
 
@@ -88,6 +101,27 @@ def _write_json(path: Path, obj: object, *, force: bool) -> bool:
 
 def _sha1(data: bytes) -> str:
     return hashlib.sha1(data).hexdigest()
+
+
+def joined_lines(data: bytes, code_end: int, entries: list[dict]) -> list[list[str]]:
+    """On-screen lines built from several strings: string ids in drawing order, "<name>" for an 0x52 call.
+
+    The call draws what the speaker calls the player ({first}くん, 先輩..). A line ends at {nl} or at any other opcode.
+    """
+    at = {r: e for e in entries for r in e["refs"] if data[r + 3] == 0x43}
+    lines, cur = [], []
+    for o in range(0, code_end, 4):
+        if o in at:
+            cur.append(at[o]["id"])
+        elif data[o + 3] == 0x52 and struct.unpack_from("<I", data, o)[0] & 0xFFFFFF < code_end:
+            cur.append("<name>")
+        else:
+            lines.append(cur)
+            cur = []
+        if o in at and at[o]["jp"].endswith("{nl}"):
+            lines.append(cur)
+            cur = []
+    return [ln for ln in lines if len(ln) > 1 and ln != ["<name>"] * len(ln)]
 
 
 def parse_script_blob(data: bytes, stem: str, table: Table) -> tuple[dict | None, list[dict]]:
@@ -269,9 +303,6 @@ def extract_name_grid(data: bytes, stem: str, table: Table) -> list[dict]:
             z = end_limit
         raw = data[p:z]
         jp, _ = table.decode(raw, length=len(raw))
-        is_blank = raw == b"\x81\x40" * (len(raw) // 2) and len(raw) % 2 == 0
-        is_single_ascii = len(raw) == 1 and raw[0] == 0x20
-        status = "data" if (is_blank or is_single_ascii) else "todo"
         entries.append({
             "id": f"{stem}:{p:04X}",
             "index": idx,
@@ -282,7 +313,7 @@ def extract_name_grid(data: bytes, stem: str, table: Table) -> list[dict]:
             "jp": jp,
             "en": "",
             "max": len(raw),
-            "status": status,
+            "status": "data",  # insert.name_grid replaces the whole page
             "notes": "",
         })
         p = z + 1
@@ -375,6 +406,7 @@ def extract_all(disc_dir: Path, out_dir: Path, tbl_path: Path, *, force: bool = 
 
     # 1. SCENA.FAD scripts
     non_text_scena: list[int] = []
+    joined: list[list[str]] = []
     for i, rec in enumerate(scena_recs):
         assert rec.entries is not None and len(rec.entries) == 1
         stem = f"scena_{i:02d}"
@@ -386,6 +418,7 @@ def extract_all(disc_dir: Path, out_dir: Path, tbl_path: Path, *, force: bool = 
         meta["record"] = i
         meta["entry"] = 0
         scena_meta.append(meta)
+        joined.extend(joined_lines(rec.entries[0].data, meta["code_end"], entries))
         emit(f"{stem}.json", entries, len(entries))
 
     # 2. FILES.FAD bytecode scripts ([20], [21], [22] entry 2)
@@ -399,6 +432,7 @@ def extract_all(disc_dir: Path, out_dir: Path, tbl_path: Path, *, force: bool = 
         meta["record"] = fi
         meta["entry"] = 2
         files_scripts_meta.append(meta)
+        joined.extend(joined_lines(rec.entries[2].data, meta["code_end"], entries))
         emit(f"{stem}.json", entries, len(entries))
 
     # 3. FILES.FAD fixed tables & name-entry grid
@@ -406,7 +440,27 @@ def extract_all(disc_dir: Path, out_dir: Path, tbl_path: Path, *, force: bool = 
         files_recs[12].entries[7].data, "files_12", table,
         start=0, count=92, stride=38, field_len=38, group="janitor",
     )
+    for e in f12:
+        if e["offset"] >= 0xBBA:
+            e["group"] = "event_name"  # fills the %s of slps:01F4C
+        elif e["offset"] >= 0x980:
+            e["group"] = "calendar_event"
     emit("files_12.json", f12, len(f12))
+
+    # Raw records (no .FAD header): [17] profile page values, [18] phone calls
+    f17 = extract_fixed_table(
+        files_recs[17].raw, "files_17", table,
+        start=0x51400, count=52, stride=16, field_len=16, group="profile_value",
+    )
+    emit("files_17.json", f17, len(f17))
+    f18 = extract_fixed_table(
+        files_recs[18].raw, "files_18", table,
+        start=0x11400, count=283, stride=36, field_len=36, group="phone_call", data_tokens=PHONE_DATA_TOKENS,
+    )
+    for e in f18:
+        if "＾" in e["jp"]:  # never drawn: the phone code formats the EXE's %s versions instead (0x800579C8)
+            e["status"] = "data"
+    emit("files_18.json", f18, len(f18))
 
     f19 = extract_name_grid(files_recs[19].entries[45].data, "files_19", table)
     emit("files_19.json", f19, len(f19))
@@ -455,8 +509,11 @@ def extract_all(disc_dir: Path, out_dir: Path, tbl_path: Path, *, force: bool = 
         "non_text_scena": non_text_scena,
         "scena_scripts": scena_meta,
         "files_scripts": files_scripts_meta,
+        "joined_lines": joined,
         "files_tables": {
             "files_12.json": {"archive": "FILES.FAD", "record": 12, "entry": 7, "start": 0, "count": 92, "stride": 38, "field_len": 38, "size": len(files_recs[12].entries[7].data)},
+            "files_17.json": {"archive": "FILES.FAD", "record": 17, "entry": None, "start": 0x51400, "count": 52, "stride": 16, "field_len": 16, "size": len(files_recs[17].raw)},
+            "files_18.json": {"archive": "FILES.FAD", "record": 18, "entry": None, "start": 0x11400, "count": 283, "stride": 36, "field_len": 36, "size": len(files_recs[18].raw)},
             "files_19.json": {"archive": "FILES.FAD", "record": 19, "entry": 45, "size": len(files_recs[19].entries[45].data), "eof_byte_at": 0x363},
             "files_23.json": {"archive": "FILES.FAD", "record": 23, "entry": 0, "start": 0, "count": 24, "stride": 0x30, "field_len": 0x20, "size": len(files_recs[23].entries[0].data), "matrix_start": 0x480},
             "files_26.json": {"archive": "FILES.FAD", "record": 26, "entry": 0, "start": 0, "count": 654, "stride": 22, "field_len": 22, "size": len(files_recs[26].entries[0].data), "non_empty": len(f26)},

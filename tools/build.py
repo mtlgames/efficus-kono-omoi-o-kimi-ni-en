@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -12,6 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import check_rom
+import insert
 
 
 def _find_iso_tool(name: str) -> Path:
@@ -79,8 +82,9 @@ def build(
     out_cue: Path | None = None,
     work_dir: Path | None = None,
     verify_identity: bool = False,
+    text: dict[str, str] | None = None,
 ) -> tuple[Path, Path, str]:
-    """Verify source dump, unpack cleanly, (apply patches in later phases), and repack."""
+    """Verify source dump, unpack cleanly, insert `text` (None: every translated string) unless identity, repack."""
     check_rom.check()
     expected_sha1, _bin_path, cue_path = load_rom_spec()
     if not cue_path.is_file():
@@ -89,13 +93,23 @@ def build(
     target_bin = (out_bin or ROOT / "build" / f"efficus_{lang}.bin").resolve()
     target_cue = (out_cue or target_bin.with_suffix(".cue")).resolve()
 
-    if work_dir is not None:
-        xml_path = unpack_disc(cue_path, work_dir)
+    with tempfile.TemporaryDirectory(prefix="efficus_build_") as tmp:
+        staging = work_dir or Path(tmp)
+        pristine = staging / "pristine"
+        if work_dir and pristine.is_dir():  # reused --work folder: only the patched files need restoring
+            xml_path = staging / "disc.xml"
+        else:
+            xml_path = unpack_disc(cue_path, staging)
+            pristine.mkdir()
+            for name in insert.PATCHED:
+                shutil.copy2(staging / "disc" / name, pristine)
+        for name in insert.PATCHED:
+            shutil.copy2(pristine / name, staging / "disc")
+        if not verify_identity:
+            overflow = insert.apply(staging / "disc", insert.translated() if text is None else text)
+            if overflow:
+                print("strings in the overflow area (bytes):", overflow)
         pack_disc(xml_path, target_bin, target_cue)
-    else:
-        with tempfile.TemporaryDirectory(prefix="efficus_build_") as tmp:
-            xml_path = unpack_disc(cue_path, Path(tmp))
-            pack_disc(xml_path, target_bin, target_cue)
 
     got_sha1 = sha1_file(target_bin)
     if verify_identity and got_sha1 != expected_sha1:
@@ -110,11 +124,17 @@ def main() -> None:
     parser.add_argument("--cue", type=Path, help="Output .cue path (default: <out>.cue)")
     parser.add_argument("--work", type=Path, help="Optional staging directory (default: temporary directory)")
     parser.add_argument("--verify-identity", action="store_true", help="Fail unless output SHA-1 matches rom.sha1")
+    parser.add_argument("--marker", action="store_true", help="Marker build: every string shows its id (build/efficus_marker)")
+    parser.add_argument("--qa", type=Path, help="JSON {id: text} replacing single lines, for measuring boxes")
     args = parser.parse_args()
 
     t0 = time.monotonic()
+    text = insert.marker() if args.marker else insert.translated()
+    if args.qa:
+        text |= json.loads(args.qa.read_text(encoding="utf-8"))
     out_bin, out_cue, digest = build(
-        lang=args.lang,
+        lang="marker" if args.marker else args.lang,
+        text=text,
         out_bin=args.out,
         out_cue=args.cue,
         work_dir=args.work,

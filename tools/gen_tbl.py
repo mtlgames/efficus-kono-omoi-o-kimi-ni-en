@@ -22,8 +22,11 @@ SPECIAL_CTRL = {
 
 # Shift-JIS codes used in text/credits/UI that are absent from FILES.FAD[0] entry 1
 EXTRA_SJIS = [
+    0x814F,  # ＾ (digit placeholder in FILES[18])
+    0x8150,  # ￣ (branch mark in FILES[18])
     0x8151,  # ＿ (blank spacer in EXE menus / FILES[12]e7)
     0x8159,  # 〆 (credits marker in FILES[37]e2)
+    0x8162,  # ｜ (branch mark in FILES[18])
     0x8182,  # ≠ (credits marker in FILES[37]e2)
     0x8191,  # ￠ (credits marker in FILES[37]e2)
     0x8192,  # ￡ (credits marker in FILES[37]e2)

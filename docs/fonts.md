@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/FiraSans-Medium.ttf` | Fira Sans Medium 4.203, http://www.carrois.com (from the font's name table) | OFL 1.1 (`fonts/OFL-FiraSans.txt`) | yes, as rendered glyphs | all proportional text (`tools/font.py`, 14 px) | rendered to 16x16 4bpp cells |

@@ -13,6 +13,7 @@
 --   SUB=N      override sub-mode (0x800ABC34)
 --   MONTH=N    override month byte (0x800ABC47)
 --   DAY=N      override day byte (0x800ABC16)
+--   STATE=N, RECORD='18=30', POKE='800ABC47=0A ...'   see trigger()
 --
 -- Note: PCSX-Redux Lua bit ops are signed 32-bit; keep masked values small.
 -- scene_states.py regen also passes SCENE_FLAG / SCENE_VAL (RAM address and expected byte value)
@@ -116,7 +117,17 @@ local function trigger(cfg)
   if cfg.extra then
     for a, v in pairs(cfg.extra) do poke(a, v) end
   end
-  poke16(MAIN_STATE, cfg.state)
+  if RECORD then -- RECORD='18=30': script archive entry 18 loads record 30
+    local a, b = RECORD:match("(%d+)=(%d+)")
+    for i = 0, 3 do poke(0x800A20E0 + a * 4 + i, peek(0x800A20E0 + b * 4 + i)) end
+  end
+  if peek(0x800471F0) == 0x21 then -- English engine (asm/engine.asm): a warp skips name entry, so set the names
+    for a, s in pairs({ [0x800AC538] = "Dota", [0x800B5538] = "Genki", [0x800AC510] = "Genki-kun" }) do
+      for i = 1, #s + 1 do poke(a + i - 1, s:byte(i) or 0) end
+    end
+  end
+  for a, v in (POKE or ""):gmatch("(%x+)=(%x+)") do poke(tonumber(a, 16), tonumber(v, 16)) end -- POKE='800ABC47=0A ..': bytes
+  poke16(MAIN_STATE, STATE or cfg.state) -- STATE=N: any main state, with the scene's other settings
 end
 
 -- PROJECT 4: opt-in cheats applied every frame
@@ -136,6 +147,22 @@ L.on_frame(function(n)
     trigger(SCENES[SCENE])
     warped = true
     L.log("WARP " .. SCENE .. " frame " .. n)
+  end
+  if BOOK and n == 1700 then -- BOOK=2: book every day of the first calendar month (heroine 6, place BOOK)
+    for i = 0, 34 do
+      poke(0x800AC260 + i, 6)
+      poke16(0x800AC2D0 + 2 * i, BOOK)
+    end
+  end
+  if ENTRY and warped then -- ENTRY=0x98: start the script there instead of at 0
+    local p = peek16(0x800ABD2C) + peek16(0x800ABD2E) * 65536
+    if p ~= 0 and peek16(p + 2) == 0x801E then
+      poke32(0x801E8000, 0x48110000)         -- fade in
+      poke32(0x801E8004, 0x3C000000 + ENTRY) -- jump
+      poke32(p + 4, 0x801E8000)
+      ENTRY = nil
+      L.log("ENTRY frame " .. n)
+    end
   end
   if SCENE_FLAG then
     local ok = warped and peek(SCENE_FLAG) == SCENE_VAL

@@ -1,0 +1,209 @@
+"""Insert English text, the English font and the engine patch into an unpacked disc tree.
+
+Script strings are rebuilt in the space the Japanese pool had, then after the record's own data up to SCRIPT_END;
+what still doesn't fit goes to OVERFLOW, shared by all scripts: font cells of kanji English never draws, loaded once at
+boot with the font (asm/engine.asm makes the script's 24-bit string offsets signed so they reach it). A second archive
+entry can't carry it: records are read to 0x80120000, and past 0x15000 bytes they overwrite live draw lists.
+Fixed fields (tables, EXE) are written in place.
+"""
+from __future__ import annotations
+
+import json
+import re
+import struct
+import subprocess
+from pathlib import Path
+
+import fad
+import font
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPT = ROOT / "script"
+SCRIPT_BASE = 0x801E8000
+SCRIPT_END = 0x801FCB10  # end of the largest original record; the stack is above
+OVERFLOW, OVERFLOW_END = 0x80105800, 0x80117000  # font cells 1200..1759
+PATCHED = ("SLPS_015.49", "SCENA.FAD", "FILES.FAD")
+ARMIPS = ROOT / "tools/armips/armips.exe"
+
+
+def load_script() -> dict[str, list[dict]]:
+    return {p.stem: json.loads(p.read_text(encoding="utf-8"))
+            for p in sorted(SCRIPT.glob("*.json")) if p.stem != "manifest"}
+
+
+def insert_script(blob: bytes, meta: dict, entries: list[dict], text: dict[str, str], extra: bytearray) -> bytes:
+    """Rebuild one bytecode record's strings; what doesn't fit is appended to `extra` (loaded at OVERFLOW)."""
+    raw = {e["id"]: font.encode(text[e["id"]]) + b"\0" if e["id"] in text
+           else blob[e["offset"]:e["offset"] + e["len"]] + b"\0" for e in entries}
+    if not any(e["id"] in text for e in entries):
+        return blob
+    out = bytearray(blob)
+    lo, hi = meta["code_end"], meta["str_end"]
+    out[lo:hi] = bytes(hi - lo)
+    pools = [[lo, hi], [len(blob), SCRIPT_END - SCRIPT_BASE],
+             [OVERFLOW - SCRIPT_BASE + len(extra), OVERFLOW_END - SCRIPT_BASE]]
+    placed: dict[bytes, int] = {}
+    for e in sorted(entries, key=lambda e: -len(raw[e["id"]])):  # longest first, so short ones fill the gaps
+        s = raw[e["id"]]
+        off = placed.get(s)
+        if off is None:
+            pool = next((p for p in pools if p[0] + len(s) <= p[1]), None)
+            if pool is None:
+                raise ValueError(f"{meta['file']}: text too long even with the overflow area")
+            off = placed[s] = pool[0]
+            pool[0] += len(s)
+            if off < 0:
+                extra += s
+            elif off >= len(out):
+                out += s
+            else:
+                out[off:off + len(s)] = s
+        for r in e["refs"]:
+            struct.pack_into("<I", out, r, blob[r + 3] << 24 | off & 0xFFFFFF)
+    return bytes(out) + bytes(-len(out) % 4)  # the loader copies words
+
+
+def insert_fields(blob: bytearray, entries: list[dict], text: dict[str, str]) -> None:
+    """Fixed-width fields: write the string and zero the rest of what the Japanese string used."""
+    for e in entries:
+        if e["id"] not in text:
+            continue
+        s = font.encode(text[e["id"]])
+        if len(s) >= e["slot_len"]:
+            raise ValueError(f"{e['id']}: {len(s)} bytes, the field holds {e['slot_len'] - 1}")
+        o = e["offset"]
+        blob[o:o + max(len(s) + 1, e["len"])] = s.ljust(max(len(s) + 1, e["len"]), b"\0")
+
+
+def size_map_plates(blob: bytearray, entries: list[dict], text: dict[str, str]) -> None:
+    """Bits 4-7 of each map label's u16 at 0x100 are its plate width in 16 px units (was: its character count)."""
+    for e in entries:
+        if e["id"] in text:
+            o = 0x100 + 2 * e["index"]
+            blob[o] = blob[o] & 0x0F | (font.width(text[e["id"]]) + 15) // 16 << 4
+
+
+# The kana index under the name-entry tabs (3 columns of 3 rows; the text runs across the empty columns).
+NAME_HINT = dict(zip((f"slps:{0x869A0 + 20 * i:05X}" for i in range(9)),
+                     ("Choose ABC to type,", "or OK when done.", "L2/R2: move cursor", *" " * 6)))
+
+
+def name_grid(blob: bytearray) -> None:
+    """The name-entry letter page: three tables of 19 rows x 5 cells, of which asm/names.asm shows the first 7 rows."""
+    pages = ("ABCDEFGHIJKLMNOPQRSTUVWXYZ".ljust(30) + "01234",
+             "abcdefghijklmnopqrstuvwxyz".ljust(30) + "56789",
+             "-.!?&")
+    for off, cells in zip((0xB7, 0x19B, 0x27F), pages):
+        wide = "".join("\u3000" if c == " " else chr(ord(c) + 0xFEE0) for c in cells.ljust(95))
+        for r in range(19):
+            blob[off + r * 12:off + r * 12 + 12] = wide[r * 5:r * 5 + 5].encode("cp932") + b"\0\0"
+
+
+def assemble(exe: Path) -> None:
+    r = subprocess.run([str(ARMIPS), str(ROOT / "asm/engine.asm"), "-erroronwarning", "-strequ", "OUT",
+                        exe.as_posix(), "-equ", "GLYPH_K", str(font.GLYPH_K), "-equ", "WIDTHS",
+                        hex(font.WIDTHS)], capture_output=True, text=True, cwd=ROOT)
+    if r.returncode:
+        raise SystemExit(f"armips failed:\n{r.stdout}{r.stderr}")
+
+
+def apply(disc: Path, text: dict[str, str]) -> dict[str, int]:
+    """Patch the unpacked tree in place; returns the bytes each script had to put in the overflow area."""
+    man = json.loads((SCRIPT / "manifest.json").read_text(encoding="utf-8"))
+    script = load_script()
+    exe_path = disc / "SLPS_015.49"
+    exe = bytearray(exe_path.read_bytes())
+    overflow = {}
+    extra = bytearray()
+
+    recs = {a: fad.unpack_archive((disc / a).read_bytes(), fad.read_table(exe, a), allow_raw=a == "FILES.FAD")
+            for a in ("SCENA.FAD", "FILES.FAD")}
+    for meta in man["scena_scripts"] + man["files_scripts"]:
+        ents = recs[meta["archive"]][meta["record"]].entries
+        ent, before = ents[meta["entry"]], len(extra)
+        ent.data = insert_script(ent.data, meta, script[meta["file"][:-5]], text, extra)
+        if len(extra) > before:
+            overflow[meta["file"]] = len(extra) - before
+    grid = recs["FILES.FAD"][19].entries[45]
+    blob = bytearray(grid.data)
+    name_grid(blob)
+    grid.data = bytes(blob)
+    for rec, ent in ((12, 7), (23, 0), (26, 0), (37, 2), (40, 0), (41, 0)):
+        e = recs["FILES.FAD"][rec].entries[ent]
+        blob = bytearray(e.data)
+        insert_fields(blob, script[f"files_{rec:02d}"], text)
+        if rec == 40:
+            size_map_plates(blob, script["files_40"], text)
+        e.data = bytes(blob)
+    for rec in (17, 18):
+        blob = bytearray(recs["FILES.FAD"][rec].raw)
+        insert_fields(blob, script[f"files_{rec}"], text)
+        recs["FILES.FAD"][rec].raw = bytes(blob)
+    f0 = recs["FILES.FAD"][0].entries
+    f0[1].data, bitmap = font.patch_font(f0[1].data, f0[3].data)
+    at = OVERFLOW - f0[3].dest_addr
+    f0[3].data = bitmap[:at] + bytes(extra) + bitmap[at + len(extra):]
+
+    insert_fields(exe, script["slps_015_49"], text | NAME_HINT)
+    for a, r in recs.items():
+        data, table = fad.pack_archive(r)
+        (disc / a).write_bytes(data)
+        fad.write_table(exe, a, table)
+    exe_path.write_bytes(exe)
+    assemble(exe_path)
+    return overflow
+
+
+def translated() -> dict[str, str]:
+    return {e["id"]: e["en"] for es in load_script().values() for e in es if e["en"]}
+
+
+# What a heroine calls the player: the strings behind the script's name calls ("<name>" in a joined line).
+CALL_NAME = re.compile(r"\{(first|last|full)\}(クン|くん|君|さん|ちゃん|先輩)?|先輩|お兄ちゃん")
+NAME_PX = 96
+
+
+def box_limits() -> dict[str, int]:
+    """{group: width in pixels} from docs/boxes.tsv."""
+    rows = [ln.split("\t") for ln in (ROOT / "docs/boxes.tsv").read_text(encoding="utf-8").splitlines()]
+    return {r[0]: int(r[2]) for r in rows if not r[0].startswith("#")}
+
+
+def joined_lines() -> list[list[str]]:
+    return json.loads((SCRIPT / "manifest.json").read_text(encoding="utf-8"))["joined_lines"]
+
+
+def marker() -> dict[str, str]:
+    """Every string as `id` + filler, as wide as its box (docs/boxes.tsv) and its field allow."""
+    px = box_limits()
+    share = {}
+    for ids in joined_lines():
+        n = ids.count("<name>")
+        for i in ids:
+            share[i] = min(share.get(i, 999), (px["dialogue"] - n * NAME_PX) // max(1, len(ids) - n))
+    fill = "The quick brown fox jumps over the lazy dog, "
+    out = {}
+    for stem, es in load_script().items():
+        tag = "X" if stem.startswith("slps") else stem[0].upper() + stem[6:]
+        for e in es:
+            if e["status"] == "data" or not e["jp"].strip("\u3000") or e["group"] == "name_grid":
+                continue
+            if e["en"] and e["group"] == "exe_default_name":
+                out[e["id"]] = e["en"]
+                continue
+            nl = e["jp"].endswith("{nl}")
+            s = f"[{tag}:{e['id'].split(':')[1].lstrip('0') or '0'}]"
+            if e["group"] == "speaker" or not e["jp"].replace("{nl}", ""):
+                s = s[1:-1]
+            if e["group"] == "save_title":  # the console's own memory-card screen reads Shift-JIS only
+                out[e["id"]] = "".join(chr(ord(c) + 0xFEE0) for c in s)
+                continue
+            s += "%s" * e["jp"].count("%s")
+            limit = NAME_PX if CALL_NAME.fullmatch(e["jp"]) else min(px[e["group"]], share.get(e["id"], 999))
+            size = e["slot_len"] - 1 if "slot_len" in e else 999
+            for ch in fill * 2:
+                if font.width(s + ch) > limit or len(font.encode(s + ch)) + nl > size:
+                    break
+                s += ch
+            out[e["id"]] = s.rstrip()[:size] + ("{nl}" if nl else "")
+    return out

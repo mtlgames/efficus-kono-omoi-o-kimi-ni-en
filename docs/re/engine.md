@@ -1,0 +1,27 @@
+# English engine patch
+
+Sources: `asm/engine.asm` (text), `asm/names.asm` (name entry), `tools/font.py` (codes, glyphs, widths), `tools/insert.py`
+(strings). All verified on the marker build (`tools/debug/box_shots.py`, 21 boxes; all 41 `SCENA` text records draw).
+
+## Text
+- One byte per character (code list: `tools/font.py`), proportional: Fira Sans Medium 14 px in the original 16x16 cells.
+- `draw_char` (`0x80046E7C`, dialogue `0x800471B4`) draws two letters per call, so typing speed stays close to the original.
+- `text_px` is the one width routine: name plates, map labels and centred captions all size themselves with it.
+- Still full-width, two bytes, 16 px: memory-card save titles (the console draws them) and the name-entry grid.
+- Player names are ASCII bytes: `NAME_LAST` `0x800AC538` (8 bytes), `NAME_FIRST` `0x800B5538` (8), `NAME_FULL` `0x800AC510` (12).
+  A warp skips name entry, so `warp.lua` fills in the defaults on patched builds.
+
+## Memory map
+| RAM | Holds | Limit |
+|---|---|---|
+| `0x801E8000`..`0x801FCB10` | one `SCENA` record: bytecode, strings | end of the largest original record (`SCENA[36]`); the stack is above |
+| `0x80105800`..`0x80117000` | overflow strings of every script (font cells 1200..1759, kanji English never draws) | 71,680 bytes for all scripts together; the marker text uses 59,541 |
+| `0x80117000`..`0x8011DC80` | English glyphs, from font cell 1760 | 224 codes |
+| `0x8011F000` + 3564 | width table, after the shortened charset table | |
+| `0x80120000`..`0x80135000` | read buffer: a `SCENA` record is read here, then copied to its address | `0x15000` bytes, header included |
+
+- Script string offsets are 24-bit and signed in the patch: a negative one reaches the overflow area.
+- A `SCENA` record must not grow past `0x15000` bytes. Longer ones overwrite live draw lists behind the read buffer: the game
+  hangs in `DrawSync` (`0x800745C0`) after one fade step. So the overflow strings travel in the font record
+  (`FILES[0]`, loaded once at boot), not in a second entry of the script record.
+- Payload lengths must be a multiple of 4: the loader copies words.

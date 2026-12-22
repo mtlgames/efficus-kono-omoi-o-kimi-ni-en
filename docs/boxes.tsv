@@ -1,0 +1,31 @@
+# group	wrap	line_max	shot	note   (line_max in pixels: the renderer is proportional, tools/width.py measures; shots: tools/debug/box_shots.py)
+dialogue	px	272	work/qa/shots/box_dialogue.png	x=32 y=176, three lines; joined lines count together
+exe_talk	px	272	work/qa/shots/box_exe_talk.png	x=32 y=176, the dialogue box
+phone_call	px	272	work/qa/shots/box_phone_call.png	x=32 y=176, one field per line
+janitor	px	272	work/qa/shots/box_janitor.png	x=32 y=176, one field per line
+choice	px	240	work/qa/shots/box_choice.png	x=48 y=176, inside the dialogue box
+speaker	px	96	work/qa/shots/box_dialogue.png	x=36 y=144, the plate grows in 16 px steps
+yes_no	px	48	work/qa/shots/box_yes_no.png	x=48 y=192/208; 7 and 6 letters
+title_menu	px	66	work/qa/shots/box_title_menu.png	x=144 y=144..176, box ends at x=208
+pause_menu	px	66	work/qa/shots/box_pause_menu.png	x=144 y=116/140
+room_menu	px	140	work/qa/shots/box_room_menu.png	x=104 y=72/88; slps:8C3E8 holds 4 letters
+map_area	px	112	work/qa/shots/box_map_area.png	x=112..152 y=64, plate x=90..230
+map_spot	px	128	work/qa/shots/box_map_spot.png	plate width follows the English (insert.size_map_plates)
+date_location	px	176	work/qa/shots/box_date_location.png	centred by asm cells, plate x=58..262
+save_slot	px	184	work/qa/shots/box_save_slot.png	x=84 y=108..204
+save_title	px	208	work/qa/shots/box_save_title.png	console memory-card screen, full-width letters only; bytes checked in the .mcd
+memcard	px	256	work/qa/shots/box_memcard.png	x=48 y=96..128, x=40 y=96/112, x=56 y=200, x=24 y=216, x=32 y=176
+profile_label	px	64	work/qa/shots/box_profile.png	x=124, the colon is at x=184
+profile_value	px	108	work/qa/shots/box_profile.png	x=196, panel ends at x=304
+profile_date	px	108	work/qa/shots/box_profile.png	x=196 y=62
+exe_name_full	px	108	work/qa/shots/box_profile.png	x=144 y=24; also the phone list
+exe_name_wide	px	112	work/qa/shots/box_name_wide.png	x=120 y=56..200, extras menu
+exe_name_short	px	64	work/qa/shots/box_omake_label.png	x=48 y=48 plate; also x=144 y=112 on the phone
+exe_name_call	px	80	work/qa/shots/box_yes_no.png	fills %s in talk lines
+calendar_plan	px	216	work/qa/shots/box_calendar_plan.png	x=56 y=56/72
+calendar_event	px	216	work/qa/shots/box_calendar_plan.png	x=56 y=56 (same row as calendar_plan)
+event_name	px	150	work/qa/shots/box_exe_talk.png	fills the %s of slps:01F4C in the dialogue box
+exe_default_name	px	80	work/qa/shots/box_name_prompt.png	surname, first name and nickname fields of the name-entry screen
+name_prompt	px	208	work/qa/shots/box_name_prompt.png	x=48 y=80
+omake_label	px	160	work/qa/shots/box_omake_label.png	y=208, centred by asm cells, plate x=60..260
+credits	px	288	work/qa/shots/box_credits.png	centred by asm cells

@@ -146,7 +146,8 @@ def test_files_tables_roundtrip_and_coverage(
 ) -> None:
     _exe, _scena, files = disc_data
     for fname, meta in manifest["files_tables"].items():
-        blob = files[meta["record"]].entries[meta["entry"]].data
+        rec = files[meta["record"]]
+        blob = rec.raw if meta["entry"] is None else rec.entries[meta["entry"]].data
         assert len(blob) == meta["size"]
         entries = json.loads((SCRIPT / fname).read_text(encoding="utf-8"))
 
