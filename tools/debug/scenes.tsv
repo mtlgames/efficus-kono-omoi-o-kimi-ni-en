@@ -1,0 +1,24 @@
+# Efficus: Kono Omoi o Kimi ni... (SLPS_015.49) scene list for scene_states.py regen.
+# Format: scene<TAB>addr=val[<TAB>frames]  (addr=val are hex; checked against low byte of 0x800ABCD6 main state)
+# Warps trigger at Genki logo active (state 19, ~frame 960), skipping the opening FMV completely.
+title	0x800ABCD6=0x01	1350
+name_entry	0x800ABCD6=0x13	1550
+prologue	0x800ABCD6=0x25	1550
+morning_walk	0x800ABCD6=0x29	1550
+morning_wakeup	0x800ABCD6=0x11	1550
+classroom	0x800ABCD6=0x2B	1550
+bedroom	0x800ABCD6=0x13	1550
+pda_menu	0x800ABCD6=0x13	1550
+town_map	0x800ABCD6=0x21	1550
+school_map	0x800ABCD6=0x23	1550
+part_time_job	0x800ABCD6=0x1F	1550
+end_of_term	0x800ABCD6=0x1D	1550
+christmas	0x800ABCD6=0x17	1550
+evening_apt	0x800ABCD6=0x1B	1550
+event_shuko	0x800ABCD6=0x2D	1550
+event_tomoe	0x800ABCD6=0x2D	1550
+daily_shuko	0x800ABCD6=0x2D	1550
+daily_empty	0x800ABCD6=0x2D	1550
+omake_menu	0x800ABCD6=0x13	1550
+credits_shuko	0x800ABCD6=0x13	2000
+clear_save	0x800ABCD6=0x13	1550

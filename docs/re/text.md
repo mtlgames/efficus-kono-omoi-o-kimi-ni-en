@@ -88,7 +88,7 @@ Total across `SCENA.FAD`:
 | `FILES[41]` e0 | `0x80160000` | `0x61C` | Memory card messages (41 chunks) |
 | `SLPS_015.49` `0x01224..0x02130` | `0x80020A24..` | ~`0xF00` | UI, menus (`始めから`/`続きから`), mobile/phone/date strings, save titles, name prompt |
 | `SLPS_015.49` `0x811D0..0x81810` | `0x800A09D0..` | ~`0x640` | Part-time job prompts, hallway/random encounter lines |
-| `SLPS_015.49` `0x86950..0x86A60` | `0x800A6150..` | ~`0x110` | Default player name (`元気` / `げんきくん`) + hiragana name-entry grid (`あいうえお`..`らりるれろ`) |
+| `SLPS_015.49` `0x86948..0x86A60` | `0x800A6148..` | ~`0x118` | Default player name (`堂田` / `元気` / `げんきくん`, Dota Genki / Genki-kun) + hiragana name-entry grid (`あいうえお`..`らりるれろ`) |
 | `SLPS_015.49` `0x8C388` | `0x800ABB88` | - | `おまけ` (Extras/Omake menu label) |
 
 Save-card strings (`SLPS_015.49`): `BISLPS-01549efcsclr`, `BISLPS-01549efficus` (ASCII IDs — do NOT translate!), `エフィカス　シナリオデータ`, `エフィカス　クリアデータ`.
@@ -104,4 +104,4 @@ Save-card strings (`SLPS_015.49`): `BISLPS-01549efcsclr`, `BISLPS-01549efficus` 
 - 水木 絵美 — Emi Mizuki (middle school 2-A)
 - 倉田 まりあ — Maria Kurata (English teacher, 2-C homeroom)
 - 市井 悦子 — Etsuko Ichii (school janitor)
-- Default player name: 元気 / げんきくん (Genki / Genki-kun)
+- Default player name: 堂田 元気 / げんきくん (Genki Dota / Genki-kun)
