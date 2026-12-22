@@ -790,7 +790,7 @@
   "speaker": "遥",
   "scene": 41,
   "jp": "あ、<name>。{nl}先輩は、兄弟はいないですか？{nl}",
-  "en": "Oh, <name>. Do you not have any brothers or sisters, Senpai?"
+  "en": "Oh, <name>. Do you not have any brothers or sisters?"
  },
  {
   "id": "s09.0F48",
@@ -2053,7 +2053,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うん、よろしくね。{nl}",
-  "en": "Yeah, thanks."
+  "en": "Yeah, you too."
  },
  {
   "id": "s09.1800",
@@ -2089,7 +2089,7 @@
   "speaker": "{first}",
   "scene": 41,
   "jp": "うーん、特に決まってないなぁ。{nl}",
-  "en": "Hmm, nothing in particular."
+  "en": "Hmm, nothing's really decided."
  },
  {
   "id": "s09.183C",
@@ -2930,7 +2930,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}テスト勉強と課題で、{nl}ちょっと疲れてたです。{nl}",
-  "en": "Yes, indeed. Haruka was a little tired from studying for tests and doing the assignment."
+  "en": "Yes, indeed. Haruka was a little tired from studying for tests and doing assignments."
  },
  {
   "id": "s09.1DCC",
@@ -4097,7 +4097,7 @@
   "speaker": "遥",
   "scene": 42,
   "jp": "はいです。{nl}遥は、すっごく楽しみです。{nl}",
-  "en": "Yes, indeed! Haruka is looking forward to it sooo much."
+  "en": "Yes, indeed! Haruka is looking forward to it very much."
  },
  {
   "id": "s09.25A4",
@@ -4481,7 +4481,7 @@
   "speaker": "{first}",
   "scene": 42,
   "jp": "あっ、<name>。{nl}<name>は、{nl}もうお出かけですね。{nl}",
-  "en": "Oh, <name>. You will be leaving soon, <name>."
+  "en": "Oh, <name>. You will be leaving soon, will you not?"
  },
  {
   "id": "s09.2874",
@@ -4937,7 +4937,7 @@
   "speaker": "遥",
   "scene": 43,
   "jp": "そうですよね。{nl}",
-  "en": "Yes, of course."
+  "en": "Yes... You are right."
  },
  {
   "id": "s09.2B44",
@@ -6702,7 +6702,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "先月より身長が、{nl}５ｍｍも伸びたです。{nl}",
-  "en": "Haruka is a whole 5 mm taller than last month!"
+  "en": "Haruka is a whole five millimeters taller than last month!"
  },
  {
   "id": "s09.3818",
@@ -6774,7 +6774,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ははははは、{nl}柊子らしいね。{nl}",
-  "en": "Hahahaha, that's Shuko for you."
+  "en": "Ha ha ha ha, that's Shuko for you."
  },
  {
   "id": "s09.388C",
@@ -7230,7 +7230,7 @@
   "speaker": "{first}",
   "scene": 45,
   "jp": "ははは{sigh}{nl}いいね、かわいくって。{nl}",
-  "en": "Hahaha{sigh} That's nice. Sounds cute."
+  "en": "Ha ha ha{sigh} That's nice. Sounds cute."
  },
  {
   "id": "s09.3B88",
@@ -7590,7 +7590,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "はいです。{nl}",
-  "en": "Yes, please!"
+  "en": "Yes, indeed!"
  },
  {
   "id": "s09.3DB4",
@@ -7638,7 +7638,7 @@
   "speaker": "遥",
   "scene": 45,
   "jp": "良かったです。{nl}絵美ちゃんが見つかったです♪{nl}",
-  "en": "What a relief. We have found Emi-chan♪"
+  "en": "What a relief. Emi-chan turned up♪"
  },
  {
   "id": "s09.3DFC",

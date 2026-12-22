@@ -201,7 +201,7 @@
   "speaker": "遥",
   "scene": 0,
   "jp": "先輩は、高等部ですから、{nl}男子部の校舎に通うですね。{nl}",
-  "en": "Senpai is in high school, so you will be going to the boys' building."
+  "en": "Since you are in high school, Senpai, you will be going to the boys' building."
  },
  {
   "id": "f20.0180",
@@ -429,7 +429,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "ずばっと言いますね{sigh}{nl}",
-  "en": "You don't pull your punches, do you{sigh}"
+  "en": "You don't pull your punches, do you?{sigh}"
  },
  {
   "id": "f20.0310",
@@ -777,7 +777,7 @@
   "speaker": "{first}",
   "scene": 0,
   "jp": "親が転勤した都合で、{nl}俺も転校したんだよ。{nl}",
-  "en": "My parents got transferred for work, so I had to change schools, too."
+  "en": "My family had to move for work, so I had to change schools, too."
  },
  {
   "id": "f20.059C",
@@ -1689,7 +1689,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "え、え～と………転校生です{sigh}{nl}（だ、誰だ？）{nl}",
-  "en": "Er, um... I'm a transfer student{sigh} (Wh-Who is this?)"
+  "en": "Er, um... I'm a transfer student{sigh} (Wh-who is this?)"
  },
  {
   "id": "f20.0C30",
@@ -1845,7 +1845,7 @@
   "speaker": "{first}",
   "scene": 1,
   "jp": "ああ。{nl}それにしても、{nl}この校舎は女の子ばっかりだね{sigh}{nl}",
-  "en": "Yeah. Man, this building really is all girls, isn't it{sigh}"
+  "en": "Yeah. Man, this building really is all girls, isn't it?{sigh}"
  },
  {
   "id": "f20.0E0C",
@@ -1917,7 +1917,7 @@
   "speaker": "朱美",
   "scene": 1,
   "jp": "あたしに？{nl}悪い気はしないわね。{nl}",
-  "en": "Me? Hey, I don't mind!"
+  "en": "Me? Hey, I'm not complaining!"
  },
  {
   "id": "f20.0E9C",

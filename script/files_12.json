@@ -254,7 +254,7 @@
   "slot_len": 38,
   "group": "janitor",
   "jp": "じゃああんたのモバイルの中に",
-  "en": "Your PDA, then. I'll send",
+  "en": "Get your PDA out. I'll send",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -306,7 +306,7 @@
   "slot_len": 38,
   "group": "janitor",
   "jp": "そんなにすぐには教えられないよ。",
-  "en": "I can't tell you it all at once.",
+  "en": "I can't spill it all right away.",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -631,7 +631,7 @@
   "slot_len": 38,
   "group": "janitor",
   "jp": "またその気になったら連絡してきな。",
-  "en": "Call me if you change your mind.",
+  "en": "Call me if you feel like it, hon.",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -813,7 +813,7 @@
   "slot_len": 38,
   "group": "janitor",
   "jp": "あんたも、もの好きだねぇ。",
-  "en": "You've got funny taste, you have.",
+  "en": "You've got funny taste, hon.",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -982,7 +982,7 @@
   "slot_len": 38,
   "group": "calendar_event",
   "jp": "遥ちゃん、絵美ちゃんと",
-  "en": "With Haruka-chan, Emi-chan,",
+  "en": "With Haruka-chan and Emi-chan:",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -995,7 +995,7 @@
   "slot_len": 38,
   "group": "calendar_event",
   "jp": "恵さん、泉さんと一緒に",
-  "en": "Megumi-san and Izumi-san:",
+  "en": "With Megumi-san and Izumi-san:",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -1008,7 +1008,7 @@
   "slot_len": 38,
   "group": "calendar_event",
   "jp": "遊園地でデート",
-  "en": "amusement park date",
+  "en": "Amusement park date",
   "max": 37,
   "status": "done",
   "notes": ""

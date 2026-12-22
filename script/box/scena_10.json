@@ -241,7 +241,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、絵美ちゃん。{nl}こんにちは。{nl}",
-  "en": "Hey, Emi-chan. Hello."
+  "en": "Hey, Emi-chan. How's it going?"
  },
  {
   "id": "s10.0A04",
@@ -301,7 +301,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "あ、あの………{nl}すみません{sigh}{nl}今ちょっと…………{nl}",
-  "en": "U-um... I'm sorry{sigh} I can't right now..."
+  "en": "U-um... I'm sorry{sigh} I'm a little busy right now..."
  },
  {
   "id": "s10.0A74",
@@ -952,7 +952,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "す、すばやい………{sweat}{nl}",
-  "en": "Sh-She's fast...{sweat}"
+  "en": "Sh-she's fast...{sweat}"
  },
  {
   "id": "s10.0F04",
@@ -2093,7 +2093,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "あれ、絵美ちゃん。{nl}元気がないね。{nl}",
-  "en": "Huh, Emi-chan. You don't look too lively."
+  "en": "Huh, Emi-chan. You seem a little down."
  },
  {
   "id": "s10.16C0",
@@ -2105,7 +2105,7 @@
   "speaker": "絵美",
   "scene": 44,
   "jp": "ええ、寒くって……{sweat}{nl}私、寒いとだめなんです{sigh}{nl}早く帰って、{nl}コタツに入らなくちゃ……{nl}",
-  "en": "No, it's so cold...{sweat} I'm no good with the cold{sigh} I have to hurry home and get under the kotatsu..."
+  "en": "Yes, it's so cold...{sweat} I'm no good with the cold{sigh} I have to hurry home and get under the kotatsu..."
  },
  {
   "id": "s10.16E0",
@@ -3125,7 +3125,7 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "<name>、遥たちは、{nl}これからグランドで{nl}ソフトボールをするです。{nl}",
-  "en": "<name>, Haruka and everyone are going to the field to play softball now."
+  "en": "<name>, Haruka and Emi-chan are going to the field to play softball now."
  },
  {
   "id": "s10.1DE4",
@@ -3161,7 +3161,7 @@
   "speaker": "遥",
   "scene": 44,
   "jp": "また後で、お話するです。{nl}",
-  "en": "We will talk to you again later."
+  "en": "Haruka will talk to you again later."
  },
  {
   "id": "s10.1E10",
@@ -3293,7 +3293,7 @@
   "speaker": "{first}",
   "scene": 44,
   "jp": "やあ、こんにちは。{nl}そういえば、中等部って、{nl}修学旅行はどこなの？{nl}",
-  "en": "Hey, hello. By the way, where does the middle school go for its school trip?"
+  "en": "Hey there. By the way, where does the middle school go for its school trip?"
  },
  {
   "id": "s10.1F08",
@@ -3931,7 +3931,7 @@
   "speaker": "絵美",
   "scene": 48,
   "jp": "あ、ありがとうございます{sigh}{nl}",
-  "en": "Th-Thank you very much{sigh}"
+  "en": "Th-thank you very much{sigh}"
  },
  {
   "id": "s10.23BC",
@@ -4555,7 +4555,7 @@
   "speaker": "絵美",
   "scene": 50,
   "jp": "補習から逃げ回ってて、{nl}全然勉強してくれないって、{nl}遥ちゃんが悲しんでました。{nl}",
-  "en": "Haruka-chan was sad. She said you keep running away from make-up classes and won't study at all."
+  "en": "Haruka-chan was sad. She said you keep running from her supplementary lessons and won't study at all."
  },
  {
   "id": "s10.27FC",
@@ -5071,7 +5071,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "はい。いいですよ。{nl}",
-  "en": "Sure, go ahead."
+  "en": "Yes, please go ahead."
  },
  {
   "id": "s10.2C10",
@@ -5083,7 +5083,7 @@
   "speaker": "{first}",
   "scene": 52,
   "jp": "どれどれ、暖めたい部分に{nl}巻き付けてつかうのか。{nl}えーと、動かすのは{nl}このスイッチかな？{nl}ポチッとな。（カチッ）{nl}",
-  "en": "Let's see, you wrap it around the part you want to warm up, huh. Umm, is this the switch that turns it on? And... press! (Click)"
+  "en": "Let's see, wrap it around the spot you want warm, huh. Is this the power switch? And... press! Click."
  },
  {
   "id": "s10.2C34",
@@ -5491,7 +5491,7 @@
   "speaker": "絵美",
   "scene": 52,
   "jp": "今年も、二人で一緒に{nl}見学するんです。{nl}",
-  "en": "We're going to look around it together again this year, just the two of us."
+  "en": "We're going to look around together again this year, just the two of us."
  },
  {
   "id": "s10.2EB8",

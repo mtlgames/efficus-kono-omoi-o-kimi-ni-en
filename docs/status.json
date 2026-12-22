@@ -41,7 +41,7 @@
     {
       "phase": 6,
       "name": "Translate",
-      "check": "python -X utf8 tools/batches.py check && python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md",
+      "check": "python -X utf8 tools/batches.py check && python -X utf8 C:/Users/Nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts --polish docs/polish.md",
       "passes": true
     },
     {
@@ -53,7 +53,7 @@
     {
       "phase": 8,
       "name": "QA in the emulator",
-      "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/manifest.tsv work/qa/verdicts",
+      "check": "python -X utf8 C:/Users/Nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/qa_gate.py check work/qa/manifest.tsv work/qa/verdicts",
       "passes": false
     },
     {

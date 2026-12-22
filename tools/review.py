@@ -14,7 +14,7 @@ from skill import SCRIPTS
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "work/review"
-AGENT = "antigravity:gemini-helium-high"
+AGENT = "antigravity:gemini-4-neon-high"
 PARALLEL = 8
 
 

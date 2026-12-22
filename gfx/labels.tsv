@@ -5,7 +5,7 @@ sheet	record	at	rect	style	size	jp	en
 hud	-	-	96,0,38,16	plate	12	料金	Price
 hud	-	-	136,0,86,16	plate	13	デートスポット	Date Spot
 hud	-	-	0,128,56,32	button	17	ひらカタ	ABC
-hud	-	-	56,128,56,32	button	17	漢字	Kanji
+hud	-	-	56,128,56,32	button	17	漢字	abc
 hud	-	-	112,128,56,32	button	17	決定	OK
 hud	808a4.0	-30,-16	0,208,52,16	small	11	姓	Last name
 hud	808c4.0	-22,-16	56,208,52,16	small	11	名	First name

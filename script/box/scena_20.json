@@ -393,7 +393,7 @@
   "speaker": "夏樹",
   "scene": 5,
   "jp": "あら、そうなの{sigh}{nl}",
-  "en": "Oh my, is that so?{sigh}"
+  "en": "Oh, is that so?{sigh}"
  },
  {
   "id": "s20.0504",
@@ -778,7 +778,7 @@
   "speaker": "朱美",
   "scene": 7,
   "jp": "あっ、<name>。{nl}昨日はサンキューね。{nl}また今度ヨロシク！{nl}",
-  "en": "Oh, <name>! Thanks for yesterday. Let's do it again sometime!"
+  "en": "Oh, <name>! Thanks for yesterday. Treat me again sometime, 'kay?"
  },
  {
   "id": "s20.0844",
@@ -1018,7 +1018,7 @@
   "speaker": "{first}",
   "scene": 7,
   "jp": "トホホ…………{nl}",
-  "en": "Sob..."
+  "en": "Oh, man..."
  },
  {
   "id": "s20.09F8",
@@ -1793,7 +1793,7 @@
   "speaker": "{first}",
   "scene": 10,
   "jp": "それとも、{nl}今は景気が悪いのかなーなんて。{nl}……………いなくなってる？{nl}変なやつ。{nl}",
-  "en": "Or, you know, maybe business is slow these days... ...Wait, she's gone? What a weirdo."
+  "en": "Or, you know, maybe business is slow these days... Wait, she's gone? What a weirdo."
  },
  {
   "id": "s20.10EC",
@@ -2549,7 +2549,7 @@
   "speaker": "朱美",
   "scene": 13,
   "jp": "うるうる{sweat}{nl}",
-  "en": "(Big, teary eyes){sweat}"
+  "en": "Blink, blink...{sweat}"
  },
  {
   "id": "s20.15D4",
@@ -2561,7 +2561,7 @@
   "speaker": "柊子",
   "scene": 13,
   "jp": "うるうる{sweat}{nl}",
-  "en": "(Big, teary eyes){sweat}"
+  "en": "Blink, blink...{sweat}"
  },
  {
   "id": "s20.15E4",
@@ -2789,7 +2789,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "それに楽しそうに歌ってるや。{nl}………{nl}………{nl}",
-  "en": "And she looks like she's having so much fun up there... ... ..."
+  "en": "And she looks like she's having so much fun singing..."
  },
  {
   "id": "s20.1794",
@@ -2801,7 +2801,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "こうやって見てると、{nl}朱美ってかわいいよなぁ。{nl}………{nl}",
-  "en": "Watching her like this, Akemi really is cute... ..."
+  "en": "Watching her like this, Akemi really is cute..."
  },
  {
   "id": "s20.17A8",
@@ -2825,7 +2825,7 @@
   "speaker": "{first}",
   "scene": 13,
   "jp": "………{nl}………{nl}うーん……………{nl}",
-  "en": "... ... Hmm..."
+  "en": "Hmm..."
  },
  {
   "id": "s20.17D8",
@@ -3365,7 +3365,7 @@
   "speaker": "朱美の父",
   "scene": 14,
   "jp": "朱美……………{nl}うぅっ、すまない………{sweat}{nl}",
-  "en": "Akemi... Sob... Forgive me...{sweat}"
+  "en": "Akemi... Ngh... Forgive me...{sweat}"
  },
  {
   "id": "s20.1BCC",
@@ -3509,7 +3509,7 @@
   "speaker": "",
   "scene": 14,
   "jp": "貧乏な朱美が好き{nl}",
-  "en": "I like you even poor, Akemi"
+  "en": "Akemi, I like you, poor or not"
  },
  {
   "id": "s20.1CE0",
@@ -3521,7 +3521,7 @@
   "speaker": "",
   "scene": 14,
   "jp": "お金は関係無い{nl}",
-  "en": "I don't care about money"
+  "en": "Money doesn't matter"
  },
  {
   "id": "s20.1CE4",
@@ -3740,7 +3740,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "こんな所で働いたら、{nl}もう<name>と一緒に{nl}笑えないなって{nl}",
-  "en": "I thought, if I work in a place like this, I'll never be able to laugh with <name> again."
+  "en": "I thought, if I worked in a place like this, I'd never be able to laugh with you again."
  },
  {
   "id": "s20.1F18",
@@ -3806,7 +3806,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "少しでも一緒にいたかったし。{nl}今は、毎日すごく充実してる。{nl}",
-  "en": "And I wanted to be with you, even just a little more. These days, every single day feels so full."
+  "en": "And I wanted to be with you, even just a little more. Right now, every single day feels so fulfilling."
  },
  {
   "id": "s20.1F7C",
@@ -3883,7 +3883,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "こんな所で働いたら、{nl}もう<name>と一緒に笑えないなって{nl}",
-  "en": "I thought, if I work in a place like this, I'll never be able to laugh with <name> again."
+  "en": "I thought, if I worked in a place like this, I'd never be able to laugh with you again."
  },
  {
   "id": "s20.2054",
@@ -3946,7 +3946,7 @@
   "speaker": "朱美",
   "scene": 17,
   "jp": "結構、大冒険だったのよ。{nl}あたしにとっては。{nl}",
-  "en": "That was a pretty big adventure, you know. For me, anyway."
+  "en": "That was a pretty big splurge, you know. For me, anyway."
  },
  {
   "id": "s20.2178",
@@ -4294,7 +4294,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "だって、イブの日くらいは、{nl}好きな人と一緒に、{nl}きれいな店で食事したいんだもん{heart}{nl}",
-  "en": "But it's Christmas Eve! I just wanna have dinner in a pretty restaurant with the one I love{heart}"
+  "en": "But it's Christmas Eve! I just wanna have dinner in a nice restaurant with the guy I like{heart}"
  },
  {
   "id": "s20.259C",
@@ -4306,7 +4306,7 @@
   "speaker": "{first}",
   "scene": 23,
   "jp": "だもん{heart}って………{nl}（とほほ………今年のクリスマスは、{nl}　皿洗いで終わりそうだ。）{nl}",
-  "en": "\"Just wanna\"{heart}, she says... (Sob... Looks like I'll be spending this Christmas washing dishes.)"
+  "en": "\"Just wanna\"{heart}, she says... (Oh, man... Looks like I'll be spending this Christmas washing dishes.)"
  },
  {
   "id": "s20.25B0",
@@ -4846,7 +4846,7 @@
   "speaker": "朱美",
   "scene": 23,
   "jp": "さあさあっ、{nl}いつまでも独り言いってないで。{nl}思いっきり、あっそぼー！！！{nl}",
-  "en": "C'mon, c'mon, quit mumbling to yourself already! Let's go have a total blast!!!"
+  "en": "C'mon, c'mon, quit talking to yourself already! Let's go have a total blast!!!"
  },
  {
   "id": "s20.2930",

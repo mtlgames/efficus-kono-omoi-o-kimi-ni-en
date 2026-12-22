@@ -12,6 +12,8 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 
 ## Style rules
 - Punctuation: 「」 -> "...", 『』 -> '...', ・・・ and ………… (any length) -> ..., ！？ -> !?, （…） thoughts -> (...).
+- A pause over several lines (………。/………。/………。) is one `...` too; never `... ...`.
+- Sounds are spoken words, no asterisks: グスッ "Sniff...", ふぁ "Yaaawn...", はあ、はあ (out of breath) "Huff, huff...", クシュッ "Achoo...", ゴホッ "Cough, cough.".
 - Plain ASCII; icons {sigh} {sweat} {heart} and ♪ stay, each as often as in the Japanese.
 
 ## Characters
@@ -112,7 +114,7 @@ The default player name is Genki Dota, nickname Genki-kun; in dialogue 元気 is
 | ずん吉 | Zunkichi | | Natsuki's dog | |
 | 小松先生 | Komatsu-sensei | | author | |
 | 大貧民 | Pauper | | card game; Akemi hates it (hint: she is poor) | |
-| 野球拳 | strip rock-paper-scissors / Strip rock-paper-scissors | | | |
+| 野球拳 | yakyuken | | the joke: Natsuki doesn't know what the game is, so the name must not say it | strip rock-paper-scissors |
 | プリクラ | photo sticker / photo booth / Photo sticker / Photo booth | | | |
 | デートクラブ | date club | | serious subject | |
 | 援助交際 | compensated dating | | serious subject | |

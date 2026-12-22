@@ -193,7 +193,7 @@ def story(synopsis):
             for g in line.split(":", 1)[1].split():
                 for path in sorted(SCRIPT.glob(g)):
                     doc = json.loads(path.read_text(encoding="utf-8"))
-                    out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
+                    out[-1][1].extend(e for e in (doc[ENTRIES] if isinstance(doc, dict) else doc) if e.get("status") != "data")
     return out
 
 

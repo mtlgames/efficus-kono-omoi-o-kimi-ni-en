@@ -1021,7 +1021,7 @@
   "slot_len": 36,
   "group": "exe_talk",
   "jp": "またその気になったら連絡してきな。",
-  "en": "Call me if you change your mind.",
+  "en": "Call me if you feel like it, hon.",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1034,7 +1034,7 @@
   "slot_len": 28,
   "group": "exe_talk",
   "jp": "おや？気が変わったのかい？",
-  "en": "Oh? Changed your mind, eh?",
+  "en": "Oh? Changed your mind, hon?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1398,7 +1398,7 @@
   "slot_len": 52,
   "group": "exe_talk",
   "jp": "そろそろバイトの時間だ・・・{nl}　　どうしようかな",
-  "en": "Almost time for my job...{nl}What should I do?",
+  "en": "Almost time for work...{nl}What should I do?",
   "max": null,
   "status": "done",
   "notes": ""
@@ -1723,7 +1723,7 @@
   "slot_len": 73,
   "group": "exe_talk",
   "jp": "フッフッフ、{nl}　　これからは大人の時間だ。{nl}　　何をして過ごそうかな。{nl}",
-  "en": "Heh heh heh... From now on,{nl}it's grown-up time.{nl}How shall I spend it?{nl}",
+  "en": "Heh heh heh... Now it's{nl}grown-up time.{nl}How shall I spend it?{nl}",
   "max": null,
   "status": "done",
   "notes": ""

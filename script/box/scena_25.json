@@ -1068,7 +1068,7 @@
   "speaker": "{first}",
   "scene": 2,
   "jp": "うん。{nl}あの表情の無い顔といい、{nl}全身の鱗といい………{nl}",
-  "en": "Nope. Those blank faces, those scales all over their bodies..."
+  "en": "Yeah. Those blank faces, those scales all over their bodies..."
  },
  {
   "id": "s25.08AC",
@@ -1404,7 +1404,7 @@
   "speaker": "{first}",
   "scene": 3,
   "jp": "うん、大嫌い。{nl}",
-  "en": "Nope, can't stand them."
+  "en": "Yeah, can't stand them."
  },
  {
   "id": "s25.0B04",
@@ -1648,7 +1648,7 @@
   "speaker": "絵美",
   "scene": 9,
   "jp": "あ………<name>、{nl}………グスッ、このままじゃ………{nl}",
-  "en": "Ah... <name>... *sniffle*... If this keeps up..."
+  "en": "Ah... <name>... Sniff... If this keeps up..."
  },
  {
   "id": "s25.0DB8",
@@ -1672,7 +1672,7 @@
   "speaker": "絵美",
   "scene": 9,
   "jp": "………グスッ、{nl}でも………私じゃ重くて………{nl}",
-  "en": "*sniffle*... But... it's too heavy for me..."
+  "en": "Sniff... But... it's too heavy for me..."
  },
  {
   "id": "s25.0DDC",
@@ -1781,7 +1781,7 @@
   "speaker": "絵美",
   "scene": 9,
   "jp": "で、できましたぁ！{nl}",
-  "en": "I-I did it!"
+  "en": "W-we did it!"
  },
  {
   "id": "s25.0E90",
@@ -1806,7 +1806,7 @@
   "speaker": "絵美",
   "scene": 9,
   "jp": "グスッ………、{nl}<name>………{nl}ありがとう。{nl}",
-  "en": "*sniffle*... <name>... Thank you."
+  "en": "Sniff... <name>... Thank you."
  },
  {
   "id": "s25.0EB8",
@@ -1830,7 +1830,7 @@
   "speaker": "絵美",
   "scene": 9,
   "jp": "クシュッ………{nl}",
-  "en": "*achoo*..."
+  "en": "Achoo..."
  },
  {
   "id": "s25.0ED4",
@@ -1929,7 +1929,7 @@
   "speaker": "絵美",
   "scene": 9,
   "jp": "で、できましたぁ！{nl}",
-  "en": "I-I did it!"
+  "en": "W-we did it!"
  },
  {
   "id": "s25.0F74",
@@ -1965,7 +1965,7 @@
   "speaker": "絵美",
   "scene": 9,
   "jp": "クシュッ………{nl}",
-  "en": "*achoo*..."
+  "en": "Achoo..."
  },
  {
   "id": "s25.1000",
@@ -2013,7 +2013,7 @@
   "speaker": "{first}",
   "scene": 9,
   "jp": "俺も今のうちに着替えよう。{nl}（ゴソッ、ゴソッ………）{nl}ふう。これでよしっと。{nl}",
-  "en": "I'd better change now too. (*rustle*, *rustle*...) Whew. That'll do it."
+  "en": "I'd better change now too. (Rustle, rustle...) Whew. That'll do it."
  },
  {
   "id": "s25.105C",
@@ -2025,7 +2025,7 @@
   "speaker": "{first}",
   "scene": 9,
   "jp": "………{nl}………{nl}………{nl}………{nl}",
-  "en": "... ... ... ..."
+  "en": "..."
  },
  {
   "id": "s25.108C",
@@ -2445,7 +2445,7 @@
   "speaker": "絵美",
   "scene": 11,
   "jp": "はい{heart}{nl}誉めてもらってうれしいです♪{nl}",
-  "en": "Yes{heart} I'm so happy to hear you praise them♪"
+  "en": "Yes{heart} I'm so glad you like them♪"
  },
  {
   "id": "s25.1454",
@@ -2817,7 +2817,7 @@
   "speaker": "絵美",
   "scene": 13,
   "jp": "<name>…………{nl}私、もうどうしたらいいのか{nl}わからない………{nl}………グスッ{nl}",
-  "en": "<name>... I don't know what to do anymore... *sniffle*"
+  "en": "<name>... I don't know what to do anymore... Sniff..."
  },
  {
   "id": "s25.17A8",
@@ -2865,7 +2865,7 @@
   "speaker": "絵美",
   "scene": 13,
   "jp": "グスッ、グスン…………{nl}",
-  "en": "*sniffle*, *sob*..."
+  "en": "Sniff, sniff..."
  },
  {
   "id": "s25.1820",
@@ -2913,7 +2913,7 @@
   "speaker": "絵美",
   "scene": 13,
   "jp": "すごく悲しくなって……{nl}でもどうしたらいいのか、{nl}わからなくって……グスッ………{nl}",
-  "en": "I get so sad... But I don't know what I should do... *sniffle*..."
+  "en": "I get so sad... But I don't know what I should do... Sniff..."
  },
  {
   "id": "s25.1888",
@@ -2949,7 +2949,7 @@
   "speaker": "絵美",
   "scene": 13,
   "jp": "グスッ、クスン…………{nl}<name>…………{nl}",
-  "en": "*sniffle*, *sob*... <name>..."
+  "en": "Sniff, sniff... <name>..."
  },
  {
   "id": "s25.18C0",
@@ -3095,7 +3095,7 @@
   "speaker": "絵美",
   "scene": 18,
   "jp": "グスッ、クスン…………グス……{nl}わ、わからない………{nl}私……………{nl}",
-  "en": "*sniffle*, *sob*... *sniffle*... I-I don't know... I..."
+  "en": "Sniff, sniff... I-I don't know... I..."
  },
  {
   "id": "s25.19FC",
@@ -3407,7 +3407,7 @@
   "speaker": "遥",
   "scene": 22,
   "jp": "それでは遥は、教室に戻るですね。{nl}",
-  "en": "Well then, Haruka is going back to her classroom."
+  "en": "Well then, Haruka is going back to the classroom."
  },
  {
   "id": "s25.1D28",
@@ -3891,7 +3891,7 @@
   "speaker": "絵美",
   "scene": 23,
   "jp": "えっ、えぐ、あ、ありがとう、{nl}",
-  "en": "Hic... sniff... Th-thank you,"
+  "en": "Hic... sniff... Th-thank you..."
  },
  {
   "id": "s25.2170",
@@ -4167,7 +4167,7 @@
   "speaker": "絵美",
   "scene": 23,
   "jp": "わ、私…………{nl}<name>の事が…………{nl}あの………{nl}………{nl}",
-  "en": "I... I... <name>, I... Um... ..."
+  "en": "I... I... <name>, I... Um..."
  },
  {
   "id": "s25.236C",

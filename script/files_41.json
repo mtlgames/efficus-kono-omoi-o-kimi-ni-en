@@ -202,7 +202,7 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "でやり直してください。",
-  "en": "that may be formatted.",
+  "en": "that can be formatted.",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -319,7 +319,7 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "データを更新します。",
-  "en": "Overwriting the data.",
+  "en": "This will overwrite the data.",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -332,7 +332,7 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "データをロードします。",
-  "en": "Loading the data.",
+  "en": "This will load the data.",
   "max": 37,
   "status": "done",
   "notes": ""
@@ -423,7 +423,7 @@
   "slot_len": 38,
   "group": "memcard",
   "jp": "クリアデータをセーブします。",
-  "en": "Saving the clear data.",
+  "en": "This will save the clear data.",
   "max": 37,
   "status": "done",
   "notes": ""
